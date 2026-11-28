@@ -6,6 +6,9 @@ import { getCandidates } from "@/lib/qotd-data";
 import { addDays, istDate, qotdIdFor } from "@/lib/qotd";
 import { formatIsoDate } from "@/lib/utils";
 
+// The archive grows by one question a day, so it is rebuilt hourly.
+export const revalidate = 3600;
+
 const DAYS = 60;
 
 export const metadata: Metadata = {

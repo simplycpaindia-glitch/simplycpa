@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { auth } from "@/lib/auth";
+import { prisma } from "@/lib/prisma";
 import { Container } from "@/components/ui/Container";
 import { FullMockRunner } from "@/components/practice/FullMockRunner";
 import { EXAM_MINUTES } from "@/lib/full-mock";
@@ -17,12 +17,17 @@ export async function generateMetadata({ params }: { params: Promise<{ subject: 
   };
 }
 
-// Picks this month's form on each request.
-export const dynamic = "force-dynamic";
+// The form changes monthly, so pages are rebuilt hourly.
+export const revalidate = 3600;
+
+export async function generateStaticParams() {
+  const subjects = await prisma.subject.findMany({ select: { slug: true } });
+  return subjects.map((s) => ({ subject: s.slug }));
+}
 
 export default async function FullMockPage({ params }: { params: Promise<{ subject: string }> }) {
   const { subject: slug } = await params;
-  const [mock, session] = await Promise.all([getFullMock(slug), auth()]);
+  const mock = await getFullMock(slug);
   if (!mock) notFound();
   const monthName = new Date(`${mock.month}-01T00:00:00Z`).toLocaleDateString("en-IN", { timeZone: "UTC", month: "long", year: "numeric" });
   const mcqs = mock.testlets.reduce((n, t) => n + (t.kind === "mcq" ? t.mcqs.length : 0), 0);
@@ -52,7 +57,6 @@ export default async function FullMockPage({ params }: { params: Promise<{ subje
           month={mock.month}
           testlets={mock.testlets}
           mcqWeight={mock.mcqWeight}
-          isLoggedIn={!!session?.user}
         />
       </Container>
     </>

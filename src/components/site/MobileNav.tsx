@@ -7,18 +7,15 @@ import { Button } from "@/components/ui/Button";
 import { SearchBox } from "@/components/site/SearchBox";
 import { SearchLauncher } from "@/components/site/SearchLauncher";
 import { ThemeToggle } from "@/components/site/ThemeToggle";
-import { signOutAction } from "@/lib/actions/auth";
 
 type SubjectLink = { slug: string; shortName: string; name: string };
 
 export function MobileNav({
   core,
   discipline,
-  isLoggedIn,
 }: {
   core: SubjectLink[];
   discipline: SubjectLink[];
-  isLoggedIn: boolean;
 }) {
   const [open, setOpen] = useState(false);
 
@@ -93,38 +90,11 @@ export function MobileNav({
             <MobileLink href="/faq" onClick={() => setOpen(false)}>FAQs</MobileLink>
             <MobileLink href="/blog" onClick={() => setOpen(false)}>Articles</MobileLink>
           </MobileSection>
-          <MobileSection title="Community">
-            <MobileLink href="/what-i-studied" onClick={() => setOpen(false)}>What I Studied This Week</MobileLink>
-          </MobileSection>
 
           <div className="mt-6 flex flex-col gap-2">
-            {isLoggedIn ? (
-              <>
-                <Button href="/dashboard" variant="primary" onClick={() => setOpen(false)}>
-                  Dashboard
-                </Button>
-                <Button href="/account" variant="outline" onClick={() => setOpen(false)}>
-                  Account
-                </Button>
-                <form action={signOutAction}>
-                  <button
-                    type="submit"
-                    className="w-full rounded-md border border-ink-950/15 px-4 py-2.5 text-sm font-medium text-ink-800"
-                  >
-                    Log out
-                  </button>
-                </form>
-              </>
-            ) : (
-              <>
-                <Button href="/register" variant="primary" onClick={() => setOpen(false)}>
-                  Start Studying
-                </Button>
-                <Button href="/login" variant="outline" onClick={() => setOpen(false)}>
-                  Log in
-                </Button>
-              </>
-            )}
+            <Button href="/start-here" variant="primary" onClick={() => setOpen(false)}>
+              Start Studying
+            </Button>
           </div>
         </div>
       )}

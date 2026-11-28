@@ -23,7 +23,7 @@ const STORAGE_KEY = "study-planner";
 const shortDate = (iso: string) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-IN", { timeZone: "UTC", day: "numeric", month: "short" });
 
-export function StudyPlanner({ subjects, isLoggedIn }: { subjects: PlannerSubject[]; isLoggedIn: boolean }) {
+export function StudyPlanner({ subjects }: { subjects: PlannerSubject[] }) {
   const today = istDate(new Date());
   const [form, setForm] = useState<Form>({ subject: subjects[0]?.slug ?? "far", start: today, exam: addDays(today, 12 * 7), hours: 12, skipMastered: false });
 
@@ -106,12 +106,6 @@ export function StudyPlanner({ subjects, isLoggedIn }: { subjects: PlannerSubjec
             onChange={(e) => update({ hours: Math.min(60, Math.max(1, Number(e.target.value) || 1)) })}
           />
         </label>
-        {isLoggedIn && subject.mastered.length > 0 && (
-          <label className="flex items-center gap-2 text-sm text-ink-800 sm:col-span-2 lg:col-span-4">
-            <input type="checkbox" checked={form.skipMastered} onChange={(e) => update({ skipMastered: e.target.checked })} />
-            Leave out the {subject.mastered.length} {subject.shortName} topic{subject.mastered.length === 1 ? "" : "s"} you&apos;ve already mastered
-          </label>
-        )}
       </form>
 
       {tooSoon ? (
@@ -182,9 +176,8 @@ export function StudyPlanner({ subjects, isLoggedIn }: { subjects: PlannerSubjec
                       </li>
                     ) : (
                       <li key={i} className="text-ink-800">
-                        Revise with the <Link href={`/quick-sheets/${subject.slug}`} className="underline underline-offset-2">quick sheets</Link> and your{" "}
-                        <Link href="/dashboard/mistakes" className="underline underline-offset-2">mistake book</Link>; redo the topics your mini-mocks
-                        show as weakest.
+                        Revise with the <Link href={`/quick-sheets/${subject.slug}`} className="underline underline-offset-2">quick sheets</Link>; redo
+                        the topics your mini-mocks show as weakest.
                       </li>
                     ),
                   )}

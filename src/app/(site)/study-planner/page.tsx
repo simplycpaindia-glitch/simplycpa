@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import { prisma } from "@/lib/prisma";
-import { auth } from "@/lib/auth";
 import { Container } from "@/components/ui/Container";
 import { StudyPlanner, type PlannerSubject } from "@/components/planner/StudyPlanner";
-import { getTopicProgress } from "@/lib/progress-data";
 
 export const metadata: Metadata = {
   title: "CPA Study Planner: A Week-by-Week Plan to Your Exam",
@@ -13,8 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default async function StudyPlannerPage() {
-  const [subjects, session] = await Promise.all([
-    prisma.subject.findMany({
+  const subjects = await prisma.subject.findMany({
       orderBy: { order: "asc" },
       select: {
         slug: true,
@@ -36,14 +33,7 @@ export default async function StudyPlannerPage() {
           },
         },
       },
-    }),
-    auth(),
-  ]);
-
-  // For signed-in readers, mark topics already mastered so they can be left out.
-  const progress = session?.user
-    ? await getTopicProgress(session.user.id, subjects.flatMap((s) => s.topics.map((t) => ({ id: t.id, mcqCount: t._count.mcqs }))))
-    : null;
+    });
 
   const data: PlannerSubject[] = subjects.map((s) => ({
     slug: s.slug,
@@ -58,7 +48,7 @@ export default async function StudyPlannerPage() {
       minutes: t.estimatedMinutes ?? 60,
       difficulty: t.difficulty,
     })),
-    mastered: s.topics.filter((t) => progress?.get(t.id)?.state === "mastered").map((t) => t.slug),
+    mastered: [],
   }));
 
   return (
@@ -73,7 +63,7 @@ export default async function StudyPlannerPage() {
         </Container>
       </div>
       <Container className="py-10">
-        <StudyPlanner subjects={data} isLoggedIn={!!session?.user} />
+        <StudyPlanner subjects={data} />
       </Container>
     </>
   );

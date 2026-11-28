@@ -3,7 +3,7 @@ import { Container } from "@/components/ui/Container";
 
 export const metadata: Metadata = {
   title: "Terms of Use",
-  description: "The terms for using SimplyCPA, a free US CPA study library and community.",
+  description: "The terms for using SimplyCPA, a free US CPA study library.",
   alternates: { canonical: "/terms" },
 };
 
@@ -14,16 +14,9 @@ export default function TermsPage() {
 
       <h2>Using SimplyCPA</h2>
       <p>
-        By creating an account or using this site, you agree to use it for personal, non-commercial
-        study purposes. You&apos;re responsible for keeping your login credentials secure.
+        By using this site, you agree to use it for personal, non-commercial study purposes.
       </p>
 
-      <h2>Community guidelines</h2>
-      <p>
-        Discussion comments must stay on-topic, respectful, and free of spam or promotional
-        content. We reserve the right to remove content or restrict accounts that violate this.
-        Do not post copyrighted exam questions or paid prep-provider material in comments.
-      </p>
 
       <h2>Content ownership</h2>
       <p>

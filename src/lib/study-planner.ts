@@ -128,7 +128,7 @@ export function planToIcs(plan: Plan, sectionName: string): string {
     const lines = [
       ...study.map((s) => `${s.title}: ${s.hours} h${s.continues ? " (continues)" : ""}`),
       ...(wk.items.some((x) => x.kind === "mock") ? ["Take this week's mini-mock"] : []),
-      ...(wk.phase === "review" ? ["Revise with quick sheets and your mistake book"] : []),
+      ...(wk.phase === "review" ? ["Revise with quick sheets and redo the questions you got wrong"] : []),
     ];
     return [
       "BEGIN:VEVENT",

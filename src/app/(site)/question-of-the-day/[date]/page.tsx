@@ -4,6 +4,9 @@ import { QotdView } from "@/components/practice/QotdView";
 import { istDate, isValidDate } from "@/lib/qotd";
 import { formatIsoDate } from "@/lib/utils";
 
+// Pages are built on first visit; "today" links and labels refresh hourly.
+export const revalidate = 3600;
+
 export async function generateMetadata({ params }: PageProps<"/question-of-the-day/[date]">): Promise<Metadata> {
   const { date } = await params;
   return {

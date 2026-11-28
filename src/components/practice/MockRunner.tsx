@@ -25,7 +25,6 @@ export function MockRunner({
   week,
   questions,
   minutes,
-  isLoggedIn,
   kind = "mock",
 }: {
   subject: { id: string; slug: string; shortName: string };
@@ -33,13 +32,11 @@ export function MockRunner({
   week: string;
   questions: Question[];
   minutes: number;
-  isLoggedIn: boolean;
   /** "readiness" reuses the runner for the diagnostic: different wording, and a result by strength. */
   kind?: "mock" | "readiness";
 }) {
   const readiness = kind === "readiness";
   const noun = readiness ? "readiness check" : "mini-mock";
-  const path = readiness ? `/tools/cpa-readiness-check/${subject.slug}` : `/mini-mock/${subject.slug}`;
   const storageKey = `${readiness ? "readiness" : "mini-mock"}:${subject.slug}:${week}`;
   const [phase, setPhase] = useState<"intro" | "running" | "done">("intro");
   const [endsAt, setEndsAt] = useState(0);
@@ -143,12 +140,6 @@ export function MockRunner({
           <li>You can move between questions and change answers until you submit. Unanswered questions count as wrong.</li>
           <li>You&apos;ll get a score report by area and topic, then every question with its explanation.</li>
         </ul>
-        {!isLoggedIn && (
-          <p className="mt-4 text-sm text-ink-400">
-            <Link href={`/login?callbackUrl=${path}`} className="underline underline-offset-2">Sign in</Link> to save your score
-            {readiness ? " and add your mistakes to your mistake book" : " and track it week by week"}. You can also take it without signing in.
-          </p>
-        )}
         <Button className="mt-5" onClick={start}>Start the {subject.shortName} {noun}</Button>
       </div>
     );
@@ -164,7 +155,7 @@ export function MockRunner({
           <p className="mt-1 font-display text-4xl font-medium text-ink-950">
             {report.right} / {report.total} <span className="text-2xl text-ink-400">({pct}%)</span>
           </p>
-          <p className="mt-1 text-sm text-ink-400">Time used: {clock(usedMs)} of {minutes}:00{isLoggedIn ? " · Saved to your history" : ""}</p>
+          <p className="mt-1 text-sm text-ink-400">Time used: {clock(usedMs)} of {minutes}:00</p>
           <p className="mt-3 text-xs text-ink-400">
             This is a raw percentage, not the exam&apos;s scaled score, so it doesn&apos;t map directly to the 75 needed to pass.
           </p>
@@ -250,7 +241,7 @@ export function MockRunner({
                   <Link href={`/cpa/${subject.slug}/${t.slug}#mcqs`} className="font-medium underline underline-offset-2">{t.title}</Link>
                 </span>
               ))}
-              .{isLoggedIn && " Questions you got wrong are now in your mistake book."}
+              .
             </p>
           )}
         </section>

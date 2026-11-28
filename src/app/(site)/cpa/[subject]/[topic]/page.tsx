@@ -6,22 +6,24 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, Clock } from "lucide-react";
 import { prisma } from "@/lib/prisma";
-import { auth } from "@/lib/auth";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { Badge, DifficultyBadge } from "@/components/ui/Badge";
 import { Tabs } from "@/components/ui/Tabs";
 import { RichContent } from "@/components/content/RichContent";
-import { MarkCompleteButton } from "@/components/practice/MarkCompleteButton";
 import { OnThisPage } from "@/components/content/OnThisPage";
 import { ReadingControls } from "@/components/content/ReadingControls";
 import { withHeadingIds } from "@/lib/content/headings";
 import { McqPractice } from "@/components/practice/McqPractice";
-import { Comments } from "@/components/discussion/Comments";
 import { formatDate, formatMinutes } from "@/lib/utils";
 import { getSimulations } from "@/lib/tbs";
 import { FORMAT_LABEL } from "@/lib/tbs/types";
 import { termsForTopic } from "@/lib/glossary";
+
+export async function generateStaticParams() {
+  const topics = await prisma.topic.findMany({ select: { slug: true, subject: { select: { slug: true } } } });
+  return topics.map((t) => ({ subject: t.subject.slug, topic: t.slug }));
+}
 
 async function getTopic(subjectSlug: string, topicSlug: string) {
   const subject = await prisma.subject.findUnique({ where: { slug: subjectSlug } });
@@ -35,11 +37,6 @@ async function getTopic(subjectSlug: string, topicSlug: string) {
       mcqs: {
         where: { status: "PUBLISHED" },
         include: { options: { select: { id: true, label: true, text: true } } },
-      },
-      comments: {
-        where: { isDeleted: false },
-        include: { user: { select: { id: true, name: true } }, upvotes: true },
-        orderBy: { createdAt: "asc" },
       },
     },
   });
@@ -74,13 +71,6 @@ export default async function TopicPage({
   if (!data) notFound();
   const { subject, topic } = data;
 
-  const session = await auth();
-  const progress = session?.user
-    ? await prisma.userProgress.findUnique({
-        where: { userId_topicId: { userId: session.user.id, topicId: topic.id } },
-      })
-    : null;
-
   const path = `/cpa/${subject.slug}/${topic.slug}`;
 
   const siblings = await prisma.topic.findMany({
@@ -108,25 +98,8 @@ export default async function TopicPage({
     );
   }
 
-  const commentData = topic.comments.map((c) => ({
-    id: c.id,
-    body: c.body,
-    kind: c.kind,
-    isDeleted: c.isDeleted,
-    isPinned: c.isPinned,
-    createdAt: c.createdAt.toISOString(),
-    userName: c.user.name ?? "Student",
-    userId: c.userId,
-    upvoteCount: c.upvotes.length,
-    hasUpvoted: session?.user ? c.upvotes.some((u) => u.userId === session.user.id) : false,
-    canDelete: session?.user
-      ? c.userId === session.user.id || ["ADMIN", "MODERATOR"].includes(session.user.role)
-      : false,
-  }));
-
   // Section headings get ids so the "On this page" list can link to them.
   const study = topic.studyMaterial ? withHeadingIds(topic.studyMaterial.content) : null;
-  const isLoggedIn = !!session?.user;
   const simulations = getSimulations(subject.slug).filter((s) => s.topic === topic.slug);
   const keyTerms = termsForTopic(subject.slug, topic.slug);
 
@@ -155,13 +128,6 @@ export default async function TopicPage({
               </aside>
             )}
             <div className="mt-10 flex flex-wrap items-center gap-3 border-t border-ink-950/10 pt-6">
-              <MarkCompleteButton
-                isComplete={!!progress?.studyCompletedAt}
-                isLoggedIn={isLoggedIn}
-                topicId={topic.id}
-                path={path}
-                kind="study"
-              />
               {topic.mcqs.length > 0 && (
                 <a
                   href="#mcqs"
@@ -188,13 +154,6 @@ export default async function TopicPage({
           </p>
           <RichContent html={topic.revisionNote.content} />
           <div className="mt-8 flex flex-wrap gap-2">
-            <MarkCompleteButton
-              isComplete={!!progress?.revisionCompletedAt}
-              isLoggedIn={isLoggedIn}
-              topicId={topic.id}
-              path={path}
-              kind="revision"
-            />
             <Button href={`/quick-sheets/${subject.slug}/${topic.slug}`} variant="outline" size="sm">
               Open as Quick Sheet
             </Button>
@@ -247,18 +206,6 @@ export default async function TopicPage({
             All {subject.shortName} simulations
           </Link>
         </div>
-      ),
-    },
-    {
-      id: "discussion",
-      label: `Discussion (${commentData.length})`,
-      content: (
-        <Comments
-          topicId={topic.id}
-          path={path}
-          comments={commentData}
-          isLoggedIn={!!session?.user}
-        />
       ),
     },
   ].filter(Boolean) as { id: string; label: string; content: React.ReactNode }[];

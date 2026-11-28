@@ -35,8 +35,7 @@ export default function EditorialStandardsPage() {
       <p>
         Study material, quick sheets, practice questions and articles on SimplyCPA are published by SimplyCPA as an
         organisation, so they carry the byline &ldquo;SimplyCPA&rdquo;. SimplyCPA is an independent resource and is not
-        affiliated with the AICPA, NASBA, Prometric or any state board of accountancy. Posts on the{" "}
-        <Link href="/what-i-studied">study wall</Link> are written by members and are their own views.
+        affiliated with the AICPA, NASBA, Prometric or any state board of accountancy.
       </p>
 
       <h2>What we write against</h2>

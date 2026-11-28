@@ -1,16 +1,12 @@
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
-import { auth, signOut } from "@/lib/auth";
 import { Button } from "@/components/ui/Button";
 import { MobileNav } from "@/components/site/MobileNav";
 import { SearchLauncher } from "@/components/site/SearchLauncher";
 import { ThemeToggle } from "@/components/site/ThemeToggle";
 
 export async function Navbar() {
-  const [subjects, session] = await Promise.all([
-    prisma.subject.findMany({ orderBy: { order: "asc" } }),
-    auth(),
-  ]);
+  const subjects = await prisma.subject.findMany({ orderBy: { order: "asc" } });
 
   const core = subjects.filter((s) => s.type === "CORE");
   const discipline = subjects.filter((s) => s.type === "DISCIPLINE");
@@ -89,68 +85,19 @@ export async function Navbar() {
               <DropdownLink href="/sources" label="Official Sources" />
             </NavSection>
           </NavGroup>
-
-          <Link
-            href="/what-i-studied"
-            className="hidden whitespace-nowrap px-2.5 py-2 text-sm font-medium text-ink-800 hover:text-ink-950 xl:block xl:px-3"
-          >
-            Study Wall
-          </Link>
         </nav>
 
         <div className="hidden lg:flex flex-1 items-center justify-end gap-3">
           <SearchLauncher shortcut />
           <ThemeToggle />
-          {session?.user ? (
-            <>
-              <Button href="/dashboard" size="sm" variant="outline" className="whitespace-nowrap">
-                Dashboard
-              </Button>
-              {/* Account and Log out share one menu so the header fits at 1024px. */}
-              <div className="group relative">
-                <button
-                  type="button"
-                  aria-haspopup="true"
-                  className="whitespace-nowrap px-2 py-2 text-sm font-medium text-ink-400 hover:text-ink-950"
-                >
-                  Account ▾
-                </button>
-                <div className="invisible absolute right-0 top-full flex w-48 flex-col gap-1 rounded-xl border border-ink-950/10 bg-paper-50 p-2 opacity-0 shadow-lg transition-all duration-150 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
-                  <Link href="/account" className="rounded-md px-3 py-2 text-sm text-ink-950 hover:bg-ink-950/5">
-                    Account settings
-                  </Link>
-                  <Link href="/what-i-studied" className="rounded-md px-3 py-2 text-sm text-ink-950 hover:bg-ink-950/5">
-                    Study wall
-                  </Link>
-                  <form
-                    action={async () => {
-                      "use server";
-                      await signOut({ redirectTo: "/" });
-                    }}
-                  >
-                    <button type="submit" className="w-full rounded-md px-3 py-2 text-left text-sm text-ink-950 hover:bg-ink-950/5">
-                      Log out
-                    </button>
-                  </form>
-                </div>
-              </div>
-            </>
-          ) : (
-            <>
-              <Button href="/login" size="sm" variant="ghost" className="whitespace-nowrap">
-                Log in
-              </Button>
-              <Button href="/register" size="sm" variant="primary" className="whitespace-nowrap">
-                Start Studying
-              </Button>
-            </>
-          )}
+          <Button href="/start-here" size="sm" variant="primary" className="whitespace-nowrap">
+            Start Studying
+          </Button>
         </div>
 
         <MobileNav
           core={core.map((s) => ({ slug: s.slug, shortName: s.shortName, name: s.name }))}
           discipline={discipline.map((s) => ({ slug: s.slug, shortName: s.shortName, name: s.name }))}
-          isLoggedIn={!!session?.user}
         />
       </div>
     </header>

@@ -43,10 +43,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       prisma.fAQ.aggregate({ where: { status: "PUBLISHED" }, _max: { updatedAt: true } }),
       prisma.update.aggregate({ _max: { lastVerified: true } }),
       prisma.source.aggregate({ _max: { dateChecked: true } }),
-      prisma.journalPost.aggregate({ where: { status: "PUBLISHED" }, _max: { createdAt: true } }),
     ]),
   ]);
-  const [topicMax, blogMax, faqMax, radarMax, sourceMax, wallMax] = latest;
+  const [topicMax, blogMax, faqMax, radarMax, sourceMax] = latest;
   const quickSheetMax = quickSheetTopics.reduce<Date | undefined>((m, t) => (!m || t.updatedAt > m ? t.updatedAt : m), undefined);
 
   const dated: Record<string, Date | null | undefined> = {
@@ -57,7 +56,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/faq": faqMax._max.updatedAt,
     "/pulse": new Date(Math.max(new Date(pulseLastChanged()).getTime(), radarMax._max.lastVerified?.getTime() ?? 0)),
     "/sources": sourceMax._max.dateChecked,
-    "/what-i-studied": wallMax._max.createdAt,
     // Trackers change when we re-check their official data.
     "/free-cpa-resources": new Date(RESOURCES_CHECKED),
     "/cpa-exam-pass-rates": new Date(PASS_RATES_CHECKED),
@@ -80,8 +78,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/indian-candidates",
     "/us-cpa-fees-in-inr",
     "/cpa-exam-centres-india",
-    "/community",
-    "/community-guidelines",
     "/about",
     "/editorial-standards",
     "/contact",

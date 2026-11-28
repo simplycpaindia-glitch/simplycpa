@@ -37,32 +37,3 @@ export async function getWeeklyMock(subjectSlug: string, week = currentWeekStart
   return { subject, week, questions, full: questions.length === MOCK_SIZE };
 }
 
-/** Whether the reader has already taken this week's mock for the section, and their score. */
-export async function getThisWeeksResult(userId: string, subjectId: string, week = currentWeekStart()) {
-  return prisma.practiceSession.findFirst({
-    where: { userId, mode: "MOCK", subjectId, completedAt: { gte: new Date(`${week}T00:00:00+05:30`) } },
-    orderBy: { completedAt: "desc" },
-    select: { score: true, totalQuestions: true, completedAt: true },
-  });
-}
-
-/** A signed-in reader's mini-mock results, newest first, with the section each belonged to. */
-export async function getMockHistory(userId: string, limit = 20) {
-  const [sessions, subjects] = await Promise.all([
-    prisma.practiceSession.findMany({
-      where: { userId, mode: "MOCK", completedAt: { not: null }, subjectId: { not: null } },
-      orderBy: { completedAt: "desc" },
-      take: limit,
-      select: { id: true, score: true, totalQuestions: true, completedAt: true, subjectId: true },
-    }),
-    prisma.subject.findMany({ select: { id: true, slug: true, shortName: true } }),
-  ]);
-  const byId = new Map(subjects.map((s) => [s.id, s]));
-  return sessions.map((s) => ({
-    id: s.id,
-    score: s.score ?? 0,
-    total: s.totalQuestions,
-    completedAt: s.completedAt!,
-    subject: byId.get(s.subjectId!) ?? null,
-  }));
-}

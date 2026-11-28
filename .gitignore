@@ -45,3 +45,8 @@ next-env.d.ts
 # generated Prisma client
 /src/generated/
 .claude/scheduled_tasks.lock
+
+# Local Netlify folder
+.netlify
+
+.vercel

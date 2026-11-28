@@ -1,7 +1,6 @@
 "use server";
 
 import { prisma } from "@/lib/prisma";
-import { auth } from "@/lib/auth";
 
 /**
  * Server-side answer check. Correct answers are never sent to the client
@@ -26,20 +25,6 @@ export async function submitMcqAnswer(input: {
   const correctOption = options.find((o) => o.isCorrect);
   const isCorrect = !!selected?.isCorrect;
 
-  const session = await auth();
-  // Only record a real choice for this question (a tampered option id would skew progress).
-  if (session?.user && selected) {
-    await prisma.mCQAttempt.create({
-      data: {
-        userId: session.user.id,
-        mcqId: input.mcqId,
-        sessionId: input.sessionId,
-        selectedOptionId: input.selectedOptionId,
-        isCorrect,
-        timeSpentSeconds: input.timeSpentSeconds,
-      },
-    });
-  }
 
   return {
     isCorrect,
@@ -99,75 +84,6 @@ export async function submitMcqBatch(input: {
 
   const score = graded.filter((g) => g.isCorrect).length;
 
-  const session = await auth();
-  if (session?.user) {
-    const practiceSession = await prisma.practiceSession.create({
-      data: {
-        userId: session.user.id,
-        topicId: input.topicId,
-        subjectId: input.subjectId,
-        mode: input.mode,
-        totalQuestions: input.answers.length,
-        score,
-        completedAt: new Date(),
-      },
-    });
-
-    await prisma.mCQAttempt.createMany({
-      data: input.answers.map((a) => ({
-        userId: session.user.id,
-        mcqId: a.mcqId,
-        sessionId: practiceSession.id,
-        selectedOptionId: a.selectedOptionId,
-        isCorrect: graded.find((g) => g.mcqId === a.mcqId)?.isCorrect ?? false,
-        timeSpentSeconds: a.timeSpentSeconds,
-      })),
-    });
-
-    if (input.topicId) {
-      await prisma.userProgress.upsert({
-        where: { userId_topicId: { userId: session.user.id, topicId: input.topicId } },
-        create: {
-          userId: session.user.id,
-          topicId: input.topicId,
-          status: "IN_PROGRESS",
-        },
-        update: { status: "IN_PROGRESS" },
-      });
-    }
-  }
-
   return { score, total: input.answers.length, results: graded };
 }
 
-export async function toggleBookmark(input: {
-  targetType: "TOPIC" | "STUDY_MATERIAL" | "REVISION_NOTE" | "MCQ" | "BLOG_POST";
-  targetId: string;
-}) {
-  const session = await auth();
-  if (!session?.user) return { bookmarked: false, requiresAuth: true };
-
-  const existing = await prisma.bookmark.findUnique({
-    where: {
-      userId_targetType_targetId: {
-        userId: session.user.id,
-        targetType: input.targetType,
-        targetId: input.targetId,
-      },
-    },
-  });
-
-  if (existing) {
-    await prisma.bookmark.delete({ where: { id: existing.id } });
-    return { bookmarked: false, requiresAuth: false };
-  }
-
-  await prisma.bookmark.create({
-    data: {
-      userId: session.user.id,
-      targetType: input.targetType,
-      targetId: input.targetId,
-    },
-  });
-  return { bookmarked: true, requiresAuth: false };
-}

@@ -40,13 +40,11 @@ export function FullMockRunner({
   month,
   testlets,
   mcqWeight,
-  isLoggedIn,
 }: {
   subject: { id: string; slug: string; shortName: string };
   month: string;
   testlets: Testlet[];
   mcqWeight: number;
-  isLoggedIn: boolean;
 }) {
   const storageKey = `full-mock:${subject.slug}:${month}`;
   const [phase, setPhase] = useState<Phase>("intro");
@@ -192,14 +190,6 @@ export function FullMockRunner({
         <p className="mt-4 text-sm text-ink-400">
           Use the AICPA&apos;s free sample tests for the real exam software and tools. This mock reproduces the structure, timing and question types.
         </p>
-        {!isLoggedIn && (
-          <p className="mt-2 text-sm text-ink-400">
-            <Link href={`/login?callbackUrl=/mock-exam/${subject.slug}`} className="underline underline-offset-2">
-              Sign in
-            </Link>{" "}
-            to add the questions you miss to your mistake book. You can also take it without signing in.
-          </p>
-        )}
         <Button className="mt-5" onClick={start}>
           Start the {subject.shortName} mock exam
         </Button>

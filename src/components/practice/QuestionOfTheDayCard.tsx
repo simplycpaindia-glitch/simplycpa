@@ -2,7 +2,7 @@
 
 import { useState, useTransition } from "react";
 import Link from "next/link";
-import { Check, Flame, Loader2, X } from "lucide-react";
+import { Check, Loader2, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { submitMcqAnswer } from "@/lib/actions/mcq";
@@ -16,9 +16,6 @@ export function QuestionOfTheDayCard({
   topicTitle,
   topicHref,
   options,
-  isToday,
-  isLoggedIn,
-  streak,
   shareUrl,
 }: {
   mcqId: string;
@@ -27,11 +24,6 @@ export function QuestionOfTheDayCard({
   topicTitle: string;
   topicHref: string;
   options: Option[];
-  /** Only today's question counts towards the streak. */
-  isToday: boolean;
-  isLoggedIn: boolean;
-  /** Current streak before answering (null when signed out). */
-  streak: { current: number; answeredToday: boolean } | null;
   shareUrl: string;
 }) {
   const [selected, setSelected] = useState<string | null>(null);
@@ -47,8 +39,6 @@ export function QuestionOfTheDayCard({
     });
   }
 
-  // Answering today's question keeps the streak going (one answer is enough).
-  const streakAfter = streak && isToday && result && !streak.answeredToday ? streak.current + 1 : streak?.current ?? 0;
   const shareText = `CPA Question of the Day (${subjectShortName} · ${topicTitle}) — can you get it right? ${shareUrl}`;
 
   return (
@@ -58,11 +48,6 @@ export function QuestionOfTheDayCard({
           <span className="rounded-full bg-ink-950 px-2.5 py-0.5 text-paper-50">{subjectShortName}</span>
           <span>{topicTitle}</span>
         </span>
-        {isToday && streak && streak.current > 0 && !result && (
-          <span className="flex items-center gap-1 text-ink-800" title="Days in a row you've answered the Question of the Day">
-            <Flame className="size-3.5 text-gold-700" aria-hidden /> {streak.current}-day streak
-          </span>
-        )}
       </div>
 
       <p className="mb-5 text-base font-medium leading-relaxed text-ink-950">{question}</p>
@@ -113,23 +98,6 @@ export function QuestionOfTheDayCard({
           </p>
           <p className="text-sm leading-relaxed text-ink-400">{result.explanation}</p>
 
-          {isToday && (
-            <p className="mt-3 flex items-center gap-1.5 text-sm text-ink-800">
-              <Flame className="size-4 text-gold-700" aria-hidden />
-              {isLoggedIn ? (
-                <>
-                  {streakAfter}-day streak — come back tomorrow to keep it going.
-                </>
-              ) : (
-                <>
-                  <Link href="/login?callbackUrl=/question-of-the-day" className="font-medium underline">
-                    Sign in
-                  </Link>{" "}
-                  to keep a daily streak.
-                </>
-              )}
-            </p>
-          )}
 
           <div className="mt-4 flex flex-wrap gap-2">
             <Button href={topicHref} size="sm" variant="outline">

@@ -12,6 +12,9 @@ import { BlogPreview } from "@/components/home/BlogPreview";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CONTACT_EMAIL, SITE_NAME, SITE_URL } from "@/lib/site";
 
+// The home page shows today's Question of the Day, so it is rebuilt hourly.
+export const revalidate = 3600;
+
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };

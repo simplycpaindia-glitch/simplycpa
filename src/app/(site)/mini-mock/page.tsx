@@ -2,12 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Clock } from "lucide-react";
 import { prisma } from "@/lib/prisma";
-import { auth } from "@/lib/auth";
 import { Container } from "@/components/ui/Container";
 import { MOCK_MINUTES, MOCK_SIZE, currentWeekStart } from "@/lib/mini-mock";
-import { getMockHistory } from "@/lib/mini-mock-data";
 import { addDays } from "@/lib/qotd";
-import { formatDate, formatIsoDate } from "@/lib/utils";
+import { formatIsoDate } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "Free CPA Mini-Mocks: Weekly 30-Question Timed Tests",
@@ -15,17 +13,12 @@ export const metadata: Metadata = {
   alternates: { canonical: "/mini-mock" },
 };
 
+// The week's dates change every Monday, so the page is rebuilt hourly.
+export const revalidate = 3600;
+
 export default async function MiniMockHub() {
-  const [subjects, session] = await Promise.all([
-    prisma.subject.findMany({ orderBy: { order: "asc" }, select: { id: true, slug: true, shortName: true, name: true, type: true } }),
-    auth(),
-  ]);
-  const history = session?.user ? await getMockHistory(session.user.id) : [];
+  const subjects = await prisma.subject.findMany({ orderBy: { order: "asc" }, select: { id: true, slug: true, shortName: true, name: true, type: true } });
   const week = currentWeekStart();
-  const weekStartDate = new Date(`${week}T00:00:00+05:30`);
-  const doneThisWeek = new Map(
-    history.filter((h) => h.completedAt >= weekStartDate && h.subject).map((h) => [h.subject!.slug, h] as const).reverse(),
-  );
 
   return (
     <>
@@ -52,7 +45,6 @@ export default async function MiniMockHub() {
       <Container className="py-10">
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {subjects.map((s) => {
-            const done = doneThisWeek.get(s.slug);
             return (
               <li key={s.slug}>
                 <Link href={`/mini-mock/${s.slug}`} className="flex h-full flex-col rounded-xl border border-ink-950/10 p-5 hover:border-ink-950/30">
@@ -63,37 +55,13 @@ export default async function MiniMockHub() {
                     <Clock className="size-3.5" aria-hidden /> {MOCK_SIZE} questions · {MOCK_MINUTES} minutes
                   </span>
                   <span className="mt-3 text-sm font-medium text-ink-950">
-                    {done ? `Done this week: ${done.score}/${done.total}. Take it again` : "Take this week's mock"} →
+                    Take this week&apos;s mock →
                   </span>
                 </Link>
               </li>
             );
           })}
         </ul>
-
-        {session?.user ? (
-          history.length > 0 && (
-            <section aria-labelledby="history" className="mt-12">
-              <h2 id="history" className="font-display text-xl font-medium text-ink-950">Your recent mini-mocks</h2>
-              <ul className="mt-3 flex flex-col divide-y divide-ink-950/10">
-                {history.map((h) => (
-                  <li key={h.id} className="flex flex-wrap items-baseline justify-between gap-2 py-2.5 text-sm">
-                    <span className="font-medium text-ink-950">{h.subject?.shortName ?? "Mock"}</span>
-                    <span className="text-ink-400">{formatDate(h.completedAt)}</span>
-                    <span className="tabular-nums text-ink-950">
-                      {h.score}/{h.total} ({Math.round((h.score / h.total) * 100)}%)
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )
-        ) : (
-          <p className="mt-10 text-sm text-ink-400">
-            <Link href="/login?callbackUrl=/mini-mock" className="underline underline-offset-2">Sign in</Link> to save your scores and see
-            them week by week.
-          </p>
-        )}
       </Container>
     </>
   );

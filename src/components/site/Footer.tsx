@@ -18,7 +18,6 @@ const columns: { title: string; links: { label: string; href: string }[] }[] = [
       { label: "Weekly Mini-Mocks", href: "/mini-mock" },
       { label: "Readiness Check", href: "/tools/cpa-readiness-check" },
       { label: "Quick Sheets", href: "/quick-sheets" },
-      { label: "Community", href: "/community" },
     ],
   },
   {

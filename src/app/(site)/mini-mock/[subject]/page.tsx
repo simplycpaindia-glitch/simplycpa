@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { auth } from "@/lib/auth";
 import { Container } from "@/components/ui/Container";
 import { MockRunner } from "@/components/practice/MockRunner";
 import { MOCK_MINUTES } from "@/lib/mini-mock";
-import { getThisWeeksResult, getWeeklyMock } from "@/lib/mini-mock-data";
+import { getWeeklyMock } from "@/lib/mini-mock-data";
+import { prisma } from "@/lib/prisma";
 import { formatIsoDate } from "@/lib/utils";
 
 export async function generateMetadata({ params }: PageProps<"/mini-mock/[subject]">): Promise<Metadata> {
@@ -19,14 +19,18 @@ export async function generateMetadata({ params }: PageProps<"/mini-mock/[subjec
   };
 }
 
-// Picks this week's questions on each request (they change every Monday).
-export const dynamic = "force-dynamic";
+// This week's questions change every Monday, so pages are rebuilt hourly.
+export const revalidate = 3600;
+
+export async function generateStaticParams() {
+  const subjects = await prisma.subject.findMany({ select: { slug: true } });
+  return subjects.map((s) => ({ subject: s.slug }));
+}
 
 export default async function MiniMockPage({ params }: PageProps<"/mini-mock/[subject]">) {
   const { subject: slug } = await params;
-  const [mock, session] = await Promise.all([getWeeklyMock(slug), auth()]);
+  const mock = await getWeeklyMock(slug);
   if (!mock) notFound();
-  const previous = session?.user ? await getThisWeeksResult(session.user.id, mock.subject.id, mock.week) : null;
 
   return (
     <>
@@ -41,11 +45,6 @@ export default async function MiniMockPage({ params }: PageProps<"/mini-mock/[su
           <p className="mt-2 text-ink-400">
             {mock.subject.name} · week of {formatIsoDate(mock.week)} · {mock.questions.length} questions · {MOCK_MINUTES} minutes
           </p>
-          {previous && (
-            <p className="mt-2 text-sm text-ink-800">
-              You took this week&apos;s mock and scored {previous.score}/{previous.totalQuestions}. You can take it again; both scores are saved.
-            </p>
-          )}
         </Container>
       </div>
       <Container className="max-w-3xl py-8">
@@ -57,7 +56,6 @@ export default async function MiniMockPage({ params }: PageProps<"/mini-mock/[su
             week={mock.week}
             questions={mock.questions}
             minutes={MOCK_MINUTES}
-            isLoggedIn={!!session?.user}
           />
         )}
       </Container>

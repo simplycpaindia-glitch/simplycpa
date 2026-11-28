@@ -100,12 +100,6 @@ export const TOOLS: Tool[] = [
     blurb: "30 questions in 45 minutes, by section, to test yourself under time pressure.",
     stage: "Study",
   },
-  {
-    href: "/dashboard",
-    name: "Progress Dashboard",
-    blurb: "Topics completed, accuracy, mistakes to redo and bookmarks. Needs a free account to save across devices.",
-    stage: "Track",
-  },
 ];
 
 export const TOOL_STAGES: { stage: Tool["stage"]; title: string }[] = [

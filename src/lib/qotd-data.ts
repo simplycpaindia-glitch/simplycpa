@@ -1,7 +1,7 @@
 import "server-only";
 import { cache } from "react";
 import { prisma } from "@/lib/prisma";
-import { addDays, istDate, istDayStart, qotdIdFor, streakFrom, type Candidate } from "@/lib/qotd";
+import { qotdIdFor, type Candidate } from "@/lib/qotd";
 
 /** Every published MCQ in a stable order (oldest first), once per request. */
 export const getCandidates = cache(async (): Promise<Candidate[]> =>
@@ -22,24 +22,3 @@ export async function getQotd(date: string) {
   });
 }
 
-/** The reader's daily streak: a day counts if they answered that day's question on that day. */
-export async function getQotdStreak(userId: string, today = istDate(new Date())) {
-  const LOOKBACK = 400;
-  const candidates = await getCandidates();
-  const byDate = new Map<string, string>();
-  for (let i = 0; i < LOOKBACK; i++) {
-    const d = addDays(today, -i);
-    const id = qotdIdFor(d, candidates);
-    if (id) byDate.set(d, id);
-  }
-  const attempts = await prisma.mCQAttempt.findMany({
-    where: { userId, mcqId: { in: [...new Set(byDate.values())] }, attemptedAt: { gte: istDayStart(addDays(today, -LOOKBACK)) } },
-    select: { mcqId: true, attemptedAt: true },
-  });
-  const answered = new Set<string>();
-  for (const a of attempts) {
-    const d = istDate(a.attemptedAt);
-    if (byDate.get(d) === a.mcqId) answered.add(d);
-  }
-  return streakFrom(answered, today);
-}

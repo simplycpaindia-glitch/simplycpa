@@ -3,14 +3,10 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ExternalLink } from "lucide-react";
 import { prisma } from "@/lib/prisma";
-import { auth } from "@/lib/auth";
 import { Container } from "@/components/ui/Container";
 import { Badge, DifficultyBadge } from "@/components/ui/Badge";
 import { formatDate } from "@/lib/utils";
-import { getTopicProgress } from "@/lib/progress-data";
-import { MASTERY_THRESHOLD, STATE_LABEL } from "@/lib/mastery";
 import { areaWeight, BLUEPRINTS_EDITION, groupByArea } from "@/lib/blueprint";
-import { countProgress, ProgressSegments } from "@/components/progress/ProgressSegments";
 import { getSimulations } from "@/lib/tbs";
 
 async function getSubject(slug: string) {
@@ -53,13 +49,6 @@ export default async function SubjectPage({
   const { subject: slug } = await params;
   const subject = await getSubject(slug);
   if (!subject) notFound();
-
-  const session = await auth();
-  const liveTopics = subject.topics.filter((t) => !t.isComingSoon);
-  const progress = session?.user
-    ? await getTopicProgress(session.user.id, liveTopics.map((t) => ({ id: t.id, mcqCount: t.mcqs.length })))
-    : null;
-  const counts = progress ? countProgress(progress.values(), liveTopics.length) : null;
 
   // Group topics under their blueprint area, in area order (Area I, II, III…).
   const groups = groupByArea(subject.topics);
@@ -115,26 +104,8 @@ export default async function SubjectPage({
       <Container className="py-12">
         <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
           <h2 className="font-display text-xl font-medium">Topics by blueprint area</h2>
-          {!session?.user && (
-            <Link href={`/login?callbackUrl=/cpa/${subject.slug}`} className="text-sm font-medium text-ink-800 underline underline-offset-2">
-              Sign in to track your progress
-            </Link>
-          )}
         </div>
 
-        {counts && (
-          <div className="mb-6 rounded-lg border border-ink-950/10 bg-paper-100/60 p-4">
-            <div className="flex flex-wrap items-baseline justify-between gap-2 text-sm">
-              <p className="font-medium text-ink-950">
-                {counts.mastered} of {liveTopics.length} topics mastered
-              </p>
-              <p className="text-ink-400">
-                {counts.revised} revised · {counts.studied} studied · Mastered = {Math.round(MASTERY_THRESHOLD * 100)}% of a topic&apos;s MCQs right
-              </p>
-            </div>
-            <ProgressSegments counts={counts} className="mt-3 h-2" />
-          </div>
-        )}
 
         <div className="overflow-x-auto rounded-lg border border-ink-950/10">
           <table className="w-full text-sm">
@@ -161,7 +132,6 @@ export default async function SubjectPage({
               </tr>
               {group.topics.map((topic) => {
                 const i = n++;
-                const p = progress?.get(topic.id);
                 if (topic.isComingSoon) {
                   return (
                     <tr key={topic.id} className="opacity-50">
@@ -184,11 +154,6 @@ export default async function SubjectPage({
                       <Link href={base} className="font-medium text-ink-950 hover:underline">
                         {topic.title}
                       </Link>
-                      {p && p.state !== "not-started" && (
-                        <Badge tone={p.state === "mastered" ? "green" : "gold"} className="ml-2">
-                          {STATE_LABEL[p.state]}
-                        </Badge>
-                      )}
                       <p className="mt-0.5 text-xs text-ink-400 line-clamp-1">{topic.shortDescription}</p>
                     </td>
                     <td className="px-4 py-3 text-center">
@@ -210,11 +175,6 @@ export default async function SubjectPage({
                         {topic.mcqs.length > 0 ? `${topic.mcqs.length} MCQ${topic.mcqs.length === 1 ? "" : "s"}` : "Practise"}
                         <span className="sr-only"> on {topic.title}</span>
                       </Link>
-                      {p && p.mcqAttempted > 0 && (
-                        <span className="block text-xs text-ink-400">
-                          {p.mcqCorrect}/{p.mcqTotal} right
-                        </span>
-                      )}
                     </td>
                   </tr>
                 );

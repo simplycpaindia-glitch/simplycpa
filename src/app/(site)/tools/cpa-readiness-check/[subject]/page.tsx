@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { auth } from "@/lib/auth";
+import { prisma } from "@/lib/prisma";
 import { Container } from "@/components/ui/Container";
 import { MockRunner } from "@/components/practice/MockRunner";
 import { READINESS_SECONDS_EACH } from "@/lib/readiness";
@@ -17,12 +17,17 @@ export async function generateMetadata({ params }: { params: Promise<{ subject: 
   };
 }
 
-// Picks this month's questions on each request.
-export const dynamic = "force-dynamic";
+// The questions change monthly, so pages are rebuilt hourly.
+export const revalidate = 3600;
+
+export async function generateStaticParams() {
+  const subjects = await prisma.subject.findMany({ select: { slug: true } });
+  return subjects.map((s) => ({ subject: s.slug }));
+}
 
 export default async function ReadinessCheckPage({ params }: { params: Promise<{ subject: string }> }) {
   const { subject: slug } = await params;
-  const [check, session] = await Promise.all([getReadinessCheck(slug), auth()]);
+  const check = await getReadinessCheck(slug);
   if (!check) notFound();
   const minutes = Math.round((check.questions.length * READINESS_SECONDS_EACH) / 60);
   const monthName = new Date(`${check.month}-01T00:00:00Z`).toLocaleDateString("en-IN", { timeZone: "UTC", month: "long", year: "numeric" });
@@ -54,7 +59,6 @@ export default async function ReadinessCheckPage({ params }: { params: Promise<{
             week={check.month}
             questions={check.questions}
             minutes={minutes}
-            isLoggedIn={!!session?.user}
           />
         )}
       </Container>

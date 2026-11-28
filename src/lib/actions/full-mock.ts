@@ -7,8 +7,8 @@ import { submitMcqBatch } from "@/lib/actions/mcq";
 
 /**
  * Grades a whole full-length mock in one round trip. Multiple-choice answers go through the
- * same grading as other practice (and are saved for signed-in readers, so mistakes reach the
- * mistake book); simulations are graded on the server, so no answers reach the browser first.
+ * same grading as other practice, and simulations are graded on the server, so no answers
+ * reach the browser before the reader submits. Nothing is saved.
  */
 export async function gradeFullMock(input: {
   subjectId: string;
