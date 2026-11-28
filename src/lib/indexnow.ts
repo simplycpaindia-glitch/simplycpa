@@ -11,7 +11,7 @@ export const INDEXNOW_KEY = "1859671c5ffd7b09617de2526378daf3";
 
 /** Fire-and-forget: never throws, only runs on the live site. */
 export async function pingIndexNow(paths: string[]) {
-  if (process.env.VERCEL_ENV !== "production" || !SITE_URL.startsWith("https://") || paths.length === 0) return;
+  if (process.env.DEPLOY_CONTEXT !== "production" || !SITE_URL.startsWith("https://") || paths.length === 0) return;
   try {
     const host = new URL(SITE_URL).host;
     const res = await fetch("https://api.indexnow.org/indexnow", {
