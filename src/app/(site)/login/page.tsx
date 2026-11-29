@@ -23,7 +23,8 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
       </p>
       {error === "signin" && (
         <p role="alert" className="mb-6 rounded-lg bg-signal-red/10 px-3 py-2 text-sm text-signal-red">
-          That sign-in didn&apos;t complete. Please try again.
+          That sign-in didn&apos;t complete. Email links only work in the browser where you asked for them, and only
+          once. Please ask for a new one below.
         </p>
       )}
       {COMMUNITY_ENABLED ? <SignInOptions callbackUrl={callbackUrl} /> : <CommunityNotice kind="off" />}

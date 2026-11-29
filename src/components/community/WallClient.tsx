@@ -66,7 +66,7 @@ export function WallClient({
               <p className="mt-1 text-sm text-ink-400">
                 {"unavailable" in viewer && viewer.unavailable
                   ? "Posting is having trouble right now. You can still read the wall."
-                  : "Reading is open to everyone. To post, sign in with Google or an email code. No password needed."}
+                  : "Reading is open to everyone. To post, sign in with your email. No password needed."}
               </p>
               <Button href={login} size="sm" className="mt-4">
                 Sign in to post

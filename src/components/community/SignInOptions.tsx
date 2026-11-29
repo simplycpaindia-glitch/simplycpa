@@ -6,10 +6,11 @@ import { useRouter } from "next/navigation";
 import { Mail } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { browserAuth } from "@/lib/community/browser";
+import { GOOGLE_SIGNIN_ENABLED } from "@/lib/community/config";
 
 /**
- * Passwordless sign-in through Supabase Auth: "Continue with Google", or a 6-digit code
- * sent by email. New members are created on first sign-in and then pick a username.
+ * Passwordless sign-in through Supabase Auth: "Continue with Google", or an email with a
+ * sign-in link (and a 6-digit code once the email template includes {{ .Token }}). New members are created on first sign-in and then pick a username.
  */
 export function SignInOptions({ callbackUrl }: { callbackUrl: string }) {
   const router = useRouter();
@@ -33,18 +34,23 @@ export function SignInOptions({ callbackUrl }: { callbackUrl: string }) {
     setError(null);
     const address = email.trim().toLowerCase();
     startTransition(async () => {
-      const { error } = await browserAuth().signInWithOtp({ email: address, options: { shouldCreateUser: true } });
+      // The email holds a sign-in link (Supabase's default email) and, once the template is
+      // customised, a 6-digit code. The link comes back through /auth/callback, like Google.
+      const emailRedirectTo = `${window.location.origin}/auth/callback?next=${encodeURIComponent(callbackUrl)}`;
+      const { error } = await browserAuth().signInWithOtp({ email: address, options: { shouldCreateUser: true, emailRedirectTo } });
       if (error) {
         setError(
           error.status === 429
-            ? "Too many codes requested. Please wait a few minutes and try again."
-            : "We couldn't send a code to that address. Check it and try again.",
+            ? "Too many sign-in emails requested. Please wait a few minutes and try again."
+            : "We couldn't send an email to that address. Check it and try again.",
         );
         return;
       }
       setEmail(address);
       setStep("code");
-      setInfo(`We've sent a 6-digit code to ${address}. It expires in an hour; check your spam folder if it doesn't arrive.`);
+      setInfo(
+        `We've emailed ${address}. Open the sign-in link in this same browser, or type the 6-digit code below if your email shows one. Check your spam folder if it doesn't arrive.`,
+      );
     });
   }
 
@@ -63,20 +69,24 @@ export function SignInOptions({ callbackUrl }: { callbackUrl: string }) {
 
   return (
     <div className="flex flex-col gap-5">
-      <button
-        type="button"
-        onClick={google}
-        disabled={pending}
-        className="flex w-full items-center justify-center gap-3 rounded-lg border border-ink-950/15 bg-paper-50 px-4 py-2.5 text-sm font-medium text-ink-950 hover:bg-ink-950/[0.03] disabled:opacity-60"
-      >
-        <GoogleMark />
-        Continue with Google
-      </button>
-      <div className="flex items-center gap-3 text-xs text-ink-400">
-        <span className="h-px flex-1 bg-ink-950/10" />
-        or get a code by email
-        <span className="h-px flex-1 bg-ink-950/10" />
-      </div>
+      {GOOGLE_SIGNIN_ENABLED && (
+        <>
+          <button
+            type="button"
+            onClick={google}
+            disabled={pending}
+            className="flex w-full items-center justify-center gap-3 rounded-lg border border-ink-950/15 bg-paper-50 px-4 py-2.5 text-sm font-medium text-ink-950 hover:bg-ink-950/[0.03] disabled:opacity-60"
+          >
+            <GoogleMark />
+            Continue with Google
+          </button>
+          <div className="flex items-center gap-3 text-xs text-ink-400">
+            <span className="h-px flex-1 bg-ink-950/10" />
+            or sign in by email
+            <span className="h-px flex-1 bg-ink-950/10" />
+          </div>
+        </>
+      )}
 
       {step === "email" ? (
         <form
@@ -101,7 +111,7 @@ export function SignInOptions({ callbackUrl }: { callbackUrl: string }) {
           />
           <Button type="submit" disabled={pending}>
             <Mail className="h-4 w-4" aria-hidden />
-            {pending ? "Sending…" : "Email me a sign-in code"}
+            {pending ? "Sending…" : "Email me a sign-in link"}
           </Button>
         </form>
       ) : (
@@ -114,7 +124,7 @@ export function SignInOptions({ callbackUrl }: { callbackUrl: string }) {
         >
           {info && <p className="rounded-lg bg-signal-green/10 px-3 py-2 text-sm text-signal-green">{info}</p>}
           <label htmlFor="signin-code" className="text-sm font-medium text-ink-950">
-            6-digit code
+            6-digit code (if your email shows one)
           </label>
           <input
             id="signin-code"

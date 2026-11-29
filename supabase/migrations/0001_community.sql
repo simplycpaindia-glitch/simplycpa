@@ -48,6 +48,7 @@ create table if not exists public.wall_reactions (
   created_at timestamptz not null default now(),
   primary key (post_id, user_id)
 );
+create index if not exists wall_reactions_user on public.wall_reactions (user_id);
 
 create table if not exists public.wall_reports (
   id          uuid primary key default gen_random_uuid(),
@@ -95,6 +96,7 @@ create table if not exists public.comment_upvotes (
   created_at timestamptz not null default now(),
   primary key (comment_id, user_id)
 );
+create index if not exists comment_upvotes_user on public.comment_upvotes (user_id);
 
 -- ── Moderation log ───────────────────────────────────────────────────────────
 create table if not exists public.moderation_log (

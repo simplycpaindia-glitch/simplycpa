@@ -52,7 +52,10 @@ adds two functions that enforce the per-person posting limits inside the databas
 
 1. Sign In / Providers → **Email**: enabled. Leave "Confirm email" on; entering the code
    confirms the address.
-2. Emails → Templates → **Magic Link**: make the email show the code, e.g.
+2. Without custom SMTP (step 3), Supabase sends its default email with a sign-in **link**,
+   and the site handles that (the link returns through `/auth/callback`). Once custom SMTP is
+   on, the templates become editable: Emails → Templates → **Magic link or OTP**, add the
+   code so people can also type it, e.g.
 
    ```html
    <h2>Your SimplyCPA sign-in code</h2>
@@ -74,6 +77,8 @@ adds two functions that enforce the per-person posting limits inside the databas
    redirect URI: the callback URL Supabase shows on its Google provider page
    (`https://<project>.supabase.co/auth/v1/callback`).
 3. Supabase → Sign In / Providers → **Google**: enable, paste the client ID and secret.
+4. In Netlify, add `NEXT_PUBLIC_GOOGLE_SIGNIN` = `on` and redeploy. The "Continue with Google"
+   button only appears once this is set, so it never shows before Google works.
 
 ## 3. Keys in Netlify
 

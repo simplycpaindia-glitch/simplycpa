@@ -12,6 +12,9 @@ export const SUPABASE_PUBLISHABLE_KEY =
 
 export const COMMUNITY_ENABLED = !!SUPABASE_URL && !!SUPABASE_PUBLISHABLE_KEY;
 
+/** Show "Continue with Google" only once Google is set up in Supabase (set to "on"). */
+export const GOOGLE_SIGNIN_ENABLED = process.env.NEXT_PUBLIC_GOOGLE_SIGNIN === "on";
+
 /** Only same-site relative paths are allowed as post-sign-in destinations. */
 export function safeCallbackPath(value: unknown, fallback = "/what-i-studied"): string {
   if (typeof value !== "string" || !value.startsWith("/") || value.startsWith("//") || value.includes("\\")) {
