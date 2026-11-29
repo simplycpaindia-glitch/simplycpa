@@ -8,9 +8,9 @@ import { SITE_URL } from "@/lib/site";
 import { TOOLS, TOOL_STAGES } from "@/lib/tools";
 
 export const metadata: Metadata = {
-  title: "Free CPA Tools: Eligibility, Discipline, Cost, Study Plan and Exam Countdown",
+  title: "Free CPA Tools and Accounting Calculators",
   description:
-    "Free tools for US CPA candidates: check where your education stands, choose BAR, ISC or TCP, estimate the cost, build a study plan and track exam and score release dates. No sign-up needed.",
+    "Free tools for US CPA candidates: check where your education stands, choose BAR, ISC or TCP, estimate the cost, build a study plan, track exam dates, and use free accounting calculators for bonds, depreciation, leases, NPV, break-even and ratios. No sign-up needed.",
   alternates: { canonical: "/tools" },
 };
 
@@ -29,7 +29,7 @@ export default function ToolsPage() {
           <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-gold-700">Student tools</p>
           <h1 className="font-display text-4xl font-medium text-ink-950 text-balance">Free tools for every stage of the CPA</h1>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-400">
-            Decide, plan, study and track. Every tool is free and works on a phone, and all but the dashboard need no account. Where
+            Decide, plan, study, track and calculate. Every tool is free and works on a phone, and all but the dashboard need no account. Where
             a tool uses a fee, a date or a rule, it shows the official source and the date we checked it.
           </p>
         </Container>
@@ -37,7 +37,7 @@ export default function ToolsPage() {
       <Container className="py-12">
         <div className="flex flex-col gap-12">
           {TOOL_STAGES.map(({ stage, title }) => (
-            <section key={stage}>
+            <section key={stage} id={stage.toLowerCase()} className="scroll-mt-24">
               <h2 className="font-display text-2xl font-medium text-ink-950">{title}</h2>
               <ul className="mt-5 grid gap-px overflow-hidden rounded-lg border border-ink-950/10 bg-ink-950/10 sm:grid-cols-2 lg:grid-cols-3">
                 {TOOLS.filter((t) => t.stage === stage).map((t) => (

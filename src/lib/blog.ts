@@ -6,6 +6,7 @@ export const blogCategorySlug = (name: string) =>
     .replace(/^-+|-+$/g, "");
 
 const BLURBS: Record<string, string> = {
+  "Accounting Basics": "Debits, credits, journal entries and the accounting cycle, explained from zero with examples.",
   "CPA Basics": "What the US CPA is, how the exam works and how to get started.",
   "Indian Students": "Eligibility, state boards, credential evaluation and the process from India.",
   "Study Strategy": "Section order, study plans, revision and exam technique.",
@@ -29,6 +30,12 @@ const STUDY_LOOP: NextLink[] = [
 ];
 
 const NEXT: Record<string, NextLink[]> = {
+  "Accounting Basics": [
+    { label: "Accounting glossary", href: "/glossary" },
+    { label: "Free accounting calculators", href: "/tools#calculate" },
+    { label: "FAR topics", href: "/cpa/far" },
+    { label: "Question of the Day", href: "/question-of-the-day" },
+  ],
   "Indian Students": [
     { label: "Eligibility navigator", href: "/tools/cpa-eligibility-navigator" },
     { label: "State boards compared", href: "/state-boards" },

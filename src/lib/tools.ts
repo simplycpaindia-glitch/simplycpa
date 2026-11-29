@@ -4,11 +4,11 @@ export type Tool = {
   name: string;
   blurb: string;
   /** Which stage of the CPA journey the tool helps with. */
-  stage: "Decide" | "Plan" | "Study" | "Track";
+  stage: "Decide" | "Plan" | "Study" | "Track" | "Calculate";
   isNew?: boolean;
 };
 
-export const TOOLS: Tool[] = [
+const CORE_TOOLS: Tool[] = [
   {
     href: "/tools/cpa-eligibility-navigator",
     name: "Eligibility Navigator",
@@ -102,9 +102,67 @@ export const TOOLS: Tool[] = [
   },
 ];
 
+
+/** Accounting calculators: evergreen searches well beyond CPA candidates, each linking back to the study pages. */
+export const CALCULATORS: Tool[] = [
+  {
+    href: "/tools/bond-amortization-calculator",
+    name: "Bond Amortization Calculator",
+    blurb: "Issue price, premium or discount, and a full effective-interest amortization schedule.",
+    stage: "Calculate",
+    isNew: true,
+  },
+  {
+    href: "/tools/depreciation-calculator",
+    name: "Depreciation Calculator",
+    blurb: "Straight-line, double-declining, 150% declining and sum-of-the-years'-digits schedules, year by year.",
+    stage: "Calculate",
+    isNew: true,
+  },
+  {
+    href: "/tools/lease-liability-calculator",
+    name: "ASC 842 Lease Calculator",
+    blurb: "Lease liability, right-of-use asset and the full schedule for finance and operating leases.",
+    stage: "Calculate",
+    isNew: true,
+  },
+  {
+    href: "/tools/npv-irr-calculator",
+    name: "NPV and IRR Calculator",
+    blurb: "Net present value, internal rate of return, payback, discounted payback and profitability index.",
+    stage: "Calculate",
+    isNew: true,
+  },
+  {
+    href: "/tools/break-even-calculator",
+    name: "Break-Even Calculator",
+    blurb: "Contribution margin, break-even units and sales, target profit after tax, margin of safety and operating leverage.",
+    stage: "Calculate",
+    isNew: true,
+  },
+  {
+    href: "/tools/financial-ratio-calculator",
+    name: "Financial Ratio Calculator",
+    blurb: "Seventeen liquidity, solvency, profitability and activity ratios from one balance sheet and income statement.",
+    stage: "Calculate",
+    isNew: true,
+  },
+  {
+    href: "/tools/cpa-credit-window-calculator",
+    name: "CPA 30-Month Credit Calculator",
+    blurb: "Enter the sections you've passed to see when each credit expires and your deadline for the rest.",
+    stage: "Calculate",
+    isNew: true,
+  },
+];
+
+/** Every tool: the hub, the sitemap and site search read this. */
+export const TOOLS: Tool[] = [...CORE_TOOLS, ...CALCULATORS];
+
 export const TOOL_STAGES: { stage: Tool["stage"]; title: string }[] = [
   { stage: "Decide", title: "Decide: is the CPA right for me, and how?" },
   { stage: "Plan", title: "Plan: cost and schedule" },
   { stage: "Study", title: "Study: practise every day" },
   { stage: "Track", title: "Track: dates and progress" },
+  { stage: "Calculate", title: "Calculate: free accounting calculators" },
 ];
