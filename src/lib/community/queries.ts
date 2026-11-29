@@ -61,7 +61,9 @@ function toFeedPost(r: PostRow): FeedPost {
   };
 }
 
-const POST_SELECT = "id, body, tag, status, created_at, study_hours, profiles!inner(username, is_banned), wall_reactions(count)";
+// Posts reach members directly (user_id) and indirectly through reactions and reports, so
+// each join names the direct link; without it Supabase can't tell which one is meant.
+const POST_SELECT = "id, body, tag, status, created_at, study_hours, profiles!wall_posts_user_id_fkey!inner(username, is_banned), wall_reactions(count)";
 
 /** One page of published posts, newest first. `cursor` is the created_at of the last post shown. */
 export const getFeedPage = unstable_cache(
@@ -200,7 +202,7 @@ export function getTopicComments(topicId: string): Promise<TopicComment[]> {
     async () => {
       const { data, error } = await db()
         .from("topic_comments")
-        .select("id, kind, body, created_at, is_pinned, profiles!inner(username, is_banned), comment_upvotes(count)")
+        .select("id, kind, body, created_at, is_pinned, profiles!topic_comments_user_id_fkey!inner(username, is_banned), comment_upvotes(count)")
         .eq("topic_id", topicId)
         .eq("status", "PUBLISHED")
         .eq("profiles.is_banned", false)

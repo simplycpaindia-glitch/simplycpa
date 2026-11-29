@@ -42,20 +42,20 @@ export default async function ModerationPage() {
 
   const sb = db();
   const since7 = daysAgo(7).toISOString();
-  const postCols = "id, user_id, body, tag, status, flag_reasons, created_at, profiles!inner(username), wall_reports(reason, details, created_at, resolved_at)";
+  const postCols = "id, user_id, body, tag, status, flag_reasons, created_at, profiles!wall_posts_user_id_fkey!inner(username), wall_reports(reason, details, created_at, resolved_at)";
   const [queue, recent, comments, blocked, banned, counts] = await Promise.all([
     sb.from("wall_posts").select(postCols).in("status", ["HELD_FOR_REVIEW", "HIDDEN_BY_REPORTS"]).order("created_at").returns<QueuePost[]>(),
     sb.from("wall_posts").select(postCols).eq("status", "PUBLISHED").order("created_at", { ascending: false }).limit(30).returns<QueuePost[]>(),
     sb
       .from("topic_comments")
-      .select("id, user_id, topic_id, kind, body, status, is_pinned, flag_reasons, created_at, profiles!inner(username)")
+      .select("id, user_id, topic_id, kind, body, status, is_pinned, flag_reasons, created_at, profiles!topic_comments_user_id_fkey!inner(username)")
       .neq("status", "REMOVED")
       .order("created_at", { ascending: false })
       .limit(60)
       .returns<{ id: string; user_id: string; topic_id: string; kind: string; body: string; status: string; is_pinned: boolean; flag_reasons: string[]; created_at: string; profiles: { username: string | null } }[]>(),
     sb
       .from("wall_blocked_attempts")
-      .select("id, reasons, excerpt, created_at, profiles!inner(username)")
+      .select("id, reasons, excerpt, created_at, profiles!wall_blocked_attempts_user_id_fkey!inner(username)")
       .gte("created_at", since7)
       .order("created_at", { ascending: false })
       .limit(50)
