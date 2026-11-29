@@ -17,6 +17,7 @@ import { conceptPosts } from "./blog-concepts";
 import { seoPostsNov } from "./blog-seo-nov";
 import { growthPostsDec } from "./blog-growth-dec";
 import { basicsPosts2 } from "./blog-basics-2";
+import { careerPosts2 } from "./blog-careers-2";
 
 export type BlogSeed = {
   slug: string;
@@ -134,6 +135,7 @@ const allPosts: BlogSeed[] = [
   ...seoPostsNov,
   ...growthPostsDec,
   ...basicsPosts2,
+  ...careerPosts2,
 ];
 
 const duplicate = allPosts.find((post, i) => allPosts.findIndex((p) => p.slug === post.slug) !== i);

@@ -674,6 +674,7 @@ ${sources([
 
 <h2>What the Bureau of Labor Statistics reports</h2>
 <p>The US Bureau of Labor Statistics (BLS) publishes the Occupational Outlook Handbook, which covers pay, growth and openings for each occupation. For accountants and auditors it reports a median annual wage well above the median for all workers, employment growth projected at about the average for all occupations over the decade, and well over 100,000 openings a year, most of them from people retiring or leaving the field. Read the current figures on the <a href="${BLS_ACCOUNTANTS}" target="_blank" rel="noopener noreferrer">BLS accountants and auditors page</a>; they are updated each year.</p>
+<p>For the full pay range and what moves it, see <a href="/blog/accountant-salary-us-bls-data">accountant salary in the US</a>.</p>
 <p>The retirement wave matters: a large share of CPAs are near retirement age, and fewer students chose accounting over the past decade. That gap is one reason states relaxed the 150-hour rule (see <a href="/blog/cpa-three-licensure-pathways-explained">the three licensure pathways</a>).</p>
 
 <h2>What AI is changing</h2>
