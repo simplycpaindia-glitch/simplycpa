@@ -164,7 +164,7 @@ The Netlify cycle resets on the 3rd/4th. Each push to `main` costs 15 of 300 cre
 | 3 | **Accounting Basics part 2**: accounting cycle, T-accounts, chart of accounts, AR vs AP, inventory entries (perpetual vs periodic), payroll entries, accruals vs deferrals, how the statements connect; all linked from the beginner overview | Committed locally, not pushed |
 | 4 | **Careers part 2**: accountant salary (BLS data), what a staff accountant does, accounting interview questions, internships guide, CMA exam guide (IMA sources), enrolled agent exam guide (IRS sources) | Committed locally, not pushed |
 | 5 | **Exam guides**: BAR vs FAR, CIA exam guide (IIA sources), "Is the CPA worth it?" for US readers. (A score explainer was dropped: the existing passing-score article already covers it.) | Committed locally, not pushed |
-| 6 | Tax-season pack (timed for January): 2026 filing season dates, standard deduction and brackets 2026, W-4 basics, 1099 vs W-2 (IRS sources only) | |
+| 6 | **Tax-season pack** (2026 returns, filed 2027): 2026 brackets and standard deduction, 2027 filing deadlines, Form W-4 (2026 version), 1099 vs W-2 with the new $2,000 1099-NEC and $20,000/200 1099-K thresholds. All IRS sources. Update the figures each autumn rather than writing new posts | Committed locally, not pushed |
 | 7 | Glossary auto-linking in articles; flashcard mode from quick sheets | |
 | 8 | More calculators: loan amortization, EPS (basic/diluted), inventory (FIFO/LIFO/weighted average), present value table generator, working capital and cash conversion cycle | |
 | 9 | Pulse batch (December news, official sources) + monthly re-verification | |

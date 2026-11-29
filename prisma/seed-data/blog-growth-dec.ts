@@ -758,6 +758,9 @@ ${sources([["US Bureau of Labor Statistics: Occupational Outlook Handbook, Accou
 
 <h2>Related guides</h2>
 <ul>
+<li><a href="/blog/tax-brackets-2026">2026 tax brackets and standard deduction</a></li>
+<li><a href="/blog/tax-deadlines-2027">Tax deadlines for the 2027 filing season</a></li>
+<li><a href="/blog/form-1099-vs-w-2">1099 vs W-2 and the new $2,000 threshold</a></li>
 <li><a href="/blog/agi-taxable-income-tax-liability-explained">AGI, taxable income and tax liability</a></li>
 <li><a href="/blog/filing-status-standard-deduction-cpa-reg">Filing status and the standard deduction</a></li>
 <li><a href="/blog/tax-credits-vs-tax-deductions">Tax credits vs tax deductions</a></li>
