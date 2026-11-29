@@ -52,7 +52,7 @@ export default async function FaqPage() {
         as="h1"
         eyebrow="Knowledge Centre"
         title="Frequently asked questions"
-        description={`${faqs.length} short answers, grouped by subject. Search them all, or pick a category. Where an answer depends on your state board, it says so and points you to the official source.`}
+        description={`${faqs.length} plain-English answers, grouped by subject. Search them all, or pick a category. Where an answer depends on your state board, it says so and points you to the official source.`}
       />
       <div className="mt-10">
         <FaqBrowser faqs={faqs} categories={categories} />

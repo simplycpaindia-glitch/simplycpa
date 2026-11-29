@@ -52,6 +52,8 @@ export function MobileNav({
             ))}
           </MobileSection>
           <MobileSection title="Practice">
+            <MobileLink href="/free-cpa-simulators" onClick={() => setOpen(false)}>Free Simulators</MobileLink>
+            <MobileLink href="/cpa-practice-questions" onClick={() => setOpen(false)}>Practice Questions</MobileLink>
             <MobileLink href="/question-of-the-day" onClick={() => setOpen(false)}>Question of the Day</MobileLink>
             <MobileLink href="/mock-exam" onClick={() => setOpen(false)}>Full Mock Exams</MobileLink>
             <MobileLink href="/mini-mock" onClick={() => setOpen(false)}>Weekly Mini-Mocks</MobileLink>

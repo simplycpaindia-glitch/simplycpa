@@ -1,10 +1,11 @@
 import { PULSE_ARTICLES } from "./articles";
+import { LATE_NOVEMBER_2026 } from "./articles-late-november-2026";
 import { PULSE_CATEGORIES, type PulseArticle, type PulseCategorySlug, type PulseStatus } from "./types";
 
 export * from "./types";
 
 /** All articles, newest first. Stories published on the same day keep their order in articles.ts (most important first). */
-export const pulseArticles: PulseArticle[] = [...PULSE_ARTICLES].sort((a, b) => b.published.localeCompare(a.published));
+export const pulseArticles: PulseArticle[] = [...LATE_NOVEMBER_2026, ...PULSE_ARTICLES].sort((a, b) => b.published.localeCompare(a.published));
 
 export const getPulseArticle = (slug: string) => pulseArticles.find((a) => a.slug === slug);
 

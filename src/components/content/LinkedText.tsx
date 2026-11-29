@@ -23,11 +23,12 @@ export function LinkedText({ text }: { text: string }) {
     last = start + m[0].length;
   }
   parts.push(text.slice(last));
+  // Blank lines in the text become paragraph breaks.
   return (
-    <>
+    <span className="whitespace-pre-line">
       {parts.map((p, i) => (
         <Fragment key={i}>{p}</Fragment>
       ))}
-    </>
+    </span>
   );
 }

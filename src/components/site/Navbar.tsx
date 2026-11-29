@@ -34,14 +34,14 @@ export async function Navbar() {
           </NavGroup>
 
           <NavGroup label="Practice" wide={false}>
+            <DropdownLink href="/free-cpa-simulators" label="Free Simulators" sub="Exam-style task-based simulations" />
+            <DropdownLink href="/cpa-practice-questions" label="Practice Questions" sub="A free set for every section" />
             <DropdownLink href="/question-of-the-day" label="Question of the Day" sub="One question, every day" />
             <DropdownLink href="/mock-exam" label="Full Mock Exams" sub="4 hours, real exam structure" />
             <DropdownLink href="/mini-mock" label="Weekly Mini-Mocks" sub="30 questions, 45 minutes" />
             <DropdownLink href="/tools/cpa-readiness-check" label="Readiness Check" sub="Find your weak areas" />
             <DropdownLink href="/cpa" label="MCQs" sub="Practice by subject and topic" />
             <DropdownLink href="/quick-sheets" label="Quick Sheets" sub="5-minute revision sheets" />
-            {/* A plain link: the header never asks the community database anything. */}
-            <DropdownLink href="/what-i-studied" label="Study Wall" sub="What other candidates studied" />
           </NavGroup>
 
           <NavGroup label="Tools">
@@ -71,7 +71,15 @@ export async function Navbar() {
             href="/pulse"
             className="whitespace-nowrap px-2.5 py-2 text-sm font-medium text-ink-800 hover:text-ink-950 xl:px-3"
           >
-            CPA Pulse
+            CPA News
+          </Link>
+
+          {/* A plain link: the header never asks the community database anything. */}
+          <Link
+            href="/what-i-studied"
+            className="whitespace-nowrap px-2.5 py-2 text-sm font-medium text-ink-800 hover:text-ink-950 xl:px-3"
+          >
+            Study Wall
           </Link>
 
           <NavGroup label="Learn" align="right">
@@ -98,7 +106,8 @@ export async function Navbar() {
             <ChartNoAxesColumn className="size-4" aria-hidden />
             <span className="hidden xl:inline">My Progress</span>
           </Button>
-          <Button href="/start-here" size="sm" variant="primary" className="whitespace-nowrap">
+          {/* From 1280px only: below that the header is full, and the home page hero has the same button. */}
+          <Button href="/start-here" size="sm" variant="primary" className="hidden whitespace-nowrap xl:inline-flex">
             Start Studying
           </Button>
         </div>

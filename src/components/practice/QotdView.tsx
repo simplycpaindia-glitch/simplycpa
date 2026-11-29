@@ -47,6 +47,9 @@ export async function QotdView({ date }: { date: string }) {
         <Link href="/question-of-the-day/archive" className="font-medium text-ink-800 hover:underline">
           All past questions
         </Link>
+        <Link href="/cpa-practice-questions" className="font-medium text-ink-800 hover:underline">
+          Free practice questions
+        </Link>
         {next ? (
           <Link href={next === today ? "/question-of-the-day" : `/question-of-the-day/${next}`} className="font-medium text-ink-800 hover:underline">
             {next === today ? "Today" : formatIsoDate(next)} →

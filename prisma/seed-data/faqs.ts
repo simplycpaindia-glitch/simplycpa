@@ -1,6 +1,9 @@
 import { faqsBatch2 } from "./faqs-2";
 import { faqsBatch3 } from "./faqs-3";
 import { faqsBatch4 } from "./faqs-4";
+import { EXPANDED_FAQS_1 } from "./faqs-expanded-1";
+import { EXPANDED_FAQS_2 } from "./faqs-expanded-2";
+import { EXPANDED_FAQS_3 } from "./faqs-expanded-3";
 
 export type FaqSeed = { category: string; question: string; answer: string; order: number };
 
@@ -71,4 +74,11 @@ const faqsBatch1: FaqSeed[] = [
   { category: "CA / Indian Students", order: 3, question: "Is CPA worth it for a working professional?", answer: "It depends on whether your career path benefits specifically from US GAAP/US tax expertise — for professionals in GCCs, Big 4 US-facing teams, or MNC finance functions, it often is; for purely domestic Indian practice, Indian CA remains the more directly relevant credential." },
 ];
 
-export const faqs: FaqSeed[] = [...faqsBatch1, ...faqsBatch2, ...faqsBatch3, ...faqsBatch4];
+const allFaqs: FaqSeed[] = [...faqsBatch1, ...faqsBatch2, ...faqsBatch3, ...faqsBatch4];
+
+/** Fuller answers written in November 2026 replace the short originals, matched by question text. */
+const EXPANDED: Record<string, string> = { ...EXPANDED_FAQS_1, ...EXPANDED_FAQS_2, ...EXPANDED_FAQS_3 };
+const unmatched = Object.keys(EXPANDED).filter((q) => !allFaqs.some((f) => f.question === q));
+if (unmatched.length) throw new Error(`Expanded FAQ answers with no matching question: ${unmatched.join(" | ")}`);
+
+export const faqs: FaqSeed[] = allFaqs.map((f) => (EXPANDED[f.question] ? { ...f, answer: EXPANDED[f.question] } : f));

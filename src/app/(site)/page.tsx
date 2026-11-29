@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/home/Hero";
 import { SubjectGrid } from "@/components/home/SubjectGrid";
-import { StartHereTeaser } from "@/components/home/StartHereTeaser";
-import { QuestionOfTheDay } from "@/components/home/QuestionOfTheDay";
+import { FreeSimulators } from "@/components/home/FreeSimulators";
 import { RadarPreview } from "@/components/home/RadarPreview";
-import { StudySystem } from "@/components/home/StudySystem";
+import { CollabStrip } from "@/components/home/CollabStrip";
 import { ToolsBand } from "@/components/home/ToolsBand";
 import { IndianCandidatesTeaser } from "@/components/home/IndianCandidatesTeaser";
 import { FaqPreview } from "@/components/home/FaqPreview";
@@ -12,10 +11,15 @@ import { BlogPreview } from "@/components/home/BlogPreview";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CONTACT_EMAIL, SITE_NAME, SITE_URL } from "@/lib/site";
 
-// The home page shows today's Question of the Day, so it is rebuilt hourly.
+// Rebuilt hourly so the counts and latest news stay current.
 export const revalidate = 3600;
 
 export const metadata: Metadata = {
+  // The home page targets the broad searches ("free CPA exam prep", "CPA practice questions",
+  // "CPA simulator") while other pages use the "%s · SimplyCPA" template.
+  title: { absolute: "Free US CPA Exam Prep: Notes, Practice Questions and Simulators | SimplyCPA" },
+  description:
+    "Free US CPA exam prep for FAR, AUD, REG, BAR, ISC and TCP: study notes, practice questions with answers, task-based simulators, mock exams, fee and eligibility tools, and CPA news. No sign-up.",
   alternates: { canonical: "/" },
 };
 
@@ -49,18 +53,17 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={siteJsonLd} />
-      {/* Ten sections, most useful first. Quick sheets and official sources are reached
-          from the study loop, the hero trust line and the menus rather than their own bands. */}
+      {/* Kept short on purpose: the hero's tabs reach everything else (Question of the Day,
+          Study Wall, mock exams, start-here guide) in one click. */}
       <Hero />
       <SubjectGrid />
-      <StudySystem />
+      <FreeSimulators />
       <ToolsBand />
-      <QuestionOfTheDay />
       <RadarPreview />
-      <StartHereTeaser />
       <IndianCandidatesTeaser />
       <FaqPreview />
       <BlogPreview />
+      <CollabStrip />
     </>
   );
 }

@@ -71,6 +71,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   };
   const undated = [
     "/question-of-the-day",
+    "/cpa-practice-questions",
+    "/free-cpa-simulators",
     "/mini-mock",
     "/mock-exam",
     "/study-planner",

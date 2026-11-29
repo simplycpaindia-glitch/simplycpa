@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import { prisma } from "@/lib/prisma";
 import { formatDate } from "@/lib/utils";
+import { QuickTabs } from "@/components/home/QuickTabs";
 
 const subjects = [
   { code: "FAR", slug: "far" },
@@ -32,28 +33,36 @@ export async function Hero() {
 
   return (
     <section className="border-b border-ink-950/10 bg-paper-50">
-      <div className="mx-auto max-w-4xl px-4 pt-16 pb-14 text-center sm:px-6 sm:pt-24 sm:pb-20 lg:px-8">
+      <div className="mx-auto max-w-4xl px-4 pt-12 pb-12 text-center sm:px-6 sm:pt-16 sm:pb-14 lg:px-8">
         <p className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-gold-700">
           Free · No sign-up · No phone number · No sales calls
         </p>
         <h1 className="font-display text-4xl font-medium leading-[1.15] text-ink-950 text-balance sm:text-5xl">
-          Everything you need to prepare for the US CPA. Completely free.
+          Free US CPA exam prep: notes, practice questions and simulators.
         </h1>
         <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-ink-400">
-          Study material, revision sheets, practice questions and simulations for all six sections, plus the tools
-          and news to plan your way from eligibility to licence.
+          Everything for FAR, AUD, REG, BAR, ISC and TCP in one place, plus free tools, official sources and
+          CPA news. Pick what you need below.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <Button href="/cpa" size="lg" variant="primary">
             Start Studying
           </Button>
-          <Button href="/start-here" size="lg" variant="outline">
-            New to CPA? Start Here
+          <Button href="#free-simulators" size="lg" variant="outline">
+            Try a Free Simulator
           </Button>
         </div>
+        <p className="mt-3 text-sm text-ink-400">
+          New to the CPA?{" "}
+          <Link href="/start-here" className="font-medium text-ink-800 underline underline-offset-2 hover:text-ink-950">
+            Start here
+          </Link>
+        </p>
 
-        <nav aria-label="Exam sections" className="mt-10 flex flex-wrap items-center justify-center gap-2">
+        <QuickTabs />
+
+        <nav aria-label="Exam sections" className="mt-6 flex flex-wrap items-center justify-center gap-2">
           {subjects.map((s) => (
             <Link
               key={s.code}
@@ -65,7 +74,7 @@ export async function Hero() {
           ))}
         </nav>
 
-        <ul className="mt-8 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-sm text-ink-800" aria-label="What's here">
+        <ul className="mt-6 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-sm text-ink-800" aria-label="What's here">
           {proof.map((p, i) => (
             <li key={p} className="flex items-center gap-3">
               {i > 0 && <span aria-hidden className="text-ink-950/25">·</span>}
