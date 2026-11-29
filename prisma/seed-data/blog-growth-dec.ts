@@ -48,17 +48,26 @@ export const growthPostsDec: BlogSeed[] = [
 </ul>
 
 <h2>The learning path, step by step</h2>
+<p>The whole loop is summarised in <a href="/blog/accounting-cycle-steps">the accounting cycle in 8 steps</a>.</p>
 <ol>
 <li><strong><a href="/blog/accounting-equation-explained">The accounting equation</a>.</strong> Assets = Liabilities + Equity. Every transaction you will ever record keeps it in balance.</li>
 <li><strong><a href="/blog/debits-and-credits-explained">Debits and credits</a>.</strong> The left and right sides of every account, and which accounts increase on which side.</li>
 <li><strong><a href="/blog/journal-entries-examples">Journal entries</a>.</strong> How a transaction is written down: date, accounts, debit amount, credit amount. Twenty worked examples.</li>
-<li><strong>Posting to the ledger.</strong> Each journal line is copied to its account (often drawn as a T-account) so every account has a running balance.</li>
+<li><strong>Posting to the ledger.</strong> Each journal line is copied to its account so every account has a running balance. See <a href="/blog/t-accounts-explained">T-accounts</a> and <a href="/blog/chart-of-accounts-explained">the chart of accounts</a>.</li>
 <li><strong><a href="/blog/trial-balance-explained">The trial balance</a>.</strong> A list of every account balance. If total debits don't equal total credits, something was recorded wrongly.</li>
 <li><strong><a href="/blog/adjusting-entries-explained">Adjusting entries</a>.</strong> End-of-period entries for accruals, deferrals, depreciation and estimates, so revenue and expenses land in the right period.</li>
-<li><strong>Financial statements.</strong> Prepared from the adjusted trial balance.</li>
+<li><strong>Financial statements.</strong> Prepared from the adjusted trial balance. See <a href="/blog/how-financial-statements-connect">how the four statements connect</a>.</li>
 <li><strong><a href="/blog/closing-entries-explained">Closing entries</a>.</strong> Revenue, expense and dividend accounts are reset to zero for the next period, and the profit moves into retained earnings.</li>
 </ol>
 <p>Alongside the cycle, one control every business runs monthly is the <a href="/blog/bank-reconciliation-explained">bank reconciliation</a>, which matches the cash account to the bank statement.</p>
+
+<h2>Everyday transactions, one lesson each</h2>
+<ul>
+<li><a href="/blog/accounts-receivable-vs-accounts-payable">Accounts receivable vs accounts payable</a>: credit sales, credit purchases, bad debts and early-payment discounts.</li>
+<li><a href="/blog/inventory-journal-entries-perpetual-periodic">Inventory journal entries</a>: perpetual and periodic systems side by side.</li>
+<li><a href="/blog/payroll-journal-entries">Payroll journal entries</a>: wages, withholdings and employer taxes.</li>
+<li><a href="/blog/accruals-vs-deferrals">Accruals vs deferrals</a>: the four timing differences and how to tell them apart.</li>
+</ul>
 
 <h2>Two ideas that explain most of accounting</h2>
 <p><strong>Accrual basis.</strong> Revenue is recorded when it is earned and expenses when they are incurred, not when cash moves. A sale on credit in December is December revenue even if the customer pays in January. See <a href="/blog/accrual-vs-cash-basis-accounting">accrual vs cash basis</a>.</p>
