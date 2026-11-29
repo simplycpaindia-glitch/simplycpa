@@ -38,8 +38,8 @@ export default function StateBoardsPage() {
           <h1 className="font-display text-4xl font-medium text-ink-950 text-balance">CPA Exam requirements by state</h1>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-400">
             You apply for the CPA Exam through one of 55 state and territory boards, and most don&apos;t require you to live there.
-            Every fact below was read on the board&apos;s own page at nasba.org: the first table on {formatIsoDate(MORE_BOARDS_READ)}, the
-            India comparison on {formatIsoDate(BOARDS_READ)}.
+            Every fact below was read on the board&apos;s page at nasba.org or, where that page is empty, on the board&apos;s own website:
+            the first table on {formatIsoDate(MORE_BOARDS_READ)}, the India comparison on {formatIsoDate(BOARDS_READ)}.
           </p>
           <p className="mt-3 text-sm">
             <a href="#all" className={link}>
@@ -56,7 +56,7 @@ export default function StateBoardsPage() {
       <Container className="py-12">
         <h2 id="all" className="scroll-mt-24 font-display text-2xl font-medium text-ink-950">All jurisdictions</h2>
         <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-400">
-          Where NASBA&apos;s page lists no requirements, the board publishes them itself: those rows say &quot;Set by the board&quot;.
+          &quot;Set by the board&quot; marks boards whose requirements we haven&apos;t been able to read yet; open the row for the official links.
           Open a jurisdiction for its education rules, fees and evaluators.
         </p>
         <div className="mt-5 overflow-x-auto rounded-lg border border-ink-950/10">
@@ -87,7 +87,7 @@ export default function StateBoardsPage() {
                     <td className="px-4 py-3 text-ink-800">{b ? short(b.sitEarly) : set}</td>
                     <td className="px-4 py-3 tabular-nums text-ink-800">{b ? (b.creditWindow.months ? `${b.creditWindow.months} months` : "Not stated") : set}</td>
                     <td className="px-4 py-3 text-ink-800">{b ? (b.personal.ssn.startsWith("Not stated") ? "Not stated" : b.personal.ssn.startsWith("Not required") ? "No" : "Yes") : set}</td>
-                    <td className="px-4 py-3 text-ink-800">{b ? (b.personal.residency.startsWith("No residency") ? "No" : "Yes") : set}</td>
+                    <td className="px-4 py-3 text-ink-800">{b ? (b.personal.residency.startsWith("No residency") ? "No" : b.personal.residency.startsWith("Not stated") ? "Not stated" : b.personal.residency.startsWith("Only") ? "Non-US education only" : "Yes") : set}</td>
                     <td className="px-4 py-3 text-ink-800">
                       {status === "in-effect" && "In effect"}
                       {status === "upcoming" && `From ${formatIsoDate(j.pathwayEffective as string)}`}

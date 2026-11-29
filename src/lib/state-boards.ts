@@ -9,6 +9,7 @@
  */
 import { JURISDICTIONS, type Jurisdiction } from "@/lib/trackers/pathways";
 import { DIRECT_BOARDS, MORE_BOARDS, MORE_BOARDS_READ, type DirectBoard } from "@/lib/state-boards-more";
+import { OWN_SITE_BOARDS } from "@/lib/state-boards-own-sites";
 
 export { DIRECT_BOARDS, MORE_BOARDS, MORE_BOARDS_READ, type DirectBoard };
 
@@ -28,13 +29,16 @@ export type StateBoard = {
   fees: { evaluationApplication: number | null; examApplication: number | null; examSection: number | null; note?: string };
   evaluators: string;
   professionalTraining: string;
-  creditWindow: { months: number; detail: string };
+  /** months is null where the pages read give no window. */
+  creditWindow: { months: number | null; detail: string };
   licensureNote: string;
   /** Dated changes the page announces. */
   notices: string[];
   goodFit: string[];
   thinkTwice: string[];
   source: string;
+  /** Set when the facts come from the board's own website rather than its NASBA page. */
+  sourceName?: string;
 };
 
 const nasba = (slug: string) => `https://nasba.org/exams/cpaexam/${slug}/`;
@@ -283,7 +287,7 @@ export const BOARDS: StateBoard[] = [
 ];
 
 /** Every board with a full page: the nine detailed for India first, then the rest A–Z. */
-export const ALL_BOARDS: StateBoard[] = [...BOARDS, ...MORE_BOARDS];
+export const ALL_BOARDS: StateBoard[] = [...BOARDS, ...MORE_BOARDS, ...OWN_SITE_BOARDS];
 
 /** True for the nine boards written up for candidates educated in India. */
 export const isIndiaBoard = (b: StateBoard) => BOARDS.includes(b);

@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: { params: Promise<{ state: st
   if (b) {
     return {
       title: `${b.name} CPA Exam Requirements: Education, Fees and Credit Window`,
-      description: `${b.name} CPA Exam requirements from the board's NASBA page: education to sit, fees, evaluators, credit window and the 120-hour pathway. ${b.summary}`,
+      description: `${b.name} CPA Exam requirements from the board's official pages: education to sit, fees, evaluators, credit window and the 120-hour pathway. ${b.summary}`,
       alternates: { canonical: `/state-boards/${b.slug}` },
     };
   }
@@ -90,9 +90,9 @@ export default async function StateBoardPage({ params }: { params: Promise<{ sta
           <p className="mt-3 text-sm text-ink-400">
             Read on{" "}
             <a href={b.source} target="_blank" rel="noopener noreferrer" className={link}>
-              {b.name}&apos;s page at nasba.org
+              {b.sourceName ?? `${b.name}'s page at nasba.org`}
             </a>{" "}
-            on {formatIsoDate(boardReadDate(b))}. The page shows no last-updated date, so confirm there before you apply.
+            on {formatIsoDate(boardReadDate(b))}. Rules change, so confirm there before you apply.
           </p>
 
           {b.notices.length > 0 && (
@@ -138,7 +138,7 @@ export default async function StateBoardPage({ params }: { params: Promise<{ sta
             <div className="overflow-x-auto">
               <table className="w-full border-collapse text-left text-sm">
                 <tbody className="divide-y divide-ink-950/10">
-                  <Row label="Education evaluation application fee" value={fee(b.fees.evaluationApplication, "Paid to the board; not on NASBA's page")} />
+                  <Row label="Education evaluation application fee" value={fee(b.fees.evaluationApplication, b.sourceName ? "Not stated" : "Paid to the board; not on NASBA's page")} />
                   <Row label="Exam application fee" value={fee(b.fees.examApplication, "Not stated")} />
                   <Row label="Exam fee, per section" value={fee(b.fees.examSection, "Not stated")} />
                   {india && j.testsInIndia && <Row label="India testing fee, per section (paid to NASBA)" value={money(INDIA_INTERNATIONAL_FEE_USD)} />}

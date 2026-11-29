@@ -160,7 +160,7 @@ The Netlify cycle resets on the 3rd/4th. Each push to `main` costs 15 of 300 cre
 |---|---|---|
 | 1 | **This batch**: growth plan, 7 calculators, Calculators group, Accounting Basics category, 12 new articles, OG locale | Committed locally, not pushed |
 | 2 | **Per-state CPA requirement pages**: all 55 jurisdictions at `/state-boards/<state>`, 27 new full pages read from NASBA, 19 board-direct pages (noindex), an all-jurisdictions table on `/state-boards`, menus renamed "CPA Requirements by State" | Committed locally, not pushed |
-| 2b | Read the 19 board-direct states' own (.gov) board sites (Texas, California, Virginia, Illinois first: biggest search demand) and turn them into full, indexable pages | Next |
+| 2b | **Board websites read**: California, Illinois, Virginia, North Carolina, Nevada, North Dakota, South Dakota and Kentucky promoted to full, indexable pages (44 of 55 now full). Still short and noindex: Texas, Arizona, Idaho, Mississippi, Oklahoma, West Virginia (sites refused automated reading), Alabama, Arkansas, Wyoming, U.S. Virgin Islands (fees only or outdated), Northern Mariana Islands (not accepting applicants). Owner can paste the Texas and Arizona board pages to finish them | Committed locally, not pushed |
 | 3 | Accounting Basics part 2: T-accounts, accounts receivable/payable, inventory journal entries, payroll entries, accrued vs deferred, cash vs accrual examples, the accounting cycle | Next session |
 | 4 | Careers part 2: staff accountant job description, accounting interview questions, Big 4 internships, accountant vs CPA pay (BLS data only), CMA vs CPA for US candidates | |
 | 5 | Exam guides: EA exam complete guide, CMA exam guide, BAR vs FAR head-to-head, "what your CPA score means" | |

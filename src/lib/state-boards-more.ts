@@ -599,25 +599,17 @@ export const MORE_BOARDS: StateBoard[] = [
 
 export type DirectBoard = { slug: string; name: string; source: string; note?: string };
 
-/** NASBA's page lists no requirements: candidates apply to the board itself. */
+/** NASBA's page lists no requirements and the board's own site couldn't be read yet (see state-boards-own-sites.ts). */
 export const DIRECT_BOARDS: DirectBoard[] = [
   { slug: "alabama", name: "Alabama", source: "https://nasba.org/exams/cpaexam/alabama" },
   { slug: "arizona", name: "Arizona", source: "https://nasba.org/exams/cpaexam/arizona" },
   { slug: "arkansas", name: "Arkansas", source: "https://nasba.org/exams/cpaexam/arkansas" },
-  { slug: "california", name: "California", source: "https://nasba.org/exams/cpaexam/california" },
   { slug: "idaho", name: "Idaho", source: "https://nasba.org/exams/cpaexam/idaho" },
-  { slug: "illinois", name: "Illinois", source: "https://nasba.org/exams/cpaexam/illinois", note: "NASBA's page says NIES is the only evaluator accepted for international transcripts, with a course-by-course evaluation for Illinois CPA Exam purposes." },
-  { slug: "kentucky", name: "Kentucky", source: "https://nasba.org/exams/cpaexam/kentucky/" },
   { slug: "mississippi", name: "Mississippi", source: "https://nasba.org/exams/cpaexam/mississippi/", note: "NASBA's page says NIES is the only evaluator accepted for international transcripts, with a course-by-course evaluation." },
-  { slug: "nevada", name: "Nevada", source: "https://nasba.org/exams/cpaexam/nevada/" },
-  { slug: "north-carolina", name: "North Carolina", source: "https://nasba.org/exams/cpaexam/northcarolina" },
-  { slug: "north-dakota", name: "North Dakota", source: "https://nasba.org/exams/cpaexam/northdakota" },
   { slug: "northern-mariana-islands", name: "Northern Mariana Islands", source: "https://nasba.org/exams/cpaexam/cnmi", note: "NASBA's page says the board has no website and is not currently accepting CPA Exam applications." },
   { slug: "oklahoma", name: "Oklahoma", source: "https://nasba.org/exams/cpaexam/oklahoma/" },
-  { slug: "south-dakota", name: "South Dakota", source: "https://nasba.org/exams/cpaexam/southdakota/" },
   { slug: "texas", name: "Texas", source: "https://nasba.org/exams/cpaexam/texas/" },
   { slug: "us-virgin-islands", name: "U.S. Virgin Islands", source: "https://nasba.org/exams/cpaexam/virginislands" },
-  { slug: "virginia", name: "Virginia", source: "https://nasba.org/exams/cpaexam/virginia/" },
   { slug: "west-virginia", name: "West Virginia", source: "https://nasba.org/exams/cpaexam/westvirginia/" },
   { slug: "wyoming", name: "Wyoming", source: "https://nasba.org/exams/cpaexam/wyoming/" },
 ];
