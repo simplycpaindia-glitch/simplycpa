@@ -11,12 +11,12 @@ const nextConfig: NextConfig = {
     // CPA Radar became The CPA Pulse. In-page anchors (#update-…) survive the redirect.
     return [
       { source: "/radar", destination: "/pulse", permanent: true },
-      // Accounts, the dashboard and the study wall were removed when the site went static.
+      // Accounts and the study wall were removed when the site went static. (The dashboard came
+      // back as a browser-only progress page, so /dashboard is no longer redirected.)
       { source: "/login", destination: "/", permanent: true },
       { source: "/register", destination: "/start-here", permanent: true },
       { source: "/welcome", destination: "/start-here", permanent: true },
       { source: "/account", destination: "/", permanent: true },
-      { source: "/dashboard/:path*", destination: "/tools", permanent: true },
       { source: "/community", destination: "/", permanent: true },
       { source: "/community-guidelines", destination: "/terms", permanent: true },
       { source: "/what-i-studied/:path*", destination: "/", permanent: true },

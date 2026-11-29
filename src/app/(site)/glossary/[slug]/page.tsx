@@ -139,6 +139,7 @@ export default async function GlossaryTermPage({ params }: PageProps<"/glossary/
             <div className="mt-4">
               <McqPractice
                 topicId={topic.id}
+                label={`Glossary: ${term.term}`}
                 questions={questions.map((q) => ({ id: q.id, question: q.question, difficulty: q.difficulty, options: q.options }))}
               />
             </div>

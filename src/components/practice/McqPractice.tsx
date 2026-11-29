@@ -5,6 +5,7 @@ import { Flag, Check, X, RotateCcw } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { submitMcqBatch } from "@/lib/actions/mcq";
+import { recordAnswers } from "@/lib/my-study/store";
 
 type Option = { id: string; label: string; text: string };
 type Question = {
@@ -26,8 +27,14 @@ export function McqPractice({
   topicId,
   mode = "TOPIC",
   questions,
+  label,
+  onGraded,
 }: {
   topicId?: string;
+  /** Shown in the reader's recent activity, e.g. the topic title. */
+  label?: string;
+  /** Called after the answers are saved to the reader's browser. */
+  onGraded?: () => void;
   mode?: "TOPIC" | "SUBJECT" | "CUSTOM" | "MOCK" | "INCORRECT_REVIEW" | "BOOKMARKED" | "TIMED";
   questions: Question[];
 }) {
@@ -55,6 +62,8 @@ export function McqPractice({
         mode,
         answers: questions.map((q) => ({ mcqId: q.id, selectedOptionId: answers[q.id] ?? null })),
       });
+      recordAnswers(res.results, { label: label ?? "Practice set" });
+      onGraded?.();
       setSubmitted(res);
       setConfirmOpen(false);
       setIndex(0);

@@ -21,6 +21,7 @@ export async function QuestionOfTheDay() {
         </div>
         <div className="mt-8 max-w-2xl">
           <QuestionOfTheDayCard
+            date={today}
             mcqId={mcq.id}
             question={mcq.question}
             subjectShortName={mcq.topic.subject.shortName}

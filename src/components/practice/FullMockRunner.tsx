@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { SimulationExhibits } from "@/components/practice/SimulationExhibits";
 import { gradeFullMock } from "@/lib/actions/full-mock";
+import { recordAnswers } from "@/lib/my-study/store";
 import { scoreReport } from "@/lib/mini-mock";
 import { BREAK_AFTER_TESTLET, BREAK_MINUTES, EXAM_MINUTES, weightedPercent } from "@/lib/full-mock";
 import type { GradeResult, PublicCell, PublicSimulation } from "@/lib/tbs/types";
@@ -107,6 +108,7 @@ export function FullMockRunner({
           mcqAnswers: allMcqs.map((q) => ({ mcqId: q.id, selectedOptionId: state.mcq[q.id] ?? null })),
           simAnswers: allSims.map((s) => ({ slug: s.slug, answers: state.sims[s.slug] ?? [] })),
         });
+        recordAnswers(res.mcq.results, { label: `${subject.shortName} full mock exam (multiple choice)` });
         setResults(res);
         setPhase("done");
         persist(null);
@@ -116,7 +118,7 @@ export function FullMockRunner({
       }
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps -- persist only touches storage
-  }, [state, allMcqs, allSims, subject.id, subject.slug]);
+  }, [state, allMcqs, allSims, subject.id, subject.slug, subject.shortName]);
 
   // Tick once a second while the exam or the break is running.
   useEffect(() => {

@@ -92,6 +92,9 @@ export function MobileNav({
           </MobileSection>
 
           <div className="mt-6 flex flex-col gap-2">
+            <Button href="/dashboard" variant="outline" onClick={() => setOpen(false)}>
+              My Progress
+            </Button>
             <Button href="/start-here" variant="primary" onClick={() => setOpen(false)}>
               Start Studying
             </Button>

@@ -14,6 +14,7 @@
     "test:learning": "tsx prisma/test-learning.ts",
     "test:tbs": "tsx prisma/test-tbs.ts",
     "test:glossary": "tsx prisma/test-glossary.ts",
+    "test:my-study": "tsx prisma/test-my-study.ts",
     "types:generate": "prisma generate",
     "content:blog-dates": "node scripts/blog-dates.mjs"
   },

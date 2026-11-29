@@ -6,6 +6,7 @@ import { Check, Clock, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { submitMcqBatch } from "@/lib/actions/mcq";
+import { recordAnswers } from "@/lib/my-study/store";
 import { scoreReport } from "@/lib/mini-mock";
 import { READINESS_BAND_LABEL, readinessBand } from "@/lib/readiness";
 
@@ -89,6 +90,7 @@ export function MockRunner({
           mode: readiness ? "TIMED" : "MOCK",
           answers: questions.map((q) => ({ mcqId: q.id, selectedOptionId: answers[q.id] ?? null })),
         });
+        recordAnswers(res.results, { label: `${subject.shortName} ${noun}` });
         setResults(res.results);
         setPhase("done");
         save(null);
@@ -98,7 +100,7 @@ export function MockRunner({
       }
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps -- save only touches storage
-  }, [answers, endsAt, minutes, questions, subject.id, readiness]);
+  }, [answers, endsAt, minutes, questions, subject.id, subject.shortName, noun, readiness]);
 
   // Tick once a second while running; submit automatically when time is up.
   useEffect(() => {
@@ -241,7 +243,7 @@ export function MockRunner({
                   <Link href={`/cpa/${subject.slug}/${t.slug}#mcqs`} className="font-medium underline underline-offset-2">{t.title}</Link>
                 </span>
               ))}
-              .
+              . Questions you got wrong are now in your <Link href="/dashboard/mistakes" className="underline underline-offset-2">mistake book</Link>.
             </p>
           )}
         </section>

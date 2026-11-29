@@ -15,6 +15,7 @@ import { OnThisPage } from "@/components/content/OnThisPage";
 import { ReadingControls } from "@/components/content/ReadingControls";
 import { withHeadingIds } from "@/lib/content/headings";
 import { McqPractice } from "@/components/practice/McqPractice";
+import { MarkTopicButton, SaveTopicButton } from "@/components/my-study/TopicActions";
 import { formatDate, formatMinutes } from "@/lib/utils";
 import { getSimulations } from "@/lib/tbs";
 import { FORMAT_LABEL } from "@/lib/tbs/types";
@@ -128,6 +129,7 @@ export default async function TopicPage({
               </aside>
             )}
             <div className="mt-10 flex flex-wrap items-center gap-3 border-t border-ink-950/10 pt-6">
+              <MarkTopicButton topicId={topic.id} kind="study" />
               {topic.mcqs.length > 0 && (
                 <a
                   href="#mcqs"
@@ -154,6 +156,7 @@ export default async function TopicPage({
           </p>
           <RichContent html={topic.revisionNote.content} />
           <div className="mt-8 flex flex-wrap gap-2">
+            <MarkTopicButton topicId={topic.id} kind="revision" />
             <Button href={`/quick-sheets/${subject.slug}/${topic.slug}`} variant="outline" size="sm">
               Open as Quick Sheet
             </Button>
@@ -167,6 +170,7 @@ export default async function TopicPage({
       content: (
         <McqPractice
           topicId={topic.id}
+          label={`${subject.shortName}: ${topic.title}`}
           questions={topic.mcqs.map((m) => ({
             id: m.id,
             question: m.question,
@@ -265,6 +269,7 @@ export default async function TopicPage({
               </span>
             )}
             {topic.blueprintArea && <Badge tone="neutral">{topic.blueprintArea}</Badge>}
+            <SaveTopicButton topicId={topic.id} />
           </div>
         </Container>
       </div>

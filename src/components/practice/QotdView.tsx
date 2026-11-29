@@ -29,6 +29,7 @@ export async function QotdView({ date }: { date: string }) {
 
       <div className="mt-8">
         <QuestionOfTheDayCard
+          date={date}
           mcqId={mcq.id}
           question={mcq.question}
           subjectShortName={mcq.topic.subject.shortName}

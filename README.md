@@ -17,7 +17,10 @@ For the research behind the content, see [docs/RESEARCH.md](docs/RESEARCH.md).
 - `prisma/schema.prisma` is kept only to generate TypeScript types for that content
   (`npm run types:generate`, which also runs on install). Nothing connects to a database.
 - Practice answers are graded by server actions (`src/lib/actions/`), so correct answers never
-  reach the browser before the reader submits. Nothing is saved.
+  reach the browser before the reader submits. The server saves nothing.
+- Progress (studied/revised topics, saved topics, the mistake book, Question of the Day streak,
+  recent activity) lives in the reader's own browser (`src/lib/my-study/`, localStorage) and
+  shows on `/dashboard`. Readers can download a backup and restore it on another device.
 - Pages are pre-rendered at build time. Pages that depend on the date (Question of the Day,
   weekly mini-mocks, monthly mock exams and readiness checks, the home page) are rebuilt
   hourly.
@@ -39,7 +42,7 @@ Visit `http://localhost:3000`.
 | Record publish dates for new blog posts | `npm run content:blog-dates` |
 | Check the question bank | `npm run mcq:validate` |
 | Check abbreviations | `npm run content:check` |
-| Tests | `npm run test:learning`, `test:tbs`, `test:glossary`, `test:trackers` |
+| Tests | `npm run test:learning`, `test:tbs`, `test:glossary`, `test:trackers`, `test:my-study` |
 | Lint | `npm run lint` |
 | Production build | `npm run build` |
 

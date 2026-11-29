@@ -1,10 +1,12 @@
 /**
- * Tests for blueprint grouping, dates, the Question of the Day, mini-mocks and the study planner.
+ * Tests for topic mastery, blueprint grouping and the Question of the Day.
  *
  *   npm run test:learning
  */
+import { latestByTopic, topicProgress } from "../src/lib/mastery";
 import { areaNumber, areaWeight, groupByArea } from "../src/lib/blueprint";
-import { addDays, istDate, isValidDate, qotdIdFor } from "../src/lib/qotd";
+import { addDays, istDate, isValidDate, qotdIdFor, streakFrom } from "../src/lib/qotd";
+import { mistakeStatus } from "../src/lib/mistakes";
 import { allocate, pickMock, scoreReport, weekStart, weightMidpoint } from "../src/lib/mini-mock";
 import { buildPlan, planToIcs, topicHours } from "../src/lib/study-planner";
 
@@ -15,6 +17,22 @@ function eq(name: string, actual: unknown, expected: unknown) {
   console.log(`${ok ? "PASS" : "FAIL"}  ${name}${ok ? "" : `\n      expected ${JSON.stringify(expected)}, got ${JSON.stringify(actual)}`}`);
 }
 const at = (s: string) => new Date(s);
+
+// ── Mastery ──
+const attempts = [
+  { mcqId: "q1", topicId: "t", isCorrect: false, attemptedAt: at("2026-10-01T10:00:00Z") },
+  { mcqId: "q1", topicId: "t", isCorrect: true, attemptedAt: at("2026-10-02T10:00:00Z") }, // latest counts
+  { mcqId: "q2", topicId: "t", isCorrect: true, attemptedAt: at("2026-10-02T10:00:00Z") },
+  { mcqId: "q3", topicId: "t", isCorrect: true, attemptedAt: at("2026-10-03T10:00:00Z") },
+  { mcqId: "q3", topicId: "t", isCorrect: false, attemptedAt: at("2026-10-04T10:00:00Z") }, // got worse
+];
+eq("latest attempt per MCQ wins", latestByTopic(attempts).get("t"), { correct: 2, attempted: 3 });
+eq("not started", topicProgress({ studied: false, revised: false, mcqTotal: 10 }).state, "not-started");
+eq("attempting MCQs counts as studied", topicProgress({ studied: false, revised: false, mcqTotal: 10, latest: { correct: 1, attempted: 1 } }).state, "studied");
+eq("revised", topicProgress({ studied: true, revised: true, mcqTotal: 10, latest: { correct: 5, attempted: 6 } }).state, "revised");
+eq("8 of 10 right = mastered", topicProgress({ studied: false, revised: false, mcqTotal: 10, latest: { correct: 8, attempted: 8 } }).state, "mastered");
+eq("7 of 10 right = not yet", topicProgress({ studied: true, revised: true, mcqTotal: 10, latest: { correct: 7, attempted: 10 } }).mastered, false);
+eq("no MCQs can't be mastered", topicProgress({ studied: true, revised: true, mcqTotal: 0 }).mastered, false);
 
 // ── Blueprint grouping ──
 eq("area numbers", ["Area I: X", "Area IV: Y", "Area II: Z", null].map(areaNumber), [1, 4, 2, 99]);
@@ -48,6 +66,26 @@ eq("nothing published yet → none", qotdIdFor("2025-12-31", cands), null);
 const picks = new Set(Array.from({ length: 30 }, (_, i) => qotdIdFor(addDays(day, i), cands)));
 eq("questions vary from day to day (≥ 15 different in 30 days)", picks.size >= 15, true);
 
+// ── Streaks ──
+const S = (...d: string[]) => new Set(d);
+eq("answered today and the 2 days before", streakFrom(S("2026-10-22", "2026-10-23", "2026-10-24"), "2026-10-24"), { current: 3, longest: 3, answeredToday: true });
+eq("streak alive until today ends", streakFrom(S("2026-10-22", "2026-10-23"), "2026-10-24").current, 2);
+eq("a missed day breaks it", streakFrom(S("2026-10-21", "2026-10-22"), "2026-10-24").current, 0);
+eq("longest run remembered", streakFrom(S("2026-10-01", "2026-10-02", "2026-10-03", "2026-10-04", "2026-10-24"), "2026-10-24"), { current: 1, longest: 4, answeredToday: true });
+
+// ── Mistake book (1-3-7 days, India time) ──
+const ist = (d: string, h = 10) => new Date(`${d}T${String(h).padStart(2, "0")}:00:00+05:30`);
+const W = (d: string) => ({ isCorrect: false, attemptedAt: ist(d) });
+const R = (d: string) => ({ isCorrect: true, attemptedAt: ist(d) });
+eq("never wrong → not in the book", mistakeStatus([R("2026-10-01")]), { inBook: false });
+eq("wrong → due next day", mistakeStatus([W("2026-10-01")]), { inBook: true, cleared: false, stage: 0, dueDate: "2026-10-02" });
+eq("right on the due day → next due 3 days later", mistakeStatus([W("2026-10-01"), R("2026-10-02")]), { inBook: true, cleared: false, stage: 1, dueDate: "2026-10-05" });
+eq("right too early doesn't count", mistakeStatus([W("2026-10-01"), R("2026-10-01")]), { inBook: true, cleared: false, stage: 0, dueDate: "2026-10-02" });
+eq("1, 3, 7 days → cleared", mistakeStatus([W("2026-10-01"), R("2026-10-02"), R("2026-10-05"), R("2026-10-12")]), { inBook: true, cleared: true, stage: 3 });
+eq("late review still counts", mistakeStatus([W("2026-10-01"), R("2026-10-09")]), { inBook: true, cleared: false, stage: 1, dueDate: "2026-10-12" });
+eq("wrong again starts over", mistakeStatus([W("2026-10-01"), R("2026-10-02"), W("2026-10-05")]), { inBook: true, cleared: false, stage: 0, dueDate: "2026-10-06" });
+eq("order of input doesn't matter", mistakeStatus([R("2026-10-02"), W("2026-10-01")]), { inBook: true, cleared: false, stage: 1, dueDate: "2026-10-05" });
+eq("11:30 pm and 12:30 am IST are different days", mistakeStatus([{ isCorrect: false, attemptedAt: ist("2026-10-01", 23) }, { isCorrect: true, attemptedAt: new Date("2026-10-01T19:00:00Z") }]), { inBook: true, cleared: false, stage: 1, dueDate: "2026-10-05" });
 // ── Mini-mocks ──
 eq("Monday is its own week start", weekStart("2026-10-26"), "2026-10-26");
 eq("Sunday belongs to the week before", weekStart("2026-11-01"), "2026-10-26");

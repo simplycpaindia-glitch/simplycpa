@@ -6,10 +6,14 @@ import { Check, Loader2, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/Button";
 import { submitMcqAnswer } from "@/lib/actions/mcq";
+import { recordAnswers, recordQotd, useStudyData } from "@/lib/my-study/store";
+import { qotdStreak } from "@/lib/my-study/derive";
+import { istDate } from "@/lib/qotd";
 
 type Option = { id: string; label: string; text: string };
 
 export function QuestionOfTheDayCard({
+  date,
   mcqId,
   question,
   subjectShortName,
@@ -25,7 +29,10 @@ export function QuestionOfTheDayCard({
   topicHref: string;
   options: Option[];
   shareUrl: string;
+  /** The day this is the question for (India time). */
+  date: string;
 }) {
+  const data = useStudyData();
   const [selected, setSelected] = useState<string | null>(null);
   const [result, setResult] = useState<{ isCorrect: boolean; correctOptionId: string | null; explanation: string } | null>(null);
   const [isPending, startTransition] = useTransition();
@@ -35,6 +42,8 @@ export function QuestionOfTheDayCard({
     setSelected(optionId);
     startTransition(async () => {
       const res = await submitMcqAnswer({ mcqId, selectedOptionId: optionId });
+      recordAnswers([{ mcqId, topicId: res.topicId, selectedOptionId: optionId, isCorrect: res.isCorrect }]);
+      recordQotd(date, mcqId);
       setResult({ isCorrect: res.isCorrect, correctOptionId: res.correctOptionId, explanation: res.explanation });
     });
   }
@@ -97,6 +106,7 @@ export function QuestionOfTheDayCard({
             {result.isCorrect ? "Correct" : "Not quite"}
           </p>
           <p className="text-sm leading-relaxed text-ink-400">{result.explanation}</p>
+          <StreakNote data={data} date={date} />
 
 
           <div className="mt-4 flex flex-wrap gap-2">
@@ -121,5 +131,20 @@ export function QuestionOfTheDayCard({
         </p>
       )}
     </div>
+  );
+}
+
+function StreakNote({ data, date }: { data: ReturnType<typeof useStudyData>; date: string }) {
+  const today = istDate(new Date());
+  if (date !== today) {
+    return <p className="mt-3 text-xs text-ink-400">Past questions don&apos;t count towards your daily streak.</p>;
+  }
+  const streak = qotdStreak(data, today);
+  if (!streak.answeredToday) return null;
+  return (
+    <p className="mt-3 text-xs font-medium text-ink-800">
+      {streak.current === 1 ? "Day 1 of your streak." : `${streak.current}-day streak.`} Come back tomorrow to keep it going.{" "}
+      <Link href="/dashboard" className="font-normal text-ink-400 underline">Your progress</Link>
+    </p>
   );
 }

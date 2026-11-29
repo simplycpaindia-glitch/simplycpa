@@ -1,6 +1,7 @@
 "use server";
 
 import { prisma } from "@/lib/prisma";
+import { REVIEW_SET_SIZE } from "@/lib/my-study/derive";
 
 /**
  * Server-side answer check. Correct answers are never sent to the client
@@ -18,7 +19,7 @@ export async function submitMcqAnswer(input: {
       where: { mcqId: input.mcqId },
       select: { id: true, label: true, isCorrect: true, rationale: true },
     }),
-    prisma.mCQ.findUnique({ where: { id: input.mcqId }, select: { explanation: true } }),
+    prisma.mCQ.findUnique({ where: { id: input.mcqId }, select: { explanation: true, topicId: true } }),
   ]);
 
   const selected = options.find((o) => o.id === input.selectedOptionId);
@@ -29,6 +30,8 @@ export async function submitMcqAnswer(input: {
   return {
     isCorrect,
     correctOptionId: correctOption?.id ?? null,
+    // Lets the browser file the answer under its topic for progress and the mistake book.
+    topicId: mcq?.topicId ?? null,
     // Sent only after grading, like the correct answer.
     explanation: mcq?.explanation ?? "",
     options: options.map((o) => ({
@@ -58,7 +61,7 @@ export async function submitMcqBatch(input: {
   });
   const mcqs = await prisma.mCQ.findMany({
     where: { id: { in: mcqIds } },
-    select: { id: true, explanation: true },
+    select: { id: true, explanation: true, topicId: true },
   });
 
   const optionsByMcq = new Map<string, typeof options>();
@@ -72,12 +75,14 @@ export async function submitMcqBatch(input: {
     const opts = optionsByMcq.get(a.mcqId) ?? [];
     const correctOption = opts.find((o) => o.isCorrect);
     const isCorrect = a.selectedOptionId != null && correctOption?.id === a.selectedOptionId;
+    const mcq = mcqs.find((m) => m.id === a.mcqId);
     return {
       mcqId: a.mcqId,
+      topicId: mcq?.topicId ?? null,
       selectedOptionId: a.selectedOptionId,
       correctOptionId: correctOption?.id ?? null,
       isCorrect,
-      explanation: mcqs.find((m) => m.id === a.mcqId)?.explanation ?? "",
+      explanation: mcq?.explanation ?? "",
       options: opts.map((o) => ({ id: o.id, isCorrect: o.isCorrect, rationale: o.rationale })),
     };
   });
@@ -87,3 +92,24 @@ export async function submitMcqBatch(input: {
   return { score, total: input.answers.length, results: graded };
 }
 
+
+
+/**
+ * Question text and options (no answers) for the mistake book, whose list of due questions
+ * lives in the reader's browser.
+ */
+export async function getReviewQuestions(ids: string[]) {
+  const clean = (Array.isArray(ids) ? ids : []).filter((x) => typeof x === "string").slice(0, REVIEW_SET_SIZE);
+  if (clean.length === 0) return [];
+  const rows = await prisma.mCQ.findMany({
+    where: { id: { in: clean }, status: "PUBLISHED" },
+    select: {
+      id: true,
+      question: true,
+      difficulty: true,
+      options: { select: { id: true, label: true, text: true }, orderBy: { label: "asc" } },
+    },
+  });
+  // Keep the order asked for (most overdue first).
+  return clean.flatMap((id) => rows.filter((r) => r.id === id));
+}

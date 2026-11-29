@@ -8,6 +8,7 @@ import { Badge, DifficultyBadge } from "@/components/ui/Badge";
 import { formatDate } from "@/lib/utils";
 import { areaWeight, BLUEPRINTS_EDITION, groupByArea } from "@/lib/blueprint";
 import { getSimulations } from "@/lib/tbs";
+import { SectionProgress, TopicScore, TopicStateBadge } from "@/components/my-study/TopicActions";
 
 async function getSubject(slug: string) {
   return prisma.subject.findUnique({
@@ -105,7 +106,7 @@ export default async function SubjectPage({
         <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
           <h2 className="font-display text-xl font-medium">Topics by blueprint area</h2>
         </div>
-
+        <SectionProgress topics={subject.topics.filter((t) => !t.isComingSoon).map((t) => ({ id: t.id, mcqCount: t.mcqs.length }))} />
 
         <div className="overflow-x-auto rounded-lg border border-ink-950/10">
           <table className="w-full text-sm">
@@ -154,6 +155,7 @@ export default async function SubjectPage({
                       <Link href={base} className="font-medium text-ink-950 hover:underline">
                         {topic.title}
                       </Link>
+                      <TopicStateBadge topicId={topic.id} mcqCount={topic.mcqs.length} />
                       <p className="mt-0.5 text-xs text-ink-400 line-clamp-1">{topic.shortDescription}</p>
                     </td>
                     <td className="px-4 py-3 text-center">
@@ -175,6 +177,7 @@ export default async function SubjectPage({
                         {topic.mcqs.length > 0 ? `${topic.mcqs.length} MCQ${topic.mcqs.length === 1 ? "" : "s"}` : "Practise"}
                         <span className="sr-only"> on {topic.title}</span>
                       </Link>
+                      <TopicScore topicId={topic.id} mcqCount={topic.mcqs.length} />
                     </td>
                   </tr>
                 );

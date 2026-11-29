@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ChartNoAxesColumn } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 import { Button } from "@/components/ui/Button";
 import { MobileNav } from "@/components/site/MobileNav";
@@ -90,6 +91,11 @@ export async function Navbar() {
         <div className="hidden lg:flex flex-1 items-center justify-end gap-3">
           <SearchLauncher shortcut />
           <ThemeToggle />
+          {/* Full label from 1280px; an icon below that so the header fits at 1024px. */}
+          <Button href="/dashboard" size="sm" variant="outline" className="whitespace-nowrap" aria-label="My Progress" title="My Progress">
+            <ChartNoAxesColumn className="size-4" aria-hidden />
+            <span className="hidden xl:inline">My Progress</span>
+          </Button>
           <Button href="/start-here" size="sm" variant="primary" className="whitespace-nowrap">
             Start Studying
           </Button>

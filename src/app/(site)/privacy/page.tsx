@@ -12,7 +12,7 @@ export default function PrivacyPage() {
   return (
     <Container className="max-w-2xl py-16 prose-cpa">
       <h1 className="font-display text-3xl font-medium mb-6">Privacy Policy</h1>
-      <p className="text-sm text-ink-400">Last updated 28 November 2026.</p>
+      <p className="text-sm text-ink-400">Last updated 29 November 2026.</p>
 
       <h2>No accounts, no personal data</h2>
       <p>
@@ -23,14 +23,15 @@ export default function PrivacyPage() {
       <h2>Practice answers</h2>
       <p>
         When you submit an answer to a practice question, mock or simulation, it is sent to our server to be marked and the
-        result is sent back to you. Answers are not saved and are not linked to you.
+        result is sent back to you. Our server does not save answers or link them to you.
       </p>
 
       <h2>What your browser keeps</h2>
       <p>
         Some tools save your settings and work in your own browser&apos;s local storage, so they are still there when you
         come back on the same device: light or dark theme, reading text size, a mock or simulation you are part-way
-        through, your study plan and exam dates. This stays on your device and is never sent to us. Clearing your
+        through, your study plan and exam dates, and your progress: topics you mark as studied or save, the answers you
+        give (for your mistake book and accuracy) and your Question of the Day streak. This stays on your device and is never sent to us. Clearing your
         browser&apos;s site data removes it.
       </p>
 
