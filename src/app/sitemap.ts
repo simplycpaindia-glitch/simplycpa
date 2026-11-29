@@ -13,7 +13,7 @@ import { COMMUNITY_ENABLED } from "@/lib/community/config";
 import { faqCategorySlug } from "@/lib/faq";
 import { blogCategorySlug } from "@/lib/blog";
 import { CITY_INFO, GUIDES } from "@/lib/guides/data";
-import { BOARDS, BOARDS_READ } from "@/lib/state-boards";
+import { ALL_BOARDS, MORE_BOARDS_READ, boardReadDate } from "@/lib/state-boards";
 
 // Rebuilt at most hourly, so new posts and topics appear without waiting for a deploy.
 export const revalidate = 3600;
@@ -139,7 +139,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...(c._max.updatedAt && { lastModified: c._max.updatedAt }),
   }));
 
-  const boardRoutes = [{ url: `${base}/state-boards`, lastModified: new Date(BOARDS_READ) }, ...BOARDS.map((b) => ({ url: `${base}/state-boards/${b.slug}`, lastModified: new Date(BOARDS_READ) }))];
+  // Board-direct jurisdictions are noindex (thin until we read the board's own site), so they stay out.
+  const boardRoutes = [{ url: `${base}/state-boards`, lastModified: new Date(MORE_BOARDS_READ) }, ...ALL_BOARDS.map((b) => ({ url: `${base}/state-boards/${b.slug}`, lastModified: new Date(boardReadDate(b)) }))];
   const blogCategoryRoutes = [...new Set(posts.map((p) => p.category))].map((c) => ({ url: `${base}/blog/category/${blogCategorySlug(c)}` }));
 
   return [...staticRoutes, ...pulseRoutes, ...faqRoutes, ...boardRoutes, ...blogCategoryRoutes, ...subjectRoutes, ...topicRoutes, ...simulationRoutes, ...glossaryRoutes, ...quickSheetSubjects, ...quickSheetRoutes, ...blogRoutes];

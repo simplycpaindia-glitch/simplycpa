@@ -29,7 +29,12 @@ export default function Page() {
       <h2>How the credit window works</h2>
       <p>
         Most boards now allow 30 months to pass all four sections, up from the older 18 months. The clock starts on one section you have
-        passed, and you must pass the other three before that section&apos;s credit expires.
+        passed, and you must pass the other three before that section&apos;s credit expires. A few boards differ: NASBA&apos;s pages show 36
+        months for Indiana, South Carolina and Washington, and 18 months for Hawaii. Check yours on our{" "}
+        <Link href="/state-boards#all" className={proseLink}>
+          requirements by state
+        </Link>{" "}
+        table.
       </p>
       <p>
         The window rolls. If the oldest credit expires first, you lose only that section: the window then runs from your next-oldest pass,
@@ -38,8 +43,8 @@ export default function Page() {
 
       <h2>When the clock starts</h2>
       <p>
-        This is where boards differ. Some start the window on the date you sat the exam, others on the date your score was released, which
-        can be several weeks later. The calculator uses whatever date you enter, so enter the one your board uses. Your board&apos;s page
+        This is where boards differ. Most start the window on the date your score was released; a few, including Delaware, Hawaii and
+        Louisiana, start it on the date you sat the section, which can be several weeks earlier. The calculator uses whatever date you enter, so enter the one your board uses. Your board&apos;s page
         and our{" "}
         <Link href="/state-boards" className={proseLink}>
           state board comparison

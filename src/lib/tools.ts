@@ -63,8 +63,8 @@ const CORE_TOOLS: Tool[] = [
   },
   {
     href: "/state-boards",
-    name: "State Boards Compared",
-    blurb: "Nine boards side by side: education to sit, evaluators, Social Security number rules, fees and credit window.",
+    name: "CPA Requirements by State",
+    blurb: "Requirements for all 55 jurisdictions: sitting early, credit window, Social Security number and residency rules, and the 120-hour pathway.",
     stage: "Decide",
     isNew: true,
   },

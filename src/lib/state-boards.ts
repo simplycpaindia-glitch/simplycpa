@@ -8,6 +8,9 @@
  * never disagree. When re-checking, re-read each `source` and update BOARDS_READ.
  */
 import { JURISDICTIONS, type Jurisdiction } from "@/lib/trackers/pathways";
+import { DIRECT_BOARDS, MORE_BOARDS, MORE_BOARDS_READ, type DirectBoard } from "@/lib/state-boards-more";
+
+export { DIRECT_BOARDS, MORE_BOARDS, MORE_BOARDS_READ, type DirectBoard };
 
 export const BOARDS_READ = "2026-11-16";
 
@@ -21,7 +24,8 @@ export type StateBoard = {
   educationNote?: string;
   sitEarly: string;
   personal: { age: string; residency: string; ssn: string };
-  fees: { evaluationApplication: number; examApplication: number; examSection: number; note?: string };
+  /** null where the page gives no amount (fees paid to the board directly). */
+  fees: { evaluationApplication: number | null; examApplication: number | null; examSection: number | null; note?: string };
   evaluators: string;
   professionalTraining: string;
   creditWindow: { months: number; detail: string };
@@ -278,14 +282,33 @@ export const BOARDS: StateBoard[] = [
   },
 ];
 
-export const getBoard = (slug: string) => BOARDS.find((b) => b.slug === slug);
+/** Every board with a full page: the nine detailed for India first, then the rest A–Z. */
+export const ALL_BOARDS: StateBoard[] = [...BOARDS, ...MORE_BOARDS];
+
+/** True for the nine boards written up for candidates educated in India. */
+export const isIndiaBoard = (b: StateBoard) => BOARDS.includes(b);
+
+export const getBoard = (slug: string) => ALL_BOARDS.find((b) => b.slug === slug);
+export const getDirectBoard = (slug: string) => DIRECT_BOARDS.find((b) => b.slug === slug);
+
+/** The date a board's facts were read on nasba.org. */
+export const boardReadDate = (b: StateBoard) => (isIndiaBoard(b) ? BOARDS_READ : MORE_BOARDS_READ);
+
+/** Every jurisdiction with a page, A–Z, for lists and navigation. */
+export const ALL_JURISDICTION_PAGES = [
+  ...ALL_BOARDS.map((b) => ({ slug: b.slug, name: b.name, direct: false })),
+  ...DIRECT_BOARDS.map((b) => ({ slug: b.slug, name: b.name, direct: true })),
+].sort((a, b) => a.name.localeCompare(b.name));
 
 /** The board's row in the licensure pathways tracker (pathway date and India testing). */
-export function boardJurisdiction(b: StateBoard): Jurisdiction {
+export function boardJurisdiction(b: { name: string }): Jurisdiction {
   const j = JURISDICTIONS.find((x) => x.name === b.name);
   if (!j) throw new Error(`${b.name} is missing from the pathways tracker`);
   return j;
 }
 
 /** Fees to pass all four sections first time while testing in India, excluding the international fee. */
-export const boardBaseCost = (b: StateBoard) => b.fees.evaluationApplication + b.fees.examApplication + 4 * b.fees.examSection;
+export const boardBaseCost = (b: StateBoard) => (b.fees.evaluationApplication ?? 0) + (b.fees.examApplication ?? 0) + 4 * (b.fees.examSection ?? 0);
+
+/** Whether every fee is known, so a total can be shown. */
+export const feesComplete = (b: StateBoard) => b.fees.evaluationApplication !== null && b.fees.examApplication !== null && b.fees.examSection !== null;

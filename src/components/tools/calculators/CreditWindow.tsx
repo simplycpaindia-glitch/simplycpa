@@ -18,11 +18,11 @@ const daysUntil = (iso: string) => Math.ceil((new Date(`${iso}T00:00:00Z`).getTi
 
 /** Credit expiry under a rolling credit window (most boards: 30 months). Saved in the browser only. */
 export function CreditWindow() {
-  const [months, setMonths] = useState<"30" | "18">("30");
+  const [months, setMonths] = useState<"30" | "36" | "18">("30");
   const [dates, setDates] = useState<Record<string, string>>({});
 
   useEffect(() => {
-    let saved: { dates?: Record<string, string>; months?: "30" | "18" } | null = null;
+    let saved: { dates?: Record<string, string>; months?: "30" | "36" | "18" } | null = null;
     try {
       saved = JSON.parse(localStorage.getItem(KEY) ?? "null");
     } catch {
@@ -31,7 +31,7 @@ export function CreditWindow() {
     if (!saved) return;
     // eslint-disable-next-line react-hooks/set-state-in-effect -- read once after mount so server and client HTML match
     if (saved.dates && typeof saved.dates === "object") setDates(saved.dates);
-    if (saved.months === "30" || saved.months === "18") setMonths(saved.months);
+    if (saved.months === "30" || saved.months === "36" || saved.months === "18") setMonths(saved.months);
   }, []);
   useEffect(() => {
     try {
@@ -58,7 +58,8 @@ export function CreditWindow() {
           onChange={setMonths}
           options={[
             { value: "30", label: "30 months (most boards)" },
-            { value: "18", label: "18 months (older rule)" },
+            { value: "36", label: "36 months (e.g. Indiana, South Carolina, Washington)" },
+            { value: "18", label: "18 months (e.g. Hawaii)" },
           ]}
         />
         {SECTIONS.map((s) => (

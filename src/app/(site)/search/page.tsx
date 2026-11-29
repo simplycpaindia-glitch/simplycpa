@@ -7,7 +7,7 @@ import { Badge } from "@/components/ui/Badge";
 import { SearchBox } from "@/components/site/SearchBox";
 import { pulseArticles, pulseCategory } from "@/lib/pulse";
 import { TOOLS } from "@/lib/tools";
-import { BOARDS } from "@/lib/state-boards";
+import { ALL_BOARDS } from "@/lib/state-boards";
 import { glossary } from "@/lib/glossary";
 
 /** Case-insensitive match of every word in the query against the given text. */
@@ -73,7 +73,7 @@ export default async function SearchPage({
   // Pages that live in code rather than the database: tools, state boards, news and glossary terms.
   const matches = matcher(query);
   const tools = query ? TOOLS.filter((t) => matches(t.name, t.blurb)) : [];
-  const boards = query ? BOARDS.filter((b) => matches(b.name, "state board cpa exam requirements")) : [];
+  const boards = query ? ALL_BOARDS.filter((b) => matches(b.name, "state board cpa exam requirements")) : [];
   const stories = query ? pulseArticles.filter((a) => matches(a.title, a.summary)).slice(0, 5) : [];
   const terms = query ? glossary.filter((t) => matches(t.term)).slice(0, 6) : [];
   const totalCount = topics.length + mcqs.length + faqs.length + posts.length + tools.length + boards.length + stories.length + terms.length;

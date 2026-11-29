@@ -145,7 +145,7 @@ In this batch:
 
 Next deploys:
 
-- [ ] Per-state CPA requirement pages for all 55 jurisdictions, generated from the pathways tracker, each linking to the board's official page. Only state what NASBA lists.
+- [x] Per-state CPA requirement pages for all 55 jurisdictions (deploy 2). 19 boards whose NASBA page lists nothing are noindex until their own sites are read.
 - [ ] Rewrite titles and descriptions of pages that get impressions but few clicks (needs Search Console).
 - [ ] Glossary auto-linking: first mention of a glossary term in an article links to its page.
 - [ ] Core Web Vitals: check the field data in Search Console once it has 28 days of data.
@@ -159,7 +159,8 @@ The Netlify cycle resets on the 3rd/4th. Each push to `main` costs 15 of 300 cre
 | # | Contents | Status |
 |---|---|---|
 | 1 | **This batch**: growth plan, 7 calculators, Calculators group, Accounting Basics category, 12 new articles, OG locale | Committed locally, not pushed |
-| 2 | Per-state CPA requirement pages (55 jurisdictions) from the pathways tracker | Next session |
+| 2 | **Per-state CPA requirement pages**: all 55 jurisdictions at `/state-boards/<state>`, 27 new full pages read from NASBA, 19 board-direct pages (noindex), an all-jurisdictions table on `/state-boards`, menus renamed "CPA Requirements by State" | Committed locally, not pushed |
+| 2b | Read the 19 board-direct states' own (.gov) board sites (Texas, California, Virginia, Illinois first: biggest search demand) and turn them into full, indexable pages | Next |
 | 3 | Accounting Basics part 2: T-accounts, accounts receivable/payable, inventory journal entries, payroll entries, accrued vs deferred, cash vs accrual examples, the accounting cycle | Next session |
 | 4 | Careers part 2: staff accountant job description, accounting interview questions, Big 4 internships, accountant vs CPA pay (BLS data only), CMA vs CPA for US candidates | |
 | 5 | Exam guides: EA exam complete guide, CMA exam guide, BAR vs FAR head-to-head, "what your CPA score means" | |
