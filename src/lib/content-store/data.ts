@@ -1,17 +1,11 @@
 import "server-only";
-import { createHash } from "node:crypto";
-import type { SubjectSeed } from "../../../prisma/seed-data/types";
-import { far } from "../../../prisma/seed-data/far";
-import { aud } from "../../../prisma/seed-data/aud";
-import { reg } from "../../../prisma/seed-data/reg";
-import { bar } from "../../../prisma/seed-data/bar";
-import { isc } from "../../../prisma/seed-data/isc";
-import { tcp } from "../../../prisma/seed-data/tcp";
 import { faqs } from "../../../prisma/seed-data/faqs";
 import { blogPosts } from "../../../prisma/seed-data/blog";
 import blogDates from "../../../prisma/seed-data/blog-dates.json";
+import contentDates from "../../../prisma/seed-data/content-dates.json";
 import { jurisdictions, fees, testingLocations, sources, updates } from "../../../prisma/seed-data/facts";
 import { mcqBank } from "../../../prisma/seed-data/mcq-bank";
+import { contentFingerprints, faqId, shortHash as hash, subjectSeeds } from "./fingerprints";
 
 /**
  * Every table the site reads, built in memory from the content files in prisma/seed-data.
@@ -22,14 +16,22 @@ import { mcqBank } from "../../../prisma/seed-data/mcq-bank";
 
 export type Row = Record<string, unknown>;
 
-/** When this build ran. Stands in for "last updated" on content that has no date of its own. */
+/** When this build ran. Stands in for "last updated" on content changed since content-dates.json was updated. */
 const BUILT_AT = new Date();
 /** Questions get a synthetic creation time in file order, so "oldest first" keeps a stable order. */
 const MCQ_EPOCH = Date.UTC(2026, 0, 1);
 
-const hash = (s: string) => createHash("sha1").update(s).digest("hex").slice(0, 16);
-
-const subjectSeeds: SubjectSeed[] = [far, aud, reg, bar, isc, tcp];
+/**
+ * When a piece of content last changed, from content-dates.json (`npm run content:dates`).
+ * If its fingerprint no longer matches, it changed after the file was updated, so it counts as new.
+ */
+const fingerprints = contentFingerprints();
+const recorded = contentDates as Record<string, { hash: string; date: string }>;
+const changedAt = (key: string): Date => {
+  const entry = recorded[key];
+  return entry && entry.hash === fingerprints[key] ? new Date(entry.date) : BUILT_AT;
+};
+const latest = (...dates: Date[]) => new Date(Math.max(...dates.map((d) => d.getTime())));
 
 const subject: Row[] = [];
 const topic: Row[] = [];
@@ -40,6 +42,8 @@ const mCQOption: Row[] = [];
 
 let mcqIndex = 0;
 for (const s of subjectSeeds) {
+  // A subject page changes when its own details or any of its topics change.
+  const topicDates: Date[] = [];
   subject.push({
     id: s.slug,
     slug: s.slug,
@@ -52,11 +56,21 @@ for (const s of subjectSeeds) {
     blueprintUrl: s.blueprintUrl,
     colorAccent: s.colorAccent ?? null,
     order: s.order,
-    lastUpdated: BUILT_AT,
+    lastUpdated: changedAt(`subject:${s.slug}`),
   });
+  const subjectRow = subject[subject.length - 1];
 
   for (const t of s.topics) {
     const topicId = `${s.slug}--${t.slug}`;
+    const key = `${s.slug}/${t.slug}`;
+    const studyAt = changedAt(`study:${key}`);
+    const sheetAt = changedAt(`sheet:${key}`);
+    const topicAt = latest(
+      changedAt(`topic:${key}`),
+      ...(t.studyMaterialHtml ? [studyAt] : []),
+      ...(t.revisionNoteHtml ? [sheetAt] : []),
+    );
+    topicDates.push(topicAt);
     topic.push({
       id: topicId,
       subjectId: s.slug,
@@ -70,11 +84,11 @@ for (const s of subjectSeeds) {
       estimatedMinutes: t.estimatedMinutes,
       status: t.studyMaterialHtml ? "PUBLISHED" : "DRAFT",
       isComingSoon: t.isComingSoon ?? false,
-      createdAt: BUILT_AT,
-      updatedAt: BUILT_AT,
+      createdAt: topicAt,
+      updatedAt: topicAt,
     });
 
-    const block = (content: string) => ({
+    const block = (content: string, changed: Date) => ({
       id: `${topicId}--`,
       topicId,
       content,
@@ -82,12 +96,12 @@ for (const s of subjectSeeds) {
       version: 1,
       authorId: null,
       reviewerId: null,
-      lastReviewedAt: BUILT_AT,
-      createdAt: BUILT_AT,
-      updatedAt: BUILT_AT,
+      lastReviewedAt: changed,
+      createdAt: changed,
+      updatedAt: changed,
     });
-    if (t.studyMaterialHtml) studyMaterial.push({ ...block(t.studyMaterialHtml), id: `${topicId}--study` });
-    if (t.revisionNoteHtml) revisionNote.push({ ...block(t.revisionNoteHtml), id: `${topicId}--sheet` });
+    if (t.studyMaterialHtml) studyMaterial.push({ ...block(t.studyMaterialHtml, studyAt), id: `${topicId}--study` });
+    if (t.revisionNoteHtml) revisionNote.push({ ...block(t.revisionNoteHtml, sheetAt), id: `${topicId}--sheet` });
 
     // Inline questions first, then the question bank; a repeated question is kept once.
     const seen = new Set<string>();
@@ -118,6 +132,7 @@ for (const s of subjectSeeds) {
       }
     }
   }
+  subjectRow.lastUpdated = latest(subjectRow.lastUpdated as Date, ...topicDates);
 }
 
 const dates = blogDates as Record<string, string>;
@@ -135,18 +150,18 @@ const blogPost: Row[] = blogPosts.map((p) => {
     coverImageUrl: null,
     publishedAt,
     createdAt: publishedAt,
-    updatedAt: publishedAt,
+    updatedAt: latest(publishedAt, changedAt(`blog:${p.slug}`)),
   };
 });
 
 const fAQ: Row[] = faqs.map((f) => ({
-  id: `faq${hash(f.question)}`,
+  id: faqId(f.question),
   category: f.category,
   question: f.question,
   answer: f.answer,
   order: f.order,
   status: "PUBLISHED",
-  updatedAt: BUILT_AT,
+  updatedAt: changedAt(`faq:${faqId(f.question)}`),
 }));
 
 // Later entries in the facts file are newer, so they get a later publish time.
@@ -191,7 +206,7 @@ const source: Row[] = sources.map((s) => ({
   name: s.name,
   url: s.url,
   sourceType: s.sourceType,
-  dateChecked: BUILT_AT,
+  dateChecked: changedAt(`source:${s.url}`),
   notes: s.notes ?? null,
 }));
 

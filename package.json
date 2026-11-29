@@ -17,7 +17,8 @@
     "test:my-study": "tsx prisma/test-my-study.ts",
     "test:community": "tsx prisma/test-community-moderation.ts && tsx prisma/test-community-stats.ts",
     "types:generate": "prisma generate",
-    "content:blog-dates": "node scripts/blog-dates.mjs"
+    "content:blog-dates": "node scripts/blog-dates.mjs",
+    "content:dates": "tsx scripts/content-dates.ts"
   },
   "dependencies": {
     "@prisma/client": "^7.10.0",

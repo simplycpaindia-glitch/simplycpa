@@ -1,0 +1,2582 @@
+{
+ "blog:accounting-changes-error-corrections-us-gaap": {
+  "hash": "3d5e2ca68b8bf366",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:accounting-principles-matching-substance-over-form-conservatism": {
+  "hash": "58caead87e33fafb",
+  "date": "2026-10-24T06:34:48.000Z"
+ },
+ "blog:accrual-vs-cash-basis-accounting": {
+  "hash": "96824847ae5ad6cb",
+  "date": "2026-10-24T06:34:48.000Z"
+ },
+ "blog:advanced-consolidation-intercompany-eliminations": {
+  "hash": "d8ff7cfd6f441122",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:agi-taxable-income-tax-liability-explained": {
+  "hash": "5df44116471b65b1",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:ai-prompts-for-accountants-and-cpa-candidates": {
+  "hash": "9d01acfb95a62fcb",
+  "date": "2026-11-17T04:14:13.000Z"
+ },
+ "blog:analytical-procedures-in-auditing": {
+  "hash": "669671308dba11e3",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:application-controls-vs-it-general-controls": {
+  "hash": "c9083b90fe953604",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:asc-842-leases-explained": {
+  "hash": "0070852230a8b7ed",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:aud-exam-complete-guide": {
+  "hash": "29a2ef7e03f101c7",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:audit-evidence-sufficiency-appropriateness-reliability": {
+  "hash": "cfa67b301fb6513e",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:audit-risk-model-explained": {
+  "hash": "0a2f7640166eac1a",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:audit-sampling-explained": {
+  "hash": "dc4386fc601d9c02",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:auditor-independence-rules": {
+  "hash": "cd23a35eda146185",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:bar-exam-complete-guide": {
+  "hash": "44770d2448a743ef",
+  "date": "2026-11-17T04:14:13.000Z"
+ },
+ "blog:basic-vs-diluted-eps": {
+  "hash": "e7495719b84cc3f2",
+  "date": "2026-10-24T06:34:48.000Z"
+ },
+ "blog:bonds-payable-effective-interest-method": {
+  "hash": "9dfca1d2e7ca3a5f",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:budgetary-accounting-encumbrances-governmental-funds": {
+  "hash": "238183df13c36120",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:business-combinations-asc-805-consolidation-basics": {
+  "hash": "b0b4ef47dedb67bc",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:business-continuity-disaster-recovery-planning": {
+  "hash": "b39e0f2ae45fba2e",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:c-corporation-taxation-taxable-income-distributions": {
+  "hash": "4b6de6aa16a4aff9",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:can-indian-bcom-degree-meet-us-cpa-requirements": {
+  "hash": "27c8c5f3a6118b0d",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:can-indian-chartered-accountant-become-us-cpa": {
+  "hash": "e01ec54ffba242d9",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:can-indian-students-take-us-cpa-exam-without-masters": {
+  "hash": "9e31bdd1fc595ef7",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:capital-gains-and-losses-us-federal-tax": {
+  "hash": "803b4e0f8f9e0c42",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:charitable-contributions-itemized-deductions": {
+  "hash": "1acadc79e919a21f",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:circular-230-tax-practitioner-ethics": {
+  "hash": "0608dc5fc6cd4b98",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:cloud-computing-risks-controls-cpa-exam": {
+  "hash": "451fa6f3f3ec473b",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:common-size-financial-statements-trend-analysis": {
+  "hash": "eddd9115e70eb65c",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:contribution-margin-explained": {
+  "hash": "110422fe74c10351",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:coso-internal-control-framework": {
+  "hash": "5a7c1a43e580d90f",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:cost-accounting-variance-analysis-cpa-bar": {
+  "hash": "29d91a25a789c5ed",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:cpa-after-bcom-complete-roadmap": {
+  "hash": "d2f21d013ae84471",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:cpa-ethics-exam-for-licensure": {
+  "hash": "72ceb1302b6d1766",
+  "date": "2026-11-17T04:14:13.000Z"
+ },
+ "blog:cpa-exam-cost-2026": {
+  "hash": "9fae2b54ab629c3d",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:cpa-exam-eligibility-requirements": {
+  "hash": "a41b55d388642ce2",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:cpa-exam-retake-strategy-failed-attempt": {
+  "hash": "09069eec12e21fe4",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:cpa-exam-score-release-dates-2026-2027": {
+  "hash": "2f5cba984993e37e",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:cpa-licence-renewal-and-cpe": {
+  "hash": "318ffc4fa825708f",
+  "date": "2026-11-17T04:14:13.000Z"
+ },
+ "blog:cpa-tutors-are-they-worth-it": {
+  "hash": "17659450363e9bce",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:cpa-vs-ca-what-actually-matters": {
+  "hash": "7cb6fe66b2bc7294",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:cpa-vs-cma-vs-acca": {
+  "hash": "13d27716609e2e0b",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:critical-audit-matters-vs-key-audit-matters": {
+  "hash": "319233ddf7a85157",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:cybersecurity-risks-controls-cpa-isc": {
+  "hash": "e2f216f60610b203",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:data-analytics-for-accountants-descriptive-predictive-prescriptive": {
+  "hash": "ac39ecdeec0b5552",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:database-management-data-governance-cpa-isc": {
+  "hash": "ec8c559fa9e9b155",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:deferred-tax-assets-explained": {
+  "hash": "4ae221901bd68e01",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:depreciation-methods-explained": {
+  "hash": "c5afa425176b531f",
+  "date": "2026-10-24T06:34:48.000Z"
+ },
+ "blog:derivatives-hedge-accounting-us-gaap": {
+  "hash": "9306c81c78ce7358",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:do-you-need-a-cpa-to-be-an-accountant": {
+  "hash": "0dcc8a1930a15904",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:does-distance-or-online-bcom-count-for-us-cpa": {
+  "hash": "f09e60b52ad69495",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:emphasis-of-matter-vs-other-matter-paragraph": {
+  "hash": "c58946e4abe03b89",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:enrolled-agent-vs-cpa": {
+  "hash": "b96c71bfa3e1fa32",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:excel-skills-for-accountants": {
+  "hash": "bb7fbe2eeafec8ed",
+  "date": "2026-11-17T04:14:13.000Z"
+ },
+ "blog:fair-value-hierarchy-level-1-2-3": {
+  "hash": "5adfb8a910d20189",
+  "date": "2026-10-24T06:34:48.000Z"
+ },
+ "blog:far-conceptual-framework-financial-statement-presentation": {
+  "hash": "c48ff6a71ef05237",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:far-exam-complete-guide": {
+  "hash": "598e3fa443dd677d",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:far-vs-aud-vs-reg-which-to-start-with": {
+  "hash": "193251b8b7b4850a",
+  "date": "2026-11-17T04:14:13.000Z"
+ },
+ "blog:fifo-vs-lifo-vs-weighted-average": {
+  "hash": "a7f76446076d1b6f",
+  "date": "2026-10-24T06:34:48.000Z"
+ },
+ "blog:filing-status-standard-deduction-cpa-reg": {
+  "hash": "855f264ac5cfe1e1",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:financial-statement-analysis-ratios-cpa-bar": {
+  "hash": "281fd152a9047964",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:fraud-triangle-auditor-responsibility": {
+  "hash": "dd6d3c89700f2b8b",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:free-cpa-practice-tests-how-to-use": {
+  "hash": "d43d1ba4a9e4407e",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:free-cpa-study-material": {
+  "hash": "6fcaf356918121b7",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:going-concern-in-auditing": {
+  "hash": "7eb151f7ea6ea9ee",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:goodwill-impairment-us-gaap": {
+  "hash": "eebefc7025df263f",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:government-wide-vs-fund-financial-statements-gasb": {
+  "hash": "288c6698b156541a",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:governmental-fund-accounting-gasb-core-concepts": {
+  "hash": "26c544da0d5fdab8",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-indian-ca-qualifications-are-evaluated-for-cpa": {
+  "hash": "3cd06caecb489831",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-indian-cas-use-us-gaap-and-cpa-knowledge": {
+  "hash": "c8ab27510a67cb53",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-many-hours-each-cpa-section-requires": {
+  "hash": "a389c6ad10886134",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-much-does-us-cpa-cost-for-indian-student": {
+  "hash": "5841ea0146b422b6",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-to-apply-for-us-cpa-exam-through-nasba": {
+  "hash": "4aa76999bfa5165f",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-to-become-us-cpa-from-india-step-by-step": {
+  "hash": "657136d3f966840a",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-to-build-cpa-revision-sheet": {
+  "hash": "47613ebd6993af62",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-to-choose-your-cpa-discipline": {
+  "hash": "6c9483a74a0dab71",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-to-prepare-for-cpa-exam-while-working-full-time": {
+  "hash": "441d88098d397d5f",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-to-reduce-cost-of-us-cpa-qualification": {
+  "hash": "94963f1cecef2ae4",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-to-review-cpa-mcqs-wrong-answers": {
+  "hash": "9ee7aba04fbf52e1",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-to-schedule-us-cpa-exam-prometric": {
+  "hash": "faea6c9d1aabbcb7",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-to-solve-cpa-task-based-simulations": {
+  "hash": "01e615dbb17fa568",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-to-use-aicpa-cpa-exam-blueprints": {
+  "hash": "8808dd39ddeaa0fa",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:information-security-confidentiality-integrity-availability": {
+  "hash": "90cfb28e70e283b8",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:is-us-cpa-worth-it-for-an-indian-ca": {
+  "hash": "8d708e242e3176b8",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:isc-exam-complete-guide": {
+  "hash": "ec8a7ebf373e6fd4",
+  "date": "2026-11-17T04:14:13.000Z"
+ },
+ "blog:it-general-controls-itgcs": {
+  "hash": "0ffde5e93959f031",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:like-kind-exchanges-property-transactions-cpa-reg": {
+  "hash": "a45199b78abb864f",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:manage-exam-anxiety-time-pressure-cpa": {
+  "hash": "e8605c9588e09825",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:management-assertions-in-auditing": {
+  "hash": "b6ff31a0fb059b2c",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:net-operating-losses-tax-attribute-carryforwards": {
+  "hash": "d9eb1d8e795ab244",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:nies-vs-other-credential-evaluation-agencies-cpa": {
+  "hash": "3707790d3e8b929d",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:npv-vs-irr-vs-payback": {
+  "hash": "d15779b0550e7459",
+  "date": "2026-10-24T06:34:48.000Z"
+ },
+ "blog:parol-evidence-rule": {
+  "hash": "7bf5951f178233fb",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:partnership-taxation-basis-contributions-distributions": {
+  "hash": "1f1d231154625882",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:passing-cpa-exam-vs-getting-cpa-licence": {
+  "hash": "57cc40544b8431ab",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:passive-activity-loss-at-risk-rules": {
+  "hash": "af9e0ecd9d23aeed",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:pension-accounting-us-gaap-defined-benefit": {
+  "hash": "8a58b10b2f2461c7",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:professional-skepticism-in-auditing": {
+  "hash": "1a7ef0c1dfcc42ac",
+  "date": "2026-10-24T06:34:48.000Z"
+ },
+ "blog:public-vs-private-accounting": {
+  "hash": "329ae5cc7f36b738",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:reg-exam-complete-guide": {
+  "hash": "970ab4052bce013e",
+  "date": "2026-11-17T04:14:13.000Z"
+ },
+ "blog:retirement-accounts-tax-planning-cpa-tcp": {
+  "hash": "5ceee09a3ab916eb",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:revenue-recognition-five-step-model": {
+  "hash": "2e1ca3dccb6d8cd6",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:s-corporation-taxation-shareholder-basis-loss-limits": {
+  "hash": "5c75cdef0cc33fff",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:segregation-of-duties-explained": {
+  "hash": "1e71850b81a0dc0e",
+  "date": "2026-10-24T06:34:48.000Z"
+ },
+ "blog:soc-1-vs-soc-2-reports": {
+  "hash": "f7e37171ab6899ab",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:soc-type-1-vs-type-2-reports": {
+  "hash": "88b7ca1d3a65dba5",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:statement-of-cash-flows-direct-vs-indirect-method": {
+  "hash": "0f4e348fd99af84f",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:subsequent-events-type-1-vs-type-2": {
+  "hash": "65169cad2aeb9b2c",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:tax-basis-vs-book-basis-differences": {
+  "hash": "9dae0214f13423fc",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:tax-consequences-property-sales-exchanges": {
+  "hash": "0a256526bfe52c26",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:tax-credits-vs-tax-deductions": {
+  "hash": "868916fdfac717ef",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:tax-planning-partnerships-distributions-basis": {
+  "hash": "5897d973b7200174",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:tax-planning-s-corporations-salary-distributions": {
+  "hash": "094649ff489a4e8c",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:tcp-exam-complete-guide": {
+  "hash": "ae871e8cf113de75",
+  "date": "2026-11-17T04:14:13.000Z"
+ },
+ "blog:tcp-vs-reg-topics-difficulty-candidate-fit": {
+  "hash": "44b75495a1ade996",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:testing-automated-controls-system-generated-reports": {
+  "hash": "61bc18351b5380dd",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:tests-of-controls-vs-substantive-procedures": {
+  "hash": "8b1fa8d8c38ecae8",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:tests-of-controls-vs-tests-of-details": {
+  "hash": "042773378d12fb39",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:time-value-of-money-present-value-explained": {
+  "hash": "0177ad4f3184c26f",
+  "date": "2026-10-24T06:34:48.000Z"
+ },
+ "blog:track-cpa-exam-progress-study-dashboard": {
+  "hash": "782948c3eed7422f",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:types-of-audit-opinions": {
+  "hash": "9627b0ae75be380b",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-120-credits-vs-150-credits": {
+  "hash": "82f642b0fde2bb39",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-career-opportunities-big-four-india": {
+  "hash": "dc6fa40b1d092218",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-credential-evaluation-cost-application-fees": {
+  "hash": "68e641376570d701",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-credential-evaluation-documents-process-timeline": {
+  "hash": "96230004848d3365",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-education-requirements-by-state": {
+  "hash": "7bff8851ba33377b",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-eligibility-after-mcom-in-india": {
+  "hash": "70c5de971bc66a0b",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-eligibility-for-indian-ca-students": {
+  "hash": "f051c4d0481acd02",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-exam-application-to-result-timeline": {
+  "hash": "87db00b0a9b83652",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-exam-centres-in-india-booking": {
+  "hash": "0cea1e1e245485d6",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-exam-explained-in-simple-english": {
+  "hash": "c601df15e3f1eddc",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-exam-fees-by-section": {
+  "hash": "68147583d699c7c0",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-exam-format-explained": {
+  "hash": "3b62a25376454ef4",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-exam-mistakes-that-waste-study-time": {
+  "hash": "5f97ea60b61ecb8b",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-exam-passing-score-release-retake-rules": {
+  "hash": "e5f2c4f7f71f622e",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-in-india-complete-guide-for-beginners": {
+  "hash": "738de14ae53acc17",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-international-testing-fees-indian-candidates": {
+  "hash": "64c01adcbc4e100f",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-jobs-in-india-roles": {
+  "hash": "3d44d8ab1d649d9b",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-salary-in-india-roles-experience": {
+  "hash": "ab1355355539cd29",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-study-plan-for-indian-ca-students": {
+  "hash": "59f1cb36b2a11ba7",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-cpa-study-plan-working-professionals-6-month": {
+  "hash": "95b973ce45444082",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-federal-income-tax-basics-cpa-reg": {
+  "hash": "d233d7f262d2ed43",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-gaap-vs-ifrs-key-differences": {
+  "hash": "b1b0bfd3b38160f8",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:us-gaap-vs-ind-as-key-differences": {
+  "hash": "e48c3621371af3e3",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:us-individual-tax-planning-strategies-cpa-tcp": {
+  "hash": "71e5653329113925",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:what-is-a-cpa-full-form-meaning": {
+  "hash": "e16e4f4de27b8dda",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:what-is-a-promissory-note": {
+  "hash": "fcbab9e3e2b275ff",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:what-is-materiality-in-auditing": {
+  "hash": "3cb947c06852506d",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:what-nobody-tells-indian-students-about-cpa": {
+  "hash": "fcba271a1944a199",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:which-us-state-is-best-for-indian-cpa-candidates": {
+  "hash": "4b22e39280254226",
+  "date": "2026-10-11T16:34:58.000Z"
+ },
+ "faq:faq01de80d8b08f08be": {
+  "hash": "8f222d46e17524db",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq05f2f69592100db1": {
+  "hash": "50bee1bc47e74b76",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq067c1c6c09875457": {
+  "hash": "69ef004b588df6dd",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq077ef6c962bfae0e": {
+  "hash": "327a9e4fa7068fb8",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq07d5e0e4e82ba4bb": {
+  "hash": "2266fdc6741aafe9",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq083b1d789f13c7d5": {
+  "hash": "357e6de8ec4083cf",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq09b1861a9b53f97e": {
+  "hash": "991a1cab66685309",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq0a97b1f887fe0aa4": {
+  "hash": "b685e75b1b70bfe3",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq0aac1382cb20171e": {
+  "hash": "e1229a275bc56787",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq0b2e6ddba7ab1087": {
+  "hash": "87335f79baaebe60",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq0b6d804083dd9d74": {
+  "hash": "566e0d7a379b4940",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq0bc53c446fc7fcea": {
+  "hash": "f0e24e13c568ba13",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq0ea1c336ea8607b3": {
+  "hash": "5700d6094129ec5e",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq0fd8a270a51d1bed": {
+  "hash": "c3dc41ccf3490687",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq114a0a5b74298df2": {
+  "hash": "c58438816d8cef04",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq11fc650842fd75fa": {
+  "hash": "0b52622d3f0158d6",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq120570ea9867bfff": {
+  "hash": "e52757bab9ee86e9",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq12cc8d0dd5b72bfc": {
+  "hash": "d794eb4e75bf4f82",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq12ef4aba999a2f2c": {
+  "hash": "42bd8f45d53a717e",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq17681cf946ff826e": {
+  "hash": "b32e4e19fdba3792",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq180f6d53d521a08e": {
+  "hash": "5f74681407d307a9",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq191e8c5bdf8ce16b": {
+  "hash": "6c8d1d0d260fabcd",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq1a75d823026d0a17": {
+  "hash": "dcc4e9fdf69ac051",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq1b0cc45746444b06": {
+  "hash": "3d4f4d2274cbdabb",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq1b588c50fb01411a": {
+  "hash": "bd28cc425505c7be",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq1caa4098682f92b4": {
+  "hash": "ac65bab53f0c450c",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq1ee1764bcefdbfa5": {
+  "hash": "c8ce66edb92bfe39",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq1f2f9cc63c019836": {
+  "hash": "e845815980421b7d",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq2090f9ac551c32fe": {
+  "hash": "1c4c261b52332998",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq22340ae72b7b5695": {
+  "hash": "0e444ddd820b2b10",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq22501d70fbce8640": {
+  "hash": "6c56c24f239b087f",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq22f260a20bc6a739": {
+  "hash": "3d890fb2cc125bb4",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq249d013489a1480f": {
+  "hash": "7b25f98f268c3cf8",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq24a8d71bb62c51a8": {
+  "hash": "3f7acf449ca97a6e",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq26848c578e3d71de": {
+  "hash": "cc581f6db7d9d75c",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq2712f340a298f3bd": {
+  "hash": "504ab4d2986cf92a",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq273ea8131a03f621": {
+  "hash": "dc2adc5764fd810e",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq2812af2b79306a56": {
+  "hash": "8fcc7e04c3cdbc5d",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq28798eeaed4f93f2": {
+  "hash": "0ccf753fae2edeec",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq293d43e806702a51": {
+  "hash": "ef3d8f7224cf4ec9",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq2964f29a5583865c": {
+  "hash": "8b4e06b1ee4dae06",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq298c0a2bfe27ca04": {
+  "hash": "aa244f80046716b3",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq2b3acad0434c49a9": {
+  "hash": "61f3d39c17c32eb2",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq2d513a328b603760": {
+  "hash": "4691acff3d177710",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq2db55c05681c5fbc": {
+  "hash": "b4316fb88011036a",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq31060de113531e9b": {
+  "hash": "04a5fe5add75d718",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq31fdc1be7f734f2f": {
+  "hash": "60a8c2736d6bbc5b",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq320dce498090480f": {
+  "hash": "6a7768aed9fb567c",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq32b22be2004be864": {
+  "hash": "29880325795ae7e1",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq3313bc43b1192fa9": {
+  "hash": "cf910cfcf57fb987",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq375c097d7c7d1d1c": {
+  "hash": "4c347760363ed98e",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq38398b4087d6ce22": {
+  "hash": "3859f4331fa51eb4",
+  "date": "2026-09-27T17:13:44.000Z"
+ },
+ "faq:faq39801674f58fc935": {
+  "hash": "47c92b9b8d977e56",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq3a5117791872a260": {
+  "hash": "d4754354d43dfaf5",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq3afca8ec9fba2f8b": {
+  "hash": "711ca8478856f3bc",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq3b33237eee43c222": {
+  "hash": "0f7189fb9614b1b2",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq3bd686438c277b18": {
+  "hash": "2e110e471d9ff1d9",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq3e6ba2fa6cabf71c": {
+  "hash": "9cb4093d1bd68aeb",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq3fc5155dafc42f3c": {
+  "hash": "68fd367578bba9dd",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq440d4852d54ee4ca": {
+  "hash": "b51de64c574a6831",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq44d40776cd12b6f4": {
+  "hash": "82dda9bdf17eaa5b",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq454eef2082ed7d20": {
+  "hash": "8c87abe82a626d93",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq4588dfd473dfaec4": {
+  "hash": "68c0b8a41903fe51",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq487b93969088d308": {
+  "hash": "d54a1822b80b8b71",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq4a77eae8e9570da7": {
+  "hash": "c503e3dffb4520f4",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq4ac1fdb6ae11aafe": {
+  "hash": "f5cd888e245c40ef",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq4c6fd530583468db": {
+  "hash": "d90256f71b0f52f5",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq4ed968b90d588a62": {
+  "hash": "9fd1d11f0828e9ff",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq5083a61dbd48564c": {
+  "hash": "14e2b0a2366c40a8",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq53603beda5bff971": {
+  "hash": "cebed89fdb424319",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq539403556955943f": {
+  "hash": "0b4881beb54122de",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq55dbd1117a09ef8c": {
+  "hash": "f36960c8fe0fe816",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq55e629268185ab6e": {
+  "hash": "ea92a1b0cd294527",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq577f664c933c8d58": {
+  "hash": "68511a953b562068",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq59bd35d403dc92d2": {
+  "hash": "77db36f94afab293",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq5a90602bade268df": {
+  "hash": "0bd97c87c743744d",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq5babf9c3cb20bbe4": {
+  "hash": "be127f0c087a9e6d",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq5ee1985a2b13138d": {
+  "hash": "8eb414817d6dc690",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq5f3c28589339992f": {
+  "hash": "a79bcddabbb27de3",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq5f84ba724617e19f": {
+  "hash": "33cdc4c5420bd74e",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq601ded3ff56a0fe3": {
+  "hash": "df54cb7b1a9409e7",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq607ebe8d979896e8": {
+  "hash": "3d2d039e3bc1d8f8",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq615c35dd46bc4bba": {
+  "hash": "1a51f6a61d726dc1",
+  "date": "2026-09-27T17:13:44.000Z"
+ },
+ "faq:faq620b879974825ba7": {
+  "hash": "f982bd76f28fdf39",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq621cd1caf02765da": {
+  "hash": "d5f614d6ca6d12e0",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq62d34723d2bf88d9": {
+  "hash": "23d0d8430a200f02",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq65544689cebfc5d1": {
+  "hash": "8b015395bfde37b8",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq65e00b075805fea2": {
+  "hash": "18a518685634270e",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq666d466d08132f93": {
+  "hash": "b2d8c49e01b34edb",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq675a5893106cfba6": {
+  "hash": "b1ea56ce023a83fa",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq683392ff19595162": {
+  "hash": "860f673dfa107873",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq691e7910acf57f82": {
+  "hash": "18975b38cb656e75",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq6a314c060eb19088": {
+  "hash": "5e9f259a366b8fd2",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq6a447d28eb902d89": {
+  "hash": "1232776fbbebdc43",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq6c9a915fa5894f0c": {
+  "hash": "697dac851e837121",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq6e8f8c144b4131c6": {
+  "hash": "dff4a53817a0c349",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq6f3f4ed7866d00d5": {
+  "hash": "a9d6f137d2821a75",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq70a9952343185e76": {
+  "hash": "d8e58ca6d9c2508e",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq717780baac8c5a55": {
+  "hash": "9d4b483c936b2479",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq72980817469e19e4": {
+  "hash": "e6823085b9eaa67d",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq72cbb692a1069b60": {
+  "hash": "9acb85bee3a4bffd",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq77fa97d86bed53ba": {
+  "hash": "9991e82298ec3c49",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq7921312c78041f62": {
+  "hash": "f0c033de1fe7d199",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq7a38dbe38e0e27ea": {
+  "hash": "b46a392e998861e2",
+  "date": "2026-09-27T17:13:44.000Z"
+ },
+ "faq:faq7b68e25c975aeb42": {
+  "hash": "5c5f51c8c9fb0ce6",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq7b98901571824ed0": {
+  "hash": "db604e042629a2ae",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq7bc462586a8f7541": {
+  "hash": "6fd1819d44d179ac",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq7e24b32e3ee077b6": {
+  "hash": "dfca32ac2fc237f7",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq7f33ada333b62b1f": {
+  "hash": "ce89c448d70f75ee",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq7fad5c16fe7e26d9": {
+  "hash": "05abb0544dce9ae5",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq80f57e99abdc584e": {
+  "hash": "505e2c4d03eb266d",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq84b401d9147297c8": {
+  "hash": "50adcd9f1c0fb615",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq84e0e64dcccadb6b": {
+  "hash": "f1e066f7245607bf",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq8571c9babdbab40d": {
+  "hash": "390851e9108500f0",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq86efc74ce0016251": {
+  "hash": "6db6e64dfdc88b30",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq87958fe017020ace": {
+  "hash": "0efd9bbda16744cf",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq88db2535d0e23c60": {
+  "hash": "034f3fa4c1b0b607",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq8a9275c047f1aa58": {
+  "hash": "818c1eca1c97c8da",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq8d54037a5e65bc5b": {
+  "hash": "2fa282d64bf74298",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq8dfec9fb0eec6c87": {
+  "hash": "a4ff222e1e5016fd",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq8e32b0ac50c86dc6": {
+  "hash": "3e46ea8b0d0339e7",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq909fbc5ce856572e": {
+  "hash": "d813cd4ec4058a94",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq9150498b65dd2a08": {
+  "hash": "33270e2c12c1699f",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq91f3c8b40d545d4e": {
+  "hash": "dc7f7c65b78d94a5",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq94018631ec1744b4": {
+  "hash": "02f1405140495070",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq948ec450b2ce3a78": {
+  "hash": "c6e7c37d02263519",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq97c16698e5d39961": {
+  "hash": "3702f13bf1abb7ad",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq9969744ee3d1b849": {
+  "hash": "d6800767a3120e46",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faq9c6a097d19db6a04": {
+  "hash": "e4eacca23957224e",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq9c99a5d280bd6cfe": {
+  "hash": "ba56142d936706e7",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq9d04c1bdf83fd7e7": {
+  "hash": "263f1d43fd935092",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faq9d0e5dcf6a54e072": {
+  "hash": "7b197bfdeb32ccae",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq9dc849b55f7505aa": {
+  "hash": "3030eebb27a2773a",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faq9ea22f018ef5eda9": {
+  "hash": "99c6127155c4241f",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faq9ec88083cd5ccc23": {
+  "hash": "7d6f172fb61eeb22",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqa1d4ca956c3a4a0b": {
+  "hash": "68c50b4d25748ea9",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faqa695a8b521528d7b": {
+  "hash": "8aaca5179c55bc1f",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqa6b5678d1e8081ca": {
+  "hash": "85131f93fb954195",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqa8811b9729cc0f1e": {
+  "hash": "725db7825b0bbf0d",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqa8da16c7603c6edd": {
+  "hash": "e41774ce8d083e52",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqa9124c86ae5b859b": {
+  "hash": "aee40fe9a2570e9d",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqaa71d8f8de0fef90": {
+  "hash": "9579136ea8b5f4a4",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqacbabae76249318a": {
+  "hash": "ebf3a38e696a42c9",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqad7637485d3f27b5": {
+  "hash": "e37446178701a0c3",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqb0b4899cd916ba7c": {
+  "hash": "7a560fcca4def403",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqb28ac07877b6edc0": {
+  "hash": "4a44e2c2157bf377",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqb3db44dc3716da80": {
+  "hash": "98b93bd19fd73e3b",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faqb407b68606f52248": {
+  "hash": "0393f27a35b76f40",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqb4a009d2ad097770": {
+  "hash": "4fd25ad57e43a8d9",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqb63dd4b35b159906": {
+  "hash": "0fb4bb420d67da4c",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faqb7785af90eaf553b": {
+  "hash": "edf7b0d4f6a9aa6a",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqb7cb2f14931d0c54": {
+  "hash": "da95a98cc2a7fea1",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqb8fa58972e1cea32": {
+  "hash": "101fb0446bcc4d45",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqb94c5870ff37c290": {
+  "hash": "243ad30de3f94797",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqbda9d6c208ee6de7": {
+  "hash": "64dd7ffb397c709b",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faqc1f6d4430548f9a8": {
+  "hash": "3df70984ce77df24",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqc32814137446d9c8": {
+  "hash": "003b61f1e2626289",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqc45a3d3375a2584d": {
+  "hash": "a592666baa5df0cf",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqc4f67cb4597e7aab": {
+  "hash": "192379d61eee2e3d",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqc519283fb943712f": {
+  "hash": "c2146dae9abaf2f3",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqc5edc14aed96ce12": {
+  "hash": "4d764f11d90c2b90",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqc6407ea151db3ef8": {
+  "hash": "223ec3e6a21ace3e",
+  "date": "2026-09-27T17:13:44.000Z"
+ },
+ "faq:faqc99d81dd283868e7": {
+  "hash": "1c909ccf3b94dbce",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqcb3cb830db819089": {
+  "hash": "8095372336ce0e74",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faqcb6f00f6b0b2c954": {
+  "hash": "dab537604795b7aa",
+  "date": "2026-09-27T17:13:44.000Z"
+ },
+ "faq:faqcd6aafe29bd963f0": {
+  "hash": "e639074c8e804bf4",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faqcf437da6dced8268": {
+  "hash": "e035fd47e014420b",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqd1659e5a6928e96d": {
+  "hash": "e1aa2e2c94c8ee04",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqd1aa7d1715f402aa": {
+  "hash": "5915e1d936abd10f",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqd224aa6099ad3419": {
+  "hash": "f6a770cf83326403",
+  "date": "2026-09-27T17:13:44.000Z"
+ },
+ "faq:faqd2860e94446a52c2": {
+  "hash": "110b5c1d637ee57a",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqd2b4f41b385a29ea": {
+  "hash": "7aac615497fc40cc",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqd51d766777fd6317": {
+  "hash": "6aeee805741b83ae",
+  "date": "2026-09-27T17:13:44.000Z"
+ },
+ "faq:faqd594389553b40edf": {
+  "hash": "d47558bfb718a453",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqd88b13fb5767e2d4": {
+  "hash": "c9524eea304e3209",
+  "date": "2026-09-27T17:13:44.000Z"
+ },
+ "faq:faqd8e007ee7722be57": {
+  "hash": "ccf367fa0861b152",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faqdb255b0360a7b32f": {
+  "hash": "80d6824094c018e0",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faqdddc28a7a0abf549": {
+  "hash": "371d3dbefc11e508",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqde52d99e1f17fff9": {
+  "hash": "7a2224cd6398efea",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqdecfec79a08a9b9c": {
+  "hash": "66646f69f712a64a",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqe212e9ed24264341": {
+  "hash": "a0e28acdb62e826f",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqe36e5431e828582e": {
+  "hash": "9c62e64d3f43a5c1",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqe390cacca46e4606": {
+  "hash": "960f14679d710549",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqe4fbebdd26dbf964": {
+  "hash": "bc145258ae089f85",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqe51d4c6c5d7c96fe": {
+  "hash": "e381e2897152e03e",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faqe6d77a9316ff099c": {
+  "hash": "df785276a5e7c8cd",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqe7342f93a86611e8": {
+  "hash": "ade518ff0bbbb676",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqe9f2c2fbfa3b417e": {
+  "hash": "c9378496e49d1c3f",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqecbd89d990f55530": {
+  "hash": "c2ed6acc6245f52d",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "faq:faqeda8169a6a1f3e6e": {
+  "hash": "6c8fc90341cb0596",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqee601d97dcc8c638": {
+  "hash": "bba25f0170c15296",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faqee65615fb10dabc8": {
+  "hash": "6409050ec8ad0c58",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqef5bf084e3431670": {
+  "hash": "17e3186a5af13cdb",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqf360e434f65a7163": {
+  "hash": "d5dd99d36a3f2836",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqf427c07343877001": {
+  "hash": "4950c8f40e1b9239",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqf45f0ffc8677b485": {
+  "hash": "fcdc3ada56c541a3",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqf4f6cd6259cc27ae": {
+  "hash": "81ba2b707fbffee3",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faqf87da1d501c72b93": {
+  "hash": "74e8efad7b439513",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqfb37157f20d69a9b": {
+  "hash": "18ed64cec6dd0b45",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqfd5062c58b409fe3": {
+  "hash": "1202e8d30a61d6b3",
+  "date": "2026-11-15T16:43:43.000Z"
+ },
+ "faq:faqfda1d738fe855b97": {
+  "hash": "42e0f721aa998ed0",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "faq:faqfe0733af296304a5": {
+  "hash": "8a8bb1125c5d2588",
+  "date": "2026-11-15T20:25:33.000Z"
+ },
+ "faq:faqff1a81c8ac6a7479": {
+  "hash": "9ed330aab4ddfbbf",
+  "date": "2026-11-15T20:19:28.000Z"
+ },
+ "sheet:aud/analytical-procedures": {
+  "hash": "b6194be6927e77a3",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/assessing-risk-of-material-misstatement": {
+  "hash": "628f55a9fa48513a",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/attestation-and-soc-engagements": {
+  "hash": "a67dc8271417b6d2",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/audit-planning-and-materiality": {
+  "hash": "c319ddb4af286e53",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/audit-reports": {
+  "hash": "1d40b24c45f39151",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/audit-sampling": {
+  "hash": "9787e27e537df557",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/auditing-accounting-estimates": {
+  "hash": "8e929710c069fd41",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/engagement-acceptance-and-quality-management": {
+  "hash": "2570e6806a54728b",
+  "date": "2026-10-25T09:06:34.000Z"
+ },
+ "sheet:aud/evidence-types-and-procedures": {
+  "hash": "a29489da2fd02d12",
+  "date": "2026-11-15T16:33:16.000Z"
+ },
+ "sheet:aud/fraud-risk": {
+  "hash": "026f15666f7ec81b",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/group-audits-and-using-others-work": {
+  "hash": "6605a913fe71fc78",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/it-controls-in-audit": {
+  "hash": "b2244c3e097eabfb",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/professional-ethics-and-independence": {
+  "hash": "0c75104ff3821be7",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/related-parties-and-going-concern": {
+  "hash": "5e47aa76c590fedb",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/responding-to-assessed-risks": {
+  "hash": "15ed77498b00f232",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/reviews-compilations-and-aup": {
+  "hash": "a1d2a171fba9ba25",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/understanding-the-entity-and-internal-control": {
+  "hash": "bc37db64cd7ab726",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:aud/written-representations-and-completing-the-audit": {
+  "hash": "f008e271947ba1c9",
+  "date": "2026-10-24T07:57:02.000Z"
+ },
+ "sheet:bar/business-combinations-advanced": {
+  "hash": "d9c31d8dbd69b8e5",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:bar/data-analytics-for-accounting": {
+  "hash": "efe876a505fbffbd",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:bar/derivatives-and-hedge-accounting": {
+  "hash": "ff5ecaddba7a28e8",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:bar/employee-benefit-plan-accounting": {
+  "hash": "22c36b0940b6d5b4",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:bar/financial-forecasting-and-projections": {
+  "hash": "1febe6d0881e8178",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:bar/financial-statement-analysis": {
+  "hash": "0071f34f9bb54c91",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:bar/foreign-currency-translation": {
+  "hash": "6ac13787679420d1",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:bar/government-wide-financial-statements": {
+  "hash": "b0e00024c2e817ce",
+  "date": "2026-11-15T16:33:16.000Z"
+ },
+ "sheet:bar/governmental-fund-accounting": {
+  "hash": "d5abf234d8eab7ff",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:bar/lease-accounting-lessor": {
+  "hash": "0bc51e4d6709b282",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:bar/public-company-reporting-topics": {
+  "hash": "04287d07390ad651",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:bar/revenue-for-specific-industries": {
+  "hash": "dcdfb01e88efcdb5",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:bar/stock-compensation": {
+  "hash": "02299b1452d0eb79",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:far/accounting-changes-and-error-corrections": {
+  "hash": "9bad2484ea731ce3",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/balance-sheet-and-income-statement-preparation": {
+  "hash": "dbbfe33d53f02907",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/business-combinations-and-consolidations": {
+  "hash": "339ea9294073b9af",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/cash-receivables-and-bad-debts": {
+  "hash": "83197b285899ce47",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/conceptual-framework-and-financial-statement-presentation": {
+  "hash": "335c7bddf264381e",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/current-liabilities-contingencies-and-commitments": {
+  "hash": "957d11ab5c0dcb45",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/equity-and-earnings-per-share": {
+  "hash": "d54cc724a702e570",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/governmental-accounting": {
+  "hash": "285073f28f652723",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/income-taxes": {
+  "hash": "dab2c5eff08fb8f5",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/intangible-assets-and-goodwill": {
+  "hash": "b5ff12001e6353c9",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/inventory": {
+  "hash": "d452dfad12ab1e46",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/investments-debt-and-equity-securities": {
+  "hash": "7c4da5573222dea8",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/leases": {
+  "hash": "039a5130fbe5b31e",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/long-term-debt": {
+  "hash": "9e29b258a31162de",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/not-for-profit-accounting": {
+  "hash": "72dc158c3c1301f3",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/notes-subsequent-events-and-going-concern": {
+  "hash": "af53d4fb8c755638",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/property-plant-and-equipment": {
+  "hash": "eb1f5b632ea27e82",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/revenue-recognition": {
+  "hash": "3ab421be2e1a06b2",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/sec-reporting-segments-and-interim-reporting": {
+  "hash": "77dfab4f2cddc36a",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:far/statement-of-cash-flows": {
+  "hash": "c03062afdf184218",
+  "date": "2026-10-24T07:52:37.000Z"
+ },
+ "sheet:isc/business-process-automation": {
+  "hash": "df3cdccd1b126f60",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:isc/data-management-and-governance": {
+  "hash": "5a3818aef3bab8bd",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:isc/emerging-technology-considerations": {
+  "hash": "fa8efb6de712bf9b",
+  "date": "2026-11-15T16:33:16.000Z"
+ },
+ "sheet:isc/incident-response": {
+  "hash": "f810d0c9750e6753",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:isc/information-systems-fundamentals": {
+  "hash": "64bc01b8ea8731ff",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:isc/it-audit-and-advisory": {
+  "hash": "31964ebab662047a",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:isc/it-general-controls": {
+  "hash": "6fd81d1cc702a3a4",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:isc/privacy-frameworks": {
+  "hash": "b4473adba1067a4a",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:isc/security-fundamentals": {
+  "hash": "068c912999e3cc4c",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:isc/soc-engagements": {
+  "hash": "69ac09f1c396b6b1",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:isc/systems-development-life-cycle": {
+  "hash": "3854f7dc52b7b518",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:isc/third-party-and-vendor-risk": {
+  "hash": "0761459f500108c0",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:reg/business-law-agency-and-business-structures": {
+  "hash": "971df3ab2365e3d6",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/business-law-contracts": {
+  "hash": "451d09f3e258de63",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/c-corporation-taxation": {
+  "hash": "b40822c8fee16be3",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/circular-230-and-practitioner-ethics": {
+  "hash": "00f051bee2f96be2",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/debtor-creditor-and-bankruptcy": {
+  "hash": "8ac64bfdf080576c",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/employee-benefits-and-payroll-tax": {
+  "hash": "9eef2fd84983a056",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/exempt-organizations-basics": {
+  "hash": "ce964ce55e20f13f",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/federal-tax-procedures-and-penalties": {
+  "hash": "5a174b2cdc9018fa",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/filing-status-credits-and-amt": {
+  "hash": "6e32b45891ddf08c",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/individual-taxation-adjustments-and-deductions": {
+  "hash": "436b3dcf1851b2a7",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/individual-taxation-gross-income": {
+  "hash": "7050ab01f4277ac5",
+  "date": "2026-11-15T16:33:16.000Z"
+ },
+ "sheet:reg/irs-procedures-and-appeals": {
+  "hash": "4519a6a34e49ae65",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/partnership-taxation": {
+  "hash": "beaae101fdf5c3bd",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/property-transactions-basis-and-cost-recovery": {
+  "hash": "74805d339817fb32",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/property-transactions-gains-losses-and-like-kind-exchanges": {
+  "hash": "9b17ea732be024ab",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/retirement-plans-and-tax-planning-basics": {
+  "hash": "f76fe88aab7432dd",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/s-corporation-taxation": {
+  "hash": "8e0cb45ae0c9050c",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:reg/trusts-estates-and-gift-tax-basics": {
+  "hash": "05f62c53548676ba",
+  "date": "2026-10-24T08:00:43.000Z"
+ },
+ "sheet:tcp/c-corporation-tax-compliance": {
+  "hash": "f3af4a4adbb7230d",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:tcp/entity-choice-and-structuring": {
+  "hash": "bb2bb9daffb5ddca",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:tcp/entity-distributions-and-liquidations": {
+  "hash": "28d741edfb382c01",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:tcp/estate-and-gift-tax-planning": {
+  "hash": "221a375af37043e0",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:tcp/individual-tax-planning-strategies": {
+  "hash": "6ed6955e27d9f2cc",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:tcp/multi-jurisdictional-and-international-basics": {
+  "hash": "57846355d2818d0d",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:tcp/partnership-planning": {
+  "hash": "8cd69fa9c67ccdc8",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:tcp/personal-financial-planning": {
+  "hash": "88a8f8f5d5079686",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:tcp/property-transactions-advanced-planning": {
+  "hash": "0037b6a4ca5f457a",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:tcp/retirement-planning-strategies": {
+  "hash": "533a17e6ef8a934c",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:tcp/s-corporation-planning": {
+  "hash": "fad2996759a2c128",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:tcp/tax-research-and-documentation": {
+  "hash": "602aef28800bc395",
+  "date": "2026-10-24T11:06:24.000Z"
+ },
+ "source:https://nasba.org/": {
+  "hash": "ad610b10ecf1670e",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "source:https://nasba.org/cpaexam-india/": {
+  "hash": "4f40b7de05858812",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "source:https://nasba.org/exams/cpaexam/": {
+  "hash": "62b747d686666a8f",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "source:https://nasba.org/internationalexam/": {
+  "hash": "9f06ea315644eec5",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "source:https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates": {
+  "hash": "aa6dff7fd3f3ffd6",
+  "date": "2026-10-11T15:46:29.000Z"
+ },
+ "source:https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam": {
+  "hash": "f6e148df0f051a06",
+  "date": "2026-10-11T10:48:13.000Z"
+ },
+ "source:https://www.aicpa-cima.com/resources/landing/cpa-exam-practice-and-preparation": {
+  "hash": "a7b0609efa78759e",
+  "date": "2026-09-05T08:27:23.000Z"
+ },
+ "study:aud/analytical-procedures": {
+  "hash": "a149d33d05a1c275",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/assessing-risk-of-material-misstatement": {
+  "hash": "9d3dcfc266786454",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/attestation-and-soc-engagements": {
+  "hash": "31a31e929f65f538",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/audit-planning-and-materiality": {
+  "hash": "3b361409a0de2b42",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/audit-reports": {
+  "hash": "c56d01f7ba00bc22",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/audit-sampling": {
+  "hash": "98977d674194ed14",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/auditing-accounting-estimates": {
+  "hash": "e50c20bb2c0d40b0",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/engagement-acceptance-and-quality-management": {
+  "hash": "8b14176bc4ebda64",
+  "date": "2026-10-25T09:06:34.000Z"
+ },
+ "study:aud/evidence-types-and-procedures": {
+  "hash": "1a9a65fe12021d05",
+  "date": "2026-11-15T16:24:40.000Z"
+ },
+ "study:aud/fraud-risk": {
+  "hash": "7c52e44d65c1fa5f",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/group-audits-and-using-others-work": {
+  "hash": "0cf780113791914a",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/it-controls-in-audit": {
+  "hash": "93fb20583ee154c1",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/professional-ethics-and-independence": {
+  "hash": "d05679f18ad75a7f",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/related-parties-and-going-concern": {
+  "hash": "e814ddf9c1296f89",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/responding-to-assessed-risks": {
+  "hash": "c9e65e558f8c3d5e",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/reviews-compilations-and-aup": {
+  "hash": "27c086b6412bbbf6",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/understanding-the-entity-and-internal-control": {
+  "hash": "c1bbf14d64ee5318",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:aud/written-representations-and-completing-the-audit": {
+  "hash": "670ef458a40460b2",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:bar/business-combinations-advanced": {
+  "hash": "e2e3628e9d914782",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:bar/data-analytics-for-accounting": {
+  "hash": "3d9135d84a55f7ec",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:bar/derivatives-and-hedge-accounting": {
+  "hash": "51ae99aad1d7dc76",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:bar/employee-benefit-plan-accounting": {
+  "hash": "2de742631d6d7ada",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:bar/financial-forecasting-and-projections": {
+  "hash": "d2c1892fd8adf8bb",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:bar/financial-statement-analysis": {
+  "hash": "d09362b49bc14a5d",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:bar/foreign-currency-translation": {
+  "hash": "3cba227eeeb91fee",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:bar/government-wide-financial-statements": {
+  "hash": "7b43ffdec9033049",
+  "date": "2026-11-15T16:24:40.000Z"
+ },
+ "study:bar/governmental-fund-accounting": {
+  "hash": "320328448ad16c89",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:bar/lease-accounting-lessor": {
+  "hash": "7c985153c47bd3fe",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:bar/public-company-reporting-topics": {
+  "hash": "9f91d27d239cc20d",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:bar/revenue-for-specific-industries": {
+  "hash": "1cc5ea10e4421231",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:bar/stock-compensation": {
+  "hash": "94fff8b5f80d0431",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/accounting-changes-and-error-corrections": {
+  "hash": "7b68ee2177480798",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/balance-sheet-and-income-statement-preparation": {
+  "hash": "6cfa3eb3077d326a",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/business-combinations-and-consolidations": {
+  "hash": "a1caa9af540bf951",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/cash-receivables-and-bad-debts": {
+  "hash": "8a99949cdf77964f",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/conceptual-framework-and-financial-statement-presentation": {
+  "hash": "7e26702fefce63fb",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/current-liabilities-contingencies-and-commitments": {
+  "hash": "9d12016bc2092319",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/equity-and-earnings-per-share": {
+  "hash": "f7b38b5549cd96bb",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/governmental-accounting": {
+  "hash": "cbd68d894278f6af",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/income-taxes": {
+  "hash": "cbfad3b0346a958c",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/intangible-assets-and-goodwill": {
+  "hash": "337916c411ccd48f",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/inventory": {
+  "hash": "191b21edf6497b64",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/investments-debt-and-equity-securities": {
+  "hash": "36e5a7fcbf27b43b",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/leases": {
+  "hash": "668d7f7f85ad072e",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/long-term-debt": {
+  "hash": "f9b6506fb391c4df",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/not-for-profit-accounting": {
+  "hash": "e8ad2750b734535a",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/notes-subsequent-events-and-going-concern": {
+  "hash": "02a121340003665d",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/property-plant-and-equipment": {
+  "hash": "fc37169ebac15423",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/revenue-recognition": {
+  "hash": "519fe93e6a59f680",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/sec-reporting-segments-and-interim-reporting": {
+  "hash": "ac1fe719efc84c33",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:far/statement-of-cash-flows": {
+  "hash": "f04dedcff5d945d1",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:isc/business-process-automation": {
+  "hash": "8cdf21a3cb145dbd",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:isc/data-management-and-governance": {
+  "hash": "4e387c24e07e48b1",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:isc/emerging-technology-considerations": {
+  "hash": "6d7a0b6111995c3a",
+  "date": "2026-11-15T16:24:40.000Z"
+ },
+ "study:isc/incident-response": {
+  "hash": "2a0728109a6e65e0",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:isc/information-systems-fundamentals": {
+  "hash": "a258b247096aa5ff",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:isc/it-audit-and-advisory": {
+  "hash": "564d16789027d2c5",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:isc/it-general-controls": {
+  "hash": "090bcc6788b407f6",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:isc/privacy-frameworks": {
+  "hash": "453a61a759ec1633",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:isc/security-fundamentals": {
+  "hash": "ddfba798fee605bd",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:isc/soc-engagements": {
+  "hash": "1922f5f05eb390a5",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:isc/systems-development-life-cycle": {
+  "hash": "528290333b3ef8d6",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:isc/third-party-and-vendor-risk": {
+  "hash": "29c17b7b338b83bd",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/business-law-agency-and-business-structures": {
+  "hash": "fb1ed0984449fbbc",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/business-law-contracts": {
+  "hash": "7076a6c823304f8a",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/c-corporation-taxation": {
+  "hash": "95381eb3ae7545fc",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/circular-230-and-practitioner-ethics": {
+  "hash": "f9cd0d7ec7f9bcf8",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/debtor-creditor-and-bankruptcy": {
+  "hash": "4c3ddb3a95b303a1",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/employee-benefits-and-payroll-tax": {
+  "hash": "b1efc7c17d6d0ac8",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/exempt-organizations-basics": {
+  "hash": "d0a11c4ff60785c6",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/federal-tax-procedures-and-penalties": {
+  "hash": "42a06d02a80d415f",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/filing-status-credits-and-amt": {
+  "hash": "b9877101ed8cb42f",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/individual-taxation-adjustments-and-deductions": {
+  "hash": "77f29ba686d0e6cf",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/individual-taxation-gross-income": {
+  "hash": "a3a0e33779388ff6",
+  "date": "2026-11-15T16:24:40.000Z"
+ },
+ "study:reg/irs-procedures-and-appeals": {
+  "hash": "e4eb232f521add8f",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/partnership-taxation": {
+  "hash": "c56ff9061f956d4f",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/property-transactions-basis-and-cost-recovery": {
+  "hash": "9e2fabedc61eb3e5",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/property-transactions-gains-losses-and-like-kind-exchanges": {
+  "hash": "321fb6d3d4b17fdf",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/retirement-plans-and-tax-planning-basics": {
+  "hash": "3760bbc10f215599",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/s-corporation-taxation": {
+  "hash": "efac2c45195ee9ab",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:reg/trusts-estates-and-gift-tax-basics": {
+  "hash": "2124ab9a8efd361d",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:tcp/c-corporation-tax-compliance": {
+  "hash": "6b0fdbdc7fc3baf0",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:tcp/entity-choice-and-structuring": {
+  "hash": "c0c8f1a7f4256df6",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:tcp/entity-distributions-and-liquidations": {
+  "hash": "8b3ae9042678f6f5",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:tcp/estate-and-gift-tax-planning": {
+  "hash": "19aa2058ef971cf1",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:tcp/individual-tax-planning-strategies": {
+  "hash": "b9578f2ee05b2f25",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:tcp/multi-jurisdictional-and-international-basics": {
+  "hash": "95413ebb86c25866",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:tcp/partnership-planning": {
+  "hash": "6064e83abd41ba8b",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:tcp/personal-financial-planning": {
+  "hash": "107fda7548dd3819",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:tcp/property-transactions-advanced-planning": {
+  "hash": "d271f0b666b5334d",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:tcp/retirement-planning-strategies": {
+  "hash": "0e86f17cb27bdf51",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:tcp/s-corporation-planning": {
+  "hash": "da7e52fa1f8d96db",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:tcp/tax-research-and-documentation": {
+  "hash": "4c2d22237c609b60",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "subject:aud": {
+  "hash": "c5461139c90f2a99",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "subject:bar": {
+  "hash": "31b16526055cde1f",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "subject:far": {
+  "hash": "de91dc856fca9e66",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "subject:isc": {
+  "hash": "809adb5f754a768a",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "subject:reg": {
+  "hash": "5072933271f53081",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "subject:tcp": {
+  "hash": "d3784c00ce867351",
+  "date": "2026-09-27T19:18:39.000Z"
+ },
+ "topic:aud/analytical-procedures": {
+  "hash": "b1f130165917ca15",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/assessing-risk-of-material-misstatement": {
+  "hash": "f861859bbcaa7933",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/attestation-and-soc-engagements": {
+  "hash": "240a78af22e9094c",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/audit-planning-and-materiality": {
+  "hash": "911b1d6ca2027345",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/audit-reports": {
+  "hash": "1020ba50772380e4",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/audit-sampling": {
+  "hash": "34525dfa1b32c73a",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/auditing-accounting-estimates": {
+  "hash": "7b7db1a343604e0a",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/engagement-acceptance-and-quality-management": {
+  "hash": "c455e72c3f221ba7",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/evidence-types-and-procedures": {
+  "hash": "5047514299bad765",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/fraud-risk": {
+  "hash": "a1da4f33000c0c32",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/group-audits-and-using-others-work": {
+  "hash": "d89ef090ebdcf8fb",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/it-controls-in-audit": {
+  "hash": "6d887fad251ab397",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/professional-ethics-and-independence": {
+  "hash": "a2b09b27b51917f2",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/related-parties-and-going-concern": {
+  "hash": "78865698a08c7a38",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/responding-to-assessed-risks": {
+  "hash": "99933df082d5adfc",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/reviews-compilations-and-aup": {
+  "hash": "6b8430a3f95963e7",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/understanding-the-entity-and-internal-control": {
+  "hash": "9b75904bda9938db",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:aud/written-representations-and-completing-the-audit": {
+  "hash": "e73064dd55f513eb",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:bar/business-combinations-advanced": {
+  "hash": "8595716de8f85dc7",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:bar/data-analytics-for-accounting": {
+  "hash": "26ad57015ada496f",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:bar/derivatives-and-hedge-accounting": {
+  "hash": "044460f10bab45d9",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:bar/employee-benefit-plan-accounting": {
+  "hash": "3264829ed15f5c09",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:bar/financial-forecasting-and-projections": {
+  "hash": "4cc4beda358033bd",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:bar/financial-statement-analysis": {
+  "hash": "05be93846456f1b1",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:bar/foreign-currency-translation": {
+  "hash": "df8b2c9ce5aed9e8",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:bar/government-wide-financial-statements": {
+  "hash": "3985c3cdab7ee702",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:bar/governmental-fund-accounting": {
+  "hash": "6f7c087ec2a3f450",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:bar/lease-accounting-lessor": {
+  "hash": "5c9c6edc7693498c",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:bar/public-company-reporting-topics": {
+  "hash": "79c48ca901282ae0",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:bar/revenue-for-specific-industries": {
+  "hash": "e36e7057de8c209a",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:bar/stock-compensation": {
+  "hash": "4953ba65e19465aa",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/accounting-changes-and-error-corrections": {
+  "hash": "c4cf25c457140eef",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/balance-sheet-and-income-statement-preparation": {
+  "hash": "e2e66ea88ebfaf46",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/business-combinations-and-consolidations": {
+  "hash": "434fdd38a145d41c",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/cash-receivables-and-bad-debts": {
+  "hash": "f557104855cec0e6",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/conceptual-framework-and-financial-statement-presentation": {
+  "hash": "61a07681e31c4337",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/current-liabilities-contingencies-and-commitments": {
+  "hash": "2304ca9a195ab1ab",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/equity-and-earnings-per-share": {
+  "hash": "cda2474b0869ca74",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/governmental-accounting": {
+  "hash": "715f9633235269fe",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/income-taxes": {
+  "hash": "dcdf5aefa4b3f807",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/intangible-assets-and-goodwill": {
+  "hash": "c08a05be3e86dac5",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/inventory": {
+  "hash": "a7d1f99aa29ee935",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/investments-debt-and-equity-securities": {
+  "hash": "a1f06ea1d9a080d6",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/leases": {
+  "hash": "d90d9863f1babdea",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/long-term-debt": {
+  "hash": "69b5d64fc996a7a5",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/not-for-profit-accounting": {
+  "hash": "81a52a38f41d6628",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/notes-subsequent-events-and-going-concern": {
+  "hash": "d383d6639af60380",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/property-plant-and-equipment": {
+  "hash": "c0d3651be63afadd",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/revenue-recognition": {
+  "hash": "54fc5a5404f32dff",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/sec-reporting-segments-and-interim-reporting": {
+  "hash": "3eb6e5d47a6ae20d",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:far/statement-of-cash-flows": {
+  "hash": "55c9dc5877d84599",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:isc/business-process-automation": {
+  "hash": "c278d925d1acd98b",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:isc/data-management-and-governance": {
+  "hash": "f022069a29bffce7",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:isc/emerging-technology-considerations": {
+  "hash": "dcd693fc34545860",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:isc/incident-response": {
+  "hash": "280c0f034e3612bf",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:isc/information-systems-fundamentals": {
+  "hash": "e48ea1c5c4f1de33",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:isc/it-audit-and-advisory": {
+  "hash": "cf7d8f699141bcd8",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:isc/it-general-controls": {
+  "hash": "2b3fc62e2355eddf",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:isc/privacy-frameworks": {
+  "hash": "97a43da70e28a45f",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:isc/security-fundamentals": {
+  "hash": "d49d6cd06f8ff188",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:isc/soc-engagements": {
+  "hash": "e0c4cbe7f91c9bf4",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:isc/systems-development-life-cycle": {
+  "hash": "8afb201b80018ecb",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:isc/third-party-and-vendor-risk": {
+  "hash": "398c91a329f2def0",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/business-law-agency-and-business-structures": {
+  "hash": "bd22da409f873e1c",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/business-law-contracts": {
+  "hash": "af4ab80a46c251b9",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/c-corporation-taxation": {
+  "hash": "19ab17a28128b9d5",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/circular-230-and-practitioner-ethics": {
+  "hash": "d641d5866a914a6c",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/debtor-creditor-and-bankruptcy": {
+  "hash": "8e9d69b74e075e05",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/employee-benefits-and-payroll-tax": {
+  "hash": "222d631266cedb38",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/exempt-organizations-basics": {
+  "hash": "ae4ee23bb646c0f0",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/federal-tax-procedures-and-penalties": {
+  "hash": "823552da01a3cdf5",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/filing-status-credits-and-amt": {
+  "hash": "ba097f32553a7196",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/individual-taxation-adjustments-and-deductions": {
+  "hash": "b695c9753f48e05b",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/individual-taxation-gross-income": {
+  "hash": "db16c932d6d95dae",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/irs-procedures-and-appeals": {
+  "hash": "877ec1e55f1666ea",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/partnership-taxation": {
+  "hash": "ce0bda7469553743",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/property-transactions-basis-and-cost-recovery": {
+  "hash": "b31c8376e2222b09",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/property-transactions-gains-losses-and-like-kind-exchanges": {
+  "hash": "de871f3423f54bb3",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/retirement-plans-and-tax-planning-basics": {
+  "hash": "b44bde968bc93f13",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/s-corporation-taxation": {
+  "hash": "b1bb6dd335392006",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:reg/trusts-estates-and-gift-tax-basics": {
+  "hash": "42b8c5be409858a5",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:tcp/c-corporation-tax-compliance": {
+  "hash": "82c84822aed28754",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:tcp/entity-choice-and-structuring": {
+  "hash": "7018752be811499c",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:tcp/entity-distributions-and-liquidations": {
+  "hash": "4e96a7666748c975",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:tcp/estate-and-gift-tax-planning": {
+  "hash": "27ef51dc6eb7ee0e",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:tcp/individual-tax-planning-strategies": {
+  "hash": "1f9aaa1a99d6f4ec",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:tcp/multi-jurisdictional-and-international-basics": {
+  "hash": "ca2ed500d79bbe1d",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:tcp/partnership-planning": {
+  "hash": "88c7086cff61ddca",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:tcp/personal-financial-planning": {
+  "hash": "331a272264b6e7b0",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:tcp/property-transactions-advanced-planning": {
+  "hash": "d12cf26577b071c5",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:tcp/retirement-planning-strategies": {
+  "hash": "f5ec7edade8ec5aa",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:tcp/s-corporation-planning": {
+  "hash": "dc2f5aaba7186628",
+  "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:tcp/tax-research-and-documentation": {
+  "hash": "4c07d06eb1e2ebd0",
+  "date": "2026-11-17T19:44:56.000Z"
+ }
+}

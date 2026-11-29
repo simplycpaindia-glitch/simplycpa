@@ -35,7 +35,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }),
     prisma.topic.findMany({
       where: { revisionNote: { isNot: null } },
-      select: { slug: true, updatedAt: true, subject: { select: { slug: true } } },
+      select: { slug: true, revisionNote: { select: { updatedAt: true } }, subject: { select: { slug: true } } },
     }),
     prisma.fAQ.groupBy({ by: ["category"], where: { status: "PUBLISHED" }, _max: { updatedAt: true } }),
     Promise.all([
@@ -47,7 +47,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ]),
   ]);
   const [topicMax, blogMax, faqMax, radarMax, sourceMax] = latest;
-  const quickSheetMax = quickSheetTopics.reduce<Date | undefined>((m, t) => (!m || t.updatedAt > m ? t.updatedAt : m), undefined);
+  const sheetDate = (t: (typeof quickSheetTopics)[number]) => t.revisionNote?.updatedAt;
+  const quickSheetMax = quickSheetTopics.reduce<Date | undefined>((m, t) => {
+    const d = sheetDate(t);
+    return d && (!m || d > m) ? d : m;
+  }, undefined);
 
   const dated: Record<string, Date | null | undefined> = {
     "": topicMax._max.updatedAt,
@@ -110,7 +114,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const quickSheetRoutes = quickSheetTopics.map((t) => ({
     url: `${base}/quick-sheets/${t.subject.slug}/${t.slug}`,
-    lastModified: t.updatedAt,
+    lastModified: sheetDate(t),
   }));
 
   const blogRoutes = posts.map((p) => ({
