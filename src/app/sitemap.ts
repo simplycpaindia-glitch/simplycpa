@@ -9,6 +9,7 @@ import { allSimulations } from "@/lib/tbs";
 import { glossary } from "@/lib/glossary";
 import { pulseArticles, pulseLastChanged } from "@/lib/pulse";
 import { TOOLS } from "@/lib/tools";
+import { COMMUNITY_ENABLED } from "@/lib/community/config";
 import { faqCategorySlug } from "@/lib/faq";
 import { blogCategorySlug } from "@/lib/blog";
 import { CITY_INFO, GUIDES } from "@/lib/guides/data";
@@ -84,6 +85,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/privacy",
     "/terms",
     "/disclaimer",
+    // Listed once the community is switched on (otherwise the wall is an "opening soon" page).
+    ...(COMMUNITY_ENABLED ? ["/what-i-studied", "/community-guidelines"] : []),
   ];
 
   const staticRoutes: MetadataRoute.Sitemap = [

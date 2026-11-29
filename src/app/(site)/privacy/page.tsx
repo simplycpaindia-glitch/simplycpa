@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Container";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "SimplyCPA has no accounts and stores no personal data about you. What your browser keeps, and who hosts the site.",
+  description: "What SimplyCPA keeps if you join the study wall, what your browser keeps, and who hosts the site. No account is needed to study.",
   alternates: { canonical: "/privacy" },
 };
 
@@ -14,10 +14,29 @@ export default function PrivacyPage() {
       <h1 className="font-display text-3xl font-medium mb-6">Privacy Policy</h1>
       <p className="text-sm text-ink-400">Last updated 29 November 2026.</p>
 
-      <h2>No accounts, no personal data</h2>
+      <h2>You don&apos;t need an account</h2>
       <p>
-        SimplyCPA does not have accounts, sign-in or a community wall. You can read every page and use every tool without
-        telling us who you are, and we do not collect your name, email address or any other personal details.
+        You can read every page and use every tool, including progress tracking, without signing in or telling us who you
+        are. An account is only needed to post on the study wall or join the discussions on topic pages.
+      </p>
+
+      <h2>If you create an account (study wall and discussions)</h2>
+      <p>
+        Sign-in uses Google or a one-time code sent to your email, through Supabase, which stores the community data for
+        us. We keep:
+      </p>
+      <ul>
+        <li>your email address (private: never shown to other members) and, if you use Google, the name Google shares;</li>
+        <li>the public username you choose, and when you confirmed you are 18 or older and accepted the guidelines;</li>
+        <li>whether you asked for occasional email updates (off unless you tick it);</li>
+        <li>what you post on the study wall and in discussions, which posts you mark as helpful, reports you send, and a
+          short excerpt of posts our automatic checks rejected (kept so moderators can spot abuse);</li>
+        <li>moderation decisions about your posts or account.</li>
+      </ul>
+      <p>
+        Your username and posts are public. Your email address is not. Supabase also sets sign-in cookies on our site so you
+        stay signed in; they are used for nothing else. You can delete your posts at any time, and delete your whole account
+        and everything above from <Link href="/account">your account page</Link>.
       </p>
 
       <h2>Practice answers</h2>
@@ -36,18 +55,22 @@ export default function PrivacyPage() {
       </p>
 
       <h2>Cookies and tracking</h2>
-      <p>We do not use cookies, analytics or third-party advertising trackers.</p>
+      <p>
+        We do not use analytics or third-party advertising trackers. The only cookies are the sign-in cookies set when you
+        sign in to the study wall.
+      </p>
 
       <h2>Hosting</h2>
       <p>
-        The site is hosted by Netlify. Like any web host, Netlify processes your IP address and browser details to deliver
-        pages and protect the site from abuse, and may keep them briefly in server logs.
+        The site is hosted by Netlify, and community data is stored by Supabase. Like any web host, they process your IP
+        address and browser details to deliver pages and protect the service from abuse, and may keep them briefly in
+        server logs.
       </p>
 
-      <h2>If you had an account before</h2>
+      <h2>Accounts from before November 2026</h2>
       <p>
-        SimplyCPA used to offer accounts and a study wall. If you had an account and want to know what was stored, or want it
-        deleted, write to us through the <Link href="/contact">contact page</Link>.
+        Accounts from SimplyCPA&apos;s earlier study wall were not carried over. If you had one and want to know what was
+        stored, or want it deleted, write to us through the <Link href="/contact">contact page</Link>.
       </p>
       <p>We process personal data in line with India&apos;s Digital Personal Data Protection Act, 2023.</p>
     </Container>

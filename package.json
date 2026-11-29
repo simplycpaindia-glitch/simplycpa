@@ -15,11 +15,14 @@
     "test:tbs": "tsx prisma/test-tbs.ts",
     "test:glossary": "tsx prisma/test-glossary.ts",
     "test:my-study": "tsx prisma/test-my-study.ts",
+    "test:community": "tsx prisma/test-community-moderation.ts && tsx prisma/test-community-stats.ts",
     "types:generate": "prisma generate",
     "content:blog-dates": "node scripts/blog-dates.mjs"
   },
   "dependencies": {
     "@prisma/client": "^7.10.0",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.119.2",
     "clsx": "^2.1.1",
     "lucide-react": "^1.41.0",
     "next": "16.3.4",

@@ -40,6 +40,8 @@ export async function Navbar() {
             <DropdownLink href="/tools/cpa-readiness-check" label="Readiness Check" sub="Find your weak areas" />
             <DropdownLink href="/cpa" label="MCQs" sub="Practice by subject and topic" />
             <DropdownLink href="/quick-sheets" label="Quick Sheets" sub="5-minute revision sheets" />
+            {/* A plain link: the header never asks the community database anything. */}
+            <DropdownLink href="/what-i-studied" label="Study Wall" sub="What other candidates studied" />
           </NavGroup>
 
           <NavGroup label="Tools">

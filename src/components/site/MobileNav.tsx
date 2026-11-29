@@ -58,6 +58,7 @@ export function MobileNav({
             <MobileLink href="/tools/cpa-readiness-check" onClick={() => setOpen(false)}>Readiness Check</MobileLink>
             <MobileLink href="/cpa" onClick={() => setOpen(false)}>MCQs</MobileLink>
             <MobileLink href="/quick-sheets" onClick={() => setOpen(false)}>Quick Sheets</MobileLink>
+            <MobileLink href="/what-i-studied" onClick={() => setOpen(false)}>Study Wall</MobileLink>
           </MobileSection>
           <MobileSection title="Tools">
             <MobileLink href="/tools/cpa-eligibility-navigator" onClick={() => setOpen(false)}>Eligibility Navigator</MobileLink>

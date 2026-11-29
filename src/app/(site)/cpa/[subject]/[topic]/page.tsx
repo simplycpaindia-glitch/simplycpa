@@ -16,6 +16,8 @@ import { ReadingControls } from "@/components/content/ReadingControls";
 import { withHeadingIds } from "@/lib/content/headings";
 import { McqPractice } from "@/components/practice/McqPractice";
 import { MarkTopicButton, SaveTopicButton } from "@/components/my-study/TopicActions";
+import { TopicDiscussion } from "@/components/community/TopicDiscussion";
+import { COMMUNITY_ENABLED } from "@/lib/community/config";
 import { formatDate, formatMinutes } from "@/lib/utils";
 import { getSimulations } from "@/lib/tbs";
 import { FORMAT_LABEL } from "@/lib/tbs/types";
@@ -211,6 +213,12 @@ export default async function TopicPage({
           </Link>
         </div>
       ),
+    },
+    // Loads from the community service only when this tab is opened; the page stays static.
+    COMMUNITY_ENABLED && {
+      id: "discussion",
+      label: "Discussion",
+      content: <TopicDiscussion topicId={topic.id} path={path} />,
     },
   ].filter(Boolean) as { id: string; label: string; content: React.ReactNode }[];
 
