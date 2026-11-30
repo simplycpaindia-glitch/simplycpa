@@ -13,6 +13,144 @@ const NASBA_PATHWAYS = "https://nasba.org/pathways/";
  */
 export const PULSE_ARTICLES: PulseArticle[] = [
   {
+    slug: "irs-interest-rates-q1-2027",
+    title: "IRS interest rates rise to 8% for individuals from 1 January 2027",
+    category: "accounting-regulation",
+    status: "confirmed",
+    summary:
+      "For the quarter beginning 1 January 2027 the IRS will charge and pay 8% a year on individual underpayments and overpayments, with 10% on large corporate underpayments.",
+    eventDate: "2026-11-24",
+    published: "2026-11-30",
+    verified: "2026-11-30",
+    body: [
+      {
+        type: "p",
+        text: "On 24 November 2026 the IRS announced that interest rates will increase for the calendar quarter beginning 1 January 2027 (news release IR-2026-144). Interest is compounded daily.",
+      },
+      { type: "h2", text: "The rates" },
+      {
+        type: "table",
+        head: ["Item", "Rate from 1 January 2027"],
+        rows: [
+          ["Individual overpayments and underpayments", "8%"],
+          ["Corporate overpayments", "7%"],
+          ["Portion of a corporate overpayment over $10,000", "5.5%"],
+          ["Underpayments", "8%"],
+          ["Large corporate underpayments", "10%"],
+        ],
+      },
+      { type: "h2", text: "How the IRS sets them" },
+      {
+        type: "p",
+        text: "The rates are reset every quarter from the federal short-term rate, here the rate determined during October 2026. For individuals, both rates are the short-term rate plus 3 percentage points. For corporations, underpayments are the short-term rate plus 3 points and overpayments plus 2 points; large corporate underpayments are plus 5 points, and the part of a corporate overpayment above $10,000 is plus half a point. The formal ruling, Revenue Ruling 2026-25, is due in Internal Revenue Bulletin 2026-51 on 14 December 2026.",
+      },
+    ],
+    whyItMatters: [
+      "Interest runs on tax paid late even if a filing extension was granted, so 8% is a reason to pay what you can by the April deadline.",
+      "The rate formula (short-term rate plus 3 points) is the kind of rule REG tests under penalties and interest.",
+    ],
+    sources: [
+      {
+        label: "IRS: IR-2026-144, Interest rates increase for the first quarter of 2027 (24 November 2026)",
+        url: "https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027",
+      },
+    ],
+    related: [
+      { label: "Tax deadlines for the 2027 filing season", href: "/blog/tax-deadlines-2027" },
+      { label: "2026 tax brackets", href: "/blog/tax-brackets-2026" },
+      { label: "REG topics", href: "/cpa/reg" },
+    ],
+  },
+  {
+    slug: "fire-retired-iris-information-returns-2027",
+    title: "FIRE is closed: 2026 information returns must be e-filed through IRIS",
+    category: "accounting-regulation",
+    status: "confirmed",
+    summary:
+      "The IRS's old FIRE system took its last information returns on 19 November 2026. Forms 1099 and other information returns for tax year 2026 must be e-filed through the Information Returns Intake System (IRIS).",
+    eventDate: "2026-11-19",
+    published: "2026-11-30",
+    verified: "2026-11-30",
+    body: [
+      {
+        type: "p",
+        text: "The IRS is retiring FIRE (Filing Information Returns Electronically), the system businesses and software providers used for decades to e-file Forms 1099 and other information returns. In a reminder first issued in August (IR-2026-99) it set the last dates for the old system and told current FIRE users they must move to IRIS to file tax year 2026 information returns in the 2027 filing season.",
+      },
+      { type: "h2", text: "The FIRE shutdown dates" },
+      {
+        type: "table",
+        head: ["Date", "What ended"],
+        rows: [
+          ["1 November 2026", "Last day to send test files through the FIRE test system"],
+          ["9 November 2026", "Last day to change Information Returns applications for Transmitter Control Codes (TCCs)"],
+          ["19 November 2026, 3 p.m. ET", "Last day to file information returns through FIRE"],
+        ],
+      },
+      { type: "h2", text: "What IRIS offers" },
+      {
+        type: "list",
+        items: [
+          "The IRIS Taxpayer Portal: free and web-based, for up to 100 returns at a time, typed in or uploaded as a CSV file.",
+          "IRIS Application to Application: for software products and larger volumes.",
+          "From 2027, every form FIRE supported is available through IRIS.",
+          "Filers need an IRIS Transmitter Control Code, which means applying if they haven't already.",
+        ],
+      },
+    ],
+    whyItMatters: [
+      "Forms 1099-NEC for 2026 are due on 1 February 2027. A business that relied on FIRE and hasn't set up IRIS has very little time.",
+      "The 1099-NEC threshold also rose to $2,000 for payments made after 2025, so fewer forms may be needed than last year.",
+      "Accounting and payroll teams, including offshore teams supporting US clients, will need new procedures for this season.",
+    ],
+    sources: [
+      {
+        label: "IRS: IRS reminder: Information return e-file system transitioning to a new platform (IR-2026-99)",
+        url: "https://www.irs.gov/newsroom/irs-reminder-information-return-e-file-system-transitioning-to-a-new-platform",
+      },
+    ],
+    related: [
+      { label: "1099 vs W-2 and the 2026 thresholds", href: "/blog/form-1099-vs-w-2" },
+      { label: "Tax deadlines for the 2027 filing season", href: "/blog/tax-deadlines-2027" },
+      { label: "Payroll journal entries", href: "/blog/payroll-journal-entries" },
+    ],
+  },
+  {
+    slug: "cpa-exam-scores-released-24-november-2026",
+    title: "Core scores released on 24 November: 7,556 AUD, FAR and REG results",
+    category: "exam-policy",
+    status: "confirmed",
+    summary:
+      "NASBA processed 2,428 AUD, 3,268 FAR and 1,860 REG scores on 24 November 2026, plus 1,116 international Core scores. The next Core release is in December.",
+    eventDate: "2026-11-24",
+    published: "2026-11-30",
+    verified: "2026-11-30",
+    body: [
+      {
+        type: "p",
+        text: "NASBA's Exam News page records that on 24 November 2026 it received and processed 2,428 AUD scores, 3,268 FAR scores and 1,860 REG scores from the AICPA, along with 7 IQEX scores. For candidates testing outside the US it processed 400 AUD, 445 FAR and 271 REG scores.",
+      },
+      {
+        type: "p",
+        text: "That is 7,556 US Core scores, a little fewer than the 8,397 in the 10 November release. No Discipline (BAR, ISC or TCP) scores were included; the October Discipline window has its own release date.",
+      },
+      { type: "h2", text: "If your score isn't out yet" },
+      {
+        type: "p",
+        text: "Core scores follow the date the AICPA receives your exam file, not the date you sat. Check the remaining 2026 targets, including the October Discipline release, on our score release dates page, which copies the AICPA's schedule.",
+      },
+    ],
+    whyItMatters: [
+      "If you passed, your credit window has started (from the score release date at most boards). Note the date in the credit window calculator.",
+      "If you didn't, the score report shows your weaker areas; book a retake for the next window rather than waiting.",
+    ],
+    sources: [{ label: "NASBA: Exam News, Nov. 24, 2026 score release", url: "https://nasba.org/exams/news/" }],
+    related: [
+      { label: "Score release dates", href: "/cpa-score-release-dates" },
+      { label: "Credit window calculator", href: "/tools/cpa-credit-window-calculator" },
+      { label: "Retake strategy", href: "/blog/cpa-exam-retake-strategy-failed-attempt" },
+    ],
+  },
+  {
     slug: "secure-2-auto-enrollment-final-rules",
     title: "Final SECURE 2.0 rules: new 401(k) and 403(b) plans must enrol workers automatically from 2028",
     category: "accounting-regulation",

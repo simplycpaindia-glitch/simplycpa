@@ -5,6 +5,7 @@ import { FreeSimulators } from "@/components/home/FreeSimulators";
 import { RadarPreview } from "@/components/home/RadarPreview";
 import { CollabStrip } from "@/components/home/CollabStrip";
 import { ToolsBand } from "@/components/home/ToolsBand";
+import { LearnAccountingBand } from "@/components/home/LearnAccountingBand";
 import { IndianCandidatesTeaser } from "@/components/home/IndianCandidatesTeaser";
 import { FaqPreview } from "@/components/home/FaqPreview";
 import { BlogPreview } from "@/components/home/BlogPreview";
@@ -46,6 +47,12 @@ const siteJsonLd = [
     url: SITE_URL,
     inLanguage: "en",
     publisher: { "@id": `${SITE_URL}/#organization` },
+    // Lets search engines offer a search box for the site in results.
+    potentialAction: {
+      "@type": "SearchAction",
+      target: { "@type": "EntryPoint", urlTemplate: `${SITE_URL}/search?q={search_term_string}` },
+      "query-input": "required name=search_term_string",
+    },
   },
 ];
 
@@ -59,6 +66,7 @@ export default function HomePage() {
       <SubjectGrid />
       <FreeSimulators />
       <ToolsBand />
+      <LearnAccountingBand />
       <RadarPreview />
       <IndianCandidatesTeaser />
       <FaqPreview />

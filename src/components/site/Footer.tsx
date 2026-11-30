@@ -20,6 +20,7 @@ const columns: { title: string; links: { label: string; href: string }[] }[] = [
       { label: "Weekly Mini-Mocks", href: "/mini-mock" },
       { label: "Readiness Check", href: "/tools/cpa-readiness-check" },
       { label: "Quick Sheets", href: "/quick-sheets" },
+      { label: "Flashcards", href: "/glossary/flashcards" },
     ],
   },
   {
@@ -47,11 +48,13 @@ const columns: { title: string; links: { label: string; href: string }[] }[] = [
       { label: "Study Planner", href: "/study-planner" },
       { label: "Exam Countdown", href: "/tools/cpa-exam-countdown" },
       { label: "Fee Estimator", href: "/fees" },
+      { label: "Accounting Calculators", href: "/tools#calculate" },
     ],
   },
   {
     title: "Resources",
     links: [
+      { label: "Accounting Basics", href: "/blog/accounting-for-beginners-complete-guide" },
       { label: "CPA Glossary", href: "/glossary" },
       { label: "FAQs", href: "/faq" },
       { label: "Roadmap", href: "/roadmap" },

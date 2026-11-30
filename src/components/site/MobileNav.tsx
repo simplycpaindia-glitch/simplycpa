@@ -60,6 +60,7 @@ export function MobileNav({
             <MobileLink href="/tools/cpa-readiness-check" onClick={() => setOpen(false)}>Readiness Check</MobileLink>
             <MobileLink href="/cpa" onClick={() => setOpen(false)}>MCQs</MobileLink>
             <MobileLink href="/quick-sheets" onClick={() => setOpen(false)}>Quick Sheets</MobileLink>
+            <MobileLink href="/glossary/flashcards" onClick={() => setOpen(false)}>Flashcards</MobileLink>
             <MobileLink href="/what-i-studied" onClick={() => setOpen(false)}>Study Wall</MobileLink>
           </MobileSection>
           <MobileSection title="Tools">
@@ -68,6 +69,7 @@ export function MobileNav({
             <MobileLink href="/fees" onClick={() => setOpen(false)}>Fee Estimator</MobileLink>
             <MobileLink href="/study-planner" onClick={() => setOpen(false)}>Study Planner</MobileLink>
             <MobileLink href="/tools/cpa-exam-countdown" onClick={() => setOpen(false)}>Exam Countdown</MobileLink>
+            <MobileLink href="/tools#calculate" onClick={() => setOpen(false)}>Accounting Calculators</MobileLink>
             <MobileLink href="/tools" onClick={() => setOpen(false)}>All tools</MobileLink>
           </MobileSection>
           <MobileSection title="News">
@@ -92,6 +94,7 @@ export function MobileNav({
             <MobileLink href="/glossary" onClick={() => setOpen(false)}>CPA Glossary</MobileLink>
             <MobileLink href="/faq" onClick={() => setOpen(false)}>FAQs</MobileLink>
             <MobileLink href="/blog" onClick={() => setOpen(false)}>Articles</MobileLink>
+            <MobileLink href="/blog/accounting-for-beginners-complete-guide" onClick={() => setOpen(false)}>Accounting Basics</MobileLink>
           </MobileSection>
 
           <div className="mt-6 flex flex-col gap-2">

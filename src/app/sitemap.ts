@@ -130,7 +130,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...sims.map((s) => ({ url: `${base}/cpa/${s.subject}/simulations/${s.slug}` })),
   ];
 
-  const glossaryRoutes = [{ url: `${base}/glossary` }, ...glossary.map((t) => ({ url: `${base}/glossary/${t.slug}` }))];
+  const glossaryRoutes = [
+    { url: `${base}/glossary` },
+    { url: `${base}/glossary/flashcards` },
+    ...["far", "aud", "reg", "bar", "isc", "tcp"].map((s) => ({ url: `${base}/glossary/flashcards/${s}` })),
+    ...glossary.map((t) => ({ url: `${base}/glossary/${t.slug}` }))];
 
   const pulseRoutes = pulseArticles.map((a) => ({ url: `${base}/pulse/${a.slug}`, lastModified: new Date(a.updated ?? a.published) }));
 

@@ -42,6 +42,7 @@ export async function Navbar() {
             <DropdownLink href="/tools/cpa-readiness-check" label="Readiness Check" sub="Find your weak areas" />
             <DropdownLink href="/cpa" label="MCQs" sub="Practice by subject and topic" />
             <DropdownLink href="/quick-sheets" label="Quick Sheets" sub="5-minute revision sheets" />
+            <DropdownLink href="/glossary/flashcards" label="Flashcards" sub="One deck per section" />
           </NavGroup>
 
           <NavGroup label="Tools">
@@ -56,6 +57,7 @@ export async function Navbar() {
               <DropdownLink href="/study-planner" label="Study Planner" sub="A week-by-week plan to your exam" />
               <DropdownLink href="/tools/cpa-exam-countdown" label="Exam Countdown" sub="Days left and score dates" />
               <DropdownLink href="/cpa-score-release-dates" label="Score Release Dates" sub="When you'll get your score" />
+              <DropdownLink href="/tools#calculate" label="Accounting Calculators" sub="Bonds, leases, depreciation, NPV, EPS" />
               <DropdownLink href="/tools" label="All tools →" />
             </NavSection>
           </NavGroup>
@@ -85,6 +87,7 @@ export async function Navbar() {
           <NavGroup label="Learn" align="right">
             <NavSection title="Knowledge Centre">
               <DropdownLink href="/blog" label="Articles" sub="Concepts, strategy and careers" />
+              <DropdownLink href="/blog/accounting-for-beginners-complete-guide" label="Accounting Basics" sub="Learn accounting from zero" />
               <DropdownLink href="/faq" label="FAQs" sub="Short answers, searchable" />
               <DropdownLink href="/glossary" label="CPA Glossary" sub="Key terms in plain English" />
               <DropdownLink href="/cpa-exam-pass-rates" label="Pass Rates" sub="Every section, every quarter" />

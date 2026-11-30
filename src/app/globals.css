@@ -185,6 +185,12 @@ body {
   text-decoration: underline;
   text-underline-offset: 2px;
 }
+/* Automatic glossary links: quieter than editorial links so the text stays readable. */
+.prose-cpa a.glossary-link {
+  color: inherit;
+  text-decoration-style: dotted;
+  text-decoration-color: var(--color-gold-700);
+}
 
 /* Callout boxes authored via the Tiptap callout node. Brand colours only, and each
    colour has one meaning: gold = example, red = exam trap, green = rule or tip. */

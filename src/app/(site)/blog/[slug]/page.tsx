@@ -13,6 +13,7 @@ import { AboutSimplyCPA, Byline } from "@/components/content/AboutSimplyCPA";
 import { OnThisPage } from "@/components/content/OnThisPage";
 import { ReadingControls } from "@/components/content/ReadingControls";
 import { withHeadingIds } from "@/lib/content/headings";
+import { linkGlossaryTerms } from "@/lib/content/glossary-links";
 import { blogCategorySlug, blogNextLinks } from "@/lib/blog";
 
 async function getPost(slug: string) {
@@ -83,7 +84,8 @@ export default async function BlogPostPage({
   if (!post || post.status !== "PUBLISHED") notFound();
 
   const related = await getRelatedPosts(post);
-  const body = withHeadingIds(post.content);
+  // Glossary links first, so heading ids are added to the final HTML.
+  const body = withHeadingIds(linkGlossaryTerms(post.content));
   const url = `${SITE_URL}/blog/${post.slug}`;
   const wasUpdated =
     post.publishedAt && post.updatedAt.getTime() - post.publishedAt.getTime() > 24 * 60 * 60 * 1000;

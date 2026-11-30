@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { GlossaryIndex } from "@/components/glossary/GlossaryIndex";
@@ -31,6 +32,11 @@ export default function GlossaryPage() {
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-400">
             Plain-English definitions of the terms the US CPA Exam tests. Each page gives the definition first, then the key
             takeaways, an example where it helps, the topic where it&apos;s tested and three practice questions.
+          </p>
+          <p className="mt-3">
+            <Link href="/glossary/flashcards" className="text-sm font-medium text-gold-700 underline underline-offset-2">
+              Study these terms as flashcards →
+            </Link>
           </p>
         </Container>
       </div>

@@ -158,22 +158,30 @@ The Netlify cycle resets on the 3rd/4th. Each push to `main` costs 15 of 300 cre
 
 | # | Contents | Status |
 |---|---|---|
-| 1 | **This batch**: growth plan, 7 calculators, Calculators group, Accounting Basics category, 12 new articles, OG locale | Committed locally, not pushed |
-| 2 | **Per-state CPA requirement pages**: all 55 jurisdictions at `/state-boards/<state>`, 27 new full pages read from NASBA, 19 board-direct pages (noindex), an all-jurisdictions table on `/state-boards`, menus renamed "CPA Requirements by State" | Committed locally, not pushed |
-| 2b | **Board websites read**: California, Illinois, Virginia, North Carolina, Nevada, North Dakota, South Dakota and Kentucky promoted to full, indexable pages (44 of 55 now full). Still short and noindex: Texas, Arizona, Idaho, Mississippi, Oklahoma, West Virginia (sites refused automated reading), Alabama, Arkansas, Wyoming, U.S. Virgin Islands (fees only or outdated), Northern Mariana Islands (not accepting applicants). Owner can paste the Texas and Arizona board pages to finish them | Committed locally, not pushed |
-| 3 | **Accounting Basics part 2**: accounting cycle, T-accounts, chart of accounts, AR vs AP, inventory entries (perpetual vs periodic), payroll entries, accruals vs deferrals, how the statements connect; all linked from the beginner overview | Committed locally, not pushed |
-| 4 | **Careers part 2**: accountant salary (BLS data), what a staff accountant does, accounting interview questions, internships guide, CMA exam guide (IMA sources), enrolled agent exam guide (IRS sources) | Committed locally, not pushed |
-| 5 | **Exam guides**: BAR vs FAR, CIA exam guide (IIA sources), "Is the CPA worth it?" for US readers. (A score explainer was dropped: the existing passing-score article already covers it.) | Committed locally, not pushed |
-| 6 | **Tax-season pack** (2026 returns, filed 2027): 2026 brackets and standard deduction, 2027 filing deadlines, Form W-4 (2026 version), 1099 vs W-2 with the new $2,000 1099-NEC and $20,000/200 1099-K thresholds. All IRS sources. Update the figures each autumn rather than writing new posts | Committed locally, not pushed |
-| 7 | Glossary auto-linking in articles; flashcard mode from quick sheets | |
-| 8 | More calculators: loan amortization, EPS (basic/diluted), inventory (FIFO/LIFO/weighted average), present value table generator, working capital and cash conversion cycle | |
-| 9 | Pulse batch (December news, official sources) + monthly re-verification | |
-| 10–14 | Keep in reserve: urgent fixes, Search Console fixes once data arrives, and the domain move if bought | |
+| 1 | **This batch**: growth plan, 7 calculators, Calculators group, Accounting Basics category, 12 new articles, OG locale | Live (pushed 29 Nov) |
+| 2 | **Per-state CPA requirement pages**: all 55 jurisdictions at `/state-boards/<state>`, 27 new full pages read from NASBA, 19 board-direct pages (noindex), an all-jurisdictions table on `/state-boards`, menus renamed "CPA Requirements by State" | Live (pushed 29 Nov) |
+| 2b | **Board websites read**: California, Illinois, Virginia, North Carolina, Nevada, North Dakota, South Dakota and Kentucky promoted to full, indexable pages (44 of 55 now full). Still short and noindex: Texas, Arizona, Idaho, Mississippi, Oklahoma, West Virginia (sites refused automated reading), Alabama, Arkansas, Wyoming, U.S. Virgin Islands (fees only or outdated), Northern Mariana Islands (not accepting applicants). Owner can paste the Texas and Arizona board pages to finish them | Live (pushed 29 Nov) |
+| 3 | **Accounting Basics part 2**: accounting cycle, T-accounts, chart of accounts, AR vs AP, inventory entries (perpetual vs periodic), payroll entries, accruals vs deferrals, how the statements connect; all linked from the beginner overview | Live (pushed 29 Nov) |
+| 4 | **Careers part 2**: accountant salary (BLS data), what a staff accountant does, accounting interview questions, internships guide, CMA exam guide (IMA sources), enrolled agent exam guide (IRS sources) | Live (pushed 30 Nov) |
+| 5 | **Exam guides**: BAR vs FAR, CIA exam guide (IIA sources), "Is the CPA worth it?" for US readers. (A score explainer was dropped: the existing passing-score article already covers it.) | Live (pushed 30 Nov) |
+| 6 | **Tax-season pack** (2026 returns, filed 2027): 2026 brackets and standard deduction, 2027 filing deadlines, Form W-4 (2026 version), 1099 vs W-2 with the new $2,000 1099-NEC and $20,000/200 1099-K thresholds. All IRS sources. Update the figures each autumn rather than writing new posts | In the final batch (30 Nov) |
+| 7 | **Glossary links and flashcards**: first mention of glossary terms in every article links to the term page (about 400 links across 104 articles; multi-word terms only, never in headings, summaries or sources). Flashcards from the glossary, one deck per section, at `/glossary/flashcards` | In the final batch (30 Nov) |
+| 8 | **Five more calculators**: loan amortization, basic and diluted EPS, FIFO/LIFO/weighted average, present and future value, cash conversion cycle (12 calculators in total). Plus a home-page band for the beginner series and calculators, menu and footer links, and a site search box for Google (SearchAction) | In the final batch (30 Nov) |
+| 9 | **Pulse**: IRS interest rates for Q1 2027, FIRE retired in favour of IRIS for information returns, the 24 November Core score release. Not run (couldn't read at source): New York's NTS extension, the SEC order approving QC 1000 amendments | In the final batch (30 Nov) |
+| 10–14 | Not used: deploys 6–9 went out together as one push to save credits. Keep the remaining credits for urgent fixes until the cycle resets | |
 
 Push a deploy only when its whole row is ready. If a row slips, merge it into the next one
 rather than deploying half.
 
 ---
+
+### Owner to-do after the 30 November deploy
+
+1. Google Search Console: resubmit `sitemap.xml`, then use URL Inspection → Request indexing on the five most important new pages (the beginner guide, `/state-boards`, `/tools`, `/glossary/flashcards`, `/blog/tax-brackets-2026`).
+2. Bing Webmaster Tools: add the site and import from Search Console (free, two minutes).
+3. Paste the exam-requirements text from the Texas (tsbpa.texas.gov) and Arizona board sites so those pages can become full pages.
+4. Start the LinkedIn rhythm in section 2: the calculators and flashcards make good first posts.
+5. Decide on the `.com` domain (section 1).
 
 ## 8. Weekly rhythm after December
 

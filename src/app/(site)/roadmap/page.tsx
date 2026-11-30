@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Container, SectionHeading } from "@/components/ui/Container";
 import { Card } from "@/components/ui/Card";
 
@@ -80,7 +81,7 @@ export default function RoadmapPage() {
         <p className="mt-8 max-w-2xl text-xs text-ink-400">
           This is a general outline. Exact requirements, fees, and NTS validity periods vary by
           state board and change over time — see the{" "}
-          <a href="/indian-candidates" className="underline">CPA for Indian Students</a> guide
+          <Link href="/indian-candidates" className="underline">CPA for Indian Students</Link> guide
           for more detail, and always confirm current specifics with your state board before acting.
         </p>
       </Container>
