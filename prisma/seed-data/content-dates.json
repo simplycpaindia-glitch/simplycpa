@@ -1,15 +1,51 @@
 {
+ "blog:accountant-salary-us-bls-data": {
+  "hash": "ea042097bbd3d7c5",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
  "blog:accounting-changes-error-corrections-us-gaap": {
   "hash": "3d5e2ca68b8bf366",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:accounting-cycle-steps": {
+  "hash": "d053626e774b6393",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
+ "blog:accounting-equation-explained": {
+  "hash": "3be0cdae185cb509",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
+ "blog:accounting-for-beginners-complete-guide": {
+  "hash": "0ae3853492569c76",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
+ "blog:accounting-internships-guide": {
+  "hash": "2be42b0e7a461224",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
+ "blog:accounting-interview-questions": {
+  "hash": "fbd0a93329ef2030",
+  "date": "2026-12-04T14:11:01.449Z"
  },
  "blog:accounting-principles-matching-substance-over-form-conservatism": {
   "hash": "ecde1cb18976da53",
   "date": "2026-10-24T06:34:48.000Z"
  },
+ "blog:accounts-receivable-vs-accounts-payable": {
+  "hash": "76776fff46dbffe8",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
  "blog:accrual-vs-cash-basis-accounting": {
   "hash": "007925b28124828e",
   "date": "2026-10-24T06:34:48.000Z"
+ },
+ "blog:accruals-vs-deferrals": {
+  "hash": "b6c4536dc275817e",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
+ "blog:adjusting-entries-explained": {
+  "hash": "716a2568278ba9a3",
+  "date": "2026-12-04T14:11:01.449Z"
  },
  "blog:advanced-consolidation-intercompany-eliminations": {
   "hash": "5df32701c5107761",
@@ -55,9 +91,17 @@
   "hash": "81648c2545448d3c",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:bank-reconciliation-explained": {
+  "hash": "d2c199dea6210d67",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
  "blog:bar-exam-complete-guide": {
   "hash": "44770d2448a743ef",
   "date": "2026-11-17T04:14:13.000Z"
+ },
+ "blog:bar-vs-far-cpa-exam": {
+  "hash": "6d93916922d967a6",
+  "date": "2026-12-04T14:11:01.449Z"
  },
  "blog:basic-vs-diluted-eps": {
   "hash": "e7495719b84cc3f2",
@@ -107,13 +151,29 @@
   "hash": "5b9aa941b941b051",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:chart-of-accounts-explained": {
+  "hash": "d66aa4e4628279c8",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
+ "blog:cia-exam-guide": {
+  "hash": "f503a1c11937129f",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
  "blog:circular-230-tax-practitioner-ethics": {
   "hash": "c90be9c454f41da2",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:closing-entries-explained": {
+  "hash": "903e0d8cc0605dca",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
  "blog:cloud-computing-risks-controls-cpa-exam": {
   "hash": "b6af94b559aa7b47",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:cma-exam-guide": {
+  "hash": "0609f296f77e6406",
+  "date": "2026-12-04T14:11:01.449Z"
  },
  "blog:common-size-financial-statements-trend-analysis": {
   "hash": "4b3afbcf0025c8e3",
@@ -171,6 +231,10 @@
   "hash": "0d28457d92094cab",
   "date": "2026-11-29T11:28:59.966Z"
  },
+ "blog:cpa-three-licensure-pathways-explained": {
+  "hash": "b87520a3191c4124",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
  "blog:cpa-tutors-are-they-worth-it": {
   "hash": "17659450363e9bce",
   "date": "2026-10-11T15:46:29.000Z"
@@ -199,6 +263,10 @@
   "hash": "2b52bab8f4f7aeef",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:debits-and-credits-explained": {
+  "hash": "f4c6d8dde11a42da",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
  "blog:deferred-tax-assets-explained": {
   "hash": "ef54d382d915193e",
   "date": "2026-10-11T16:34:58.000Z"
@@ -222,6 +290,10 @@
  "blog:emphasis-of-matter-vs-other-matter-paragraph": {
   "hash": "5e2854e722e278bb",
   "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:enrolled-agent-exam-guide": {
+  "hash": "946e70444d307d3b",
+  "date": "2026-12-04T14:11:01.449Z"
  },
  "blog:enrolled-agent-vs-cpa": {
   "hash": "1cb8826215e10e5f",
@@ -259,6 +331,14 @@
   "hash": "281fd152a9047964",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:form-1099-vs-w-2": {
+  "hash": "f174f2db4514a68b",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
+ "blog:form-w-4-explained": {
+  "hash": "66e1d6d592381ba2",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
  "blog:fraud-triangle-auditor-responsibility": {
   "hash": "4b7862b0dab8a840",
   "date": "2026-10-11T15:46:29.000Z"
@@ -287,6 +367,10 @@
   "hash": "843d985aaa6f9268",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:how-financial-statements-connect": {
+  "hash": "bcc8e64340b57eb9",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
  "blog:how-hard-is-the-cpa-exam": {
   "hash": "3de3db325c7c1556",
   "date": "2026-11-29T11:28:59.966Z"
@@ -298,6 +382,10 @@
  "blog:how-indian-cas-use-us-gaap-and-cpa-knowledge": {
   "hash": "c46d2313ddecec22",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:how-long-does-it-take-to-become-a-cpa": {
+  "hash": "a973023ffb6c9a50",
+  "date": "2026-12-04T14:11:01.449Z"
  },
  "blog:how-many-hours-each-cpa-section-requires": {
   "hash": "bd726f0815dae10b",
@@ -351,6 +439,18 @@
   "hash": "2287a1748aa91c01",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:inventory-journal-entries-perpetual-periodic": {
+  "hash": "020c7bbea371c88e",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
+ "blog:is-accounting-a-good-career-ai": {
+  "hash": "af2f23cf26da167e",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
+ "blog:is-the-cpa-worth-it": {
+  "hash": "49a928106e6615b1",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
  "blog:is-us-cpa-worth-it-for-an-indian-ca": {
   "hash": "94c411e2170282be",
   "date": "2026-10-11T16:34:58.000Z"
@@ -362,6 +462,10 @@
  "blog:it-general-controls-itgcs": {
   "hash": "0ffde5e93959f031",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:journal-entries-examples": {
+  "hash": "12bdb3e7557746a7",
+  "date": "2026-12-04T14:11:01.449Z"
  },
  "blog:like-kind-exchanges-property-transactions-cpa-reg": {
   "hash": "74bc0bdf14c47348",
@@ -387,6 +491,10 @@
   "hash": "202fe335c42d05c3",
   "date": "2026-10-24T06:34:48.000Z"
  },
+ "blog:one-big-beautiful-bill-tax-changes-explained": {
+  "hash": "151657af9c177406",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
  "blog:parol-evidence-rule": {
   "hash": "7bf5951f178233fb",
   "date": "2026-10-11T15:46:29.000Z"
@@ -402,6 +510,10 @@
  "blog:passive-activity-loss-at-risk-rules": {
   "hash": "af9e0ecd9d23aeed",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:payroll-journal-entries": {
+  "hash": "f5366959fc617b7e",
+  "date": "2026-12-04T14:11:01.449Z"
  },
  "blog:pcaob-qc-1000-quality-control-explained": {
   "hash": "90c31b16c07e48f4",
@@ -455,9 +567,17 @@
   "hash": "c31f8ea4ec542245",
   "date": "2026-10-11T15:46:29.000Z"
  },
+ "blog:t-accounts-explained": {
+  "hash": "88e59af27f8eca68",
+  "date": "2026-12-04T14:11:01.449Z"
+ },
  "blog:tax-basis-vs-book-basis-differences": {
   "hash": "8dd6433611307e47",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:tax-brackets-2026": {
+  "hash": "bd9528372342aac2",
+  "date": "2026-12-04T14:11:01.449Z"
  },
  "blog:tax-consequences-property-sales-exchanges": {
   "hash": "99ef788306d80108",
@@ -466,6 +586,10 @@
  "blog:tax-credits-vs-tax-deductions": {
   "hash": "03c8655b76cf4412",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:tax-deadlines-2027": {
+  "hash": "505d71589f7f2c7b",
+  "date": "2026-12-04T14:11:01.449Z"
  },
  "blog:tax-planning-partnerships-distributions-basis": {
   "hash": "e3d6d5bf088a76fa",
@@ -502,6 +626,10 @@
  "blog:track-cpa-exam-progress-study-dashboard": {
   "hash": "782948c3eed7422f",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:trial-balance-explained": {
+  "hash": "298dd26884ca7ed9",
+  "date": "2026-12-04T14:11:01.449Z"
  },
  "blog:types-of-audit-opinions": {
   "hash": "3587acf185aaf3d1",
@@ -602,6 +730,10 @@
  "blog:us-individual-tax-planning-strategies-cpa-tcp": {
   "hash": "aed06e587c491676",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:what-does-a-staff-accountant-do": {
+  "hash": "910ad1892cb641c8",
+  "date": "2026-12-04T14:11:01.449Z"
  },
  "blog:what-is-a-cpa-full-form-meaning": {
   "hash": "d11b5929d3059244",

@@ -187,6 +187,11 @@ export function recordAnswers(
   }));
 }
 
+/** A finished set's score for recent activity, when its answers were recorded one by one (tutor mode). */
+export function recordSession(label: string, score: number, total: number) {
+  write((d) => ({ ...d, sessions: [...d.sessions, { label, score, total, at: Date.now() }] }));
+}
+
 /** Counts towards the streak only when answered on the question's own (India-time) day. */
 export function recordQotd(date: string, mcqId: string) {
   if (date !== istDate(new Date())) return;

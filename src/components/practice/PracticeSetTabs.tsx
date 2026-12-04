@@ -37,7 +37,8 @@ export function PracticeSetTabs({ sections }: { sections: Section[] }) {
         ))}
       </div>
       <p className="mt-4 text-sm text-ink-400">
-        {current.name}: answer all {current.questions.length}, then submit to see the correct answers and explanations.
+        {current.name}: {current.questions.length} questions. In Tutor mode you check each answer as you go; in Exam mode you
+        see the answers after you submit.
       </p>
       <div className="mt-6" role="tabpanel">
         {/* The key resets the set when the tab changes. */}
