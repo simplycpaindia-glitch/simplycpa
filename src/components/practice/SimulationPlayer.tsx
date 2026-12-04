@@ -56,6 +56,11 @@ export function SimulationPlayer({ sim }: { sim: PublicSimulation }) {
   };
 
   const stacked = sim.columns.length === 2;
+  // Two answer columns (debit and credit) fit a phone screen; wider grids scroll sideways.
+  const narrow = sim.columns.length === 3;
+  // Partial credit, as on the exam: each answer cell counts on its own.
+  const cellsTotal = result ? result.rows.reduce((n, r) => n + r.cells.length, 0) : 0;
+  const cellsRight = result ? result.rows.reduce((n, r) => n + r.cells.filter((c) => c.correct).length, 0) : 0;
   const filled = answers.filter((row) => row.some((v) => v.trim() !== "")).length;
 
   const control = (cell: PublicCell, r: number, c: number, label: string) => {
@@ -125,11 +130,11 @@ export function SimulationPlayer({ sim }: { sim: PublicSimulation }) {
         </ol>
       ) : (
         <div className="overflow-x-auto rounded-lg border border-ink-950/10">
-          <table className="w-full min-w-[34rem] text-sm">
+          <table className={cn("w-full text-sm", narrow ? "sm:min-w-[34rem]" : "min-w-[34rem]")}>
             <thead className="bg-paper-100 text-left text-xs uppercase tracking-wide text-ink-400">
               <tr>
                 {sim.columns.map((h, i) => (
-                  <th key={h} scope="col" className={cn("px-3 py-2.5", i > 0 && "min-w-[8.5rem]")}>
+                  <th key={h} scope="col" className={cn("px-2 py-2.5 sm:px-3", i > 0 && (narrow ? "min-w-[6.5rem] sm:min-w-[8.5rem]" : "min-w-[8.5rem]"))}>
                     {h}
                   </th>
                 ))}
@@ -138,12 +143,12 @@ export function SimulationPlayer({ sim }: { sim: PublicSimulation }) {
             <tbody className="divide-y divide-ink-950/10">
               {sim.rows.map((row, r) => (
                 <tr key={r} className="align-top">
-                  <th scope="row" className="px-3 py-2.5 text-left font-medium text-ink-950">
+                  <th scope="row" className="px-2 py-2.5 text-left font-medium text-ink-950 sm:px-3">
                     {row.label}
                     {explanation(r)}
                   </th>
                   {row.cells.map((cell, c) => (
-                    <td key={c} className="px-3 py-2.5">
+                    <td key={c} className="px-2 py-2.5 sm:px-3">
                       {control(cell, r, c, row.label)}
                       {expected(r, c)}
                     </td>
@@ -159,9 +164,15 @@ export function SimulationPlayer({ sim }: { sim: PublicSimulation }) {
         {result ? (
           <div className="rounded-lg border border-ink-950/10 bg-paper-100 p-4">
             <p className="font-display text-lg font-medium text-ink-950">
-              {result.correct} of {result.total} right
-              {best !== null && best > result.correct && <span className="ml-2 text-sm font-normal text-ink-400">Your best: {best}</span>}
+              {cellsRight} of {cellsTotal} answers correct ({Math.round((cellsRight / cellsTotal) * 100)}%)
             </p>
+            {(cellsTotal > result.total || (best !== null && best > result.correct)) && (
+              <p className="mt-1 text-sm text-ink-400">
+                {cellsTotal > result.total && `${result.correct} of ${result.total} rows fully right`}
+                {cellsTotal > result.total && best !== null && best > result.correct && " · "}
+                {best !== null && best > result.correct && `Your best: ${best} ${cellsTotal > result.total ? "rows" : "right"}`}
+              </p>
+            )}
             <p className="mt-2 text-sm leading-relaxed text-ink-800">
               <span className="font-medium">Key point:</span> {result.takeaway}
             </p>

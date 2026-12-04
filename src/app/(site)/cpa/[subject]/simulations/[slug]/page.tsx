@@ -5,8 +5,7 @@ import { Clock } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 import { Container } from "@/components/ui/Container";
 import { Badge } from "@/components/ui/Badge";
-import { SimulationExhibits } from "@/components/practice/SimulationExhibits";
-import { SimulationPlayer } from "@/components/practice/SimulationPlayer";
+import { SimulationWorkspace } from "@/components/practice/SimulationWorkspace";
 import { allSimulations, getSimulation, getSimulations } from "@/lib/tbs";
 import { toPublic } from "@/lib/tbs/grade";
 import { FORMAT_LABEL } from "@/lib/tbs/types";
@@ -53,7 +52,7 @@ export default async function SimulationPage({ params }: PageProps<"/cpa/[subjec
   return (
     <>
       <div className="border-b border-ink-950/10 bg-paper-100 py-8">
-        <Container className="max-w-4xl">
+        <Container className="max-w-6xl">
           <div className="mb-4 flex flex-wrap items-center gap-2 text-xs text-ink-400">
             <Link href={`/cpa/${subject.slug}`} className="hover:text-ink-950">{subject.shortName}</Link>
             <span>/</span>
@@ -76,31 +75,9 @@ export default async function SimulationPage({ params }: PageProps<"/cpa/[subjec
         </Container>
       </div>
 
-      <Container className="max-w-4xl py-10">
-        <section aria-labelledby="scenario">
-          <h2 id="scenario" className="font-display text-xl font-medium text-ink-950">Scenario</h2>
-          <div className="mt-3 flex flex-col gap-3">
-            {sim.scenario.map((p, i) => (
-              <p key={i} className="leading-relaxed text-ink-800">{p}</p>
-            ))}
-          </div>
-        </section>
-
-        {sim.exhibits && sim.exhibits.length > 0 && (
-          <section aria-labelledby="exhibits" className="mt-8">
-            <h2 id="exhibits" className="font-display text-xl font-medium text-ink-950">Exhibits</h2>
-            <div className="mt-3">
-              <SimulationExhibits exhibits={sim.exhibits} />
-            </div>
-          </section>
-        )}
-
-        <section aria-labelledby="task" className="mt-8">
-          <h2 id="task" className="font-display text-xl font-medium text-ink-950">Your task</h2>
-          <div className="mt-3">
-            <SimulationPlayer sim={toPublic(sim)} />
-          </div>
-        </section>
+      <Container className="max-w-6xl py-8">
+        <h2 className="sr-only">Simulation</h2>
+        <SimulationWorkspace sim={toPublic(sim)} />
 
         <nav aria-label="More practice" className="mt-12 border-t border-ink-950/10 pt-6 text-sm">
           {siblings.length > 0 && (
