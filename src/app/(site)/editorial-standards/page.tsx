@@ -34,13 +34,13 @@ export default function EditorialStandardsPage() {
       <h2>Who writes our content</h2>
       <p>
         Study material, quick sheets, practice questions and articles on SimplyCPA are published by SimplyCPA as an
-        organisation, so they carry the byline &ldquo;SimplyCPA&rdquo;. SimplyCPA is an independent resource and is not
+        organization, so they carry the byline &ldquo;SimplyCPA&rdquo;. SimplyCPA is an independent resource and is not
         affiliated with the AICPA, NASBA, Prometric or any state board of accountancy.
       </p>
 
       <h2>What we write against</h2>
       <p>
-        We organise and write content against the AICPA&apos;s Uniform CPA Examination Blueprints — the official list of
+        We organize and write content against the AICPA&apos;s Uniform CPA Examination Blueprints — the official list of
         what each exam section tests — and NASBA&apos;s published guidance. Study topics are grouped by exam section and,
         where we&apos;ve mapped it, by Blueprint area.
       </p>
@@ -75,7 +75,7 @@ export default function EditorialStandardsPage() {
       <h2>Practice questions</h2>
       <p>
         Our MCQs are original questions written to match the style and reasoning level of the CPA Exam. They are not real
-        exam questions, unless a question is clearly labelled as an official AICPA released or sample question with its
+        exam questions, unless a question is clearly labeled as an official AICPA released or sample question with its
         source linked.
       </p>
 
@@ -85,7 +85,7 @@ export default function EditorialStandardsPage() {
         <li>
           If you spot an error or something out of date, email{" "}
           <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> or use the <Link href="/contact">contact page</Link>.
-          We prioritise anything that affects exam accuracy.
+          We prioritize anything that affects exam accuracy.
         </li>
       </ul>
 

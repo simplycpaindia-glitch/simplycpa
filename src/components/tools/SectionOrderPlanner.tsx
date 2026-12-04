@@ -204,7 +204,7 @@ export function SectionOrderPlanner() {
                   </li>
                 ))}
               </ol>
-              <p className="mt-4 text-xs text-ink-400">A starting point based on your answers, not a rule. Any order leads to the same licence.</p>
+              <p className="mt-4 text-xs text-ink-400">A starting point based on your answers, not a rule. Any order leads to the same license.</p>
             </>
           )}
           {Object.keys(answers).length > 0 && (

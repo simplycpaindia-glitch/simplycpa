@@ -147,7 +147,7 @@ ${sources([AICPA_SAS, PCAOB("AS 2301", "The Auditor's Responses to the Risks of 
     excerpt:
       "When analytical procedures are required, how substantive analytics are designed, the four factors that make them reliable, worked examples and the traps AUD questions set.",
     crux: [
-      "Meaning: Evaluating financial information by analysing plausible relationships among financial and non-financial data.",
+      "Meaning: Evaluating financial information by analyzing plausible relationships among financial and non-financial data.",
       "Required twice: In risk assessment (planning) and near the end of the audit to form an overall conclusion.",
       "Optional as substantive evidence: Substantive analytical procedures can replace or reduce tests of details when relationships are predictable.",
       "Four design factors: Suitability for the assertion, reliability of the data, precision of the expectation, and the threshold for an acceptable difference.",
@@ -228,7 +228,7 @@ ${sources([AICPA_SAS, PCAOB("AS 2305", "Substantive Analytical Procedures"), AIC
 <h2>Why ITGCs matter</h2>
 <p>IT general controls (ITGCs) support the continued functioning of application controls. The key ITGC domains are:</p>
 <ul>
-<li><strong>Program change management</strong> — changes are authorised, tested and approved before going live.</li>
+<li><strong>Program change management</strong> — changes are authorized, tested and approved before going live.</li>
 <li><strong>Logical access</strong> — users and privileged access are appropriate and reviewed.</li>
 <li><strong>Computer operations</strong> — job scheduling, backups and incident handling.</li>
 <li><strong>Program development</strong> — new systems are implemented with appropriate testing and data conversion.</li>
@@ -256,8 +256,8 @@ ${sources([AICPA_SAS, PCAOB("AS 2305", "Substantive Analytical Procedures"), AIC
 <h2>Spreadsheets and end-user computing</h2>
 <p>Spreadsheets used for calculations (reserves, fair value models, consolidation) fall outside ITGCs. The auditor tests controls over their use — version control, locked formulas, independent review — or tests the calculations directly.</p>
 
-<h2>Service organisations</h2>
-<p>If an automated control sits at a service organisation (a cloud payroll provider, for example), the auditor typically relies on a <a href="/blog/soc-type-1-vs-type-2-reports">SOC 1 Type 2 report</a> covering the control and checks complementary user entity controls at the client.</p>
+<h2>Service organizations</h2>
+<p>If an automated control sits at a service organization (a cloud payroll provider, for example), the auditor typically relies on a <a href="/blog/soc-type-1-vs-type-2-reports">SOC 1 Type 2 report</a> covering the control and checks complementary user entity controls at the client.</p>
 
 <p>This topic spans AUD and the ISC Discipline — see <a href="/cpa/aud/it-controls-in-audit">IT controls in an audit</a> and <a href="/cpa/isc/it-general-controls">ISC IT general controls</a>.</p>
 
@@ -295,10 +295,10 @@ ${sources([AICPA_SAS, PCAOB("AS 2201", "An Audit of Internal Control Over Financ
 <h2>What's inside a SOC report</h2>
 <ol>
 <li><strong>Independent service auditor's report</strong> — the opinion.</li>
-<li><strong>Management's assertion</strong> — the service organisation's own claims about the description and controls.</li>
+<li><strong>Management's assertion</strong> — the service organization's own claims about the description and controls.</li>
 <li><strong>Description of the system</strong> — services, infrastructure, software, people, procedures, data, the control objectives (SOC 1) or criteria (SOC 2), and complementary user entity controls.</li>
 <li><strong>Tests of controls and results</strong> (Type 2 only) — each control, the test performed and any deviations.</li>
-<li><strong>Other information</strong> provided by the service organisation, which is not covered by the opinion.</li>
+<li><strong>Other information</strong> provided by the service organization, which is not covered by the opinion.</li>
 </ol>
 
 <h2>Possible opinions</h2>
@@ -307,10 +307,10 @@ ${sources([AICPA_SAS, PCAOB("AS 2201", "An Audit of Internal Control Over Financ
 <h2>How a user auditor uses the report (AU-C 402)</h2>
 <ul>
 <li>Check the <strong>type</strong> — only Type 2 supports reliance on operating effectiveness.</li>
-<li>Check the <strong>period</strong> against the client's fiscal year. For gaps, obtain a <strong>bridge letter</strong> (a management representation from the service organisation that nothing has changed) and consider additional procedures.</li>
+<li>Check the <strong>period</strong> against the client's fiscal year. For gaps, obtain a <strong>bridge letter</strong> (a management representation from the service organization that nothing has changed) and consider additional procedures.</li>
 <li>Read the <strong>exceptions</strong> and assess their effect on the client's risk assessment.</li>
 <li>Test the <strong>complementary user entity controls (CUECs)</strong> at the client.</li>
-<li>Consider <strong>subservice organisations</strong> — whether they are carved out or included.</li>
+<li>Consider <strong>subservice organizations</strong> — whether they are carved out or included.</li>
 <li>Evaluate the <strong>service auditor's</strong> professional reputation and competence where relevant.</li>
 </ul>
 

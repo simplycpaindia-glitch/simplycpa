@@ -23,7 +23,7 @@ export function Tabs({
       if (hash && tabs.some((t) => t.id === hash)) setActive(hash);
     };
     fromHash();
-    // Also follow in-page links such as "Practise 10 MCQs" (href="#mcqs").
+    // Also follow in-page links such as "Practice 10 MCQs" (href="#mcqs").
     window.addEventListener("hashchange", fromHash);
     return () => window.removeEventListener("hashchange", fromHash);
     // eslint-disable-next-line react-hooks/exhaustive-deps

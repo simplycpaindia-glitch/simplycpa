@@ -20,7 +20,7 @@ export const examPosts: BlogSeed[] = [
       "Per section: The $268.59 exam fee, a board application fee ($96–$171) and NASBA's $460 India fee — roughly $825–$900 per section in total.",
       "First-time passes: Roughly $3,650–$4,000 for all four sections including evaluation fees, before any review course.",
       "Each retake: Repeats the section costs — about $825–$900 again.",
-      "After the exam: Ethics exam (most boards) and the licence fee — both set separately and vary by board.",
+      "After the exam: Ethics exam (most boards) and the license fee — both set separately and vary by board.",
     ],
     content: `
 <h2>One-time costs</h2>
@@ -60,7 +60,7 @@ NIES $250 + $96 + 4 × ($268.59 + $96 + $460) = $346 + $3,298 = <strong>about $3
 <li><strong>Score review</strong> — $240; <strong>score appeal</strong> — $550 plus $100 per item (not available in some boards).</li>
 <li><strong>Extra evaluation services</strong> — $135 to add new education within five years; $25 for a duplicate report after one year.</li>
 <li><strong>Review course and study materials</strong> — optional; free resources can cover much of the content.</li>
-<li><strong>Ethics exam and licence fee</strong> — set by the board (and, for the ethics course, its provider).</li>
+<li><strong>Ethics exam and license fee</strong> — set by the board (and, for the ethics course, its provider).</li>
 </ul>
 
 <h2>Compared with testing in the US</h2>
@@ -147,7 +147,7 @@ ${sources([NASBA_INTL, NASBA_STATES, NASBA_FAQ, NASBA_SCORES, AICPA_FAQ])}
 <li>Wait at least 24 hours.</li>
 <li>Book your appointment with Prometric, selecting the international version of your section.</li>
 </ol>
-<p>NASBA requires a valid passport or national ID card to apply for international testing, and a passport is required as primary identification at international test centres.</p>
+<p>NASBA requires a valid passport or national ID card to apply for international testing, and a passport is required as primary identification at international test centers.</p>
 
 <h2>International locations</h2>
 <p>NASBA currently lists 19 countries: Bahrain, Bermuda, Brazil, Egypt, England, Germany, India, Ireland, Israel, Japan, Jordan, Kuwait, Lebanon, Nepal, the Philippines, the Republic of Korea, Saudi Arabia, Scotland and the United Arab Emirates. International scores are released on the same timeline as US scores.</p>
@@ -165,7 +165,7 @@ ${sources([NASBA_INTL, NASBA_STATES, NASBA_FAQ, NASBA_SCORES, AICPA_FAQ])}
 </ul>
 
 <h2>Cost over four sections</h2>
-<p>4 × $460 = <strong>$1,840</strong> in international fees for first-time passes. Compare that with the cost of travelling to the US for four separate sittings — for most Indian candidates, testing in India is far cheaper.</p>
+<p>4 × $460 = <strong>$1,840</strong> in international fees for first-time passes. Compare that with the cost of traveling to the US for four separate sittings — for most Indian candidates, testing in India is far cheaper.</p>
 
 ${sources([NASBA_INTL, NASBA_FAQ, AICPA_FAQ, PROMETRIC_INTL])}
 `,
@@ -279,9 +279,9 @@ ${sources([NIES, NIES_FEES, ["NASBA — NIES policies", "https://nasba.org/produ
 <p>Most boards give you 30 months from your first passing score. Losing credit for a passed section means paying for it again — plan a realistic sequence. See <a href="/blog/far-vs-aud-vs-reg-which-to-start-with">which section to start with</a>.</p>
 
 <h2>9. Ask for employer support</h2>
-<p>Many Big Four, mid-tier and global capability centre employers reimburse exam fees or courses, give study leave, and — importantly for licensure — have licensed CPAs who can verify your experience.</p>
+<p>Many Big Four, mid-tier and global capability center employers reimburse exam fees or courses, give study leave, and — importantly for licensure — have licensed CPAs who can verify your experience.</p>
 
-<h2>10. Don't overpay for the licence</h2>
+<h2>10. Don't overpay for the license</h2>
 <p>Choose a board whose licensure route you can actually complete — including the 120-hours-plus-two-years pathway where adopted — so you don't need extra degrees later.</p>
 
 ${sources([NASBA_INTL, NASBA_FAQ, NASBA_STATES, NIES, AICPA_BLUEPRINTS, ["AICPA & CIMA — CPA Exam practice and preparation (sample tests)", "https://www.aicpa-cima.com/resources/landing/cpa-exam-practice-and-preparation"]])}
@@ -289,7 +289,7 @@ ${sources([NASBA_INTL, NASBA_FAQ, NASBA_STATES, NIES, AICPA_BLUEPRINTS, ["AICPA 
   },
   {
     slug: "us-cpa-exam-centres-in-india-booking",
-    title: "US CPA Exam Centres in India: Cities and Booking Process",
+    title: "US CPA Exam Centers in India: Cities and Booking Process",
     category: "Indian Students",
     excerpt:
       "The eight Indian cities where you can sit the CPA Exam, who can test in India, how to book an appointment, and what to expect on exam day.",
@@ -301,8 +301,8 @@ ${sources([NASBA_INTL, NASBA_FAQ, NASBA_STATES, NIES, AICPA_BLUEPRINTS, ["AICPA 
       "Exam day: Bring your passport (primary ID) and your NTS; names must match exactly.",
     ],
     content: `
-<h2>Test centre cities</h2>
-<p>NASBA lists Prometric test centres for the CPA Exam in eight Indian cities:</p>
+<h2>Test center cities</h2>
+<p>NASBA lists Prometric test centers for the CPA Exam in eight Indian cities:</p>
 <ul>
 <li>Ahmedabad</li>
 <li>Bangalore (Bengaluru)</li>
@@ -313,7 +313,7 @@ ${sources([NASBA_INTL, NASBA_FAQ, NASBA_STATES, NIES, AICPA_BLUEPRINTS, ["AICPA 
 <li>New Delhi</li>
 <li>Trivandrum (Thiruvananthapuram)</li>
 </ul>
-<p>Centre availability can change, so confirm the live list when you search for appointments on Prometric.</p>
+<p>Center availability can change, so confirm the live list when you search for appointments on Prometric.</p>
 
 <h2>Who can test in India</h2>
 <ul>
@@ -327,7 +327,7 @@ ${sources([NASBA_INTL, NASBA_FAQ, NASBA_STATES, NIES, AICPA_BLUEPRINTS, ["AICPA 
 <li>In the NASBA portal, register for international testing and pay $460 for the section.</li>
 <li>Wait at least 24 hours.</li>
 <li>On Prometric's website, choose India, select "Schedule", enter the section identification number from your NTS and the first four letters of your last name, and choose the international version of your section.</li>
-<li>Pick a centre, date and time, complete the booking, and save the confirmation number.</li>
+<li>Pick a center, date and time, complete the booking, and save the confirmation number.</li>
 </ol>
 <p>Book at least five days in advance; NASBA recommends 45 days. Core sections can be booked any month; BAR, ISC and TCP only in January, April, July and October.</p>
 
@@ -337,7 +337,7 @@ ${sources([NASBA_INTL, NASBA_FAQ, NASBA_STATES, NIES, AICPA_BLUEPRINTS, ["AICPA 
 <li>Your name must match your booking and NTS exactly.</li>
 <li>Arrive early as instructed in your confirmation; check-in includes identity checks and security screening.</li>
 <li>Each section lasts four hours; a standard 15-minute break is offered after the third testlet and doesn't count against your time.</li>
-<li>Problems at the centre should be reported to NASBA within five days of your exam.</li>
+<li>Problems at the center should be reported to NASBA within five days of your exam.</li>
 </ul>
 
 <h2>Planning around July 2027</h2>
@@ -374,7 +374,7 @@ ${sources([NASBA_INDIA, NASBA_INTL, NASBA_FAQ, AICPA_FAQ, PROMETRIC_INTL])}
 <li>Go to Prometric's CPA scheduling page and choose your country.</li>
 <li>Select "Schedule", enter the section identification number from your NTS and the first four letters of your last name.</li>
 <li>Confirm the section — for international testing, choose the version for your location.</li>
-<li>Pick a test centre, date and time.</li>
+<li>Pick a test center, date and time.</li>
 <li>Complete the booking and save your confirmation number.</li>
 </ol>
 
@@ -525,7 +525,7 @@ ${sources([AICPA_SCORING, NASBA_SCORES, NASBA_FAQ, AICPA_FAQ, AICPA_RELEASE])}
   },
   {
     slug: "passing-cpa-exam-vs-getting-cpa-licence",
-    title: "Passing the CPA Exam vs Getting a CPA Licence: What's the Difference?",
+    title: "Passing the CPA Exam vs Getting a CPA License: What's the Difference?",
     category: "CPA Basics",
     excerpt:
       "Passing all four sections doesn't make you a CPA. Here's what licensure adds — education, experience, ethics — how you can describe yourself before and after, and why it matters for Indian candidates.",
@@ -537,9 +537,9 @@ ${sources([AICPA_SCORING, NASBA_SCORES, NASBA_FAQ, AICPA_FAQ, AICPA_RELEASE])}
       "Time limits: Some boards require you to complete licensure within a set time after passing the exam.",
     ],
     content: `
-<h2>What the licence requires</h2>
+<h2>What the license requires</h2>
 <table>
-<thead><tr><th>Requirement</th><th>For the exam</th><th>For the licence</th></tr></thead>
+<thead><tr><th>Requirement</th><th>For the exam</th><th>For the license</th></tr></thead>
 <tbody>
 <tr><td>Education</td><td>Often 120 hours or a bachelor's, with set accounting and business credits</td><td>Traditionally 150 hours; or 120 hours plus two years' experience where the new pathway is in force</td></tr>
 <tr><td>Exam</td><td>Pass all four sections within the credit window</td><td>Completed</td></tr>
@@ -560,19 +560,19 @@ ${sources([AICPA_SCORING, NASBA_SCORES, NASBA_FAQ, AICPA_FAQ, AICPA_RELEASE])}
 <h2>Experience: the part to plan early</h2>
 <ul>
 <li>Boards set what counts — public accounting, industry, government or academia — and how it must be verified.</li>
-<li>The verifying CPA usually must hold an active licence; some boards require it to be from a US jurisdiction or the same state.</li>
+<li>The verifying CPA usually must hold an active license; some boards require it to be from a US jurisdiction or the same state.</li>
 <li>Some boards accept experience gained before, during or after the exam (New Hampshire's page notes this explicitly); others count it only after a point.</li>
-<li>For Indian candidates, working at a firm or global capability centre with US-licensed CPAs can make verification much easier.</li>
+<li>For Indian candidates, working at a firm or global capability center with US-licensed CPAs can make verification much easier.</li>
 </ul>
 
 <h2>Why licensure matters</h2>
 <ul>
-<li>The licence is what US clients, regulators and many employers ultimately require for senior roles.</li>
+<li>The license is what US clients, regulators and many employers ultimately require for senior roles.</li>
 <li>Only licensed CPAs at registered firms sign audit and attest reports.</li>
 <li>Under the new individual-based practice privilege, mobility between states depends on your own credentials — another reason to complete them.</li>
 </ul>
 
-<h2>Keeping the licence</h2>
+<h2>Keeping the license</h2>
 <p>Once licensed, CPAs must complete continuing professional education (CPE) — commonly around 40 hours a year or 120 hours over three years, including ethics — and renew with their board.</p>
 
 <p>See <a href="/blog/us-cpa-120-credits-vs-150-credits">120 vs 150 credits</a>.</p>
@@ -629,15 +629,15 @@ ${sources([["NASBA — How to get licensed", "https://nasba.org/licensure/gettin
 </ul>
 
 <h2>On-screen tools</h2>
-<p>The exam software includes a calculator, a spreadsheet tool, and access to authoritative literature for research tasks. Practise with the AICPA's free sample tests so the interface doesn't cost you time on exam day. See <a href="/blog/how-to-solve-cpa-task-based-simulations">how to solve TBSs</a>.</p>
+<p>The exam software includes a calculator, a spreadsheet tool, and access to authoritative literature for research tasks. Practice with the AICPA's free sample tests so the interface doesn't cost you time on exam day. See <a href="/blog/how-to-solve-cpa-task-based-simulations">how to solve TBSs</a>.</p>
 
 <h2>Language and delivery</h2>
-<p>The exam is offered only in English and only on computer, at Prometric centres in the US and in 19 international locations, including India.</p>
+<p>The exam is offered only in English and only on computer, at Prometric centers in the US and in 19 international locations, including India.</p>
 
 <h2>Coming in 2027</h2>
 <p>The CPA Exam moves to a new delivery platform in July 2027. NASBA says no exams will be administered from July 1 to July 11, 2027, with an adjusted schedule from July 12. The AICPA has also published 2027 blueprints — check them if you'll test next year.</p>
 
-${sources([AICPA_BLUEPRINTS, AICPA_SCORING, NASBA_FAQ, AICPA_FAQ, ["AICPA & CIMA — Practise with the CPA Exam sample tests", "https://www.aicpa-cima.com/resources/article/get-familiar-with-the-cpa-exam-by-practicing-with-our-sample-tests"]])}
+${sources([AICPA_BLUEPRINTS, AICPA_SCORING, NASBA_FAQ, AICPA_FAQ, ["AICPA & CIMA — Practice with the CPA Exam sample tests", "https://www.aicpa-cima.com/resources/article/get-familiar-with-the-cpa-exam-by-practicing-with-our-sample-tests"]])}
 `,
   },
 ];

@@ -179,7 +179,7 @@ const tcpSimulations1: Simulation[] = [
     title: "Which type of entity has this feature?",
     format: "classification",
     minutes: 8,
-    scenario: ["A founder is comparing ways to organise and tax a new business."],
+    scenario: ["A founder is comparing ways to organize and tax a new business."],
     instructions: "Select the type of entity that each feature describes.",
     columns: ["Feature", "Entity"],
     rows: [

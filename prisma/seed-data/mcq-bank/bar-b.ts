@@ -703,7 +703,7 @@ export const barBankB: McqBank = {
         ["$30", "Correct — the platform is an agent and recognizes its net fee."],
       ],
       3,
-      "An entity is a principal if it controls the good or service before it transfers to the customer. Indicators include primary responsibility for fulfilment, inventory risk and pricing discretion. Here the venue has all of them, so the platform is an agent and recognizes only its $30 commission.",
+      "An entity is a principal if it controls the good or service before it transfers to the customer. Indicators include primary responsibility for fulfillment, inventory risk and pricing discretion. Here the venue has all of them, so the platform is an agent and recognizes only its $30 commission.",
       "MEDIUM",
       "APPLICATION",
       ["principal versus agent"],

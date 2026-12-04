@@ -208,7 +208,7 @@ export const regTermsJ: GlossaryTerm[] = [
       "A void contract has no legal effect, such as one for an illegal purpose. A voidable contract is valid, but one party can choose to cancel it, for example because of being a minor, fraud, duress or undue influence.",
     takeaways: [
       "A minor can disaffirm a contract during minority and for a reasonable time after, but is liable for the reasonable value of necessaries.",
-      "A voidable contract can be ratified, after which it can't be cancelled.",
+      "A voidable contract can be ratified, after which it can't be canceled.",
       "An unenforceable contract, such as one that violates the statute of frauds, is valid but can't be enforced in court.",
     ],
     related: ["consideration", "statute-of-frauds", "ratification"],

@@ -11,8 +11,8 @@ import { INDIA_TEST_CITIES, INDIA_TEST_CITIES_SOURCE, PROMETRIC_LOCATOR, USD_INR
 const PATH = "/cpa-exam-centres-india";
 
 export const metadata: Metadata = {
-  title: "CPA Exam Centres in India (2026): Cities and Booking",
-  description: `The ${INDIA_TEST_CITIES.length} Indian cities where you can sit the US CPA Exam at a Prometric centre, how booking works, the India testing fee in rupees, and what to bring.`,
+  title: "CPA Exam Centers in India (2026): Cities and Booking",
+  description: `The ${INDIA_TEST_CITIES.length} Indian cities where you can sit the US CPA Exam at a Prometric center, how booking works, the India testing fee in rupees, and what to bring.`,
   alternates: { canonical: PATH },
 };
 
@@ -25,7 +25,7 @@ export default async function ExamCentresIndiaPage() {
   const steps = [
     { title: "Get your Notice to Schedule", body: "Apply to your chosen state board (through NASBA for most boards). Once you are approved and have paid for a section, you receive a Notice to Schedule (NTS) for it. How long it stays valid depends on your board." },
     { title: "Register and pay for testing in India", body: `Testing outside the United States has its own registration with NASBA, and an extra fee of ${formatUsd(fee)} (about ${formatInr(toInr(fee))}) per section, paid before you book. It is non-refundable.` },
-    { title: "Book a seat with Prometric", body: "Choose a city and date on Prometric's site. Popular centres and dates can fill up, so book as early as you can." },
+    { title: "Book a seat with Prometric", body: "Choose a city and date on Prometric's site. Popular centers and dates can fill up, so book as early as you can." },
     { title: "Sit the exam", body: "All six sections (FAR, AUD and REG, and the BAR, ISC and TCP Discipline sections) can be taken in India, with the same exam and scoring as in the United States." },
   ];
 
@@ -35,7 +35,7 @@ export default async function ExamCentresIndiaPage() {
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
       { "@type": "ListItem", position: 2, name: "CPA for Indians", item: `${SITE_URL}/indian-candidates` },
-      { "@type": "ListItem", position: 3, name: "CPA exam centres in India", item: `${SITE_URL}${PATH}` },
+      { "@type": "ListItem", position: 3, name: "CPA exam centers in India", item: `${SITE_URL}${PATH}` },
     ],
   };
 
@@ -47,11 +47,11 @@ export default async function ExamCentresIndiaPage() {
           <div className="mb-4 flex flex-wrap items-center gap-2 text-xs text-ink-400">
             <Link href="/indian-candidates" className="hover:text-ink-950">CPA for Indians</Link>
             <span>/</span>
-            <span className="text-ink-950">Exam centres in India</span>
+            <span className="text-ink-950">Exam centers in India</span>
           </div>
-          <h1 className="font-display text-4xl font-medium text-balance text-ink-950">CPA exam centres in India</h1>
+          <h1 className="font-display text-4xl font-medium text-balance text-ink-950">CPA exam centers in India</h1>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-400">
-            Where you can sit the US CPA Exam without travelling abroad, how booking works, and what it costs in rupees.
+            Where you can sit the US CPA Exam without traveling abroad, how booking works, and what it costs in rupees.
           </p>
         </Container>
       </div>
@@ -60,7 +60,7 @@ export default async function ExamCentresIndiaPage() {
         <div className="rounded-lg border-l-4 border-gold-500 bg-paper-100 p-5">
           <p className="text-xs font-semibold uppercase tracking-wide text-gold-700">In short</p>
           <p className="mt-2 leading-relaxed text-ink-950">
-            You can take every section of the US CPA Exam at Prometric centres in {INDIA_TEST_CITIES.length} Indian cities. You pay an
+            You can take every section of the US CPA Exam at Prometric centers in {INDIA_TEST_CITIES.length} Indian cities. You pay an
             extra international testing fee of {formatUsd(fee)} (about {formatInr(toInr(fee))}) for each section you sit in India.
           </p>
         </div>
@@ -86,9 +86,9 @@ export default async function ExamCentresIndiaPage() {
           <p className="mt-3 text-sm text-ink-400">
             As listed by{" "}
             <a href={INDIA_TEST_CITIES_SOURCE} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">NASBA</a>.
-            Centre addresses and seat availability are on{" "}
+            Center addresses and seat availability are on{" "}
             <a href={PROMETRIC_LOCATOR} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Prometric&apos;s CPA page</a>
-            ; check them when you book, because centres can change.
+            ; check them when you book, because centers can change.
           </p>
         </section>
 

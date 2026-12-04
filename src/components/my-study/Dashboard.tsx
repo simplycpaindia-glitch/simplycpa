@@ -31,7 +31,7 @@ export function Dashboard({ subjects }: { subjects: SubjectRef[] }) {
         <div className="mt-8 rounded-xl border border-gold-500/30 bg-gold-500/5 p-5 text-sm text-ink-800">
           <p className="font-medium text-ink-950">Nothing tracked yet</p>
           <p className="mt-1">
-            Open any topic, mark it as studied and practise its questions. Your progress, mistakes and saved topics
+            Open any topic, mark it as studied and practice its questions. Your progress, mistakes and saved topics
             build up here as you go. <Link href="/cpa" className="underline underline-offset-2">Browse topics</Link>
           </p>
         </div>

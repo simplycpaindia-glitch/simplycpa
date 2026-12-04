@@ -57,7 +57,7 @@ const CORE_TOOLS: Tool[] = [
   },
   {
     href: "/cpa-score-release-dates",
-    name: "Score Release Finder",
+    name: "Score Release Dates",
     blurb: "Enter a test date to see when the AICPA targets releasing your score.",
     stage: "Track",
   },
@@ -197,7 +197,7 @@ export const TOOLS: Tool[] = [...CORE_TOOLS, ...CALCULATORS];
 export const TOOL_STAGES: { stage: Tool["stage"]; title: string }[] = [
   { stage: "Decide", title: "Decide: is the CPA right for me, and how?" },
   { stage: "Plan", title: "Plan: cost and schedule" },
-  { stage: "Study", title: "Study: practise every day" },
+  { stage: "Study", title: "Study: practice every day" },
   { stage: "Track", title: "Track: dates and progress" },
   { stage: "Calculate", title: "Calculate: free accounting calculators" },
 ];

@@ -27,12 +27,12 @@ export function MistakeBookView({ subjects }: { subjects: SubjectRef[] }) {
 
   useEffect(() => {
     if (!hydrated || set !== null || !dueIds) return;
-    let cancelled = false;
+    let canceled = false;
     getReviewQuestions(dueIds.split(","))
-      .then((qs) => !cancelled && setSet(qs))
-      .catch(() => !cancelled && setError(true));
+      .then((qs) => !canceled && setSet(qs))
+      .catch(() => !canceled && setError(true));
     return () => {
-      cancelled = true;
+      canceled = true;
     };
   }, [hydrated, set, dueIds, setKey]);
 
@@ -93,7 +93,7 @@ export function MistakeBookView({ subjects }: { subjects: SubjectRef[] }) {
             {book.upcoming.length + book.cleared === 0
               ? "Nothing here yet. Questions you get wrong in topic practice, mocks or the Question of the Day will appear here."
               : "You're up to date. Come back when the next reviews are due."}{" "}
-            <Link href="/cpa" className="underline">Practise a topic</Link>.
+            <Link href="/cpa" className="underline">Practice a topic</Link>.
           </p>
         )}
       </section>

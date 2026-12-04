@@ -26,7 +26,7 @@ export function MobileNav({
         aria-label={open ? "Close menu" : "Open menu"}
         aria-expanded={open}
         onClick={() => setOpen((v) => !v)}
-        className="flex size-10 items-center justify-center rounded-md text-ink-950 hover:bg-ink-950/5"
+        className="flex size-11 items-center justify-center rounded-md text-ink-950 hover:bg-ink-950/5"
       >
         {open ? <X className="size-5" /> : <Menu className="size-5" />}
       </button>
@@ -61,7 +61,6 @@ export function MobileNav({
             <MobileLink href="/cpa" onClick={() => setOpen(false)}>MCQs</MobileLink>
             <MobileLink href="/quick-sheets" onClick={() => setOpen(false)}>Quick Sheets</MobileLink>
             <MobileLink href="/glossary/flashcards" onClick={() => setOpen(false)}>Flashcards</MobileLink>
-            <MobileLink href="/what-i-studied" onClick={() => setOpen(false)}>Study Wall</MobileLink>
           </MobileSection>
           <MobileSection title="Tools">
             <MobileLink href="/tools/cpa-eligibility-navigator" onClick={() => setOpen(false)}>Eligibility Navigator</MobileLink>
@@ -79,7 +78,7 @@ export function MobileNav({
             <MobileLink href="/indian-candidates" onClick={() => setOpen(false)}>Eligibility, Cost & Process</MobileLink>
             <MobileLink href="/state-boards" onClick={() => setOpen(false)}>CPA Requirements by State</MobileLink>
             <MobileLink href="/us-cpa-fees-in-inr" onClick={() => setOpen(false)}>CPA Fees in INR</MobileLink>
-            <MobileLink href="/cpa-exam-centres-india" onClick={() => setOpen(false)}>Exam Centres in India</MobileLink>
+            <MobileLink href="/cpa-exam-centres-india" onClick={() => setOpen(false)}>Exam Centers in India</MobileLink>
             <MobileLink href="/ca-vs-cpa" onClick={() => setOpen(false)}>CA vs CPA</MobileLink>
             <MobileLink href="/us-cpa-jobs-in-usa-for-indians" onClick={() => setOpen(false)}>CPA Jobs in the USA</MobileLink>
           </MobileSection>
@@ -102,7 +101,7 @@ export function MobileNav({
               My Progress
             </Button>
             <Button href="/start-here" variant="primary" onClick={() => setOpen(false)}>
-              Start Studying
+              Start here
             </Button>
           </div>
         </div>

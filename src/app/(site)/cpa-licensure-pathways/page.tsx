@@ -81,7 +81,7 @@ export default function PathwaysPage() {
         as="h1"
         eyebrow="CPA tracker"
         title="120 vs 150 hours: new CPA licensure pathways by state"
-        description="Most states are adding a route to a CPA licence that needs 120 credit hours plus more work experience, instead of 150 hours. Here's where each one stands."
+        description="Most states are adding a route to a CPA license that needs 120 credit hours plus more work experience, instead of 150 hours. Here's where each one stands."
       />
       <SourceNote
         sources={[
@@ -98,7 +98,7 @@ export default function PathwaysPage() {
       <section className="mt-10 max-w-3xl text-ink-800">
         <h2 className="font-display text-2xl font-medium text-ink-950">The three pathways</h2>
         <p className="mt-3">
-          In 2025 NASBA and the AICPA updated the model law for CPA licensing. It now recognises three routes, and every
+          In 2025 NASBA and the AICPA updated the model law for CPA licensing. It now recognizes three routes, and every
           one still requires passing the CPA Exam:
         </p>
         <ul className="mt-3 list-disc space-y-2 pl-5">
@@ -108,7 +108,7 @@ export default function PathwaysPage() {
         </ul>
         <p className="mt-3">
           States must pass their own laws to adopt the new route, and the details differ — some, like Alabama, moved the
-          education and experience rules out of the law and into board rules. <strong>These are routes to a licence.</strong>{" "}
+          education and experience rules out of the law and into board rules. <strong>These are routes to a license.</strong>{" "}
           They don&apos;t change the exam itself, and each board sets separately when you can sit for it.
         </p>
       </section>
@@ -161,7 +161,7 @@ export default function PathwaysPage() {
         <h2 className="font-display text-2xl font-medium text-ink-950">If you&apos;re in India</h2>
         <ul className="mt-4 list-disc space-y-2 pl-5">
           <li>
-            You apply through a US state board, and you can then sit the exam at a Prometric centre in India —{" "}
+            You apply through a US state board, and you can then sit the exam at a Prometric center in India —{" "}
             <strong>unless</strong> that board doesn&apos;t take part in international testing. According to NASBA, those are{" "}
             {noIndia.join(", ")}.
           </li>
@@ -174,8 +174,8 @@ export default function PathwaysPage() {
             board then decides whether you meet its education requirements.
           </li>
           <li>
-            The licence pathway matters after you pass. If you plan to work in the US, check the experience rules of the
-            state you&apos;d license in — and how your licence would be recognised in other states (see{" "}
+            The license pathway matters after you pass. If you plan to work in the US, check the experience rules of the
+            state you&apos;d license in — and how your license would be recognized in other states (see{" "}
             <a href="https://cpamobility.org/" target="_blank" rel="noopener noreferrer" className="underline">CPA Mobility</a>).
           </li>
         </ul>

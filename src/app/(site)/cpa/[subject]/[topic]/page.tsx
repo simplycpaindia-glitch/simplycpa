@@ -137,7 +137,7 @@ export default async function TopicPage({
                   href="#mcqs"
                   className="inline-flex h-9 items-center rounded-md border border-ink-950/20 px-4 text-sm font-medium text-ink-950 hover:border-ink-950/50"
                 >
-                  Practise {topic.mcqs.length} MCQs
+                  Practice {topic.mcqs.length} MCQs
                 </a>
               )}
             </div>
@@ -222,7 +222,7 @@ export default async function TopicPage({
     },
   ].filter(Boolean) as { id: string; label: string; content: React.ReactNode }[];
 
-  // Content is credited to SimplyCPA as an organisation (see /editorial-standards).
+  // Content is credited to SimplyCPA as an organization (see /editorial-standards).
   const updated = topic.studyMaterial?.updatedAt ?? topic.updatedAt;
   const jsonLd = [
     {

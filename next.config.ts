@@ -11,6 +11,8 @@ const nextConfig: NextConfig = {
     // CPA Radar became The CPA Pulse. In-page anchors (#update-…) survive the redirect.
     return [
       { source: "/radar", destination: "/pulse", permanent: true },
+      // The icon is generated (src/app/icon.tsx) at /icon; browsers and crawlers still ask for /favicon.ico.
+      { source: "/favicon.ico", destination: "/icon", permanent: true },
       // The study wall, sign-in and moderation are back (src/lib/community, Supabase only).
       // These old paths have new homes. Temporary redirects, so they can change again later.
       { source: "/register", destination: "/login", permanent: false },

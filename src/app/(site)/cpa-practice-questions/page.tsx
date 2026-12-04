@@ -44,7 +44,7 @@ export default async function PracticeQuestionsPage() {
               <Link href="/question-of-the-day/archive" className="font-medium text-ink-800 underline underline-offset-2">Past daily questions</Link>
             </li>
             <li>
-              <Link href="/cpa" className="font-medium text-ink-800 underline underline-offset-2">Practise by topic</Link>
+              <Link href="/cpa" className="font-medium text-ink-800 underline underline-offset-2">Practice by topic</Link>
             </li>
             <li>
               <Link href="/mini-mock" className="font-medium text-ink-800 underline underline-offset-2">Timed mini-mocks</Link>

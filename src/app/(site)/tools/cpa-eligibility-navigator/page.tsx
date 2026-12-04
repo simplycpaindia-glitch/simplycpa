@@ -34,7 +34,7 @@ export default function EligibilityNavigatorPage() {
             It cannot see your transcripts and it does not guarantee anything.
           </p>
           <p>
-            Board facts shown here are summarised from each board&apos;s page on{" "}
+            Board facts shown here are summarized from each board&apos;s page on{" "}
             <a href={BOARDS_SOURCE} target="_blank" rel="noopener noreferrer" className={link}>
               nasba.org
             </a>

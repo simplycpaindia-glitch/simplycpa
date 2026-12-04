@@ -1,5 +1,5 @@
 /**
- * State boards commonly considered by Indian candidates, summarised from each board's page
+ * State boards commonly considered by Indian candidates, summarized from each board's page
  * on nasba.org (checked October 2026; the same facts as the "Which state" blog post).
  * Pathway dates and India testing come from the licensure pathways tracker so the two
  * never disagree. "—" means the board's page doesn't say.

@@ -210,7 +210,7 @@ export const regTermsF: GlossaryTerm[] = [
     takeaways: [
       "It is submitted on Form 656 with an application fee and an initial payment, unless the taxpayer qualifies as low income.",
       "The taxpayer must have filed all required returns and be current on estimated payments.",
-      "Once accepted, the taxpayer must stay compliant for 5 years or the agreement can be cancelled.",
+      "Once accepted, the taxpayer must stay compliant for 5 years or the agreement can be canceled.",
     ],
     related: ["statute-of-limitations", "innocent-spouse-relief"],
     match: ["offer in compromise", "collectibility"],

@@ -35,7 +35,7 @@ export const taxPosts2: BlogSeed[] = [
       "Timing income and deductions, bunching, retirement and HSA contributions, harvesting gains and losses, gifting, Roth conversions and education savings — the planning ideas TCP tests, updated for 2026.",
     crux: [
       "Timing: Defer income and accelerate deductions when rates will be the same or lower next year; do the reverse when rates are rising or deductions will be worth more later.",
-      "Bunching: Itemising in alternate years — for example, doubling charitable gifts — can beat the standard deduction. From 2026, non-itemisers can also deduct up to $1,000 ($2,000 joint) of cash gifts.",
+      "Bunching: Itemizing in alternate years — for example, doubling charitable gifts — can beat the standard deduction. From 2026, non-itemizers can also deduct up to $1,000 ($2,000 joint) of cash gifts.",
       "Tax-advantaged savings: 401(k) up to $24,500 and IRA up to $7,500 in 2026, plus HSAs — deductions now, tax-free or tax-deferred growth.",
       "Investments: Harvest losses to offset gains (watch the 30-day wash sale rule); harvest gains in years when the 0% capital gains rate applies.",
       "Wealth transfer: Annual gift exclusion of $19,000 per recipient in 2026, a $15,000,000 estate exclusion, and stepped-up basis for inherited assets.",
@@ -52,12 +52,12 @@ export const taxPosts2: BlogSeed[] = [
 </ul>
 
 <h2>2. Bunching and the 2026 charitable rules</h2>
-<p>With a $32,200 joint standard deduction in 2026, many households gain nothing from itemising each year. Bunching two years of charitable gifts (or property tax payments, within the SALT cap) into one year can push itemised deductions above the standard deduction, with the standard deduction taken in the alternate year.</p>
+<p>With a $32,200 joint standard deduction in 2026, many households gain nothing from itemizing each year. Bunching two years of charitable gifts (or property tax payments, within the SALT cap) into one year can push itemized deductions above the standard deduction, with the standard deduction taken in the alternate year.</p>
 <p>From 2026, the OBBBA changes the arithmetic:</p>
 <ul>
-<li>Itemisers can deduct charitable contributions only to the extent they exceed <strong>0.5% of the contribution base</strong> (broadly, AGI).</li>
-<li>Non-itemisers can deduct up to <strong>$1,000</strong> ($2,000 joint) of cash gifts to qualifying charities. Gifts to donor-advised funds don't qualify.</li>
-<li>For taxpayers in the 37% bracket, the tax benefit of itemised deductions is capped.</li>
+<li>Itemizers can deduct charitable contributions only to the extent they exceed <strong>0.5% of the contribution base</strong> (broadly, AGI).</li>
+<li>Non-itemizers can deduct up to <strong>$1,000</strong> ($2,000 joint) of cash gifts to qualifying charities. Gifts to donor-advised funds don't qualify.</li>
+<li>For taxpayers in the 37% bracket, the tax benefit of itemized deductions is capped.</li>
 </ul>
 
 <h2>3. Retirement and health savings</h2>
@@ -70,7 +70,7 @@ export const taxPosts2: BlogSeed[] = [
 <h2>4. Investment planning</h2>
 <ul>
 <li><strong>Tax-loss harvesting</strong> — sell losers to offset gains and up to $3,000 of ordinary income; avoid buying substantially identical securities within 30 days before or after.</li>
-<li><strong>Gain harvesting</strong> — in a low-income year, realise long-term gains taxed at 0% and reset basis higher.</li>
+<li><strong>Gain harvesting</strong> — in a low-income year, realize long-term gains taxed at 0% and reset basis higher.</li>
 <li><strong>Asset location</strong> — hold tax-inefficient investments (taxable bonds) in tax-deferred accounts, and equities with qualified dividends in taxable accounts.</li>
 <li><strong>Qualified small business stock (Section 1202)</strong> — for stock issued after July 4, 2025, the OBBBA allows a 50%, 75% or 100% exclusion after three, four or five years.</li>
 </ul>
@@ -88,7 +88,7 @@ export const taxPosts2: BlogSeed[] = [
 </ul>
 
 <div class="callout callout-tip">
-<p><strong>Exam approach:</strong> TCP simulations often give a client's facts and ask for the strategy that minimises total tax over several years — always consider both this year and the reversal year.</p>
+<p><strong>Exam approach:</strong> TCP simulations often give a client's facts and ask for the strategy that minimizes total tax over several years — always consider both this year and the reversal year.</p>
 </div>
 
 <p>See also <a href="/blog/retirement-accounts-tax-planning-cpa-tcp">retirement accounts and tax planning</a> and <a href="/blog/charitable-contributions-itemized-deductions">charitable contributions and itemized deductions</a>.</p>
@@ -129,7 +129,7 @@ ${sources([IRS_2026, IRS_WFTC, IRS_RETIRE_2026, PUB("550", "Investment Income an
 <thead><tr><th>Situation</th><th>Adjustment</th><th>Benefit</th></tr></thead>
 <tbody>
 <tr><td>A partner buys an interest from another partner (Section 743(b))</td><td>The buyer gets a special basis adjustment to its share of inside basis</td><td>Extra depreciation, and less gain when the partnership sells appreciated assets</td></tr>
-<tr><td>The partnership distributes property and recognises gain, or a partner's basis in distributed property changes (Section 734(b))</td><td>Adjusts the basis of remaining partnership property</td><td>Keeps inside and outside basis aligned</td></tr>
+<tr><td>The partnership distributes property and recognizes gain, or a partner's basis in distributed property changes (Section 734(b))</td><td>Adjusts the basis of remaining partnership property</td><td>Keeps inside and outside basis aligned</td></tr>
 </tbody>
 </table>
 <p>A mandatory adjustment applies anyway if the partnership has a substantial built-in loss (over $250,000).</p>
@@ -139,8 +139,8 @@ ${sources([IRS_2026, IRS_WFTC, IRS_RETIRE_2026, PUB("550", "Investment Income an
 
 <h2>6. Mixing-bowl rules</h2>
 <ul>
-<li><strong>Section 704(c)(1)(B)</strong> — if contributed property with built-in gain is distributed to <em>another</em> partner within seven years, the contributor recognises the built-in gain.</li>
-<li><strong>Section 737</strong> — if the contributor receives <em>other</em> property within seven years, it recognises gain up to the lesser of the excess distribution or the remaining built-in gain.</li>
+<li><strong>Section 704(c)(1)(B)</strong> — if contributed property with built-in gain is distributed to <em>another</em> partner within seven years, the contributor recognizes the built-in gain.</li>
+<li><strong>Section 737</strong> — if the contributor receives <em>other</em> property within seven years, it recognizes gain up to the lesser of the excess distribution or the remaining built-in gain.</li>
 </ul>
 
 <h2>7. Guaranteed payments vs allocations</h2>
@@ -211,21 +211,21 @@ ${sources([["IRS — S corporation compensation and medical insurance issues", "
     title: "Tax Consequences of Property Sales and Exchanges",
     category: "Tax",
     excerpt:
-      "Amount realised, adjusted basis, realised vs recognised gain, and character — capital, Section 1231 and ordinary — including depreciation recapture, the five-year lookback, installment sales and related-party losses.",
+      "Amount realized, adjusted basis, realized vs recognized gain, and character — capital, Section 1231 and ordinary — including depreciation recapture, the five-year lookback, installment sales and related-party losses.",
     crux: [
-      "Gain or loss: Amount realised (cash + fair value of property received + liabilities relieved − selling costs) minus adjusted basis.",
+      "Gain or loss: Amount realized (cash + fair value of property received + liabilities relieved − selling costs) minus adjusted basis.",
       "Character: Capital assets give capital gain or loss; business property held over a year is Section 1231; inventory and recapture give ordinary income.",
       "Section 1231: Net gains are long-term capital gains; net losses are ordinary — the best of both worlds, subject to a five-year lookback for prior net losses.",
       "Recapture: Section 1245 makes all depreciation on equipment ordinary income; real property depreciation is taxed at up to 25% for individuals (unrecaptured Section 1250 gain).",
       "Deferral and disallowance: Installment sales spread gain over collections (but recapture is taxed in year one); losses on sales to related parties are disallowed.",
     ],
     content: `
-<h2>Step 1: compute realised gain or loss</h2>
-<p><strong>Amount realised</strong> = cash received + fair market value of property received + liabilities assumed by the buyer − selling expenses.</p>
+<h2>Step 1: compute realized gain or loss</h2>
+<p><strong>Amount realized</strong> = cash received + fair market value of property received + liabilities assumed by the buyer − selling expenses.</p>
 <p><strong>Adjusted basis</strong> = original cost + capital improvements − depreciation (and other basis reductions).</p>
 
-<h2>Step 2: is the gain recognised?</h2>
-<p>Realised gains are recognised unless a nonrecognition provision applies — like-kind exchanges (Section 1031), involuntary conversions (Section 1033), contributions to partnerships (Section 721) or corporations (Section 351), or the home-sale exclusion (Section 121).</p>
+<h2>Step 2: is the gain recognized?</h2>
+<p>Realized gains are recognized unless a nonrecognition provision applies — like-kind exchanges (Section 1031), involuntary conversions (Section 1033), contributions to partnerships (Section 721) or corporations (Section 351), or the home-sale exclusion (Section 121).</p>
 
 <h2>Step 3: determine the character</h2>
 <table>
@@ -259,7 +259,7 @@ If it had sold for $50,000: gain $20,000, all ordinary recapture.</p>
 </ol>
 
 <h2>Installment sales (Section 453)</h2>
-<p>When at least one payment is received after the year of sale, gain is generally recognised as payments are collected: gross profit percentage × payments received. Depreciation recapture, however, is recognised in full in the year of sale. Dealers and sales of inventory can't use the method.</p>
+<p>When at least one payment is received after the year of sale, gain is generally recognized as payments are collected: gross profit percentage × payments received. Depreciation recapture, however, is recognized in full in the year of sale. Dealers and sales of inventory can't use the method.</p>
 
 <h2>Related parties (Section 267)</h2>
 <p>Losses on sales to related parties (family members, controlled entities) are disallowed. If the buyer later sells at a gain, it can reduce that gain by the disallowed loss.</p>
@@ -464,7 +464,7 @@ ${sources([PUB("536", "Net Operating Losses (NOLs) for Individuals, Estates, and
       "Medical: Deductible only above 7.5% of AGI.",
       "State and local taxes (SALT): Capped at $40,400 for 2026 ($20,200 married filing separately), phasing down for high incomes but not below $10,000.",
       "Mortgage interest: On up to $750,000 of acquisition debt; home equity interest only if the loan was used to buy, build or improve the home.",
-      "Charitable: Cash to public charities up to 60% of AGI; appreciated property generally 30%. From 2026, only gifts above 0.5% of the contribution base are deductible, and non-itemisers get up to $1,000 ($2,000 joint).",
+      "Charitable: Cash to public charities up to 60% of AGI; appreciated property generally 30%. From 2026, only gifts above 0.5% of the contribution base are deductible, and non-itemizers get up to $1,000 ($2,000 joint).",
       "Substantiation: A written acknowledgment for gifts of $250 or more; Form 8283 for non-cash gifts over $500; a qualified appraisal for most non-cash gifts over $5,000.",
     ],
     content: `
@@ -496,13 +496,13 @@ ${sources([PUB("536", "Net Operating Losses (NOLs) for Individuals, Estates, and
 
 <h2>What changed in 2026</h2>
 <ul>
-<li><strong>0.5% floor</strong> — itemisers can deduct charitable contributions only to the extent they exceed 0.5% of their contribution base.</li>
-<li><strong>Non-itemiser deduction</strong> — up to $1,000 ($2,000 joint) of cash gifts to qualifying public charities, even when taking the standard deduction. Gifts to donor-advised funds and supporting organisations don't qualify.</li>
-<li><strong>Cap on the benefit for top earners</strong> — the OBBBA limits the tax benefit of itemised deductions for taxpayers in the 37% bracket.</li>
+<li><strong>0.5% floor</strong> — itemizers can deduct charitable contributions only to the extent they exceed 0.5% of their contribution base.</li>
+<li><strong>Non-itemizer deduction</strong> — up to $1,000 ($2,000 joint) of cash gifts to qualifying public charities, even when taking the standard deduction. Gifts to donor-advised funds and supporting organizations don't qualify.</li>
+<li><strong>Cap on the benefit for top earners</strong> — the OBBBA limits the tax benefit of itemized deductions for taxpayers in the 37% bracket.</li>
 </ul>
 
 <div class="callout callout-example">
-<p><strong>Example:</strong> A couple with AGI of $200,000 gives $9,000 in cash to public charities in 2026. The 0.5% floor is $1,000, so <strong>$8,000</strong> is deductible if they itemise. With SALT of $18,000 and mortgage interest of $9,000, their itemised deductions are $35,000 — above the $32,200 standard deduction, so itemising saves tax on an extra $2,800.</p>
+<p><strong>Example:</strong> A couple with AGI of $200,000 gives $9,000 in cash to public charities in 2026. The 0.5% floor is $1,000, so <strong>$8,000</strong> is deductible if they itemize. With SALT of $18,000 and mortgage interest of $9,000, their itemized deductions are $35,000 — above the $32,200 standard deduction, so itemizing saves tax on an extra $2,800.</p>
 </div>
 
 <h2>Substantiation</h2>
@@ -544,7 +544,7 @@ A deduction is worth more to higher-bracket taxpayers; a credit is worth the sam
 <h2>Types of deductions</h2>
 <ul>
 <li><strong>Above-the-line</strong> (adjustments to income) reduce AGI — and lower AGI can unlock other benefits that phase out with income.</li>
-<li><strong>Below-the-line</strong> deductions (standard or itemised, QBI, and the 2025–2028 deductions for tips, overtime, car loan interest and seniors) reduce taxable income but not AGI.</li>
+<li><strong>Below-the-line</strong> deductions (standard or itemized, QBI, and the 2025–2028 deductions for tips, overtime, car loan interest and seniors) reduce taxable income but not AGI.</li>
 </ul>
 
 <h2>Main individual credits</h2>
@@ -565,7 +565,7 @@ A deduction is worth more to higher-bracket taxpayers; a credit is worth the sam
 <p>The OBBBA ended several clean energy credits: the residential clean energy and energy-efficient home improvement credits for property and expenditures after 2025, and clean vehicle credits for vehicles acquired after September 30, 2025.</p>
 
 <h2>Foreign tax credit vs deduction</h2>
-<p>A US citizen or resident who pays income tax in India on Indian-source income (rent, interest, salary) can usually choose a <strong>credit</strong> (Form 1116) or an itemised <strong>deduction</strong> for that tax. The credit is almost always better. It's limited to the US tax attributable to foreign-source income in each category; excess credits carry back one year and forward ten. The US–India tax treaty also sets rules for which country taxes which income first.</p>
+<p>A US citizen or resident who pays income tax in India on Indian-source income (rent, interest, salary) can usually choose a <strong>credit</strong> (Form 1116) or an itemized <strong>deduction</strong> for that tax. The credit is almost always better. It's limited to the US tax attributable to foreign-source income in each category; excess credits carry back one year and forward ten. The US–India tax treaty also sets rules for which country taxes which income first.</p>
 
 <h2>Planning with credits and deductions</h2>
 <ul>
@@ -596,7 +596,7 @@ ${sources([PUB("17", "Your Federal Income Tax"), PUB("970", "Tax Benefits for Ed
 <thead><tr><th>REG content areas</th><th>TCP content areas</th></tr></thead>
 <tbody>
 <tr><td>Ethics, professional responsibilities and federal tax procedures</td><td>Tax compliance and planning for individuals and personal financial planning</td></tr>
-<tr><td>Business law</td><td>Entity tax compliance (C corporations, S corporations, partnerships, trusts, exempt organisations)</td></tr>
+<tr><td>Business law</td><td>Entity tax compliance (C corporations, S corporations, partnerships, trusts, exempt organizations)</td></tr>
 <tr><td>Federal taxation of property transactions</td><td>Entity tax planning (formation, operation, distributions, liquidation)</td></tr>
 <tr><td>Federal taxation of individuals</td><td>Property transactions (disposition of assets)</td></tr>
 <tr><td>Federal taxation of entities (including tax preparation)</td><td></td></tr>

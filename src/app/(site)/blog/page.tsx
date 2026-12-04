@@ -7,7 +7,7 @@ import { formatDate } from "@/lib/utils";
 import { blogCategorySlug } from "@/lib/blog";
 
 export const metadata: Metadata = {
-  title: "US CPA Knowledge Centre: Auditing, FAR Concepts, Exam Guides and Careers",
+  title: "US CPA Knowledge Center: Auditing, FAR Concepts, Exam Guides and Careers",
   description:
     "Plain-English explainers on auditing, US GAAP and tax concepts, CPA exam guides, fees, eligibility and careers — written for Indian candidates and sourced from official bodies.",
   alternates: { canonical: "/blog" },
@@ -24,7 +24,7 @@ export default async function BlogIndexPage() {
     <Container className="py-16">
       <SectionHeading
         as="h1"
-        eyebrow="Knowledge Centre"
+        eyebrow="Knowledge Center"
         title="Articles"
         description="Concepts explained, exam strategy, eligibility and careers. Filter by category or search for a topic."
       />

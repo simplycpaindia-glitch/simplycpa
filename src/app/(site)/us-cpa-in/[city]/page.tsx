@@ -25,7 +25,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
     <GuideView
       guide={cityGuide(c)}
       path={`/us-cpa-in/${c.slug}`}
-      crumbs={[{ name: "CPA exam centres in India", href: "/cpa-exam-centres-india" }]}
+      crumbs={[{ name: "CPA exam centers in India", href: "/cpa-exam-centres-india" }]}
     />
   );
 }

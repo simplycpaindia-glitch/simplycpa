@@ -140,7 +140,7 @@ export default function PassRatesPage() {
           <li>
             Pass rates describe everyone who sat a section, not you. Use them to plan how much time each section needs —
             the <Link href="/cpa" className="underline">topic-by-topic study material</Link> and{" "}
-            <Link href="/quick-sheets" className="underline">quick sheets</Link> are organised by section.
+            <Link href="/quick-sheets" className="underline">quick sheets</Link> are organized by section.
           </li>
         </ul>
       </section>

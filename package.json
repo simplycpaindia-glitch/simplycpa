@@ -10,6 +10,7 @@
     "postinstall": "prisma generate",
     "mcq:validate": "tsx prisma/validate-mcq-bank.ts",
     "content:check": "tsx prisma/check-abbreviations.ts",
+    "content:spelling": "tsx scripts/check-spelling.ts",
     "test:trackers": "tsx prisma/test-trackers.ts",
     "test:learning": "tsx prisma/test-learning.ts",
     "test:tbs": "tsx prisma/test-tbs.ts",

@@ -50,7 +50,7 @@ export default async function FaqPage() {
       <JsonLd data={jsonLd} />
       <SectionHeading
         as="h1"
-        eyebrow="Knowledge Centre"
+        eyebrow="Knowledge Center"
         title="Frequently asked questions"
         description={`${faqs.length} plain-English answers, grouped by subject. Search them all, or pick a category. Where an answer depends on your state board, it says so and points you to the official source.`}
       />

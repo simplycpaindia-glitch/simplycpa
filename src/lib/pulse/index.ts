@@ -7,6 +7,15 @@ export * from "./types";
 /** All articles, newest first. Stories published on the same day keep their order in articles.ts (most important first). */
 export const pulseArticles: PulseArticle[] = [...LATE_NOVEMBER_2026, ...PULSE_ARTICLES].sort((a, b) => b.published.localeCompare(a.published));
 
+// Two stories with one slug means one of them can never be opened (and the home page links both to the same page).
+{
+  const seen = new Set<string>();
+  for (const a of pulseArticles) {
+    if (seen.has(a.slug)) throw new Error(`Duplicate Pulse slug: ${a.slug}`);
+    seen.add(a.slug);
+  }
+}
+
 export const getPulseArticle = (slug: string) => pulseArticles.find((a) => a.slug === slug);
 
 export const pulseCategory = (slug: PulseCategorySlug) => PULSE_CATEGORIES.find((c) => c.slug === slug)!;

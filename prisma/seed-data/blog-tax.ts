@@ -5,7 +5,7 @@ import { sources } from "./blog-keywords";
  * REG federal tax explainers. Figures come from IRS publications, news releases and
  * Rev. Proc. 2025-32 (2026 inflation adjustments, reflecting the One, Big, Beautiful
  * Bill Act — which the IRS now calls the "Working Families Tax Cuts"). Every 2026
- * figure is labelled; candidates should confirm which tax year their exam window tests.
+ * figure is labeled; candidates should confirm which tax year their exam window tests.
  */
 
 const IRS_2026: [string, string] = [
@@ -105,8 +105,8 @@ ${sources([IRS_2026, IRS_WFTC, PUB("17", "Your Federal Income Tax"), AICPA_BLUEP
       "Five statuses: Single, married filing jointly, married filing separately, head of household and qualifying surviving spouse.",
       "Marital status: Determined on the last day of the tax year — married on December 31 means married for the whole year.",
       "2026 standard deduction: $16,100 single or MFS, $32,200 joint or qualifying surviving spouse, $24,150 head of household; plus $1,650 for each spouse 65+ or blind ($2,050 if unmarried).",
-      "Senior deduction: An extra $6,000 per person aged 65+ for 2025–2028, phasing out above $75,000 MAGI ($150,000 joint) — available whether or not you itemise.",
-      "Restrictions: If one spouse filing separately itemises, the other must too; nonresident aliens generally can't take the standard deduction (students and business apprentices from India are a treaty exception).",
+      "Senior deduction: An extra $6,000 per person aged 65+ for 2025–2028, phasing out above $75,000 MAGI ($150,000 joint) — available whether or not you itemize.",
+      "Restrictions: If one spouse filing separately itemizes, the other must too; nonresident aliens generally can't take the standard deduction (students and business apprentices from India are a treaty exception).",
     ],
     content: `
 <h2>The five filing statuses</h2>
@@ -137,7 +137,7 @@ ${sources([IRS_2026, IRS_WFTC, PUB("17", "Your Federal Income Tax"), AICPA_BLUEP
 </ul>
 
 <h2>The senior deduction (2025–2028)</h2>
-<p>The OBBBA added a separate deduction of <strong>$6,000</strong> for each individual aged 65 or older by the end of the year ($12,000 if both spouses qualify). It's in addition to the additional standard deduction above, is available to itemisers and non-itemisers, and phases out for modified AGI above $75,000 ($150,000 for joint filers). A Social Security number is required, and married couples must file jointly.</p>
+<p>The OBBBA added a separate deduction of <strong>$6,000</strong> for each individual aged 65 or older by the end of the year ($12,000 if both spouses qualify). It's in addition to the additional standard deduction above, is available to itemizers and non-itemizers, and phases out for modified AGI above $75,000 ($150,000 for joint filers). A Social Security number is required, and married couples must file jointly.</p>
 
 <div class="callout callout-example">
 <p><strong>Example:</strong> A married couple, both 67, file jointly with AGI of $90,000 in 2026. Standard deduction = $32,200 + 2 × $1,650 = $35,500. Senior deduction = 2 × $6,000 = $12,000 (no phase-out, since MAGI is below $150,000). Total deductions = <strong>$47,500</strong>; taxable income = $42,500 before any other deductions.</p>
@@ -145,7 +145,7 @@ ${sources([IRS_2026, IRS_WFTC, PUB("17", "Your Federal Income Tax"), AICPA_BLUEP
 
 <h2>Who can't use the standard deduction</h2>
 <ul>
-<li>A married person filing separately whose spouse itemises.</li>
+<li>A married person filing separately whose spouse itemizes.</li>
 <li>A nonresident alien, or a dual-status alien for the year. IRS Publication 519 notes an exception: students and business apprentices eligible under Article 21(2) of the US–India income tax treaty may claim the standard deduction.</li>
 <li>An individual filing a return for less than 12 months because of a change in accounting period.</li>
 </ul>
@@ -234,7 +234,7 @@ ${sources([PUB("17", "Your Federal Income Tax"), IRS_2026, ["IRS — Federal inc
       "Why taxable income differs from book income — depreciation, bad debts, accruals, meals, fines, municipal interest, goodwill — and how Schedules M-1 and M-3 reconcile them.",
     crux: [
       "Different rulebooks: Book income follows US GAAP to inform investors; taxable income follows the Internal Revenue Code to raise revenue.",
-      "Temporary differences: Timing only — depreciation, bad debts, warranty accruals, prepaid income, goodwill amortisation.",
+      "Temporary differences: Timing only — depreciation, bad debts, warranty accruals, prepaid income, goodwill amortization.",
       "Permanent differences: Never reverse — municipal bond interest, fines and penalties, the non-deductible half of business meals, federal income tax expense.",
       "Reconciliation: Corporations reconcile book to taxable income on Schedule M-1, or the more detailed Schedule M-3 if total assets are $10 million or more.",
       "Why it matters: The same differences drive deferred tax assets and liabilities in FAR.",
@@ -248,8 +248,8 @@ ${sources([PUB("17", "Your Federal Income Tax"), IRS_2026, ["IRS — Federal inc
 <tr><td>Bad debts</td><td>Allowance (expected credit losses)</td><td>Direct write-off when the debt becomes worthless</td><td>Temporary</td></tr>
 <tr><td>Warranty costs</td><td>Accrued when sales are made</td><td>Deducted when paid</td><td>Temporary</td></tr>
 <tr><td>Prepaid (advance) income</td><td>Deferred until earned</td><td>Generally taxed when received, with a limited one-year deferral for accrual-method taxpayers</td><td>Temporary</td></tr>
-<tr><td>Goodwill (acquired in an asset purchase)</td><td>Not amortised (public companies); tested for impairment</td><td>Amortised over 15 years (Section 197)</td><td>Temporary</td></tr>
-<tr><td>Domestic research and experimental costs</td><td>Expensed</td><td>Deductible currently for tax years beginning after December 31, 2024 (Section 174A), or amortised if elected</td><td>Largely aligned again</td></tr>
+<tr><td>Goodwill (acquired in an asset purchase)</td><td>Not amortized (public companies); tested for impairment</td><td>Amortized over 15 years (Section 197)</td><td>Temporary</td></tr>
+<tr><td>Domestic research and experimental costs</td><td>Expensed</td><td>Deductible currently for tax years beginning after December 31, 2024 (Section 174A), or amortized if elected</td><td>Largely aligned again</td></tr>
 <tr><td>Municipal bond interest</td><td>Income</td><td>Excluded</td><td>Permanent</td></tr>
 <tr><td>Fines and penalties paid to a government</td><td>Expense</td><td>Not deductible</td><td>Permanent</td></tr>
 <tr><td>Business meals</td><td>Expense</td><td>Generally 50% deductible</td><td>Permanent</td></tr>
@@ -338,7 +338,7 @@ Net short-term = $5,000 loss. Net long-term = $2,000 gain. Overall = $3,000 net 
 <li><strong>Net investment income tax</strong> — an extra 3.8% if modified AGI exceeds $200,000 single or $250,000 joint (not indexed).</li>
 </ul>
 
-<h2>Basis rules worth memorising</h2>
+<h2>Basis rules worth memorizing</h2>
 <table>
 <thead><tr><th>How acquired</th><th>Basis</th><th>Holding period</th></tr></thead>
 <tbody>
@@ -381,11 +381,11 @@ ${sources([["IRS — Topic No. 409, Capital gains and losses", "https://www.irs.
 
 <h2>Contributions (Section 721)</h2>
 <ul>
-<li>No gain or loss is recognised when property is contributed in exchange for a partnership interest.</li>
+<li>No gain or loss is recognized when property is contributed in exchange for a partnership interest.</li>
 <li><strong>Inside basis</strong>: the partnership's basis in the property equals the partner's adjusted basis (Section 723), and its holding period tacks.</li>
 <li><strong>Outside basis</strong>: the partner's basis in the interest equals cash plus the adjusted basis of property contributed (Section 722).</li>
 <li><strong>Exceptions:</strong> contributing <em>services</em> for a capital interest is taxable compensation; and if a partner is relieved of liabilities exceeding its basis, the excess is gain.</li>
-<li>Built-in gain or loss on contributed property is allocated back to the contributing partner when recognised (Section 704(c)).</li>
+<li>Built-in gain or loss on contributed property is allocated back to the contributing partner when recognized (Section 704(c)).</li>
 </ul>
 
 <h2>Liabilities (Section 752)</h2>
@@ -393,7 +393,7 @@ ${sources([["IRS — Topic No. 409, Capital gains and losses", "https://www.irs.
 
 <div class="callout callout-example">
 <p><strong>Example — contribution with a mortgage:</strong> A contributes land (basis $40,000, fair value $100,000) subject to a $30,000 mortgage to a new partnership for a 25% interest. The partnership assumes the mortgage.<br>
-A's outside basis = $40,000 − $30,000 (liability relieved) + 25% × $30,000 (A's share of the partnership's new liability) = <strong>$17,500</strong>. Because the net relief ($22,500) doesn't exceed A's basis, no gain is recognised.</p>
+A's outside basis = $40,000 − $30,000 (liability relieved) + 25% × $30,000 (A's share of the partnership's new liability) = <strong>$17,500</strong>. Because the net relief ($22,500) doesn't exceed A's basis, no gain is recognized.</p>
 </div>
 
 <h2>Adjusting outside basis each year</h2>
@@ -449,7 +449,7 @@ ${sources([PUB("541", "Partnerships"), ["IRS — Instructions for Form 1065", "h
 <ul>
 <li>Domestic corporation (or an LLC that elects to be taxed as a corporation).</li>
 <li><strong>No more than 100 shareholders</strong> — members of a family can elect to be treated as one.</li>
-<li><strong>Eligible shareholders only</strong>: individuals who are US citizens or residents, estates, certain trusts and certain exempt organisations. <strong>Nonresident aliens can't be shareholders</strong> — an important point for founders living in India.</li>
+<li><strong>Eligible shareholders only</strong>: individuals who are US citizens or residents, estates, certain trusts and certain exempt organizations. <strong>Nonresident aliens can't be shareholders</strong> — an important point for founders living in India.</li>
 <li><strong>One class of stock</strong> — differences in voting rights alone are allowed.</li>
 <li>File <strong>Form 2553</strong>, signed by all shareholders, by the 15th day of the third month of the tax year for which it's to take effect (relief is available for late elections).</li>
 </ul>
@@ -487,7 +487,7 @@ Deductible loss (subject to at-risk and passive rules) = <strong>$23,000</strong
 
 <h2>Corporate-level taxes</h2>
 <ul>
-<li><strong>Built-in gains tax</strong> — a former C corporation pays tax at 21% on net built-in gains recognised within five years of converting.</li>
+<li><strong>Built-in gains tax</strong> — a former C corporation pays tax at 21% on net built-in gains recognized within five years of converting.</li>
 <li><strong>Excess passive investment income tax</strong> — applies if the company has accumulated E&amp;P and passive income above 25% of gross receipts. Three consecutive years can terminate the election.</li>
 </ul>
 
@@ -508,9 +508,9 @@ ${sources([["IRS — Instructions for Form 1120-S", "https://www.irs.gov/instruc
     crux: [
       "Rate: A flat 21% on taxable income, reported on Form 1120 (due the 15th day of the fourth month after year-end).",
       "Special deductions: The dividends received deduction (50%, 65% or 100% depending on ownership) and limits on charitable contributions (10% of taxable income, with a new 1% floor from 2026).",
-      "Business interest: Generally limited to 30% of adjusted taxable income, which is again computed before depreciation and amortisation for tax years beginning after 2024.",
+      "Business interest: Generally limited to 30% of adjusted taxable income, which is again computed before depreciation and amortization for tax years beginning after 2024.",
       "Distributions: Taxed as dividends to the extent of current and accumulated earnings and profits, then a return of basis, then capital gain.",
-      "Property distributions: The corporation recognises gain (but not loss) as if it sold the property at fair market value.",
+      "Property distributions: The corporation recognizes gain (but not loss) as if it sold the property at fair market value.",
     ],
     content: `
 <h2>Computing corporate taxable income</h2>
@@ -539,7 +539,7 @@ ${sources([["IRS — Instructions for Form 1120-S", "https://www.irs.gov/instruc
 <h2>Other limits</h2>
 <ul>
 <li><strong>Charitable contributions</strong>: limited to 10% of taxable income. For tax years beginning after December 31, 2025, the OBBBA allows a deduction only for contributions exceeding 1% of taxable income. Excess contributions carry forward five years.</li>
-<li><strong>Business interest (Section 163(j))</strong>: limited to business interest income plus 30% of adjusted taxable income. For tax years beginning after December 31, 2024, ATI is again calculated before depreciation, amortisation and depletion (an EBITDA-style measure). Small businesses meeting the gross receipts test are exempt.</li>
+<li><strong>Business interest (Section 163(j))</strong>: limited to business interest income plus 30% of adjusted taxable income. For tax years beginning after December 31, 2024, ATI is again calculated before depreciation, amortization and depletion (an EBITDA-style measure). Small businesses meeting the gross receipts test are exempt.</li>
 <li><strong>Capital losses</strong>: only against capital gains; carried back 3 years and forward 5.</li>
 <li><strong>Meals</strong>: generally 50% deductible; entertainment is not deductible.</li>
 <li><strong>Corporate alternative minimum tax</strong>: 15% of adjusted financial statement income for corporations with average annual financial statement income over $1 billion.</li>
@@ -567,7 +567,7 @@ ${sources([["IRS — Instructions for Form 1120-S", "https://www.irs.gov/instruc
 
 <h2>Property distributions</h2>
 <ul>
-<li>The corporation recognises <strong>gain</strong> on distributing appreciated property, as if sold at fair market value; losses are not recognised.</li>
+<li>The corporation recognizes <strong>gain</strong> on distributing appreciated property, as if sold at fair market value; losses are not recognized.</li>
 <li>The shareholder's dividend equals the property's fair market value minus any liability assumed; its basis in the property is fair market value.</li>
 </ul>
 
@@ -584,11 +584,11 @@ ${sources([PUB("542", "Corporations"), ["IRS — Instructions for Form 1120", "h
     title: "Like-Kind Exchanges and Property Transactions for CPA REG",
     category: "Tax",
     excerpt:
-      "Section 1031 after 2017 (real property only), boot, gain recognised, basis of replacement property, the 45- and 180-day deadlines, related parties and involuntary conversions — with worked examples.",
+      "Section 1031 after 2017 (real property only), boot, gain recognized, basis of replacement property, the 45- and 180-day deadlines, related parties and involuntary conversions — with worked examples.",
     crux: [
       "Scope: Since 2018, Section 1031 applies only to real property held for business or investment use — not to equipment, vehicles, shares or property held for sale.",
-      "Deferral, not exclusion: Realised gain is deferred into the basis of the replacement property.",
-      "Boot: Cash, other property or net debt relief received triggers recognition of gain up to the lesser of realised gain or boot received. Losses are never recognised.",
+      "Deferral, not exclusion: Realized gain is deferred into the basis of the replacement property.",
+      "Boot: Cash, other property or net debt relief received triggers recognition of gain up to the lesser of realized gain or boot received. Losses are never recognized.",
       "Deadlines: Identify replacement property within 45 days and complete the exchange within 180 days (or the return due date, if earlier).",
       "Basis of new property: Fair market value of the new property minus the deferred gain.",
     ],
@@ -601,16 +601,16 @@ ${sources([PUB("542", "Corporations"), ["IRS — Instructions for Form 1120", "h
 <li>Equipment, vehicles and other personal property stopped qualifying from 2018.</li>
 </ul>
 
-<h2>Gain realised vs gain recognised</h2>
-<p><strong>Realised gain</strong> = amount realised (fair market value of property received + cash + liabilities assumed by the other party) − adjusted basis of property given up.</p>
-<p><strong>Recognised gain</strong> = the lesser of realised gain or <strong>boot received</strong>. Boot includes cash, non-like-kind property and <em>net</em> liability relief.</p>
+<h2>Gain realized vs gain recognized</h2>
+<p><strong>Realized gain</strong> = amount realized (fair market value of property received + cash + liabilities assumed by the other party) − adjusted basis of property given up.</p>
+<p><strong>Recognized gain</strong> = the lesser of realized gain or <strong>boot received</strong>. Boot includes cash, non-like-kind property and <em>net</em> liability relief.</p>
 
 <div class="callout callout-example">
 <p><strong>Example:</strong> An investor exchanges land (adjusted basis $300,000, fair value $500,000) for a building worth $450,000 plus $50,000 cash.<br>
-Realised gain = $500,000 − $300,000 = $200,000.<br>
-Boot received = $50,000 → recognised gain = <strong>$50,000</strong> (capital gain on investment land).<br>
+Realized gain = $500,000 − $300,000 = $200,000.<br>
+Boot received = $50,000 → recognized gain = <strong>$50,000</strong> (capital gain on investment land).<br>
 Deferred gain = $150,000. Basis of the building = $450,000 − $150,000 = <strong>$300,000</strong>.<br>
-Check: old basis $300,000 − boot received $50,000 + gain recognised $50,000 = $300,000.</p>
+Check: old basis $300,000 − boot received $50,000 + gain recognized $50,000 = $300,000.</p>
 </div>
 
 <h2>Liabilities</h2>
@@ -634,7 +634,7 @@ Check: old basis $300,000 − boot received $50,000 + gain recognised $50,000 = 
 <p>The holding period of the old property tacks onto the new. Depreciation recapture potential carries over to the replacement property.</p>
 
 <h2>Involuntary conversions (Section 1033)</h2>
-<p>If property is destroyed, stolen or condemned and the insurance or award proceeds are reinvested in similar property, the taxpayer may elect to defer gain to the extent proceeds are reinvested. The replacement period is generally <strong>two years</strong> after the end of the year in which gain is realised — three years for condemned business or investment real property.</p>
+<p>If property is destroyed, stolen or condemned and the insurance or award proceeds are reinvested in similar property, the taxpayer may elect to defer gain to the extent proceeds are reinvested. The replacement period is generally <strong>two years</strong> after the end of the year in which gain is realized — three years for condemned business or investment real property.</p>
 
 <p>Pair this with <a href="/blog/tax-consequences-property-sales-exchanges">tax consequences of property sales</a> and <a href="/cpa/reg/property-transactions-gains-losses-and-like-kind-exchanges">REG property transactions</a>.</p>
 
@@ -648,7 +648,7 @@ ${sources([["IRS — Instructions for Form 8824, Like-Kind Exchanges", "https://
     excerpt:
       "Who Circular 230 covers, the duties that matter most for the exam — diligence, client omissions, fees, conflicts, return positions and written advice — plus preparer penalties and AICPA tax standards.",
     crux: [
-      "Who's covered: Attorneys, CPAs, enrolled agents, enrolled actuaries and enrolled retirement plan agents practising before the IRS.",
+      "Who's covered: Attorneys, CPAs, enrolled agents, enrolled actuaries and enrolled retirement plan agents practicing before the IRS.",
       "Client omissions (§10.21): A practitioner who learns of an error or omission must promptly advise the client of the consequences — but isn't required to tell the IRS.",
       "Fees (§10.27): No unconscionable fees; contingent fees only for IRS examinations of original returns, certain amended returns or refund claims, interest and penalty claims, and litigation.",
       "Return positions (§10.34): Don't sign a return with an unreasonable position or a willful or reckless understatement; advise clients about penalties and disclosure.",

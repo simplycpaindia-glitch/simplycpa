@@ -57,7 +57,7 @@ export const examPostsDec: BlogSeed[] = [
 <h2>Where they overlap</h2>
 <ul>
 <li><strong>Business combinations:</strong> FAR tests the basics; BAR tests consolidations in depth. See <a href="/blog/business-combinations-asc-805-consolidation-basics">business combinations basics</a> and <a href="/blog/advanced-consolidation-intercompany-eliminations">advanced consolidation</a>.</li>
-<li><strong>Leases:</strong> FAR covers lessee accounting; BAR adds the lessor side. Practise with the <a href="/tools/lease-liability-calculator">lease calculator</a>.</li>
+<li><strong>Leases:</strong> FAR covers lessee accounting; BAR adds the lessor side. Practice with the <a href="/tools/lease-liability-calculator">lease calculator</a>.</li>
 <li><strong>Governmental accounting:</strong> FAR covers the basics; BAR has a whole area on state and local governments. See <a href="/blog/governmental-fund-accounting-gasb-core-concepts">governmental fund accounting</a>.</li>
 <li><strong>Derivatives, stock compensation, foreign currency:</strong> mostly BAR. See <a href="/blog/derivatives-hedge-accounting-us-gaap">derivatives and hedge accounting</a>.</li>
 </ul>
@@ -89,11 +89,11 @@ ${sources([
       "What it is: The Certified Internal Auditor (CIA) credential, awarded by The Institute of Internal Auditors (The IIA). It is the main global credential for internal auditors.",
       "Three parts: Part 1 has 125 questions in 150 minutes; Parts 2 and 3 each have 100 questions in 120 minutes.",
       "Passing: Scores are scaled from 250 to 750, and 600 is the pass mark for each part.",
-      "Time limit: Candidates must pass all three parts within three years of applying to the programme.",
-      "CIA or CPA: The CIA is for internal audit and risk careers; the CPA is the licence for external audit and public accounting.",
+      "Time limit: Candidates must pass all three parts within three years of applying to the program.",
+      "CIA or CPA: The CIA is for internal audit and risk careers; the CPA is the license for external audit and public accounting.",
     ],
     content: `
-<p>Internal auditors work inside organisations, testing controls, risk management and governance and reporting to the audit committee. Their main professional credential is the Certified Internal Auditor (CIA), awarded worldwide by The Institute of Internal Auditors (The IIA). The exam was revised in 2025 to match the IIA's current standards.</p>
+<p>Internal auditors work inside organizations, testing controls, risk management and governance and reporting to the audit committee. Their main professional credential is the Certified Internal Auditor (CIA), awarded worldwide by The Institute of Internal Auditors (The IIA). The exam was revised in 2025 to match the IIA's current standards.</p>
 
 <h2>The three parts</h2>
 <table>
@@ -142,23 +142,23 @@ ${sources([
     title: "Is the CPA Worth It? Costs, Time and What It Opens Up",
     category: "CPA Basics",
     excerpt:
-      "A neutral look at whether the CPA licence is worth the cost and the years: what it costs, how long it takes, what only CPAs can do, and when another path makes more sense.",
+      "A neutral look at whether the CPA license is worth the cost and the years: what it costs, how long it takes, what only CPAs can do, and when another path makes more sense.",
     crux: [
-      "Costs: For the boards we track with full fee data, evaluation, application and four section fees come to about $1,270–$1,360, before study materials, retakes, ethics exams and licence fees.",
+      "Costs: For the boards we track with full fee data, evaluation, application and four section fees come to about $1,270–$1,360, before study materials, retakes, ethics exams and license fees.",
       "Time: Usually 12–18 months for the exam, plus one or two years of experience; the 120-hour pathway now saves many graduates a fifth year of college.",
-      "What only CPAs can do: Sign audit opinions and practise public accounting. Many senior finance roles expect the licence.",
-      "Labour market: The BLS projects 5% growth for accountants and auditors (2024–2034) and about 124,200 openings a year.",
+      "What only CPAs can do: Sign audit opinions and practice public accounting. Many senior finance roles expect the license.",
+      "Labor market: The BLS projects 5% growth for accountants and auditors (2024–2034) and about 124,200 openings a year.",
       "When it may not be worth it: If your career is in FP&A, internal audit or tax preparation only, the CMA, CIA or EA may fit better.",
     ],
     content: `
-<p>The CPA is the most recognised accounting credential in the US, but it costs money and several years of evenings and weekends. Whether it's worth it depends on where you want your career to go. Here are the facts to decide with.</p>
+<p>The CPA is the most recognized accounting credential in the US, but it costs money and several years of evenings and weekends. Whether it's worth it depends on where you want your career to go. Here are the facts to decide with.</p>
 
 <h2>What it costs</h2>
 <p>Exam fees are set by NASBA and the state boards. For the 35 boards whose fees we have in full, the education evaluation fee, the exam application fee and four section fees come to between about $1,270 and $1,360 (testing outside the US costs more). The exact figure for your state is on our <a href="/state-boards">requirements by state</a> page, and the <a href="/fees">fee estimator</a> adds it up. On top of that:</p>
 <ul>
 <li>Study materials: free (our <a href="/blog/free-cpa-study-material">free CPA study material</a>) to several thousand dollars for a paid course.</li>
 <li>Retakes: a failed section means paying that section's fee again.</li>
-<li>Ethics exam and licence fees, which vary by state.</li>
+<li>Ethics exam and license fees, which vary by state.</li>
 <li>Extra college credits, if your degree falls short; for many candidates the <a href="/blog/cpa-three-licensure-pathways-explained">120-hour pathway</a> removes this cost.</li>
 </ul>
 
@@ -168,12 +168,12 @@ ${sources([
 <h2>What only a CPA can do</h2>
 <ul>
 <li><strong>Sign audit and review reports</strong> on financial statements, through a licensed CPA firm.</li>
-<li><strong>Practise public accounting</strong> and call yourself a CPA; the title is protected by state law.</li>
+<li><strong>Practice public accounting</strong> and call yourself a CPA; the title is protected by state law.</li>
 <li><strong>Represent taxpayers before the IRS</strong> without limits (also open to enrolled agents and attorneys).</li>
 </ul>
 <p>Beyond the legal rights, controller, CFO and audit partner roles commonly list the CPA as required or preferred.</p>
 
-<h2>The labour market</h2>
+<h2>The labor market</h2>
 <p>The Bureau of Labor Statistics projects employment of accountants and auditors to grow 5% from 2024 to 2034, faster than the average for all occupations, with about 124,200 openings a year. The median annual wage was $81,680 in May 2024. The BLS doesn't publish separate pay for CPAs. Details in <a href="/blog/accountant-salary-us-bls-data">accountant salary in the US</a>.</p>
 
 <h2>When the CPA is clearly worth it</h2>

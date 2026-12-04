@@ -33,7 +33,7 @@ const sections = [
   },
   {
     title: "Can I take the CPA Exam in India?",
-    body: `Yes — NASBA administers the exam internationally, with Prometric test centres in ${INDIA_TEST_CITIES.length} Indian cities: ${indiaTestCitiesText()}. Check Prometric's locator for current seats. You still need to first establish eligibility through a participating US state board, receive your Notice to Schedule (NTS), and pay an additional international administration fee for each section taken outside the US.`,
+    body: `Yes — NASBA administers the exam internationally, with Prometric test centers in ${INDIA_TEST_CITIES.length} Indian cities: ${indiaTestCitiesText()}. Check Prometric's locator for current seats. You still need to first establish eligibility through a participating US state board, receive your Notice to Schedule (NTS), and pay an additional international administration fee for each section taken outside the US.`,
   },
   {
     title: "How does state selection work?",
@@ -57,11 +57,11 @@ const TIMELINE = [
   { title: "Choose a state board", body: "Pick one whose education and experience rules you can meet. Residency isn't required." },
   { title: "Get your credentials evaluated", body: "An approved agency converts your Indian degrees into US semester hours." },
   { title: "Apply and get your Notice to Schedule", body: "Apply to the board (through NASBA for most), pay for a section and receive your Notice to Schedule." },
-  { title: "Book a centre in India", body: "Register for international testing, pay the India fee and book a Prometric seat." },
+  { title: "Book a center in India", body: "Register for international testing, pay the India fee and book a Prometric seat." },
   { title: "Pass all four sections", body: "Generally within 30 months of passing the first one: three Core sections and one Discipline." },
   { title: "Ethics exam, if your state requires it", body: "Many boards require an ethics exam before licensing." },
   { title: "Get the required experience", body: "Usually one year (150-hour route) or two years (120-hour route), generally verified by a licensed CPA." },
-  { title: "Apply for the licence", body: "The board issues the licence once education, exam and experience are complete." },
+  { title: "Apply for the license", body: "The board issues the license once education, exam and experience are complete." },
 ];
 
 export const revalidate = 3600;
@@ -141,11 +141,11 @@ export default async function IndianCandidatesPage() {
           </p>
           <p className="mt-2 text-xs text-ink-400">
             At ₹{USD_INR.rate} per US dollar ({USD_INR.source}, {formatIsoDate(USD_INR.asOf)}). Review courses, bank charges, the ethics exam and
-            licence fees are extra.
+            license fees are extra.
           </p>
           <div className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm">
             <Link href="/us-cpa-fees-in-inr" className="font-medium underline underline-offset-2">Every fee in INR</Link>
-            <Link href="/cpa-exam-centres-india" className="font-medium underline underline-offset-2">Exam centres in India</Link>
+            <Link href="/cpa-exam-centres-india" className="font-medium underline underline-offset-2">Exam centers in India</Link>
             <Link href="/fees" className="font-medium underline underline-offset-2">Fee estimator</Link>
           </div>
         </section>
@@ -230,7 +230,7 @@ export default async function IndianCandidatesPage() {
             </table>
           </div>
           <p className="mt-2 text-xs text-ink-400">
-            Summarised from each board&apos;s page on{" "}
+            Summarized from each board&apos;s page on{" "}
             <a href={BOARDS_SOURCE} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">nasba.org</a>{" "}
             (October 2026); pathway dates from{" "}
             <a href={PATHWAYS_SOURCE} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">NASBA&apos;s pathways list</a>.
@@ -267,7 +267,7 @@ export default async function IndianCandidatesPage() {
             <li><strong>B.Com alone (90 hours):</strong> short of the 120 hours that Colorado, New Hampshire and New York ask for. Montana&apos;s rule is stated as 24 accounting hours above introductory level and 24 business hours, which this profile meets.</li>
             <li><strong>B.Com + M.Com (130 hours):</strong> meets the hour and credit-mix rules of New Hampshire (30 accounting, 24 business), Washington (24 + 24) and Montana, provided the evaluator treats the degrees as equivalent to a US bachelor&apos;s where the board requires one.</li>
             <li><strong>Colorado:</strong> the hours are enough (27 accounting, 21 above introductory), but it also wants a US auditing standards course, so this candidate would need to add one.</li>
-            <li><strong>The licence:</strong> 130 hours is short of 150, so this candidate would either add 20 more hours or use a board with the 120 hours + two years of experience route, such as Washington, where it is already in effect.</li>
+            <li><strong>The license:</strong> 130 hours is short of 150, so this candidate would either add 20 more hours or use a board with the 120 hours + two years of experience route, such as Washington, where it is already in effect.</li>
           </ul>
           <p className="mt-3 text-sm text-ink-400">
             For your own degrees, an NIES evaluation (or its undecided evaluation, which suggests up to three boards you qualify for) is the

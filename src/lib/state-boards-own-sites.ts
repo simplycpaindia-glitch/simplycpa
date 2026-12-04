@@ -1,5 +1,5 @@
 /**
- * Boards whose NASBA page lists no requirements, summarised from the board's own website
+ * Boards whose NASBA page lists no requirements, summarized from the board's own website
  * instead (read on OWN_SITE_BOARDS_READ). `sourceName` says so on the page. Only what the
  * board's pages state is recorded; "Not stated" means the pages read were silent.
  *
@@ -29,7 +29,7 @@ export const OWN_SITE_BOARDS: StateBoard[] = [
     evaluators: "Any of the foreign credential evaluation services the board approves (14 were listed, each with an approval term).",
     professionalTraining: "Not stated for Chartered Accountants. The board says ACCA education earned outside an accredited degree-granting institution does not qualify.",
     creditWindow: { months: 30, detail: "Credit earned from January 2024 is valid for 30 months (it was 18)." },
-    licensureNote: "Not summarised on the pages read.",
+    licensureNote: "Not summarized on the pages read.",
     notices: ["Exam credit earned from January 2024 lasts 30 months instead of 18."],
     goodFit: [],
     thinkTwice: [],
@@ -41,7 +41,7 @@ export const OWN_SITE_BOARDS: StateBoard[] = [
     sourceName: "the Illinois Board of Examiners' website",
     summary: "A degree, 120 semester hours, 24 accounting and 12 business hours. Provisional status lets you sit while finishing. New pathways from 1 January 2027.",
     educationToSit: [
-      "A degree from a board-recognised accredited institution; and",
+      "A degree from a board-recognized accredited institution; and",
       "120 semester hours; and",
       "24 semester hours of accounting (up to 3 can be an accounting internship); and",
       "12 semester hours of business.",
@@ -58,7 +58,7 @@ export const OWN_SITE_BOARDS: StateBoard[] = [
     evaluators: "NASBA International Evaluation Services (NIES) first; the board decides from NASBA's report.",
     professionalTraining: "Not stated. The board does not consider work experience in place of education.",
     creditWindow: { months: 30, detail: "30 months from the score release date of your first passed section, shown as an expiry date in your online account. Sections taken after the deadline are voided." },
-    licensureNote: "Not summarised on the pages read.",
+    licensureNote: "Not summarized on the pages read.",
     notices: ["New education pathways from 1 January 2027, pending formal adoption.", "Paper score reports stopped with Core exams taken from 30 September 2026."],
     goodFit: [],
     thinkTwice: [],
@@ -68,7 +68,7 @@ export const OWN_SITE_BOARDS: StateBoard[] = [
     slug: "virginia",
     name: "Virginia",
     sourceName: "the Virginia Board of Accountancy's website",
-    summary: "A bachelor's with an accounting concentration (24 accounting and 24 business hours), or a specialised master's. SSN or a Virginia DMV number is required to apply.",
+    summary: "A bachelor's with an accounting concentration (24 accounting and 24 business hours), or a specialized master's. SSN or a Virginia DMV number is required to apply.",
     educationToSit: [
       "A bachelor's degree or higher with an accounting concentration: 24 semester hours of accounting (including accounting information systems, auditing, financial accounting and tax) plus 24 semester hours of business; or",
       "A master's degree in accounting, tax or accounting information systems, plus a bachelor's in accounting or an approved business-related major.",
@@ -80,7 +80,7 @@ export const OWN_SITE_BOARDS: StateBoard[] = [
     evaluators: "Education from outside the US that isn't accredited is considered only after evaluation by an education evaluation firm on the board's list.",
     professionalTraining: "Since 1 July 2022 the board no longer accepts credits or credentials from ACCA and similar professional bodies.",
     creditWindow: { months: null, detail: "Not stated on the pages read. A Notice to Schedule is valid for 12 months; that is not the credit window." },
-    licensureNote: "Not summarised on the pages read.",
+    licensureNote: "Not summarized on the pages read.",
     notices: [],
     goodFit: [],
     thinkTwice: [],
@@ -103,10 +103,10 @@ export const OWN_SITE_BOARDS: StateBoard[] = [
       ssn: "Required on the initial application",
     },
     fees: { evaluationApplication: null, examApplication: 230, examSection: 268.59, note: "Initial administrative fee $230; re-exam fee $75 (fees effective 3 August 2026)." },
-    evaluators: "With education from outside the US, get the board's authorisation by email first, then an evaluation from NASBA International Evaluation Services (NIES).",
+    evaluators: "With education from outside the US, get the board's authorization by email first, then an evaluation from NASBA International Evaluation Services (NIES).",
     professionalTraining: "Not stated.",
     creditWindow: { months: 30, detail: "Pass all four sections within 30 months of the date your first passing score is released." },
-    licensureNote: "Not summarised on the pages read.",
+    licensureNote: "Not summarized on the pages read.",
     notices: ["New fee schedule from 3 August 2026."],
     goodFit: [],
     thinkTwice: [],
@@ -128,7 +128,7 @@ export const OWN_SITE_BOARDS: StateBoard[] = [
     evaluators: "NASBA International Evaluation Services (NIES), with a course-by-course evaluation.",
     professionalTraining: "Not stated.",
     creditWindow: { months: 30, detail: "Each section's credit lasts 30 months from the date you took it, on a rolling window that starts when you pass your first section." },
-    licensureNote: "Not summarised on the pages read.",
+    licensureNote: "Not summarized on the pages read.",
     notices: [],
     goodFit: [],
     thinkTwice: [],
@@ -138,10 +138,10 @@ export const OWN_SITE_BOARDS: StateBoard[] = [
     slug: "north-dakota",
     name: "North Dakota",
     sourceName: "the North Dakota State Board of Accountancy's website",
-    summary: "The board may let you sit with 120 semester hours if you will finish within six months. The licence needs 150 hours with an accounting concentration.",
+    summary: "The board may let you sit with 120 semester hours if you will finish within six months. The license needs 150 hours with an accounting concentration.",
     educationToSit: [
       "At least 120 semester hours of college education, which the board may accept for sitting.",
-      "For the licence: 150 semester hours including a bachelor's or higher with an accounting concentration (24 accounting and 24 other business hours).",
+      "For the license: 150 semester hours including a bachelor's or higher with an accounting concentration (24 accounting and 24 other business hours).",
     ],
     sitEarly: "Yes. The board may let you sit if it is satisfied you will complete the education within six months of applying.",
     personal: { age: "Not stated", residency: "Not stated", ssn: "Not stated" },
@@ -172,7 +172,7 @@ export const OWN_SITE_BOARDS: StateBoard[] = [
     evaluators: "The board links a foreign credentialing services page.",
     professionalTraining: "Not stated.",
     creditWindow: { months: 30, detail: "Pass all four sections within 30 months; the page doesn't say when the period starts." },
-    licensureNote: "Not summarised on the pages read.",
+    licensureNote: "Not summarized on the pages read.",
     notices: [],
     goodFit: [],
     thinkTwice: [],

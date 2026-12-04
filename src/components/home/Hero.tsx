@@ -67,7 +67,7 @@ export async function Hero() {
             <Link
               key={s.code}
               href={`/cpa/${s.slug}`}
-              className="inline-flex h-9 min-w-14 items-center justify-center rounded-full border border-ink-950/15 px-4 text-sm font-semibold text-ink-800 hover:border-ink-950/40 hover:text-ink-950"
+              className="inline-flex h-11 min-w-14 items-center justify-center rounded-full sm:h-9 border border-ink-950/15 px-4 text-sm font-semibold text-ink-800 hover:border-ink-950/40 hover:text-ink-950"
             >
               {s.code}
             </Link>

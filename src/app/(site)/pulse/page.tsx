@@ -169,7 +169,7 @@ export default async function PulsePage() {
                 </a>
                 . For dates, use the{" "}
                 <Link href="/cpa-score-release-dates" className="text-gold-700 underline underline-offset-2">
-                  score release finder
+                  score release dates
                 </Link>
                 .
               </p>

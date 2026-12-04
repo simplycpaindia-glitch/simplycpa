@@ -54,7 +54,7 @@ export const guidePosts: BlogSeed[] = [
 <ul>
 <li><a href="/cpa/reg/individual-taxation-gross-income">Gross income</a>, <a href="/cpa/reg/individual-taxation-adjustments-and-deductions">adjustments and deductions</a> and <a href="/cpa/reg/filing-status-credits-and-amt">filing status, credits and AMT</a> — the individual return is the backbone of the section.</li>
 <li><a href="/cpa/reg/c-corporation-taxation">C corporations</a>, <a href="/cpa/reg/s-corporation-taxation">S corporations</a> and <a href="/cpa/reg/partnership-taxation">partnerships</a> — basis calculations appear in both MCQs and simulations.</li>
-<li><a href="/cpa/reg/business-law-contracts">Contracts</a>, <a href="/cpa/reg/business-law-agency-and-business-structures">agency</a> and <a href="/cpa/reg/debtor-creditor-and-bankruptcy">bankruptcy</a> — rule-based and quick to score once memorised.</li>
+<li><a href="/cpa/reg/business-law-contracts">Contracts</a>, <a href="/cpa/reg/business-law-agency-and-business-structures">agency</a> and <a href="/cpa/reg/debtor-creditor-and-bankruptcy">bankruptcy</a> — rule-based and quick to score once memorized.</li>
 <li><a href="/cpa/reg/circular-230-and-practitioner-ethics">Circular 230</a> and <a href="/cpa/reg/federal-tax-procedures-and-penalties">penalties</a> — small, predictable and often left too late.</li>
 </ul>
 
@@ -68,7 +68,7 @@ export const guidePosts: BlogSeed[] = [
 <ol>
 <li>Start with the individual return in the order of the Form 1040: income, adjustments, deductions, credits.</li>
 <li>Move to property transactions (basis, gains, like-kind exchanges) before entities, because entity questions depend on them.</li>
-<li>Learn business law in short daily sessions; it rewards memorisation.</li>
+<li>Learn business law in short daily sessions; it rewards memorization.</li>
 <li>Do simulations weekly — <a href="/cpa/reg/simulations">REG simulations</a> — and finish with a <a href="/mock-exam">full timed mock</a>.</li>
 <li>If you plan to take <a href="/blog/tcp-vs-reg-topics-difficulty-candidate-fit">TCP</a> as your Discipline, take it soon after REG while the rules are fresh.</li>
 </ol>
@@ -175,7 +175,7 @@ ${sources([BLUEPRINTS, SCORING, ["AICPA & CIMA — BAR blueprint", "https://www.
 <ol>
 <li>Build a glossary as you go — ISC questions often turn on one term. Our <a href="/glossary">glossary</a> is a start.</li>
 <li>Learn frameworks as lists: the CIA triad, the NIST incident response phases, the trust services categories.</li>
-<li>Practise in volume. With 82 MCQs worth 60%, question practice pays off more here than in any other section.</li>
+<li>Practice in volume. With 82 MCQs worth 60%, question practice pays off more here than in any other section.</li>
 </ol>
 
 ${sources([BLUEPRINTS, SCORING, ["AICPA & CIMA — ISC blueprint", "https://www.aicpa-cima.com/resources/download/isc-cpa-exam-blueprint"]])}
@@ -224,7 +224,7 @@ ${sources([BLUEPRINTS, SCORING, ["AICPA & CIMA — ISC blueprint", "https://www.
 </ul>
 
 <h2>Is TCP right for you?</h2>
-<p>If you work in US tax — including at outsourcing centres in India preparing US returns — TCP is usually the obvious choice. If you are aiming for audit, BAR or ISC may serve your career better even though TCP's pass rate is higher. Our <a href="/tools/cpa-discipline-selector">Discipline selector</a> helps you weigh this.</p>
+<p>If you work in US tax — including at outsourcing centers in India preparing US returns — TCP is usually the obvious choice. If you are aiming for audit, BAR or ISC may serve your career better even though TCP's pass rate is higher. Our <a href="/tools/cpa-discipline-selector">Discipline selector</a> helps you weigh this.</p>
 
 <h2>How much study time?</h2>
 <p>Plan for 80–110 hours if you have just passed REG, more if REG was a while ago.</p>
@@ -237,16 +237,16 @@ ${sources([BLUEPRINTS, SCORING, ["AICPA & CIMA — TCP blueprint", "https://www.
     title: "The CPA Ethics Exam: What It Is and Why Your State May Require It",
     category: "Indian Students",
     excerpt:
-      "Passing the four sections is not the last test. Many state boards also require an ethics course and exam before they issue a licence. Here is what to expect and how to check.",
+      "Passing the four sections is not the last test. Many state boards also require an ethics course and exam before they issue a license. Here is what to expect and how to check.",
     crux: [
       "What it is: A separate ethics requirement for licensure, set by each state board — not part of the Uniform CPA Exam.",
       "Common form: A self-study course on the AICPA Code of Professional Conduct, followed by an open-book exam with a high pass mark.",
       "Variation: Some boards use the AICPA course, some add or substitute a state-specific course on their own rules, and some require none.",
-      "Timing: Usually after passing the exam and before applying for the licence; some boards set a time limit.",
-      "Action: Check your board's licensure page before you finish the exam, so it does not delay your licence.",
+      "Timing: Usually after passing the exam and before applying for the license; some boards set a time limit.",
+      "Action: Check your board's licensure page before you finish the exam, so it does not delay your license.",
     ],
     content: `
-<p>Passing all four sections of the CPA Exam makes you eligible for a licence, but most state boards have further requirements: work experience, sometimes residency or citizenship rules, and in many states a separate ethics examination. Candidates from India often discover this late, which can add weeks to the licensing process.</p>
+<p>Passing all four sections of the CPA Exam makes you eligible for a license, but most state boards have further requirements: work experience, sometimes residency or citizenship rules, and in many states a separate ethics examination. Candidates from India often discover this late, which can add weeks to the licensing process.</p>
 
 <h2>What the ethics requirement usually looks like</h2>
 <ul>
@@ -256,7 +256,7 @@ ${sources([BLUEPRINTS, SCORING, ["AICPA & CIMA — TCP blueprint", "https://www.
 </ul>
 
 <h2>Why it exists</h2>
-<p>The Uniform CPA Exam tests ethics within AUD and REG, but boards license people to practise under their own state's law. The ethics requirement lets the board confirm that new licensees know the rules they will be disciplined under.</p>
+<p>The Uniform CPA Exam tests ethics within AUD and REG, but boards license people to practice under their own state's law. The ethics requirement lets the board confirm that new licensees know the rules they will be disciplined under.</p>
 
 <h2>How to prepare</h2>
 <p>If you have recently passed <a href="/cpa/aud/professional-ethics-and-independence">AUD's ethics and independence area</a>, most of the content is familiar. The difficulty is the high pass mark, so read the course material properly rather than relying on memory. Our post on <a href="/blog/auditor-independence-rules">auditor independence rules</a> is a quick refresher.</p>
@@ -268,29 +268,29 @@ ${sources([BLUEPRINTS, SCORING, ["AICPA & CIMA — TCP blueprint", "https://www.
 <li>Note who provides the course, the pass mark and any time limit after passing the exam.</li>
 </ol>
 
-<p>Remember that exam eligibility and licensure are different stages — see <a href="/blog/passing-cpa-exam-vs-getting-cpa-licence">passing the exam vs getting a licence</a>.</p>
+<p>Remember that exam eligibility and licensure are different stages — see <a href="/blog/passing-cpa-exam-vs-getting-cpa-licence">passing the exam vs getting a license</a>.</p>
 
 ${sources([
-  ["NASBA — How to get a CPA licence", "https://nasba.org/licensure/gettingacpalicense/howtogetlicensed/"],
+  ["NASBA — How to get a CPA license", "https://nasba.org/licensure/gettingacpalicense/howtogetlicensed/"],
   ["NASBA and AICPA — Ninth edition of the Uniform Accountancy Act", "https://nasba.org/blog/2025/07/22/nasba-and-aicpa-publish-ninth-edition-of-the-uniform-accountancy-act-uaa/"],
 ])}
 `,
   },
   {
     slug: "cpa-licence-renewal-and-cpe",
-    title: "Keeping Your CPA Licence: Renewal, CPE Hours and Ethics Credits",
+    title: "Keeping Your CPA License: Renewal, CPE Hours and Ethics Credits",
     category: "Career",
     excerpt:
-      "A CPA licence has to be renewed, usually with continuing professional education. Here is how renewal typically works, what counts as CPE and how to keep it manageable from India.",
+      "A CPA license has to be renewed, usually with continuing professional education. Here is how renewal typically works, what counts as CPE and how to keep it manageable from India.",
     crux: [
-      "Renewal: Licences are renewed on a cycle set by each state board, often every one to three years.",
+      "Renewal: Licenses are renewed on a cycle set by each state board, often every one to three years.",
       "CPE: Most boards require continuing professional education — commonly around 120 hours over three years, with annual minimums.",
       "Ethics CPE: Many boards require a set number of ethics hours in each cycle.",
       "Format: Live webinars and self-study usually count if the sponsor meets the board's standards.",
       "Records: Keep certificates for several years — boards audit a sample of licensees.",
     ],
     content: `
-<p>Earning a CPA licence is not a one-time event. State boards renew licences on a fixed cycle and, in almost every state, require licensees to keep learning through continuing professional education (CPE). The details belong to each board, so treat the figures below as the common pattern, not your rule.</p>
+<p>Earning a CPA license is not a one-time event. State boards renew licenses on a fixed cycle and, in almost every state, require licensees to keep learning through continuing professional education (CPE). The details belong to each board, so treat the figures below as the common pattern, not your rule.</p>
 
 <h2>How renewal typically works</h2>
 <ul>
@@ -301,12 +301,12 @@ ${sources([
 </ul>
 
 <h2>What counts as CPE</h2>
-<p>Boards generally accept courses from sponsors that follow the CPE standards issued jointly by the AICPA and NASBA, including live webinars and self-study with a final assessment. Many sponsors list themselves on NASBA's National Registry of CPE Sponsors, which most boards recognise.</p>
+<p>Boards generally accept courses from sponsors that follow the CPE standards issued jointly by the AICPA and NASBA, including live webinars and self-study with a final assessment. Many sponsors list themselves on NASBA's National Registry of CPE Sponsors, which most boards recognize.</p>
 
 <h2>Active, inactive and mobility</h2>
 <ul>
-<li>Some boards let you hold an <strong>inactive</strong> licence with lighter CPE, but you usually cannot use the CPA title to offer services while inactive.</li>
-<li>If you practise across state lines under mobility rules, you generally follow your home board's CPE rules.</li>
+<li>Some boards let you hold an <strong>inactive</strong> license with lighter CPE, but you usually cannot use the CPA title to offer services while inactive.</li>
+<li>If you practice across state lines under mobility rules, you generally follow your home board's CPE rules.</li>
 </ul>
 
 <h2>Managing CPE from India</h2>
@@ -319,7 +319,7 @@ ${sources([
 <p>Just starting out? See <a href="/blog/how-to-become-us-cpa-from-india-step-by-step">how to become a US CPA from India</a> and our <a href="/cpa-licensure-pathways">licensure pathways</a> page.</p>
 
 ${sources([
-  ["NASBA — How to get a CPA licence", "https://nasba.org/licensure/gettingacpalicense/howtogetlicensed/"],
+  ["NASBA — How to get a CPA license", "https://nasba.org/licensure/gettingacpalicense/howtogetlicensed/"],
   ["NASBA — Home (CPE registry and state board links)", "https://nasba.org/"],
 ])}
 `,
@@ -378,7 +378,7 @@ ${sources([
 <ol start="16">
 <li>"Write an Excel formula that looks up each invoice's customer region from a second sheet and returns 'Missing' if not found."</li>
 <li>"Draft a revenue recognition memo outline under ASC 606 for a software subscription with implementation services."</li>
-<li>"Build a lease amortisation table in Excel for a five-year lease with annual payments in advance, at 6%."</li>
+<li>"Build a lease amortization table in Excel for a five-year lease with annual payments in advance, at 6%."</li>
 <li>"Explain this variance between budget and actual in three sentences a non-accountant would understand."</li>
 <li>"Check this journal entry for errors and explain each debit and credit."</li>
 </ol>
@@ -396,7 +396,7 @@ ${sources([
     crux: [
       "Lookups: XLOOKUP (or INDEX and MATCH) replaces most VLOOKUP problems.",
       "Conditional maths: SUMIFS, COUNTIFS and AVERAGEIFS power reconciliations and summaries.",
-      "Analysis: Pivot tables summarise thousands of rows in seconds.",
+      "Analysis: Pivot tables summarize thousands of rows in seconds.",
       "Controls: Use checks that should equal zero, and lock formulas you do not want edited.",
       "On the exam: Simulations include a spreadsheet tool — basic formulas save time on calculations.",
     ],
@@ -414,7 +414,7 @@ ${sources([
 <ol start="4">
 <li><strong>SUMIFS</strong> — totals by one or more conditions, for example sales by region and month. The backbone of most reconciliations.</li>
 <li><strong>COUNTIFS and AVERAGEIFS</strong> — the same idea for counts and averages.</li>
-<li><strong>IF and IFS</strong> — classify items, for example ageing receivables into 0–30, 31–60 and over 60 days.</li>
+<li><strong>IF and IFS</strong> — classify items, for example aging receivables into 0–30, 31–60 and over 60 days.</li>
 </ol>
 
 <h2>Dates and text</h2>
@@ -432,18 +432,18 @@ ${sources([
 
 <h2>Analysis and presentation</h2>
 <ol start="12">
-<li><strong>Pivot tables</strong> — summarise a general ledger export by account and period in seconds.</li>
+<li><strong>Pivot tables</strong> — summarize a general ledger export by account and period in seconds.</li>
 <li><strong>Tables (Ctrl+T)</strong> — formulas and pivots expand automatically when data is added.</li>
 </ol>
 
 <h2>Controls in your own workbook</h2>
 <ol start="14">
 <li><strong>Check cells</strong> — a cell that should be zero, such as total debits minus total credits, highlighted red when it is not.</li>
-<li><strong>Protection and documentation</strong> — lock formula cells, colour inputs differently and note the source of every number. Reviewers and auditors will thank you.</li>
+<li><strong>Protection and documentation</strong> — lock formula cells, color inputs differently and note the source of every number. Reviewers and auditors will thank you.</li>
 </ol>
 
 <h2>Using it on the CPA Exam</h2>
-<p>Simulation spreadsheets support basic formulas such as SUM and arithmetic, which is enough for most calculations. Practise building small schedules quickly in our <a href="/cpa/far/simulations">FAR simulations</a> and see <a href="/blog/how-to-solve-cpa-task-based-simulations">how to solve simulations step by step</a>. For data topics on the exam, read <a href="/blog/data-analytics-for-accountants-descriptive-predictive-prescriptive">data analytics for accountants</a>.</p>
+<p>Simulation spreadsheets support basic formulas such as SUM and arithmetic, which is enough for most calculations. Practice building small schedules quickly in our <a href="/cpa/far/simulations">FAR simulations</a> and see <a href="/blog/how-to-solve-cpa-task-based-simulations">how to solve simulations step by step</a>. For data topics on the exam, read <a href="/blog/data-analytics-for-accountants-descriptive-predictive-prescriptive">data analytics for accountants</a>.</p>
 
 ${sources([["AICPA & CIMA — CPA Exam sample tests (including the exam's spreadsheet tool)", "https://www.aicpa-cima.com/resources/article/get-familiar-with-the-cpa-exam-by-practicing-with-our-sample-tests"]])}
 `,

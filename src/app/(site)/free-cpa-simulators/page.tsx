@@ -31,7 +31,7 @@ export default function FreeSimulatorsPage() {
             <li>After grading, read the explanation for every cell you got wrong, then retry the simulation a few days later.</li>
           </ol>
           <p className="mt-4 text-sm text-ink-400">
-            Also practise with the AICPA&apos;s official sample tests so the real exam&apos;s screen is familiar; they are listed in our{" "}
+            Also practice with the AICPA&apos;s official sample tests so the real exam&apos;s screen is familiar; they are listed in our{" "}
             <Link href="/free-cpa-resources" className="underline underline-offset-2">free CPA resources</Link>.
           </p>
         </Container>

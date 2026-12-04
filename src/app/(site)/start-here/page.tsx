@@ -51,7 +51,7 @@ const steps: { title: string; body: string; links: StepLink[] }[] = [
   },
   {
     title: "Schedule your exam",
-    body: `Once approved, you'll receive a Notice to Schedule (NTS), which lets you book a Prometric appointment — including in India, at centres in ${indiaTestCitiesText()}. Core sections can be taken year-round; Discipline sections only in the first month of each quarter (January, April, July and October).`,
+    body: `Once approved, you'll receive a Notice to Schedule (NTS), which lets you book a Prometric appointment — including in India, at centers in ${indiaTestCitiesText()}. Core sections can be taken year-round; Discipline sections only in the first month of each quarter (January, April, July and October).`,
     links: [
       { href: "/blog/how-to-schedule-us-cpa-exam-prometric", label: "How to book with Prometric" },
       { href: "/cpa-score-release-dates", label: "When you'll get your score" },

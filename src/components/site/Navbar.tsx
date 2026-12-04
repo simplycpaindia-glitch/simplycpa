@@ -15,7 +15,7 @@ export async function Navbar() {
   return (
     <header className="sticky top-0 z-40 border-b border-ink-950/10 bg-paper-50/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-        <Link href="/" className="font-display text-xl font-semibold tracking-tight shrink-0">
+        <Link href="/" className="inline-flex min-h-11 items-center font-display text-xl font-semibold tracking-tight shrink-0">
           Simply<span className="text-gold-700">CPA</span>
         </Link>
 
@@ -76,16 +76,10 @@ export async function Navbar() {
             CPA News
           </Link>
 
-          {/* A plain link: the header never asks the community database anything. */}
-          <Link
-            href="/what-i-studied"
-            className="whitespace-nowrap px-2.5 py-2 text-sm font-medium text-ink-800 hover:text-ink-950 xl:px-3"
-          >
-            Study Wall
-          </Link>
+          {/* The Study Wall is linked from the footer only until it has enough posts to show. */}
 
           <NavGroup label="Learn" align="right">
-            <NavSection title="Knowledge Centre">
+            <NavSection title="Knowledge Center">
               <DropdownLink href="/blog" label="Articles" sub="Concepts, strategy and careers" />
               <DropdownLink href="/blog/accounting-for-beginners-complete-guide" label="Accounting Basics" sub="Learn accounting from zero" />
               <DropdownLink href="/faq" label="FAQs" sub="Short answers, searchable" />
@@ -94,7 +88,7 @@ export async function Navbar() {
             </NavSection>
             <NavSection title="Getting started">
               <DropdownLink href="/start-here" label="Start Here" sub="New to the CPA?" />
-              <DropdownLink href="/roadmap" label="Roadmap" sub="From eligibility to licence" />
+              <DropdownLink href="/roadmap" label="Roadmap" sub="From eligibility to license" />
               <DropdownLink href="/free-cpa-resources" label="Free CPA Resources" sub="Blueprints, sample tests, standards" />
               <DropdownLink href="/sources" label="Official Sources" />
             </NavSection>
@@ -111,7 +105,7 @@ export async function Navbar() {
           </Button>
           {/* From 1280px only: below that the header is full, and the home page hero has the same button. */}
           <Button href="/start-here" size="sm" variant="primary" className="hidden whitespace-nowrap xl:inline-flex">
-            Start Studying
+            Start here
           </Button>
         </div>
 

@@ -38,7 +38,7 @@ export function DifficultyBadge({ difficulty }: { difficulty: Difficulty }) {
     HARD: { label: "Hard", tone: "red" },
   };
   const m = map[difficulty];
-  return <Badge tone={m.tone}>{m.label}</Badge>;
+  return <Badge tone={m.tone}>Difficulty: {m.label}</Badge>;
 }
 
 export function StatusBadge({ status }: { status: ContentStatus }) {

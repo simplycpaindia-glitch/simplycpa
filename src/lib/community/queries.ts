@@ -118,7 +118,7 @@ export const getMemberProfile = unstable_cache(
 
 // ── Trust levels ──
 /**
- * Earned automatically from behaviour. Thresholds are published on the guidelines page.
+ * Earned automatically from behavior. Thresholds are published on the guidelines page.
  *   NEW      — everyone starts here.
  *   MEMBER   — account ≥ 3 days old, ≥ 2 published posts, nothing removed in 30 days.
  *   TRUSTED  — account ≥ 30 days old, ≥ 15 published posts, ≥ 10 "helpful" received,

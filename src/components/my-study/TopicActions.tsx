@@ -83,7 +83,7 @@ export function SectionProgress({ topics }: { topics: { id: string; mcqCount: nu
   if (!started) {
     return (
       <p className="mb-6 text-sm text-ink-400">
-        Mark topics as studied and practise their questions to track your progress here. It&apos;s saved in this browser,
+        Mark topics as studied and practice their questions to track your progress here. It&apos;s saved in this browser,
         no sign-up needed. <Link href="/dashboard" className="underline underline-offset-2">Your progress</Link>
       </p>
     );

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BookOpen, CalendarCheck, ClipboardList, Gauge, Newspaper, PenSquare, Users, Wrench } from "lucide-react";
+import { BookOpen, CalendarCheck, ClipboardList, FileText, Gauge, Newspaper, PenSquare, Wrench } from "lucide-react";
 
 /**
  * The home page's "tabs": one row that takes a visitor straight to the part of the site they
@@ -10,7 +10,7 @@ const tabs = [
   { icon: Gauge, label: "Free simulators", href: "#free-simulators", tag: "Free" },
   { icon: PenSquare, label: "Practice questions", href: "/cpa-practice-questions" },
   { icon: ClipboardList, label: "Mock exams", href: "/mock-exam" },
-  { icon: Users, label: "Study Wall", href: "/what-i-studied" },
+  { icon: FileText, label: "Quick Sheets", href: "/quick-sheets" },
   { icon: Wrench, label: "Tools", href: "/tools" },
   { icon: Newspaper, label: "CPA news", href: "/pulse" },
   { icon: CalendarCheck, label: "Question of the Day", href: "/question-of-the-day" },

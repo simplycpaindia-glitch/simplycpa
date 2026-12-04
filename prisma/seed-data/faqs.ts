@@ -61,7 +61,7 @@ const faqsBatch1: FaqSeed[] = [
   { category: "Preparation", order: 3, question: "How can I study for CPA while working full-time?", answer: "Consistent daily blocks (even 60-90 minutes) beat occasional long weekend sessions. Most working candidates plan for 3-4 months of focused study per section, prioritizing topic-by-topic mastery with revision notes and MCQ practice rather than re-reading full study material repeatedly." },
 
   // Career
-  { category: "Career", order: 1, question: "What can I do with a US CPA in India?", answer: "Common paths include Big 4 and mid-tier audit/US tax practices with India-based teams serving US clients, US GAAP-focused controllership roles at MNCs and GCCs (Global Capability Centres), and advisory roles that specifically require US accounting expertise." },
+  { category: "Career", order: 1, question: "What can I do with a US CPA in India?", answer: "Common paths include Big 4 and mid-tier audit/US tax practices with India-based teams serving US clients, US GAAP-focused controllership roles at MNCs and GCCs (Global Capability Centers), and advisory roles that specifically require US accounting expertise." },
   { category: "Career", order: 2, question: "Does CPA guarantee a job?", answer: "No — no credential guarantees employment. The CPA can open doors to specific roles and demonstrate a verified level of US accounting expertise, but outcomes depend on your experience, the market, and how you position the credential." },
 
   // Licensing

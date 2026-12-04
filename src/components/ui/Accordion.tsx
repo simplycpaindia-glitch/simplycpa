@@ -18,11 +18,12 @@ export function Accordion({
       {items.map((item) => {
         const isOpen = openId === item.id;
         return (
-          <div key={item.id} className="py-4">
+          <div key={item.id} className="py-2.5">
             <button
               type="button"
-              className="flex w-full items-center justify-between gap-4 text-left"
+              className="flex min-h-11 w-full items-center justify-between gap-4 text-left"
               aria-expanded={isOpen}
+              aria-controls={`acc-${item.id}`}
               onClick={() => setOpenId(isOpen ? null : item.id)}
             >
               <span className="font-medium text-ink-950">{item.question}</span>
@@ -33,11 +34,10 @@ export function Accordion({
                 )}
               />
             </button>
-            {isOpen && (
-              <div className="mt-3 text-ink-400 leading-relaxed text-sm">
-                {item.answer}
-              </div>
-            )}
+            {/* Always rendered, only hidden: every answer is in the server HTML for readers without JS and for search engines. */}
+            <div id={`acc-${item.id}`} hidden={!isOpen} className="mt-3 text-ink-400 leading-relaxed text-sm">
+              {item.answer}
+            </div>
           </div>
         );
       })}

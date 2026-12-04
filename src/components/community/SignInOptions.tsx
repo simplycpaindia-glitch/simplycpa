@@ -35,7 +35,7 @@ export function SignInOptions({ callbackUrl }: { callbackUrl: string }) {
     const address = email.trim().toLowerCase();
     startTransition(async () => {
       // The email holds a sign-in link (Supabase's default email) and, once the template is
-      // customised, a 6-digit code. The link comes back through /auth/callback, like Google.
+      // customized, a 6-digit code. The link comes back through /auth/callback, like Google.
       const emailRedirectTo = `${window.location.origin}/auth/callback?next=${encodeURIComponent(callbackUrl)}`;
       const { error } = await browserAuth().signInWithOtp({ email: address, options: { shouldCreateUser: true, emailRedirectTo } });
       if (error) {

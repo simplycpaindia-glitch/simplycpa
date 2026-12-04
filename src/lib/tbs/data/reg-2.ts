@@ -157,8 +157,8 @@ export const regSimulations2: Simulation[] = [
     instructions: "Select whether Juniper is bound, and on what basis.",
     columns: ["Situation", "Result"],
     rows: [
-      row("A buyer authorised to spend up to $5,000 orders $4,000 of shelving", pick(AUTHORITY, "Principal bound: actual authority"), "The agent acted within express authority."),
-      row("A store manager hires a cashier, which is necessary to run the store though not expressly authorised", pick(AUTHORITY, "Principal bound: actual authority"), "Implied authority to do what is reasonably necessary is a form of actual authority."),
+      row("A buyer authorized to spend up to $5,000 orders $4,000 of shelving", pick(AUTHORITY, "Principal bound: actual authority"), "The agent acted within express authority."),
+      row("A store manager hires a cashier, which is necessary to run the store though not expressly authorized", pick(AUTHORITY, "Principal bound: actual authority"), "Implied authority to do what is reasonably necessary is a form of actual authority."),
       row("A dismissed purchasing manager orders from a regular supplier who was never told of the dismissal", pick(AUTHORITY, "Principal bound: apparent authority"), "The principal created the appearance of authority and did not notify a third party who had dealt with the agent."),
       row("An agent exceeded his limit, but Juniper later accepted the goods knowing all the facts", pick(AUTHORITY, "Principal bound: ratification"), "Accepting the benefits with knowledge of the facts ratifies the contract."),
       row("A stranger falsely claims to act for Juniper; Juniper did nothing to suggest he was its agent", pick(AUTHORITY, "Principal not bound"), "Apparent authority must come from the principal's conduct, not the agent's claims."),
@@ -267,7 +267,7 @@ export const regSimulations2: Simulation[] = [
     scenario: [
       "Tom received the items below this year.",
       "Last year Tom itemized deductions of $16,500, including state income tax; his standard deduction would have been $15,000.",
-      "A lender cancelled $20,000 of his credit card debt. Immediately before the cancellation his liabilities exceeded the fair market value of his assets by $8,000. He is not in bankruptcy.",
+      "A lender canceled $20,000 of his credit card debt. Immediately before the cancellation his liabilities exceeded the fair market value of his assets by $8,000. He is not in bankruptcy.",
     ],
     exhibits: [
       {
@@ -277,7 +277,7 @@ export const regSimulations2: Simulation[] = [
           rows: [
             ["Alimony under a divorce agreement signed in 2016", "12,000"],
             ["State income tax refund for last year", "2,000"],
-            ["Credit card debt cancelled", "20,000"],
+            ["Credit card debt canceled", "20,000"],
             ["Prize from a radio contest", "5,000"],
             ["Interest on state government bonds", "3,000"],
           ],
@@ -288,10 +288,10 @@ export const regSimulations2: Simulation[] = [
     columns: AMOUNT,
     rows: [
       row("Taxable part of the state tax refund", num(1500), "Under the tax benefit rule the refund is taxable only to the extent the deduction reduced his tax: itemized deductions exceeded the standard deduction by $1,500."),
-      row("Taxable cancellation of debt income", num(12000), "Cancelled debt is excluded only to the extent of insolvency: $20,000 − $8,000."),
+      row("Taxable cancellation of debt income", num(12000), "Canceled debt is excluded only to the extent of insolvency: $20,000 − $8,000."),
       row("Total of these items included in gross income", num(30500), "$12,000 alimony (pre-2019 agreement) + $1,500 + $12,000 + $5,000. State bond interest is excluded."),
     ],
-    takeaway: "Pre-2019 alimony is still income to the recipient. A state refund is taxable only to the extent the deduction helped, and cancelled debt only beyond insolvency.",
+    takeaway: "Pre-2019 alimony is still income to the recipient. A state refund is taxable only to the extent the deduction helped, and canceled debt only beyond insolvency.",
   },
   {
     slug: "medical-and-investment-interest-deductions",
@@ -427,7 +427,7 @@ export const regSimulations2: Simulation[] = [
     format: "calculation",
     minutes: 10,
     scenario: [
-      "Ramesh, a US citizen, died this year leaving a gross estate of $20,000,000. Debts, funeral and administration expenses totalled $500,000. He left $6,000,000 to his wife, a US citizen, and $1,000,000 to a public charity. He made $500,000 of taxable gifts during his life. For this simulation, use a basic exclusion amount of $15,000,000.",
+      "Ramesh, a US citizen, died this year leaving a gross estate of $20,000,000. Debts, funeral and administration expenses totaled $500,000. He left $6,000,000 to his wife, a US citizen, and $1,000,000 to a public charity. He made $500,000 of taxable gifts during his life. For this simulation, use a basic exclusion amount of $15,000,000.",
     ],
     instructions: "Enter each amount in dollars.",
     columns: AMOUNT,

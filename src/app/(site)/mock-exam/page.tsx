@@ -67,7 +67,7 @@ export default async function MockExamHub() {
               does not convert to the 75 needed to pass.
             </p>
             <p>
-              <strong>Different software.</strong> The questions are SimplyCPA&apos;s own, in the exam&apos;s formats. To practise with the
+              <strong>Different software.</strong> The questions are SimplyCPA&apos;s own, in the exam&apos;s formats. To practice with the
               real exam&apos;s screens, calculator and spreadsheet, use the AICPA&apos;s free sample tests, listed in our{" "}
               <Link href="/free-cpa-resources" className={link}>
                 free CPA resources

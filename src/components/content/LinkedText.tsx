@@ -3,7 +3,7 @@ import { Fragment } from "react";
 
 /**
  * Renders plain text, turning "Label (/internal-path)" into a link on "Label", where the
- * label is the run of Capitalised Words just before the brackets ("use our Fee Estimator
+ * label is the run of Capitalized Words just before the brackets ("use our Fee Estimator
  * (/fees)" links "Fee Estimator"). Lets admin-written plain text such as FAQ answers link
  * to other pages without allowing HTML. Only site-relative paths are linked.
  */

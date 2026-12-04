@@ -20,7 +20,7 @@ export default function DisciplineSelectorPage() {
       path={PATH}
       crumb="Discipline Selector"
       title="BAR, ISC or TCP: which Discipline fits you?"
-      intro="Every candidate takes FAR, AUD and REG, then chooses one Discipline. All three lead to the same licence. Answer six questions and see which one fits your background and plans, with the reasoning shown."
+      intro="Every candidate takes FAR, AUD and REG, then chooses one Discipline. All three lead to the same license. Answer six questions and see which one fits your background and plans, with the reasoning shown."
     >
       <DisciplineSelector />
 
@@ -44,7 +44,7 @@ export default function DisciplineSelectorPage() {
             before you register, because a failed attempt usually means waiting for the next window.
           </p>
           <p>
-            All three Disciplines lead to the same CPA licence. If two options score the same, pick the one that builds on the Core
+            All three Disciplines lead to the same CPA license. If two options score the same, pick the one that builds on the Core
             section you studied most recently.
           </p>
         </div>

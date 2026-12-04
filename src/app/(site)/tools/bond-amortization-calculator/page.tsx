@@ -64,7 +64,7 @@ export default function Page() {
         <li>Always use the <em>market</em> rate for interest expense and the <em>coupon</em> rate for cash paid.</li>
         <li>Halve the annual rates and double the years for semi-annual bonds.</li>
         <li>
-          Carrying value always moves towards face value. If yours moves away, you have swapped the rates. Practise with the{" "}
+          Carrying value always moves towards face value. If yours moves away, you have swapped the rates. Practice with the{" "}
           <Link href="/cpa/far/long-term-debt" className={proseLink}>
             FAR long-term debt questions
           </Link>

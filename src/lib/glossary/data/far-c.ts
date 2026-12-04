@@ -237,7 +237,7 @@ export const farTermsC: GlossaryTerm[] = [
     definition:
       "When another party is involved in providing goods or services to a customer, a company is a principal (reporting revenue gross) if it controls them before transfer, and an agent (reporting only its fee or commission, net) if it doesn't.",
     takeaways: [
-      "Indicators of control include primary responsibility for fulfilment, inventory risk and discretion over price.",
+      "Indicators of control include primary responsibility for fulfillment, inventory risk and discretion over price.",
       "Online marketplaces selling others' goods are often agents.",
       "The choice changes reported revenue but not gross profit.",
     ],

@@ -122,7 +122,7 @@ ${sources([
 <p>An extension gives you until October to file, but tax owed is still due on 15 April. Interest and late-payment penalties run on anything unpaid after that, so estimate and pay what you owe with the extension request.</p>
 
 <h2>Estimated tax payments</h2>
-<p>If you have income without withholding (self-employment, investments, rental income), you generally pay estimated tax in four instalments. The final 2026 instalment is due on 15 January 2027. Farmers and fishermen have different rules. Publication 505 and Form 1040-ES give the dates and the safe-harbour rules for avoiding an underpayment penalty.</p>
+<p>If you have income without withholding (self-employment, investments, rental income), you generally pay estimated tax in four installments. The final 2026 installment is due on 15 January 2027. Farmers and fishermen have different rules. Publication 505 and Form 1040-ES give the dates and the safe-harbor rules for avoiding an underpayment penalty.</p>
 
 <h2>Getting ready</h2>
 <ul>
@@ -204,7 +204,7 @@ ${sources([
     crux: [
       "W-2: For employees. The employer withholds income tax and the employee's Social Security and Medicare, and pays its own share.",
       "1099-NEC: For independent contractors. Nothing is withheld; the contractor pays income tax and self-employment tax, usually through estimated payments.",
-      "Who is an employee: The IRS looks at behavioural control, financial control and the relationship, not the label in the contract.",
+      "Who is an employee: The IRS looks at behavioral control, financial control and the relationship, not the label in the contract.",
       "New threshold: For payments made after 31 December 2025, a Form 1099-NEC or 1099-MISC is required once payments to a recipient reach $2,000 (it was $600).",
       "Payment apps: Form 1099-K is required only above $20,000 and more than 200 transactions, after the 2025 law restored that rule.",
     ],
@@ -230,7 +230,7 @@ ${sources([
 <h2>Who is an employee? The IRS test</h2>
 <p>The contract's label doesn't decide it. The IRS looks at the whole relationship under three headings:</p>
 <ol>
-<li><strong>Behavioural control:</strong> does the business control or have the right to control what the worker does and how?</li>
+<li><strong>Behavioral control:</strong> does the business control or have the right to control what the worker does and how?</li>
 <li><strong>Financial control:</strong> does the business control the business side of the job: how the worker is paid, whether expenses are reimbursed, who provides tools?</li>
 <li><strong>Relationship:</strong> are there written contracts, benefits, an expectation that the work will continue, and is the work a key part of the business?</li>
 </ol>
@@ -239,7 +239,7 @@ ${sources([
 <h2>The 2026 reporting thresholds</h2>
 <ul>
 <li><strong>Form 1099-NEC and 1099-MISC:</strong> for payments made after 31 December 2025, the threshold is <strong>$2,000</strong> to a recipient in the year, up from $600, and it will be adjusted for inflation after 2026. The same threshold now applies for backup withholding.</li>
-<li><strong>Form 1099-K (payment apps and marketplaces):</strong> third-party settlement organisations file only when payments to a payee exceed <strong>$20,000</strong> and the number of transactions exceeds <strong>200</strong>. Payment card transactions have no threshold.</li>
+<li><strong>Form 1099-K (payment apps and marketplaces):</strong> third-party settlement organizations file only when payments to a payee exceed <strong>$20,000</strong> and the number of transactions exceeds <strong>200</strong>. Payment card transactions have no threshold.</li>
 <li>Below these thresholds, the income is still taxable. The form is only a report.</li>
 </ul>
 

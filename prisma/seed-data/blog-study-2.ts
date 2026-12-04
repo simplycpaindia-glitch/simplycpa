@@ -2,7 +2,7 @@ import type { BlogSeed } from "./blog";
 import { sources } from "./blog-keywords";
 import { AICPA_BLUEPRINTS, AICPA_PASS, NASBA_FAQ, NASBA_SCORES, BLS, ICAI_SCHEME } from "./blog-india";
 
-const AICPA_SAMPLE: [string, string] = ["AICPA & CIMA — Practise with the CPA Exam sample tests", "https://www.aicpa-cima.com/resources/article/get-familiar-with-the-cpa-exam-by-practicing-with-our-sample-tests"];
+const AICPA_SAMPLE: [string, string] = ["AICPA & CIMA — Practice with the CPA Exam sample tests", "https://www.aicpa-cima.com/resources/article/get-familiar-with-the-cpa-exam-by-practicing-with-our-sample-tests"];
 const AICPA_SCORING: [string, string] = ["AICPA & CIMA — CPA Exam scoring and pass rates", "https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates"];
 const AICPA_RETIRED_FAR: [string, string] = ["AICPA & CIMA — Retired task-based simulation from the FAR section", "https://www.aicpa-cima.com/resources/download/retired-task-based-simulation-from-the-far-section-of-the-uniform-cpa"];
 const AICPA_FAQ: [string, string] = ["AICPA & CIMA — CPA Exam frequently asked questions", "https://www.aicpa-cima.com/resources/article/find-answers-to-frequently-asked-questions-about-cpa-exam"];
@@ -52,7 +52,7 @@ export const studyPosts2: BlogSeed[] = [
 <li>Take the standard 15-minute break after testlet 3 — it doesn't count against your time.</li>
 </ul>
 
-<h2>How to practise</h2>
+<h2>How to practice</h2>
 <ul>
 <li>Do simulations from week one — at least one per topic.</li>
 <li>Use the AICPA's free sample tests and retired TBSs to learn the real interface and tools.</li>
@@ -69,7 +69,7 @@ ${sources([AICPA_BLUEPRINTS, AICPA_SAMPLE, AICPA_RETIRED_FAR, AICPA_SCORING])}
     excerpt:
       "A simple system for reviewing multiple-choice questions — classifying mistakes, keeping an error log, explaining every option and using spaced repetition — so your accuracy actually improves.",
     crux: [
-      "Review is where learning happens: Doing more questions without analysing mistakes plateaus quickly.",
+      "Review is where learning happens: Doing more questions without analyzing mistakes plateaus quickly.",
       "Classify every mistake: Knowledge gap, misread question, calculation slip, fell for a trap, or lucky guess.",
       "Explain every option: Be able to say why the right answer is right and why each wrong answer is wrong.",
       "Keep an error log: One line per mistake — topic, type, the rule you missed — and review it weekly.",
@@ -129,7 +129,7 @@ ${sources([AICPA_BLUEPRINTS, AICPA_SCORING])}
     excerpt:
       "What to put on a one-page revision sheet — rules, formulas, exceptions, traps and decision tables — how to build it as you study, and how to use it in the final two weeks.",
     crux: [
-      "One page per topic: If it doesn't fit, you haven't prioritised.",
+      "One page per topic: If it doesn't fit, you haven't prioritized.",
       "Include: Key rules, formulas, thresholds, exceptions, exam traps and one worked example.",
       "Build it as you go: Write the sheet when you finish a topic, then add to it from your error log.",
       "Use decision tables: Many CPA topics are 'if X, then Y' — tables and flowcharts beat paragraphs.",
@@ -179,13 +179,13 @@ ${sources([AICPA_BLUEPRINTS])}
   },
   {
     slug: "cpa-exam-retake-strategy-failed-attempt",
-    title: "CPA Exam Retake Strategy: How to Analyse a Failed Attempt",
+    title: "CPA Exam Retake Strategy: How to Analyze a Failed Attempt",
     category: "Study Strategy",
     excerpt:
       "How to read your Candidate Performance Report, decide what to restudy, plan the retake date, protect your credit window and change the approach that didn't work.",
     crux: [
       "Read the CPR: It rates your performance by content area and item type as weaker, comparable or stronger than candidates who scored just above passing.",
-      "Fix the biggest gaps: Prioritise heavily weighted areas where you were 'weaker' — they're where points come back fastest.",
+      "Fix the biggest gaps: Prioritize heavily weighted areas where you were 'weaker' — they're where points come back fastest.",
       "Retake soon: You can reapply once you get your score; for Core sections, a retake 4–8 weeks later keeps knowledge fresh.",
       "Check your credit window: Make sure a retake doesn't put an earlier passed section at risk.",
       "Change the method, not just the hours: If simulations were 'weaker', more MCQs won't fix it.",
@@ -266,7 +266,7 @@ ${sources([NASBA_SCORES, NASBA_FAQ, AICPA_SCORING, AICPA_BLUEPRINTS])}
 <ul>
 <li>Take the AICPA's free sample tests to learn the interface, tools and navigation.</li>
 <li>Do at least one full four-hour mock exam in one sitting, at the same time of day as your real exam.</li>
-<li>Practise the break: stand up, drink water, don't review notes.</li>
+<li>Practice the break: stand up, drink water, don't review notes.</li>
 </ul>
 
 <h2>On the day</h2>
@@ -401,7 +401,7 @@ ${sources([AICPA_BLUEPRINTS, NASBA_FAQ])}
     excerpt:
       "How the US CPA, the IMA's CMA and the ACCA compare — who awards them, structure, exams, experience, recognition and the careers each one suits best.",
     crux: [
-      "US CPA: A US state licence for public accounting — US GAAP, audit and tax. Four exam sections plus education and experience requirements.",
+      "US CPA: A US state license for public accounting — US GAAP, audit and tax. Four exam sections plus education and experience requirements.",
       "CMA (IMA): A management accounting certification — planning, analysis, control and decision support. Two four-hour parts plus a bachelor's degree and two years' experience.",
       "ACCA: A UK-based global qualification built on IFRS — currently 13 exams, an ethics module and 36 months of practical experience.",
       "Best fit: CPA for US-facing audit, tax and reporting; CMA for FP&A and management roles; ACCA for IFRS-based roles in the UK, Middle East and many other markets.",
@@ -418,7 +418,7 @@ ${sources([AICPA_BLUEPRINTS, NASBA_FAQ])}
 <tr><td>Passing standard</td><td>75 on a 0–99 scale</td><td>360 on a 0–500 scale</td><td>Set by ACCA per exam</td></tr>
 <tr><td>Education</td><td>Usually 120 hours to sit; 150 (or 120 + 2 years' experience) to license</td><td>Bachelor's degree (any field)</td><td>Entry routes from school level; exemptions for degrees and qualifications such as CA</td></tr>
 <tr><td>Experience</td><td>1–2 years, verified by a CPA</td><td>2 continuous years in management accounting or financial management (can be completed after the exams)</td><td>36 months plus 9 performance objectives</td></tr>
-<tr><td>Time limit</td><td>Pass all sections within the credit window (usually 30 months)</td><td>Pass both parts within 3 years of entering the programme</td><td>Set by ACCA rules</td></tr>
+<tr><td>Time limit</td><td>Pass all sections within the credit window (usually 30 months)</td><td>Pass both parts within 3 years of entering the program</td><td>Set by ACCA rules</td></tr>
 </tbody>
 </table>
 
@@ -454,7 +454,7 @@ ${sources([AICPA_BLUEPRINTS, ["IMA — The CMA exam format is evolving (case-bas
     crux: [
       "Audit and assurance: US GAAP audit support, PCAOB-compliant documentation, reviews — FAR, AUD, BAR.",
       "Tax: US federal and state compliance and planning for individuals, partnerships and corporations — REG, TCP.",
-      "Accounting and reporting: Controllership, consolidation, US GAAP reporting packages and SEC reporting support in global capability centres — FAR, BAR.",
+      "Accounting and reporting: Controllership, consolidation, US GAAP reporting packages and SEC reporting support in global capability centers — FAR, BAR.",
       "Risk and technology: SOX testing, internal audit, IT general controls, SOC 1 and SOC 2 — AUD, ISC.",
       "Advisory: Technical accounting, due diligence and transaction support — FAR, BAR.",
     ],
@@ -463,9 +463,9 @@ ${sources([AICPA_BLUEPRINTS, ["IMA — The CMA exam format is evolving (case-bas
 <table>
 <thead><tr><th>Job family</th><th>Typical tasks</th><th>Most relevant sections</th><th>Typical employers</th></tr></thead>
 <tbody>
-<tr><td>Audit and assurance</td><td>Performing audit procedures for US clients, documentation, financial statement reviews, SEC filings support</td><td>FAR, AUD, BAR</td><td>Big Four and mid-tier firms' US practices and delivery centres</td></tr>
+<tr><td>Audit and assurance</td><td>Performing audit procedures for US clients, documentation, financial statement reviews, SEC filings support</td><td>FAR, AUD, BAR</td><td>Big Four and mid-tier firms' US practices and delivery centers</td></tr>
 <tr><td>US tax</td><td>Forms 1040, 1065, 1120, 1120-S; state returns; tax provisions; partnership allocations; tax research</td><td>REG, TCP</td><td>Firms' US tax practices, US tax outsourcing companies</td></tr>
-<tr><td>Accounting and reporting</td><td>Month-end close, consolidations, US GAAP reporting packages, technical memos, SEC reporting support</td><td>FAR, BAR</td><td>Global capability centres (GCCs) of US multinationals</td></tr>
+<tr><td>Accounting and reporting</td><td>Month-end close, consolidations, US GAAP reporting packages, technical memos, SEC reporting support</td><td>FAR, BAR</td><td>Global capability centers (GCCs) of US multinationals</td></tr>
 <tr><td>Risk advisory and internal audit</td><td>SOX 404 testing, process walkthroughs, control design, internal audit plans</td><td>AUD, ISC</td><td>Firms' risk practices, GCC internal audit teams</td></tr>
 <tr><td>Technology risk</td><td>IT general controls, application controls, SOC 1 and SOC 2 reports, cybersecurity assessments</td><td>ISC, AUD</td><td>Firms' technology risk practices</td></tr>
 <tr><td>Transaction and accounting advisory</td><td>Due diligence, purchase price allocations, ASC 606 and 842 implementations</td><td>FAR, BAR</td><td>Advisory practices of large and mid-tier firms</td></tr>
@@ -490,7 +490,7 @@ ${sources([AICPA_BLUEPRINTS, ["IMA — The CMA exam format is evolving (case-bas
 </ol>
 
 <h2>Outlook</h2>
-<p>The US Bureau of Labor Statistics projects 5% growth in US accountant and auditor employment over 2025–35 — faster than average — and notes that a CPA licence may improve job prospects. Much of the related work is performed by teams in India.</p>
+<p>The US Bureau of Labor Statistics projects 5% growth in US accountant and auditor employment over 2025–35 — faster than average — and notes that a CPA license may improve job prospects. Much of the related work is performed by teams in India.</p>
 
 <p>Related: <a href="/blog/us-cpa-career-opportunities-big-four-india">Big Four opportunities</a> and <a href="/blog/us-cpa-salary-in-india-roles-experience">salary and career paths</a>.</p>
 
@@ -508,7 +508,7 @@ ${sources([BLS, AICPA_BLUEPRINTS, AICPA_PASS])}
       "Component audits: Indian firms audit Indian components of US groups under US auditing standards and group auditor instructions.",
       "SOX and controls: Indian operations of US-listed companies fall within SOX 404 scope — CPA audit and ISC knowledge applies directly.",
       "US tax: Outsourced US tax compliance, and advising Indian residents with US tax obligations (and US persons with Indian assets).",
-      "Credential: The CPA turns this knowledge into a recognised credential — useful for promotion and mobility.",
+      "Credential: The CPA turns this knowledge into a recognized credential — useful for promotion and mobility.",
     ],
     content: `
 <h2>1. Ind AS to US GAAP reporting</h2>
@@ -530,7 +530,7 @@ ${sources([BLS, AICPA_BLUEPRINTS, AICPA_PASS])}
 <p>Acquisitions by US companies of Indian businesses need purchase price allocations under ASC 805, US GAAP opening balance sheets and due diligence on US GAAP-relevant risks — work that benefits from both perspectives.</p>
 
 <h2>Turning knowledge into a credential</h2>
-<p>Experience helps, but the CPA provides a recognisable signal to US engagement leaders and employers. Read <a href="/blog/can-indian-chartered-accountant-become-us-cpa">can an Indian CA become a US CPA?</a> and <a href="/blog/us-cpa-study-plan-for-indian-ca-students">the CPA study plan for CAs</a>.</p>
+<p>Experience helps, but the CPA provides a recognizable signal to US engagement leaders and employers. Read <a href="/blog/can-indian-chartered-accountant-become-us-cpa">can an Indian CA become a US CPA?</a> and <a href="/blog/us-cpa-study-plan-for-indian-ca-students">the CPA study plan for CAs</a>.</p>
 
 ${sources([ICAI_SCHEME, ["AICPA & CIMA — Statements on Auditing Standards currently effective (including SAS No. 149)", "https://www.aicpa-cima.com/resources/download/aicpa-statements-on-auditing-standards-currently-effective"], ["PCAOB — AS 2201, An Audit of Internal Control Over Financial Reporting", "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201"], ["FinCEN (US Treasury) — Report of Foreign Bank and Financial Accounts (FBAR)", "https://www.fincen.gov/report-foreign-bank-and-financial-accounts"], ["IRS — Publication 514, Foreign Tax Credit for Individuals", "https://www.irs.gov/publications/p514"]])}
 `,

@@ -161,8 +161,8 @@ export default async function FeesInInrPage() {
             <li><strong>Your bank&apos;s charges.</strong> Fees are paid in US dollars, usually by international card. Banks add a markup on the exchange rate and charge tax on the conversion, so you will pay somewhat more than the rupee figures here.</li>
             <li><strong>Study material.</strong> Paid review courses vary widely in price. SimplyCPA&apos;s study notes, questions and simulations are free.</li>
             <li><strong>Rescheduling.</strong> Prometric charges a fee for changing an appointment at short notice; the amount depends on how close to the test date you change it.</li>
-            <li><strong>After the exam.</strong> Many boards require an ethics exam, and every board charges for the licence itself. These vary by state.</li>
-            <li><strong>Travel.</strong> Getting to one of the {" "}<Link href="/cpa-exam-centres-india" className="underline underline-offset-2">Prometric centres in India</Link>, and a hotel if you need one.</li>
+            <li><strong>After the exam.</strong> Many boards require an ethics exam, and every board charges for the license itself. These vary by state.</li>
+            <li><strong>Travel.</strong> Getting to one of the {" "}<Link href="/cpa-exam-centres-india" className="underline underline-offset-2">Prometric centers in India</Link>, and a hotel if you need one.</li>
           </ul>
         </section>
 
@@ -183,7 +183,7 @@ export default async function FeesInInrPage() {
           <p className="font-medium text-ink-950">More for Indian candidates</p>
           <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-1">
             <li><Link href="/indian-candidates" className="underline underline-offset-2">The CPA process for Indian candidates</Link></li>
-            <li><Link href="/cpa-exam-centres-india" className="underline underline-offset-2">CPA exam centres in India</Link></li>
+            <li><Link href="/cpa-exam-centres-india" className="underline underline-offset-2">CPA exam centers in India</Link></li>
             <li><Link href="/cpa-licensure-pathways" className="underline underline-offset-2">120 vs 150 hours by state</Link></li>
           </ul>
         </nav>

@@ -51,7 +51,7 @@ const INVISIBLE = /[­͏؜ᅟᅠ឴឵᠋-᠏​-‏‪-‮⁠-⁯ㅤ︀-️﻿�
 // Control characters other than tab and newline.
 const CONTROL = /[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F-\u009F]/g;
 
-/** Normalises user input into the plain text we store. */
+/** Normalizes user input into the plain text we store. */
 export function cleanPostText(input: string): string {
   return input
     .normalize("NFKC")
@@ -133,10 +133,10 @@ function makeMatcher(exact: string[], prefix: string[] = []) {
 }
 
 function phraseMatcher(phrases: string[]) {
-  const normalised = phrases.map((p) => ` ${tokensForMatching(p).join(" ")} `);
+  const normalized = phrases.map((p) => ` ${tokensForMatching(p).join(" ")} `);
   return (tokens: string[]) => {
     const hay = ` ${tokens.join(" ")} `;
-    return normalised.find((p) => hay.includes(p))?.trim() ?? null;
+    return normalized.find((p) => hay.includes(p))?.trim() ?? null;
   };
 }
 

@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/Badge";
 import { prisma } from "@/lib/prisma";
 
 const DIFFICULTY = { EASY: "Easy", MEDIUM: "Medium", HARD: "Hard" } as const;
-/** Banks smaller than this are labelled as still growing. */
+/** Banks smaller than this are labeled as still growing. */
 const GROWING_BELOW = 150;
 
 export async function SubjectGrid() {
@@ -87,7 +87,7 @@ function SubjectCard({
         <p className="mt-1 text-sm text-ink-400">{subject.name}</p>
         <p className="mt-3 text-sm text-ink-800">
           {subject._count.topics} topics
-          {subject.estimatedHours ? ` · ~${subject.estimatedHours} hrs` : ""} · {DIFFICULTY[subject.difficulty]}
+          {subject.estimatedHours ? ` · ~${subject.estimatedHours} hrs` : ""} · Difficulty: {DIFFICULTY[subject.difficulty]}
         </p>
         <p className="mt-1 text-xs text-ink-400">
           Study material · Revision · {mcqCount > 0 ? `${mcqCount} MCQs` : "MCQs"}
@@ -95,7 +95,7 @@ function SubjectCard({
         </p>
       </div>
       <span className="mt-5 flex items-center gap-1 text-sm font-medium text-ink-950">
-        Start Studying
+        Study {subject.shortName}
         <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" />
       </span>
     </Link>

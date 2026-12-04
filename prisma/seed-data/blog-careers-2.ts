@@ -3,7 +3,7 @@ import { sources } from "./blog-keywords";
 
 /**
  * Careers part 2 (deploy 4 of the December 2026 plan): US accounting careers and the two
- * neighbouring credentials. Pay and outlook come only from the Bureau of Labor Statistics;
+ * neighboring credentials. Pay and outlook come only from the Bureau of Labor Statistics;
  * CMA facts from the Institute of Management Accountants (the body that awards it); EA facts
  * from the IRS. No employer, salary-survey or review-course sources.
  */
@@ -28,7 +28,7 @@ export const careerPosts2: BlogSeed[] = [
       "Range: The lowest 10% earned under $52,780 and the highest 10% over $141,420.",
       "Outlook: Employment is projected to grow 5% from 2024 to 2034, faster than the average for all occupations.",
       "Openings: About 124,200 openings a year on average, mostly to replace people retiring or changing careers.",
-      "What raises pay: The CPA licence, specialisation, management responsibility, industry and location.",
+      "What raises pay: The CPA license, specialization, management responsibility, industry and location.",
     ],
     content: `
 <p>Salary surveys from recruiters and review courses vary widely and are often written to sell something. The most neutral source for US pay is the Bureau of Labor Statistics (BLS), part of the US Department of Labor, which surveys employers across the country. Here is what it reports for accountants and auditors.</p>
@@ -51,13 +51,13 @@ export const careerPosts2: BlogSeed[] = [
 <p>The gap between the lowest and highest 10% (roughly $53,000 against $141,000) reflects very different jobs under one title:</p>
 <ul>
 <li><strong>Experience and level:</strong> a first-year staff accountant and a controller are both "accountants" in the data.</li>
-<li><strong>Licence:</strong> many senior roles in audit, and most partner and CFO paths, expect the CPA.</li>
+<li><strong>License:</strong> many senior roles in audit, and most partner and CFO paths, expect the CPA.</li>
 <li><strong>Specialism:</strong> tax, technical accounting, IT audit and forensic work tend to command premiums.</li>
 <li><strong>Employer and place:</strong> pay differs by industry and by metropolitan area; BLS publishes state and metro breakdowns.</li>
 </ul>
 
 <h2>Accountants vs bookkeeping clerks</h2>
-<p>BLS tracks bookkeeping, accounting and auditing clerks as a separate occupation, with its own pay and outlook figures. Compare them on its <a href="${BLS_CLERKS}" target="_blank" rel="noopener noreferrer">clerks page</a>. The move from recording transactions to analysing and judging them is where pay rises, and it is the theme of <a href="/blog/is-accounting-a-good-career-ai">accounting careers in the age of AI</a>.</p>
+<p>BLS tracks bookkeeping, accounting and auditing clerks as a separate occupation, with its own pay and outlook figures. Compare them on its <a href="${BLS_CLERKS}" target="_blank" rel="noopener noreferrer">clerks page</a>. The move from recording transactions to analyzing and judging them is where pay rises, and it is the theme of <a href="/blog/is-accounting-a-good-career-ai">accounting careers in the age of AI</a>.</p>
 
 <h2>Turning the data into a plan</h2>
 <ol>
@@ -131,23 +131,23 @@ ${sources([
 <tr><td>CFO</td><td>12+ years</td><td>Strategy, financing and investors</td></tr>
 </tbody>
 </table>
-<p>Timelines vary a lot. What speeds the climb: the CPA licence, taking ownership of messy areas, and learning the business beyond the ledger.</p>
+<p>Timelines vary a lot. What speeds the climb: the CPA license, taking ownership of messy areas, and learning the business beyond the ledger.</p>
 
 <h2>Getting the job</h2>
-<p>Practise with our <a href="/blog/accounting-interview-questions">accounting interview questions</a>, and if you're still studying, read the <a href="/blog/accounting-internships-guide">internships guide</a>. Pay data is in <a href="/blog/accountant-salary-us-bls-data">accountant salary in the US</a>.</p>
+<p>Practice with our <a href="/blog/accounting-interview-questions">accounting interview questions</a>, and if you're still studying, read the <a href="/blog/accounting-internships-guide">internships guide</a>. Pay data is in <a href="/blog/accountant-salary-us-bls-data">accountant salary in the US</a>.</p>
 `,
   },
   {
     slug: "accounting-interview-questions",
-    title: "Accounting Interview Questions (With Model Answers): Technical and Behavioural",
+    title: "Accounting Interview Questions (With Model Answers): Technical and Behavioral",
     category: "Career",
     excerpt:
-      "Thirty questions interviewers ask accounting candidates, from debits and credits to 'walk me through the three statements', with model answers and how to handle the behavioural round.",
+      "Thirty questions interviewers ask accounting candidates, from debits and credits to 'walk me through the three statements', with model answers and how to handle the behavioral round.",
     crux: [
-      "Two rounds: Technical questions test fundamentals; behavioural questions test how you work with people and pressure.",
+      "Two rounds: Technical questions test fundamentals; behavioral questions test how you work with people and pressure.",
       "Most-asked technical question: Walk me through how a transaction affects all three financial statements.",
       "Answer style: State the rule, give a short example, and say why it matters.",
-      "Behavioural method: Situation, task, action, result (STAR), in under two minutes.",
+      "Behavioral method: Situation, task, action, result (STAR), in under two minutes.",
       "Prepare: Know your own CV in detail, and have three questions ready for them.",
     ],
     content: `
@@ -185,13 +185,13 @@ ${sources([
 <li><strong>Tax credit vs deduction?</strong> A deduction reduces taxable income; a credit reduces the tax itself, dollar for dollar. (<a href="/blog/tax-credits-vs-tax-deductions">More</a>.)</li>
 </ol>
 
-<h2>Behavioural questions</h2>
+<h2>Behavioral questions</h2>
 <p>Use the STAR method: describe the <strong>situation</strong>, your <strong>task</strong>, the <strong>action</strong> you took and the <strong>result</strong>, in under two minutes.</p>
 <ol start="21">
 <li>Tell me about yourself. (Two minutes: education, relevant experience, why this role.)</li>
 <li>Why accounting? Why this firm or company?</li>
 <li>Tell me about a time you found a mistake in your own work.</li>
-<li>Describe a time you had several deadlines at once. How did you prioritise?</li>
+<li>Describe a time you had several deadlines at once. How did you prioritize?</li>
 <li>Tell me about a time you disagreed with a colleague or manager.</li>
 <li>Give an example of explaining something technical to a non-accountant.</li>
 <li>Tell me about a time you improved a process.</li>
@@ -203,7 +203,7 @@ ${sources([
 <h2>Preparing in a week</h2>
 <ul>
 <li>Days 1–3: work through the <a href="/blog/accounting-for-beginners-complete-guide">accounting basics series</a> and say each answer above out loud.</li>
-<li>Days 4–5: write three STAR stories that can answer most behavioural questions.</li>
+<li>Days 4–5: write three STAR stories that can answer most behavioral questions.</li>
 <li>Day 6: research the employer and the role. Read <a href="/blog/what-does-a-staff-accountant-do">what a staff accountant does</a>.</li>
 <li>Day 7: a mock interview with a friend, timed.</li>
 </ul>
@@ -218,7 +218,7 @@ ${sources([
     crux: [
       "Timing: Public accounting firms often recruit interns a year or more ahead, so sophomores and juniors should start early in the academic year.",
       "Types: Audit, tax, advisory and corporate (industry) internships each build different skills.",
-      "Where to find them: Your university's career centre and accounting society, campus recruiting events, and employers' own career pages.",
+      "Where to find them: Your university's career center and accounting society, campus recruiting events, and employers' own career pages.",
       "Goal: Many firms use internships as their main route to full-time offers.",
       "CPA link: Some states count internship credit towards education hours, within limits; check your board's rules.",
     ],
@@ -227,7 +227,7 @@ ${sources([
 
 <h2>When to start</h2>
 <ul>
-<li><strong>First and second year:</strong> join your accounting society or a chapter of an accounting honour society, attend firm information sessions, and look for "discovery" or "leadership" programmes aimed at early students.</li>
+<li><strong>First and second year:</strong> join your accounting society or a chapter of an accounting honor society, attend firm information sessions, and look for "discovery" or "leadership" programs aimed at early students.</li>
 <li><strong>Second and third year:</strong> apply for summer or winter (busy season) internships. Public accounting recruiting often happens in the autumn, many months before the internship starts.</li>
 <li><strong>Final year:</strong> if you haven't interned, apply for full-time roles directly; an internship is helpful, not compulsory.</li>
 </ul>
@@ -303,7 +303,7 @@ ${sources([
 <ol>
 <li>A bachelor's degree (the IMA's pages describe accepted degrees and related professional certifications; check the current handbook).</li>
 <li>Two continuous years of professional experience in management accounting or financial management, which can be completed before passing or within seven years after.</li>
-<li>Active IMA membership and entry into the CMA programme. Candidates must complete the programme within three years of entry.</li>
+<li>Active IMA membership and entry into the CMA program. Candidates must complete the program within three years of entry.</li>
 <li>Passing both parts and following the IMA Statement of Ethical Professional Practice.</li>
 </ol>
 
@@ -314,7 +314,7 @@ ${sources([
 <tr><td>Focus</td><td>Inside the company: planning, costing, analysis, strategy</td><td>Financial reporting, audit, tax, regulation</td></tr>
 <tr><td>Awarded by</td><td>IMA (global)</td><td>State boards of accountancy (US)</td></tr>
 <tr><td>Exam</td><td>2 parts</td><td>4 sections (3 Core + 1 Discipline)</td></tr>
-<tr><td>Legal rights</td><td>None reserved</td><td>Required to sign audit opinions and practise public accounting</td></tr>
+<tr><td>Legal rights</td><td>None reserved</td><td>Required to sign audit opinions and practice public accounting</td></tr>
 <tr><td>Best for</td><td>FP&amp;A, cost accounting, corporate finance</td><td>Audit, tax, controllership, CFO track, public accounting</td></tr>
 </tbody>
 </table>
@@ -357,7 +357,7 @@ ${sources([
 </table>
 <ul>
 <li>Each part is a 100-question multiple-choice exam with a 3.5-hour time limit.</li>
-<li>The exam is delivered for the IRS by Prometric at test centres.</li>
+<li>The exam is delivered for the IRS by Prometric at test centers.</li>
 <li>Parts can be taken in any order.</li>
 <li>You may take each part up to four times in each testing window.</li>
 </ul>
@@ -375,7 +375,7 @@ ${sources([
 
 <h2>EA or CPA?</h2>
 <p>The EA is narrower (tax only), much faster and cheaper, and needs no degree. The CPA covers financial reporting, audit and tax and opens far more doors, but takes years. Many tax professionals start as EAs. See <a href="/blog/enrolled-agent-vs-cpa">enrolled agent vs CPA</a>, and if tax is your direction, the CPA's <a href="/blog/tcp-exam-complete-guide">TCP Discipline</a> and <a href="/cpa/reg">REG topics</a> overlap heavily with the SEE.</p>
-<p>Recent tax law changes the SEE will reflect once tested are summarised in <a href="/blog/one-big-beautiful-bill-tax-changes-explained">the One Big Beautiful Bill Act explained</a>.</p>
+<p>Recent tax law changes the SEE will reflect once tested are summarized in <a href="/blog/one-big-beautiful-bill-tax-changes-explained">the One Big Beautiful Bill Act explained</a>.</p>
 
 ${sources([
   ["IRS: Enrolled agents frequently asked questions", IRS_EA_FAQ],

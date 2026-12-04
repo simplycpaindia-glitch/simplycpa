@@ -5,7 +5,7 @@ import blogDates from "../../../prisma/seed-data/blog-dates.json";
 import contentDates from "../../../prisma/seed-data/content-dates.json";
 import { jurisdictions, fees, testingLocations, sources, updates } from "../../../prisma/seed-data/facts";
 import { mcqBank } from "../../../prisma/seed-data/mcq-bank";
-import { contentFingerprints, faqId, shortHash as hash, subjectSeeds } from "./fingerprints";
+import { contentFingerprints, faqId, shortHash as hash, stableId, subjectSeeds } from "./fingerprints";
 
 /**
  * Every table the site reads, built in memory from the content files in prisma/seed-data.
@@ -109,7 +109,7 @@ for (const s of subjectSeeds) {
       const key = q.question.trim();
       if (seen.has(key)) continue;
       seen.add(key);
-      const id = `q${hash(`${topicId}\n${key}`)}`;
+      const id = stableId(`q${hash(`${topicId}\n${key}`)}`);
       const createdAt = new Date(MCQ_EPOCH + mcqIndex++ * 60_000);
       mCQ.push({
         id,

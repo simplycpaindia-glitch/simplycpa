@@ -174,7 +174,7 @@ export default async function SubjectPage({
                     </td>
                     <td className="px-4 py-3 text-center">
                       <Link href={`${base}#mcqs`} className="inline-block py-1 font-medium text-ink-800 underline-offset-2 hover:underline">
-                        {topic.mcqs.length > 0 ? `${topic.mcqs.length} MCQ${topic.mcqs.length === 1 ? "" : "s"}` : "Practise"}
+                        {topic.mcqs.length > 0 ? `${topic.mcqs.length} MCQ${topic.mcqs.length === 1 ? "" : "s"}` : "Practice"}
                         <span className="sr-only"> on {topic.title}</span>
                       </Link>
                       <TopicScore topicId={topic.id} mcqCount={topic.mcqs.length} />

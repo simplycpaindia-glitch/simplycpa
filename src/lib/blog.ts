@@ -1,4 +1,4 @@
-/** Knowledge Centre categories: URL slugs and a one-line description for each. */
+/** Knowledge Center categories: URL slugs and a one-line description for each. */
 export const blogCategorySlug = (name: string) =>
   name
     .toLowerCase()

@@ -39,7 +39,7 @@ export const STATE_TABLE = `
 <tr><td>Washington</td><td>Bachelor's with an accounting concentration (24 accounting + 24 business hrs)</td><td>No</td><td>NIES only</td><td>—</td><td>36 months</td></tr>
 </tbody>
 </table>
-<p><em>Summarised from each board's page on nasba.org (October 2026). Rules change — always confirm with the board before applying. "—" means the page doesn't say.</em></p>`;
+<p><em>Summarized from each board's page on nasba.org (October 2026). Rules change — always confirm with the board before applying. "—" means the page doesn't say.</em></p>`;
 
 export const indiaPosts: BlogSeed[] = [
   {
@@ -49,15 +49,15 @@ export const indiaPosts: BlogSeed[] = [
     excerpt:
       "Everything an Indian student or professional needs to know to start the US CPA: what it is, eligibility, the evaluation, applying through a state board, testing in India, costs, timelines and licensure.",
     crux: [
-      "What it is: The US CPA is a licence issued by a US state board of accountancy. You qualify through Education, the Exam and Experience.",
+      "What it is: The US CPA is a license issued by a US state board of accountancy. You qualify through Education, the Exam and Experience.",
       "Eligibility: Each of the 55 US boards sets its own rules. Indian degrees are converted to US semester hours by an approved evaluator — NASBA's NIES for most boards.",
-      "The exam: Four 4-hour sections — FAR, AUD and REG plus one of BAR, ISC or TCP — and you can sit all of them at Prometric centres in eight Indian cities.",
+      "The exam: Four 4-hour sections — FAR, AUD and REG plus one of BAR, ISC or TCP — and you can sit all of them at Prometric centers in eight Indian cities.",
       "Cost: Roughly $3,650–$4,000 in fees for an Indian candidate who passes everything first time, before any review course; NASBA's India fee alone is $460 per section.",
       "Timeline: Expect 2–4 months of paperwork and 12–18 months to pass; licensure then needs verified experience.",
     ],
     content: `
 <h2>What the US CPA is</h2>
-<p>Certified Public Accountant (CPA) is the US licence to practise public accounting. It's issued by individual state and territory boards of accountancy — 55 in total — not by a central body. The exam itself is uniform: the American Institute of CPAs (AICPA) writes and scores it, the National Association of State Boards of Accountancy (NASBA) administers it for most boards, and Prometric delivers it at test centres. To become licensed you need the "three Es": <strong>Education</strong>, the <strong>Exam</strong> and <strong>Experience</strong>.</p>
+<p>Certified Public Accountant (CPA) is the US license to practice public accounting. It's issued by individual state and territory boards of accountancy — 55 in total — not by a central body. The exam itself is uniform: the American Institute of CPAs (AICPA) writes and scores it, the National Association of State Boards of Accountancy (NASBA) administers it for most boards, and Prometric delivers it at test centers. To become licensed you need the "three Es": <strong>Education</strong>, the <strong>Exam</strong> and <strong>Experience</strong>.</p>
 
 <h2>The exam in brief</h2>
 <ul>
@@ -80,7 +80,7 @@ export const indiaPosts: BlogSeed[] = [
 </ol>
 
 <h2>Testing in India</h2>
-<p>NASBA lists eight Prometric test centres in India: Ahmedabad, Bangalore, Kolkata, Chennai, Hyderabad, Mumbai, New Delhi and Thiruvananthapuram. Candidates from boards that don't take part in international testing — Alabama, Idaho, North Carolina and the US Virgin Islands — must test in the US. Read <a href="/blog/us-cpa-exam-centres-in-india-booking">exam centres in India and booking</a>.</p>
+<p>NASBA lists eight Prometric test centers in India: Ahmedabad, Bangalore, Kolkata, Chennai, Hyderabad, Mumbai, New Delhi and Thiruvananthapuram. Candidates from boards that don't take part in international testing — Alabama, Idaho, North Carolina and the US Virgin Islands — must test in the US. Read <a href="/blog/us-cpa-exam-centres-in-india-booking">exam centers in India and booking</a>.</p>
 
 <h2>What it costs</h2>
 <table>
@@ -104,7 +104,7 @@ export const indiaPosts: BlogSeed[] = [
 </ul>
 
 <h2>Passing isn't the same as being licensed</h2>
-<p>Many Indian professionals pass the exam and use "CPA exam passed" on their CV; to use the title "CPA" you must be licensed by a board. See <a href="/blog/passing-cpa-exam-vs-getting-cpa-licence">passing the exam vs getting a licence</a>.</p>
+<p>Many Indian professionals pass the exam and use "CPA exam passed" on their CV; to use the title "CPA" you must be licensed by a board. See <a href="/blog/passing-cpa-exam-vs-getting-cpa-licence">passing the exam vs getting a license</a>.</p>
 
 ${sources([NASBA_INTL, NASBA_INDIA, NIES, NASBA_FAQ, AICPA_BLUEPRINTS])}
 `,
@@ -116,7 +116,7 @@ ${sources([NASBA_INTL, NASBA_INDIA, NIES, NASBA_FAQ, AICPA_BLUEPRINTS])}
     excerpt:
       "If you're pursuing CA, your US CPA eligibility depends on your university degree, not your CA progress. Here's what boards accept, how to plan your degree alongside CA, and how to time both.",
     crux: [
-      "Degree first: US boards assess academic education from recognised universities. Several boards say outright that CA coursework counts as professional training, not academic credit.",
+      "Degree first: US boards assess academic education from recognized universities. Several boards say outright that CA coursework counts as professional training, not academic credit.",
       "Board rules: New York, Alaska, Massachusetts and New Hampshire don't accept CA coursework; Montana says it may be acceptable once the academic pathway is complete.",
       "Plan the degree: Most CA students need a B.Com (often completed alongside CA) and frequently an M.Com or extra credits to reach 120 semester hours with enough accounting and business credits.",
       "Get evaluated early: An NIES evaluation — or its 'undecided' service, which suggests up to three suitable jurisdictions — tells you exactly where you stand.",
@@ -124,12 +124,12 @@ ${sources([NASBA_INTL, NASBA_INDIA, NIES, NASBA_FAQ, AICPA_BLUEPRINTS])}
     ],
     content: `
 <h2>Why your CA progress doesn't decide eligibility</h2>
-<p>US boards of accountancy set education requirements in terms of <strong>US semester hours</strong> earned at accredited (or, abroad, recognised) post-secondary institutions. The Institute of Chartered Accountants of India (ICAI) is a statutory professional body, not a university, so its coursework is treated differently. NASBA International Evaluation Services (NIES) says it evaluates coursework from accounting professional organisations "on a case-by-case basis", and asks for official certificates, examination information and syllabi sent directly by the institute.</p>
-<p>Several boards are explicit. New York's page says coursework completed as part of a Chartered Accountant or similar programme is professional training and isn't accepted toward the education requirements. Alaska, Massachusetts and New Hampshire say the same; Guam doesn't accept professional training generally. Montana is the notable exception — its page says CA training "may be acceptable" if the candidate completed the academic pathway and submits an international evaluation.</p>
+<p>US boards of accountancy set education requirements in terms of <strong>US semester hours</strong> earned at accredited (or, abroad, recognized) post-secondary institutions. The Institute of Chartered Accountants of India (ICAI) is a statutory professional body, not a university, so its coursework is treated differently. NASBA International Evaluation Services (NIES) says it evaluates coursework from accounting professional organizations "on a case-by-case basis", and asks for official certificates, examination information and syllabi sent directly by the institute.</p>
+<p>Several boards are explicit. New York's page says coursework completed as part of a Chartered Accountant or similar program is professional training and isn't accepted toward the education requirements. Alaska, Massachusetts and New Hampshire say the same; Guam doesn't accept professional training generally. Montana is the notable exception — its page says CA training "may be acceptable" if the candidate completed the academic pathway and submits an international evaluation.</p>
 
 <h2>What a CA student should do</h2>
 <ol>
-<li><strong>Complete a recognised bachelor's degree.</strong> Many CA students take a B.Com through regular or distance mode alongside CA. Keep every mark sheet and the degree certificate.</li>
+<li><strong>Complete a recognized bachelor's degree.</strong> Many CA students take a B.Com through regular or distance mode alongside CA. Keep every mark sheet and the degree certificate.</li>
 <li><strong>Check credits early.</strong> Most boards want around 24–30 semester hours of accounting and 21–24 of business. Accounting, auditing, taxation and cost accounting papers in a B.Com typically count toward accounting; economics, law, statistics and management toward business — but only the evaluation decides.</li>
 <li><strong>Plan for 120 semester hours.</strong> A three-year degree often falls short, so many candidates add an M.Com, an MBA or additional accredited coursework.</li>
 <li><strong>Use the NIES "undecided" evaluation</strong> if you haven't picked a board. NIES reviews your education and suggests up to three jurisdictions you qualify for, showing total, accounting and business credits.</li>
@@ -172,7 +172,7 @@ ${sources([NIES_REQ, STATE("New York", "new-york"), STATE("Montana", "montana"),
       "No reciprocity: NASBA/AICPA's International Qualifications Appraisal Board has agreements with bodies in Australia, Canada, Ireland, Mexico, New Zealand and South Africa — not with ICAI — so the shorter IQEX route isn't available.",
       "Education is the hurdle: Most boards count only university credit; Montana says CA training may be acceptable alongside a completed academic pathway.",
       "Licensing: Boards require experience verified by a licensed CPA; whether experience gained in India counts depends on the board.",
-      "Worth it when: Your work is US-facing — US GAAP reporting, US audit or US tax engagements, or global capability centres.",
+      "Worth it when: Your work is US-facing — US GAAP reporting, US audit or US tax engagements, or global capability centers.",
     ],
     content: `
 <h2>Is there a fast track for Indian CAs?</h2>
@@ -190,17 +190,17 @@ ${sources([NIES_REQ, STATE("New York", "new-york"), STATE("Montana", "montana"),
 ${STATE_TABLE}
 
 <h2>The experience requirement</h2>
-<p>Most boards require one year of experience (two under the new 120-hour pathway) verified by an actively licensed CPA. Boards differ on whether experience gained outside the US, or verified by a CPA licensed in another state, is acceptable, and on the type of work that counts (public accounting, industry, government or academia). If you work in India at a firm with US-licensed CPAs — common in Big Four delivery centres and global capability centres — check your board's rules before you start counting.</p>
+<p>Most boards require one year of experience (two under the new 120-hour pathway) verified by an actively licensed CPA. Boards differ on whether experience gained outside the US, or verified by a CPA licensed in another state, is acceptable, and on the type of work that counts (public accounting, industry, government or academia). If you work in India at a firm with US-licensed CPAs — common in Big Four delivery centers and global capability centers — check your board's rules before you start counting.</p>
 
 <h2>What changes after you're licensed</h2>
 <ul>
 <li>You may use the CPA title and, in the US, sign audit and attest reports through a licensed firm.</li>
-<li>Under the updated Uniform Accountancy Act, mobility is moving toward an "individual-based practice privilege", where a CPA's own education, exam and experience determine the right to practise across states.</li>
+<li>Under the updated Uniform Accountancy Act, mobility is moving toward an "individual-based practice privilege", where a CPA's own education, exam and experience determine the right to practice across states.</li>
 <li>Your CA membership is unaffected — you can hold both.</li>
 </ul>
 
 <h2>Is it worth it?</h2>
-<p>For a CA working on US GAAP, US audit or US tax engagements, the CPA is the credential US clients and engagement leaders recognise. If your work is purely Indian statutory audit or Indian tax, the benefit is smaller. See <a href="/blog/is-us-cpa-worth-it-for-an-indian-ca">is US CPA worth it in India?</a> and <a href="/blog/how-indian-cas-use-us-gaap-and-cpa-knowledge">how Indian CAs use US GAAP and CPA knowledge</a>.</p>
+<p>For a CA working on US GAAP, US audit or US tax engagements, the CPA is the credential US clients and engagement leaders recognize. If your work is purely Indian statutory audit or Indian tax, the benefit is smaller. See <a href="/blog/is-us-cpa-worth-it-for-an-indian-ca">is US CPA worth it in India?</a> and <a href="/blog/how-indian-cas-use-us-gaap-and-cpa-knowledge">how Indian CAs use US GAAP and CPA knowledge</a>.</p>
 
 ${sources([NASBA_MRA, ["NASBA — International Qualification Examination (IQEX)", "https://nasba.org/exams/iqex/"], NIES_REQ, NASBA_PATHWAYS, STATE("Montana", "montana"), STATE("New York", "new-york")])}
 `,
@@ -215,7 +215,7 @@ ${sources([NASBA_MRA, ["NASBA — International Qualification Examination (IQEX)
       "The question is credits: Boards set requirements in US semester hours — usually a bachelor's degree or 120 hours, with set accounting and business credits.",
       "Three-year degrees: A three-year B.Com often evaluates to fewer than 120 semester hours, so check before choosing a board.",
       "Boards with flexible routes: Alaska (bachelor's + 15 accounting hours option), Guam (bachelor's + 24 accounting + 24 business hours) and Montana (24 accounting + 24 business hours) are frequently considered by B.Com graduates.",
-      "Closing a gap: Add an M.Com, MBA or other recognised coursework — NIES lets you add new education for $135 within five years of your report.",
+      "Closing a gap: Add an M.Com, MBA or other recognized coursework — NIES lets you add new education for $135 within five years of your report.",
       "Licensure: You'll eventually need 150 hours, or 120 hours plus two years' experience in states with the new pathway.",
     ],
     content: `
@@ -237,12 +237,12 @@ ${STATE_TABLE}
 <h2>Closing a credit gap</h2>
 <ul>
 <li><strong>M.Com or MBA</strong> — the most common route; a two-year master's typically adds enough hours. See <a href="/blog/us-cpa-eligibility-after-mcom-in-india">eligibility after M.Com</a>.</li>
-<li><strong>Additional coursework</strong> — NIES says deficient education can be completed at a recognised institution in your home country or an accredited US school.</li>
+<li><strong>Additional coursework</strong> — NIES says deficient education can be completed at a recognized institution in your home country or an accredited US school.</li>
 <li><strong>Add it to your report</strong> — NIES's additional education evaluation costs $135 if your original report is less than five years old.</li>
 </ul>
 
 <h2>Licensure: plan ahead</h2>
-<p>Passing the exam is only part of it. For a licence you'll need 150 hours, or — where adopted — a bachelor's degree in accounting with 120 hours plus two years of experience. Texas's new pathway took effect August 1, 2026, and Virginia's on January 1, 2026; the AICPA reports that about half of states have adopted it. See <a href="/blog/us-cpa-120-credits-vs-150-credits">120 vs 150 credits</a>.</p>
+<p>Passing the exam is only part of it. For a license you'll need 150 hours, or — where adopted — a bachelor's degree in accounting with 120 hours plus two years of experience. Texas's new pathway took effect August 1, 2026, and Virginia's on January 1, 2026; the AICPA reports that about half of states have adopted it. See <a href="/blog/us-cpa-120-credits-vs-150-credits">120 vs 150 credits</a>.</p>
 
 <div class="callout callout-tip">
 <p><strong>Practical sequence:</strong> collect official documents → NIES evaluation (or the undecided evaluation if you're unsure) → choose a board you qualify for → apply → plan the extra credits you'll need for licensure while you study.</p>
@@ -289,7 +289,7 @@ ${STATE_TABLE}
 <h2>Licensure with B.Com + M.Com</h2>
 <p>Licensure traditionally requires 150 semester hours. Depending on the evaluation, B.Com plus M.Com may or may not get you there. If not, two options:</p>
 <ul>
-<li>Complete additional recognised coursework.</li>
+<li>Complete additional recognized coursework.</li>
 <li>License in a state that has adopted the new pathway — a bachelor's degree in accounting (120 hours) plus two years of experience — if your evaluation shows the qualifying bachelor's equivalent.</li>
 </ul>
 
@@ -309,7 +309,7 @@ ${sources([NIES_REQ, NIES_FAQ, STATE("Colorado", "colorado"), STATE("Guam", "gua
       "No master's requirement: Boards require semester hours and specific accounting and business credits — a master's is just one way to earn them.",
       "When a bachelor's works: If your evaluation shows a US-equivalent bachelor's or 120 hours with the required credit mix, you can sit in boards that accept that.",
       "When it doesn't: A three-year degree that evaluates below 120 hours, or lacks accounting or business credits, needs topping up.",
-      "Alternatives: Extra courses from a recognised Indian institution or an accredited US school, added to your NIES report for $135.",
+      "Alternatives: Extra courses from a recognized Indian institution or an accredited US school, added to your NIES report for $135.",
       "Licensure: The new pathway — bachelor's in accounting plus two years' experience — removes the 150-hour requirement in states that have adopted it.",
     ],
     content: `
@@ -321,7 +321,7 @@ ${sources([NIES_REQ, NIES_FAQ, STATE("Colorado", "colorado"), STATE("Guam", "gua
 <li>Your evaluation shows the degree is equivalent to a US bachelor's, or totals at least 120 semester hours, <em>and</em></li>
 <li>it includes enough accounting and business credits for your chosen board.</li>
 </ul>
-<p>Four-year degrees (such as some B.B.A. or B.Com Honours programmes structured over four years) are more likely to meet the 120-hour threshold than three-year degrees, but only the evaluation decides.</p>
+<p>Four-year degrees (such as some B.B.A. or B.Com Honours programs structured over four years) are more likely to meet the 120-hour threshold than three-year degrees, but only the evaluation decides.</p>
 
 <h2>Boards with more flexible sitting rules</h2>
 <p>Some boards let you sit before finishing your education: Alaska within 18 semester hours of a degree, Guam if you'll finish within 18 months, and Massachusetts if you'll complete requirements within 90 days of your first section. Others, such as Washington and Colorado, require everything to be complete before you apply.</p>
@@ -329,7 +329,7 @@ ${STATE_TABLE}
 
 <h2>Alternatives to a full master's</h2>
 <ul>
-<li><strong>Targeted courses</strong> — NIES says deficient education can be made up at a recognised institution in your home country or an accredited US school. Choose accounting or business courses that fill the exact gap in your evaluation.</li>
+<li><strong>Targeted courses</strong> — NIES says deficient education can be made up at a recognized institution in your home country or an accredited US school. Choose accounting or business courses that fill the exact gap in your evaluation.</li>
 <li><strong>Add them to your report</strong> — NIES's additional education evaluation costs $135 for candidates with a report less than five years old.</li>
 <li><strong>Professional qualifications</strong> — generally not counted (CA coursework is rejected by several boards), with Montana a possible exception.</li>
 </ul>
@@ -338,7 +338,7 @@ ${STATE_TABLE}
 <p>In 2025 NASBA and the AICPA added a third licensure pathway to the Uniform Accountancy Act: a <strong>bachelor's degree in accounting (120 semester hours) + two years of experience + the CPA Exam</strong>. The AICPA reports that about half of states have adopted it (Texas from August 1, 2026; Virginia from January 1, 2026), with implementation dates varying. For candidates who can sit with 120 hours, this pathway can remove the need for any additional degree.</p>
 
 <div class="callout callout-tip">
-<p><strong>Before you enrol in a master's just for the CPA:</strong> get evaluated. If you're only a few accounting credits short, a handful of targeted courses costs far less in time and money than a two-year degree.</p>
+<p><strong>Before you enroll in a master's just for the CPA:</strong> get evaluated. If you're only a few accounting credits short, a handful of targeted courses costs far less in time and money than a two-year degree.</p>
 </div>
 
 ${sources([NIES_FAQ, ["NASBA — Additional education evaluation", "https://nasba.org/blog/2019/02/11/additional-education-evaluation-for-cpa-examination-and-or-licensure/"], NASBA_PATHWAYS, ["AICPA & CIMA — State policy trends shaping accounting in 2026", "https://www.aicpa-cima.com/advocacy/article/state-policy-trends-shaping-accounting-in-2026"], STATE("Alaska", "alaska"), STATE("Massachusetts", "massachusetts")])}
@@ -352,10 +352,10 @@ ${sources([NIES_FAQ, ["NASBA — Additional education evaluation", "https://nasb
       "Who awards each qualification, how the exams and training differ, how long each takes, pass rates, cost, recognition in India and the US, and which careers each one opens.",
     crux: [
       "Different jurisdictions: CA (ICAI) certifies Indian standards, Indian tax and company law; CPA (US state boards) certifies US GAAP, US auditing standards and US federal tax.",
-      "Structure: CA has three levels — Foundation, Intermediate and Final — plus two years of articleship; CPA is four computer-based sections plus one to two years of verified experience for the licence.",
+      "Structure: CA has three levels — Foundation, Intermediate and Final — plus two years of articleship; CPA is four computer-based sections plus one to two years of verified experience for the license.",
       "Exams: CA exams are held three times a year; CPA Core sections are available year-round and Discipline sections quarterly.",
       "No mutual recognition: ICAI has no recognition agreement with the US boards, so each qualification must be earned separately.",
-      "Career scope: CA is essential for Indian statutory audit and tax practice; CPA is valued for US-facing audit, tax, reporting and global capability centre roles. Holding both signals dual-market capability.",
+      "Career scope: CA is essential for Indian statutory audit and tax practice; CPA is valued for US-facing audit, tax, reporting and global capability center roles. Holding both signals dual-market capability.",
     ],
     content: `
 <h2>Side by side</h2>
@@ -385,9 +385,9 @@ ${sources([NIES_FAQ, ["NASBA — Additional education evaluation", "https://nasb
 <thead><tr><th>Role type</th><th>CA</th><th>CPA</th></tr></thead>
 <tbody>
 <tr><td>Indian statutory audit, Indian tax practice</td><td>Essential</td><td>Not applicable</td></tr>
-<tr><td>US GAAP audits and reviews from India (delivery centres)</td><td>Helpful</td><td>Directly relevant</td></tr>
+<tr><td>US GAAP audits and reviews from India (delivery centers)</td><td>Helpful</td><td>Directly relevant</td></tr>
 <tr><td>US federal and state tax compliance</td><td>Limited</td><td>Directly relevant</td></tr>
-<tr><td>Global capability centres reporting under US GAAP</td><td>Valued</td><td>Valued</td></tr>
+<tr><td>Global capability centers reporting under US GAAP</td><td>Valued</td><td>Valued</td></tr>
 <tr><td>SOX, internal audit and IT audit for US clients</td><td>Valued</td><td>Valued, especially with ISC</td></tr>
 </tbody>
 </table>
@@ -406,7 +406,7 @@ ${sources([ICAI_SCHEME, ["ICAI — CA Final to be held thrice a year", "https://
       "An honest look at the costs, time and payoff of the US CPA for Indian students and professionals in 2026 — who benefits most, who doesn't, and what's changed this year.",
     crux: [
       "The cost: Roughly $3,650–$4,000 in fees for an Indian candidate passing first time, plus a review course if you use one, plus 12–18 months of study.",
-      "Who benefits most: People working on US clients — Big Four and mid-tier delivery centres, US tax outsourcing, and global capability centres reporting under US GAAP.",
+      "Who benefits most: People working on US clients — Big Four and mid-tier delivery centers, US tax outsourcing, and global capability centers reporting under US GAAP.",
       "Who benefits least: Those whose careers are entirely in Indian statutory audit or Indian tax, where the CA is what matters.",
       "What's changed in 2026: About half of states have adopted a 120-hour-plus-two-years licensure pathway, easing the 150-hour hurdle; and the AICPA is moving the exam to a new delivery platform in July 2027.",
       "The test: If you can name the roles where US GAAP, US audit or US tax expertise matters to you, the CPA is usually worth it.",
@@ -425,10 +425,10 @@ ${sources([ICAI_SCHEME, ["ICAI — CA Final to be held thrice a year", "https://
 
 <h2>Where the payoff comes from</h2>
 <ul>
-<li><strong>Access to US-facing roles</strong> — firms serving US clients from India look for people who know US GAAP, US auditing standards and US tax. The CPA is the recognised proof.</li>
-<li><strong>Promotion</strong> — in US audit and tax practices, progressing to manager and beyond increasingly assumes the licence or the exam.</li>
+<li><strong>Access to US-facing roles</strong> — firms serving US clients from India look for people who know US GAAP, US auditing standards and US tax. The CPA is the recognized proof.</li>
+<li><strong>Promotion</strong> — in US audit and tax practices, progressing to manager and beyond increasingly assumes the license or the exam.</li>
 <li><strong>Mobility</strong> — if you later move to the US or work with US entities directly, you already hold the credential.</li>
-<li><strong>Market demand</strong> — the US Bureau of Labor Statistics projects 5% employment growth for accountants and auditors over 2025–35 (faster than average), with a median US salary of $83,680 in May 2025, and says a CPA licence may improve job prospects. Demand from US firms is one reason so much US work is delivered from India.</li>
+<li><strong>Market demand</strong> — the US Bureau of Labor Statistics projects 5% employment growth for accountants and auditors over 2025–35 (faster than average), with a median US salary of $83,680 in May 2025, and says a CPA license may improve job prospects. Demand from US firms is one reason so much US work is delivered from India.</li>
 </ul>
 
 <h2>When it's less clear-cut</h2>
@@ -461,11 +461,11 @@ ${sources([BLS, AICPA_PASS, ["AICPA & CIMA — State policy trends shaping accou
     title: "US CPA Salary in India: Roles, Experience and Career Paths",
     category: "Career",
     excerpt:
-      "What drives pay for US CPAs in India, the career ladder in firms and global capability centres, how experience and specialisation affect progression — and why we don't publish a single salary figure.",
+      "What drives pay for US CPAs in India, the career ladder in firms and global capability centers, how experience and specialization affect progression — and why we don't publish a single salary figure.",
     crux: [
       "No official dataset: There's no government or regulator survey of US CPA salaries in India, so any single number you see is an estimate from job sites or training providers.",
-      "What drives pay: The employer type, your role (audit, tax, reporting, advisory), years of experience, specialisation (IT audit, SOX, technical accounting) and whether you hold other qualifications such as CA.",
-      "Career ladder: Analyst or associate → senior → assistant manager → manager → senior manager → director or partner in firms; similar bands in global capability centres.",
+      "What drives pay: The employer type, your role (audit, tax, reporting, advisory), years of experience, specialization (IT audit, SOX, technical accounting) and whether you hold other qualifications such as CA.",
+      "Career ladder: Analyst or associate → senior → assistant manager → manager → senior manager → director or partner in firms; similar bands in global capability centers.",
       "The CPA's effect: It mainly improves access to US-facing roles and promotion prospects, rather than adding a fixed premium.",
       "US context: The BLS median for accountants and auditors in the US was $83,680 in May 2025 — useful as a reference if you plan to move, not a guide to Indian pay.",
     ],
@@ -475,8 +475,8 @@ ${sources([BLS, AICPA_PASS, ["AICPA & CIMA — State policy trends shaping accou
 
 <h2>Where US CPAs work in India</h2>
 <ul>
-<li><strong>Big Four and mid-tier firms' US practices and delivery centres</strong> — US GAAP audits, US federal and state tax compliance, SOX testing, IT audit and SOC reports.</li>
-<li><strong>Global capability centres (GCCs)</strong> — finance, controllership, financial planning and analysis, and internal audit teams of US multinationals.</li>
+<li><strong>Big Four and mid-tier firms' US practices and delivery centers</strong> — US GAAP audits, US federal and state tax compliance, SOX testing, IT audit and SOC reports.</li>
+<li><strong>Global capability centers (GCCs)</strong> — finance, controllership, financial planning and analysis, and internal audit teams of US multinationals.</li>
 <li><strong>US tax and accounting outsourcing firms</strong> — individual, partnership and corporate returns for US CPA firms.</li>
 <li><strong>Consulting and transaction advisory</strong> — due diligence, technical accounting and valuation support.</li>
 </ul>
@@ -496,9 +496,9 @@ ${sources([BLS, AICPA_PASS, ["AICPA & CIMA — State policy trends shaping accou
 
 <h2>What moves pay up</h2>
 <ul>
-<li><strong>Specialisation</strong> — IT audit, SOC reporting, technical accounting (revenue, leases, business combinations) and complex tax (partnerships, international) tend to be in shorter supply.</li>
+<li><strong>Specialization</strong> — IT audit, SOC reporting, technical accounting (revenue, leases, business combinations) and complex tax (partnerships, international) tend to be in shorter supply.</li>
 <li><strong>Combination credentials</strong> — CA plus CPA is a strong combination for US-facing audit and reporting.</li>
-<li><strong>Licence vs exam only</strong> — some employers distinguish between candidates who have passed the exam and those fully licensed, especially for roles signing off US work.</li>
+<li><strong>License vs exam only</strong> — some employers distinguish between candidates who have passed the exam and those fully licensed, especially for roles signing off US work.</li>
 <li><strong>Client-facing experience</strong> — direct work with US engagement teams and clients.</li>
 </ul>
 
@@ -510,7 +510,7 @@ ${sources([BLS, AICPA_PASS, ["AICPA & CIMA — State policy trends shaping accou
 </ol>
 
 <h2>US context</h2>
-<p>If you plan to move to the US, the BLS reports a median of $83,680 for accountants and auditors in May 2025, with the top 10% above $144,090, and notes that a CPA licence may improve job prospects. Pay varies heavily by state, industry and seniority.</p>
+<p>If you plan to move to the US, the BLS reports a median of $83,680 for accountants and auditors in May 2025, with the top 10% above $144,090, and notes that a CPA license may improve job prospects. Pay varies heavily by state, industry and seniority.</p>
 
 <p>See <a href="/blog/us-cpa-jobs-in-india-roles">US CPA jobs in India</a> and <a href="/blog/us-cpa-career-opportunities-big-four-india">Big Four opportunities</a>.</p>
 
@@ -522,9 +522,9 @@ ${sources([BLS, AICPA_BLUEPRINTS])}
     title: "US CPA Career Opportunities in Big Four Firms in India",
     category: "Career",
     excerpt:
-      "How Big Four firms in India use US CPAs — assurance, tax, risk and IT audit, deals — the roles at each level, what the licence changes, and how to position yourself.",
+      "How Big Four firms in India use US CPAs — assurance, tax, risk and IT audit, deals — the roles at each level, what the license changes, and how to position yourself.",
     crux: [
-      "Why the work is in India: Big Four networks serve US clients partly through delivery and shared-service centres in India, which handle US GAAP audit, US tax and risk work.",
+      "Why the work is in India: Big Four networks serve US clients partly through delivery and shared-service centers in India, which handle US GAAP audit, US tax and risk work.",
       "Assurance: US GAAP and PCAOB audit support, financial statement reviews and SOC reporting.",
       "Tax: US federal and state compliance for individuals, partnerships and corporations — REG and TCP map directly to this work.",
       "Risk and IT audit: SOX testing, IT general controls, SOC 1 and SOC 2 engagements — where ISC knowledge is valuable.",
@@ -547,17 +547,17 @@ ${sources([BLS, AICPA_BLUEPRINTS])}
 </table>
 
 <h2>Roles and progression</h2>
-<p>Most firms use a ladder of associate or analyst, senior, assistant manager, manager, senior manager, director and partner. Movement up the ladder depends on performance, but in US-facing practices, passing the CPA exam — and often obtaining the licence — is increasingly expected before manager-level promotions.</p>
+<p>Most firms use a ladder of associate or analyst, senior, assistant manager, manager, senior manager, director and partner. Movement up the ladder depends on performance, but in US-facing practices, passing the CPA exam — and often obtaining the license — is increasingly expected before manager-level promotions.</p>
 
-<h2>What the licence changes</h2>
+<h2>What the license changes</h2>
 <ul>
 <li><strong>Signing authority</strong> — only licensed CPAs at US-registered firms sign US audit reports; in India you'll support that work rather than sign.</li>
 <li><strong>Credibility with US teams</strong> — licensed staff are often given more complex review responsibilities.</li>
-<li><strong>Mobility</strong> — secondments or transfers to US offices are easier with a licence.</li>
+<li><strong>Mobility</strong> — secondments or transfers to US offices are easier with a license.</li>
 </ul>
 
 <h2>Quality and inspection</h2>
-<p>Firms that audit US public companies must register with the Public Company Accounting Oversight Board (PCAOB), which inspects their work — including work performed by teams outside the US. That's why documentation discipline and knowledge of PCAOB standards matter so much in Indian delivery centres.</p>
+<p>Firms that audit US public companies must register with the Public Company Accounting Oversight Board (PCAOB), which inspects their work — including work performed by teams outside the US. That's why documentation discipline and knowledge of PCAOB standards matter so much in Indian delivery centers.</p>
 
 <h2>How to position yourself</h2>
 <ol>

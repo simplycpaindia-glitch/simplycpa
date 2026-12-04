@@ -13,55 +13,6 @@ const NASBA_PATHWAYS = "https://nasba.org/pathways/";
  */
 export const PULSE_ARTICLES: PulseArticle[] = [
   {
-    slug: "irs-interest-rates-q1-2027",
-    title: "IRS interest rates rise to 8% for individuals from 1 January 2027",
-    category: "accounting-regulation",
-    status: "confirmed",
-    summary:
-      "For the quarter beginning 1 January 2027 the IRS will charge and pay 8% a year on individual underpayments and overpayments, with 10% on large corporate underpayments.",
-    eventDate: "2026-11-24",
-    published: "2026-11-30",
-    verified: "2026-11-30",
-    body: [
-      {
-        type: "p",
-        text: "On 24 November 2026 the IRS announced that interest rates will increase for the calendar quarter beginning 1 January 2027 (news release IR-2026-144). Interest is compounded daily.",
-      },
-      { type: "h2", text: "The rates" },
-      {
-        type: "table",
-        head: ["Item", "Rate from 1 January 2027"],
-        rows: [
-          ["Individual overpayments and underpayments", "8%"],
-          ["Corporate overpayments", "7%"],
-          ["Portion of a corporate overpayment over $10,000", "5.5%"],
-          ["Underpayments", "8%"],
-          ["Large corporate underpayments", "10%"],
-        ],
-      },
-      { type: "h2", text: "How the IRS sets them" },
-      {
-        type: "p",
-        text: "The rates are reset every quarter from the federal short-term rate, here the rate determined during October 2026. For individuals, both rates are the short-term rate plus 3 percentage points. For corporations, underpayments are the short-term rate plus 3 points and overpayments plus 2 points; large corporate underpayments are plus 5 points, and the part of a corporate overpayment above $10,000 is plus half a point. The formal ruling, Revenue Ruling 2026-25, is due in Internal Revenue Bulletin 2026-51 on 14 December 2026.",
-      },
-    ],
-    whyItMatters: [
-      "Interest runs on tax paid late even if a filing extension was granted, so 8% is a reason to pay what you can by the April deadline.",
-      "The rate formula (short-term rate plus 3 points) is the kind of rule REG tests under penalties and interest.",
-    ],
-    sources: [
-      {
-        label: "IRS: IR-2026-144, Interest rates increase for the first quarter of 2027 (24 November 2026)",
-        url: "https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027",
-      },
-    ],
-    related: [
-      { label: "Tax deadlines for the 2027 filing season", href: "/blog/tax-deadlines-2027" },
-      { label: "2026 tax brackets", href: "/blog/tax-brackets-2026" },
-      { label: "REG topics", href: "/cpa/reg" },
-    ],
-  },
-  {
     slug: "fire-retired-iris-information-returns-2027",
     title: "FIRE is closed: 2026 information returns must be e-filed through IRIS",
     category: "accounting-regulation",
@@ -115,44 +66,8 @@ export const PULSE_ARTICLES: PulseArticle[] = [
     ],
   },
   {
-    slug: "cpa-exam-scores-released-24-november-2026",
-    title: "Core scores released on 24 November: 7,556 AUD, FAR and REG results",
-    category: "exam-policy",
-    status: "confirmed",
-    summary:
-      "NASBA processed 2,428 AUD, 3,268 FAR and 1,860 REG scores on 24 November 2026, plus 1,116 international Core scores. The next Core release is in December.",
-    eventDate: "2026-11-24",
-    published: "2026-11-30",
-    verified: "2026-11-30",
-    body: [
-      {
-        type: "p",
-        text: "NASBA's Exam News page records that on 24 November 2026 it received and processed 2,428 AUD scores, 3,268 FAR scores and 1,860 REG scores from the AICPA, along with 7 IQEX scores. For candidates testing outside the US it processed 400 AUD, 445 FAR and 271 REG scores.",
-      },
-      {
-        type: "p",
-        text: "That is 7,556 US Core scores, a little fewer than the 8,397 in the 10 November release. No Discipline (BAR, ISC or TCP) scores were included; the October Discipline window has its own release date.",
-      },
-      { type: "h2", text: "If your score isn't out yet" },
-      {
-        type: "p",
-        text: "Core scores follow the date the AICPA receives your exam file, not the date you sat. Check the remaining 2026 targets, including the October Discipline release, on our score release dates page, which copies the AICPA's schedule.",
-      },
-    ],
-    whyItMatters: [
-      "If you passed, your credit window has started (from the score release date at most boards). Note the date in the credit window calculator.",
-      "If you didn't, the score report shows your weaker areas; book a retake for the next window rather than waiting.",
-    ],
-    sources: [{ label: "NASBA: Exam News, Nov. 24, 2026 score release", url: "https://nasba.org/exams/news/" }],
-    related: [
-      { label: "Score release dates", href: "/cpa-score-release-dates" },
-      { label: "Credit window calculator", href: "/tools/cpa-credit-window-calculator" },
-      { label: "Retake strategy", href: "/blog/cpa-exam-retake-strategy-failed-attempt" },
-    ],
-  },
-  {
     slug: "secure-2-auto-enrollment-final-rules",
-    title: "Final SECURE 2.0 rules: new 401(k) and 403(b) plans must enrol workers automatically from 2028",
+    title: "Final SECURE 2.0 rules: new 401(k) and 403(b) plans must enroll workers automatically from 2028",
     category: "accounting-regulation",
     status: "confirmed",
     summary:
@@ -492,7 +407,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
       {
         type: "list",
         items: [
-          "Investment advisers' fiduciary obligations, conflicts of interest and compliance programmes.",
+          "Investment advisers' fiduciary obligations, conflicts of interest and compliance programs.",
           "Retail investor protection for complex, higher-risk and illiquid products.",
           "Private funds and private credit.",
           "Broker-dealer financial responsibility, trading, supervision and anti-money laundering.",
@@ -700,7 +615,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
     ],
     whyItMatters: [
       "Servicing assets are a FAR transfers topic, and the market participant perspective is central to fair value in BAR. Learn the current rules for the exam; this is a proposal.",
-      "Mortgage servicing valuation is common work at Indian centres supporting US banks and mortgage companies.",
+      "Mortgage servicing valuation is common work at Indian centers supporting US banks and mortgage companies.",
     ],
     sources: [
       {
@@ -788,7 +703,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
     category: "candidates",
     status: "confirmed",
     summary:
-      "The AICPA's annual report finds accounting bachelor's completions up 8.5% in 2024–25, enrolments growing for a third year, and first-time exam candidates, unique candidates and passers at multi-year highs.",
+      "The AICPA's annual report finds accounting bachelor's completions up 8.5% in 2024–25, enrollments growing for a third year, and first-time exam candidates, unique candidates and passers at multi-year highs.",
     eventDate: "2026-11-04",
     published: "2026-11-17",
     verified: "2026-11-17",
@@ -802,7 +717,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
         items: [
           "Accounting bachelor's degree completions rose 8.5% in 2024–25, the first increase in recent years.",
           "Master's completions declined, though combined bachelor's and master's completions increased.",
-          "Accounting enrolments grew for a third consecutive year, with strong growth in four-year undergraduate programmes.",
+          "Accounting enrollments grew for a third consecutive year, with strong growth in four-year undergraduate programs.",
           "First-time CPA Exam candidates reached their highest level since 2018, excluding the temporary surge around the CPA Evolution transition.",
           "Unique candidates and exam passers reached multi-year highs.",
           "Accounting graduates remain the majority of new graduate hires reported by participating firms.",
@@ -814,7 +729,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
       },
     ],
     whyItMatters: [
-      "More candidates is good news for the profession, and it also means more competition for entry-level roles. A licence, not just passed sections, is what sets you apart.",
+      "More candidates is good news for the profession, and it also means more competition for entry-level roles. A license, not just passed sections, is what sets you apart.",
       "The fall in master's completions fits the new licensure pathways that no longer require a fifth year of study, which also helps candidates with a three-year Indian degree.",
       "Rising pass counts and steady pass rates show that more people are passing, not that the exam got easier.",
     ],
@@ -889,20 +804,20 @@ export const PULSE_ARTICLES: PulseArticle[] = [
     category: "accounting-regulation",
     status: "reported",
     summary:
-      "A GASB discussion memorandum seeks early views on organising a GASB-GAAP taxonomy for voluntary digital reporting by state and local governments. It does not propose new standards.",
+      "A GASB discussion memorandum seeks early views on organizing a GASB-GAAP taxonomy for voluntary digital reporting by state and local governments. It does not propose new standards.",
     eventDate: "2026-09-09",
     published: "2026-11-17",
     verified: "2026-11-17",
     body: [
       {
         type: "p",
-        text: "In September 2026 the Governmental Accounting Standards Board issued a discussion memorandum, Voluntary Digital Financial Reporting—Structural Design, according to CPA Practice Advisor and the Journal of Accountancy. It asks how the GASB-GAAP taxonomy should be organised so government financial statements can be digitised. We could not open GASB's own site, so this story is marked as reported.",
+        text: "In September 2026 the Governmental Accounting Standards Board issued a discussion memorandum, Voluntary Digital Financial Reporting—Structural Design, according to CPA Practice Advisor and the Journal of Accountancy. It asks how the GASB-GAAP taxonomy should be organized so government financial statements can be digitized. We could not open GASB's own site, so this story is marked as reported.",
       },
       { type: "h2", text: "What GASB is asking about" },
       {
         type: "list",
         items: [
-          "How GASB reporting requirements should be organised in the taxonomy.",
+          "How GASB reporting requirements should be organized in the taxonomy.",
           "How to handle choices that GASB standards already allow.",
           "How to reflect presentation practices governments actually use.",
           "How to include government-specific information.",
@@ -1102,7 +1017,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
           "Fee: $18.75, nonrefundable and nontransferable.",
           "Online: sign in to your PTIN account, choose 'Renew my PTIN', update your details and pay. The IRS says this takes about 15 minutes.",
           "By post: Form W-12. Paper applications take about six weeks.",
-          "Enrolled agents should renew their PTINs too; their enrolment renewal cycle runs to 31 January 2027.",
+          "Enrolled agents should renew their PTINs too; their enrollment renewal cycle runs to 31 January 2027.",
         ],
       },
     ],
@@ -1178,7 +1093,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
     category: "accounting-regulation",
     status: "reported",
     summary:
-      "The bill, passed by unanimous consent, would expand electronic access to taxpayer information, digitise IRS correspondence and add preparer oversight measures. It still needs to pass the House.",
+      "The bill, passed by unanimous consent, would expand electronic access to taxpayer information, digitize IRS correspondence and add preparer oversight measures. It still needs to pass the House.",
     eventDate: "2026-11-16",
     published: "2026-11-17",
     verified: "2026-11-17",
@@ -1192,7 +1107,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
         type: "list",
         items: [
           "Expand electronic access to taxpayer information.",
-          "Digitise IRS correspondence and returns.",
+          "Digitize IRS correspondence and returns.",
           "Improve online account functionality and expand callback technology.",
           "Give more visibility into IRS processing backlogs.",
           "Add measures on preparer oversight and support for taxpayers facing economic hardship.",
@@ -1228,7 +1143,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
     body: [
       {
         type: "p",
-        text: "On 16 October 2026 the AICPA sent Treasury and the IRS comments on proposed regulations for employer contributions to Trump Accounts. The proposed rules cover employer programmes under Internal Revenue Code Section 128, with tax-free contributions subject to annual limits of $2,500 per employee in 2026 and 2027.",
+        text: "On 16 October 2026 the AICPA sent Treasury and the IRS comments on proposed regulations for employer contributions to Trump Accounts. The proposed rules cover employer programs under Internal Revenue Code Section 128, with tax-free contributions subject to annual limits of $2,500 per employee in 2026 and 2027.",
       },
       { type: "h2", text: "What the AICPA recommends" },
       {
@@ -1268,7 +1183,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
     category: "industry",
     status: "reported",
     summary:
-      "The SEC has proposed new routes for individuals to qualify as accredited investors, including holding a CPA licence. The AICPA supported the idea in an October comment letter.",
+      "The SEC has proposed new routes for individuals to qualify as accredited investors, including holding a CPA license. The AICPA supported the idea in an October comment letter.",
     eventDate: "2026-10-27",
     published: "2026-11-17",
     verified: "2026-11-17",
@@ -1279,7 +1194,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
       },
       {
         type: "p",
-        text: "In a comment letter dated 27 October, signed by Sue Coffey, AICPA CEO–Public Accounting, the AICPA supported recognising CPAs by virtue of their credential. The letter says: \"CPAs satisfy that condition.\"",
+        text: "In a comment letter dated 27 October, signed by Sue Coffey, AICPA CEO–Public Accounting, the AICPA supported recognizing CPAs by virtue of their credential. The letter says: \"CPAs satisfy that condition.\"",
       },
       { type: "h2", text: "Background" },
       {
@@ -1288,7 +1203,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
       },
     ],
     whyItMatters: [
-      "If adopted, the CPA licence would carry a direct financial benefit in the US beyond professional practice.",
+      "If adopted, the CPA license would carry a direct financial benefit in the US beyond professional practice.",
       "BAR and REG touch on securities law exemptions. Private placements under Regulation D rely on accredited investor status.",
       "It is a proposal. Nothing changes until the SEC adopts a final rule.",
     ],
@@ -1411,7 +1326,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
       },
     ],
     whyItMatters: [
-      "The CPA Exam tests tax law in effect six months before the testing window, so these 2027 figures belong to exams from mid-2027 onward. Check your review course's tax-year cut-off before memorising any number.",
+      "The CPA Exam tests tax law in effect six months before the testing window, so these 2027 figures belong to exams from mid-2027 onward. Check your review course's tax-year cut-off before memorizing any number.",
       "Indian candidates who work on US expatriate returns will use the $137,300 foreign earned income exclusion for 2027 years.",
       "The $20,000 annual gift exclusion and $15.48 million estate exclusion are classic REG and TCP calculation inputs.",
     ],
@@ -1541,14 +1456,14 @@ export const PULSE_ARTICLES: PulseArticle[] = [
     category: "accounting-regulation",
     status: "confirmed",
     summary:
-      "The IRS has extended Tax Pro Account so authorised practitioners can make payments for business clients, including federal tax deposits and extension payments. Before, they could only view business balances.",
+      "The IRS has extended Tax Pro Account so authorized practitioners can make payments for business clients, including federal tax deposits and extension payments. Before, they could only view business balances.",
     eventDate: "2026-11-06",
     published: "2026-11-17",
     verified: "2026-11-17",
     body: [
       {
         type: "p",
-        text: "On 6 November 2026 the IRS announced (news release IR-2026-134) that authorised tax professionals can now make certain payments on behalf of business clients through Tax Pro Account, its online portal for practitioners. Until now they could see business clients' balances and payment activity but could not pay.",
+        text: "On 6 November 2026 the IRS announced (news release IR-2026-134) that authorized tax professionals can now make certain payments on behalf of business clients through Tax Pro Account, its online portal for practitioners. Until now they could see business clients' balances and payment activity but could not pay.",
       },
       { type: "h2", text: "Payments now available for business clients" },
       {
@@ -1557,12 +1472,12 @@ export const PULSE_ARTICLES: PulseArticle[] = [
       },
       {
         type: "p",
-        text: "The IRS says practitioners must hold the appropriate authorisation for the client and the tax matters involved. Tax Pro Account, launched in July 2021, already let practitioners manage authorisations, link Centralized Authorization File (CAF) numbers, view client balances, pay for individual clients and set up payment plans for individuals.",
+        text: "The IRS says practitioners must hold the appropriate authorization for the client and the tax matters involved. Tax Pro Account, launched in July 2021, already let practitioners manage authorizations, link Centralized Authorization File (CAF) numbers, view client balances, pay for individual clients and set up payment plans for individuals.",
       },
     ],
     whyItMatters: [
-      "Many Indian accounting firms prepare US business returns remotely. Paying deposits and balances directly, under a proper authorisation, removes a step that used to need the client.",
-      "REG tests who may represent a taxpayer and under what authorisation. The practical version is Form 2848 (power of attorney) versus Form 8821 (information only); check which one a task needs before relying on the portal.",
+      "Many Indian accounting firms prepare US business returns remotely. Paying deposits and balances directly, under a proper authorization, removes a step that used to need the client.",
+      "REG tests who may represent a taxpayer and under what authorization. The practical version is Form 2848 (power of attorney) versus Form 8821 (information only); check which one a task needs before relying on the portal.",
     ],
     sources: [
       {
@@ -1750,22 +1665,22 @@ export const PULSE_ARTICLES: PulseArticle[] = [
     category: "exam-policy",
     status: "reported",
     summary:
-      "From 1 November 2026, Oklahoma candidates can choose among three routes to a CPA licence, including a bachelor's degree plus two years' experience, and the state moves to individual-based mobility.",
+      "From 1 November 2026, Oklahoma candidates can choose among three routes to a CPA license, including a bachelor's degree plus two years' experience, and the state moves to individual-based mobility.",
     eventDate: "2026-11-01",
     published: "2026-11-17",
     verified: "2026-11-17",
     body: [
       {
         type: "p",
-        text: "The Oklahoma Society of CPAs reports that a licensure modernisation bill signed on 6 May 2026 lets candidates choose any of three pathways to a CPA licence from 1 November 2026. The law aligns Oklahoma with the ninth edition of the Uniform Accountancy Act.",
+        text: "The Oklahoma Society of CPAs reports that a licensure modernization bill signed on 6 May 2026 lets candidates choose any of three pathways to a CPA license from 1 November 2026. The law aligns Oklahoma with the ninth edition of the Uniform Accountancy Act.",
       },
       { type: "h2", text: "What changes" },
       {
         type: "list",
         items: [
           "A new pathway: a bachelor's degree, two years' experience and passing the CPA Exam.",
-          "An individual-based mobility model for CPAs practising across state lines.",
-          "Safe harbour protections for CPAs licensed under the current requirements.",
+          "An individual-based mobility model for CPAs practicing across state lines.",
+          "Safe harbor protections for CPAs licensed under the current requirements.",
         ],
       },
       {
@@ -1780,16 +1695,16 @@ export const PULSE_ARTICLES: PulseArticle[] = [
     ],
     whyItMatters: [
       "Indian candidates with a three-year BCom often struggle with the 150-hour rule. A bachelor's-plus-two-years pathway can make licensure possible without extra credits, if the board accepts your degree's evaluation.",
-      "Individual-based mobility matters if you plan to practise in more than one state after licensure.",
+      "Individual-based mobility matters if you plan to practice in more than one state after licensure.",
       "Exam eligibility and licensure are separate. A new licensure pathway does not by itself change when you may sit for the exam.",
     ],
     sources: [
       {
-        label: "Oklahoma Society of CPAs: CPA licensure modernisation bill signed into law (May 2026)",
+        label: "Oklahoma Society of CPAs: CPA licensure modernization bill signed into law (May 2026)",
         url: "https://oscpa.com/news/11e8c2f1-6419-4177-a870-2e364d805174:cpa-licensure-modernization-bill-signed-into-law-addressing-accounting-workforce-challenges",
       },
       {
-        label: "Colorado Society of CPAs: CPA licensure modernisation signed into law (4 May 2026)",
+        label: "Colorado Society of CPAs: CPA licensure modernization signed into law (4 May 2026)",
         url: "https://cocpa.org/news/14364392-cpa-licensure-modernization-signed-into-law-2026-05-04",
       },
     ],
@@ -1859,7 +1774,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
   },
   {
     slug: "pcaob-enforcement-specialised-units-november-2026",
-    title: "PCAOB sets up five specialised enforcement units, including one for AI in audits",
+    title: "PCAOB sets up five specialized enforcement units, including one for AI in audits",
     category: "accounting-regulation",
     status: "confirmed",
     summary:
@@ -1870,7 +1785,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
     body: [
       {
         type: "p",
-        text: "On 10 November 2026 the Public Company Accounting Oversight Board (PCAOB), which oversees audits of US public companies, announced five specialised units within its Division of Enforcement and Investigations. Each will be led by a unit chief and staffed by attorneys, accountants and other staff.",
+        text: "On 10 November 2026 the Public Company Accounting Oversight Board (PCAOB), which oversees audits of US public companies, announced five specialized units within its Division of Enforcement and Investigations. Each will be led by a unit chief and staffed by attorneys, accountants and other staff.",
       },
       { type: "h2", text: "The five units" },
       {
@@ -2284,7 +2199,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
     body: [
       {
         type: "p",
-        text: "For decades a CPA licence needed 150 semester hours of education and about a year of experience. Most US jurisdictions have now passed laws adding a second route: a bachelor's degree, usually 120 semester hours, plus two years of experience.",
+        text: "For decades a CPA license needed 150 semester hours of education and about a year of experience. Most US jurisdictions have now passed laws adding a second route: a bachelor's degree, usually 120 semester hours, plus two years of experience.",
       },
       {
         type: "p",
@@ -2307,7 +2222,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
         type: "list",
         items: [
           "The CPA Exam is the same exam whichever pathway you use.",
-          "An effective date is when the law starts. Boards may still be finalising rules and forms, so read the board's own page before you apply.",
+          "An effective date is when the law starts. Boards may still be finalizing rules and forms, so read the board's own page before you apply.",
           "Each board still sets which accounting and business courses count. A bachelor's degree alone is not always enough.",
         ],
       },
@@ -2318,7 +2233,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
       },
     ],
     whyItMatters: [
-      "If you have 120 evaluated hours but not 150, more boards are now a realistic route to a licence, not just to the exam.",
+      "If you have 120 evaluated hours but not 150, more boards are now a realistic route to a license, not just to the exam.",
       "The trade-off is a second year of experience, which is usually verified by a licensed CPA.",
       "California and New York are two of the largest licensing jurisdictions, so employer familiarity with the new route will grow quickly.",
     ],
@@ -2362,7 +2277,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
     related: [
       { label: "Fee estimator", href: "/fees" },
       { label: "US CPA fees in INR", href: "/us-cpa-fees-in-inr" },
-      { label: "Exam centres in India", href: "/cpa-exam-centres-india" },
+      { label: "Exam centers in India", href: "/cpa-exam-centres-india" },
     ],
   },
 ];

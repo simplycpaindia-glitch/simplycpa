@@ -135,7 +135,7 @@ export default async function GlossaryTermPage({ params }: PageProps<"/glossary/
 
         {questions.length > 0 && topic && (
           <section aria-labelledby="practice" className="mt-10">
-            <h2 id="practice" className="font-display text-xl font-medium text-ink-950">Practise: {questions.length} questions</h2>
+            <h2 id="practice" className="font-display text-xl font-medium text-ink-950">Practice: {questions.length} questions</h2>
             <div className="mt-4">
               <McqPractice
                 topicId={topic.id}

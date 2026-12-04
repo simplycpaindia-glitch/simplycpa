@@ -21,6 +21,7 @@ const columns: { title: string; links: { label: string; href: string }[] }[] = [
       { label: "Readiness Check", href: "/tools/cpa-readiness-check" },
       { label: "Quick Sheets", href: "/quick-sheets" },
       { label: "Flashcards", href: "/glossary/flashcards" },
+      { label: "Study Wall", href: "/what-i-studied" },
     ],
   },
   {
@@ -30,7 +31,7 @@ const columns: { title: string; links: { label: string; href: string }[] }[] = [
       { label: "CPA for Indians", href: "/indian-candidates" },
       { label: "CPA Requirements by State", href: "/state-boards" },
       { label: "CPA Fees in INR", href: "/us-cpa-fees-in-inr" },
-      { label: "Exam Centres in India", href: "/cpa-exam-centres-india" },
+      { label: "Exam Centers in India", href: "/cpa-exam-centres-india" },
       { label: "Eligibility for Indians", href: "/us-cpa-eligibility-for-indian-students" },
       { label: "CA vs CPA", href: "/ca-vs-cpa" },
       { label: "US CPA Salary", href: "/us-cpa-salary-in-india" },
@@ -88,10 +89,10 @@ export function Footer() {
               <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-paper-50/50">
                 {col.title}
               </p>
-              <ul className="flex flex-col gap-2">
+              <ul className="flex flex-col lg:gap-2">
                 {col.links.map((link) => (
                   <li key={link.href}>
-                    <Link href={link.href} className="text-sm text-paper-50/80 hover:text-paper-50">
+                    <Link href={link.href} className="inline-flex min-h-11 items-center text-sm text-paper-50/80 hover:text-paper-50 lg:min-h-0">
                       {link.label}
                     </Link>
                   </li>

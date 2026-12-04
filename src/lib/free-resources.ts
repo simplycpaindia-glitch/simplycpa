@@ -1,6 +1,6 @@
 /**
  * The "Free CPA resources" hub (/free-cpa-resources). Every entry is a free, official or
- * primary source, summarised in our own words — we link, never copy.
+ * primary source, summarized in our own words — we link, never copy.
  *
  * When you re-check the links, update RESOURCES_CHECKED. Access notes matter: say when a
  * free account or accepting terms is needed, and leave out anything paid.
@@ -46,7 +46,7 @@ export const RESOURCE_GROUPS: ResourceGroup[] = [
         access: "Free",
         sections: ["FAR", "AUD", "REG", "BAR", "ISC", "TCP"],
         summary:
-          "Practice tests in the same software used at Prometric test centres, for all six sections, with answers you can review. They're not scored, and the AICPA notes the content is current as of July 2023.",
+          "Practice tests in the same software used at Prometric test centers, for all six sections, with answers you can review. They're not scored, and the AICPA notes the content is current as of July 2023.",
         howToUse: "Take one before exam day to learn the interface and tools — not to judge whether you're ready.",
       },
       {
@@ -123,13 +123,13 @@ export const RESOURCE_GROUPS: ResourceGroup[] = [
         howToUse: "Read the document requirements early — sealed transcripts from Indian universities take time to arrange.",
       },
       {
-        name: "Prometric — CPA test centres and scheduling",
+        name: "Prometric — CPA test centers and scheduling",
         publisher: "Prometric",
         url: "https://www.prometric.com/exams/cpa/",
         access: "Free",
         sections: [],
-        summary: "Find a test centre (including in India), and schedule, reschedule or cancel your appointment.",
-        howToUse: "Look up seat availability at your nearest centre before picking a date.",
+        summary: "Find a test center (including in India), and schedule, reschedule or cancel your appointment.",
+        howToUse: "Look up seat availability at your nearest center before picking a date.",
       },
       {
         name: "CPA Mobility",
@@ -137,7 +137,7 @@ export const RESOURCE_GROUPS: ResourceGroup[] = [
         url: "https://cpamobility.org/",
         access: "Free",
         sections: [],
-        summary: "Look up licensing requirements by state and whether a CPA licence from one state lets you practise in another.",
+        summary: "Look up licensing requirements by state and whether a CPA license from one state lets you practice in another.",
         howToUse: "Useful when weighing states — especially with states now offering different education routes to licensure.",
       },
       {
@@ -162,8 +162,8 @@ export const RESOURCE_GROUPS: ResourceGroup[] = [
         url: "https://asc.fasb.org/",
         access: "Free — accept terms",
         sections: ["FAR", "BAR"],
-        summary: "The single source of US GAAP for businesses, organised by topic. Free for personal, non-commercial use after you accept FASB's terms.",
-        howToUse: "Practise browsing by topic number (e.g. 842 for leases) so research questions take minutes, not a quarter of an hour.",
+        summary: "The single source of US GAAP for businesses, organized by topic. Free for personal, non-commercial use after you accept FASB's terms.",
+        howToUse: "Practice browsing by topic number (e.g. 842 for leases) so research questions take minutes, not a quarter of an hour.",
       },
       {
         name: "GASB Governmental Accounting Research System (GARS)",
@@ -196,7 +196,7 @@ export const RESOURCE_GROUPS: ResourceGroup[] = [
         url: "https://pcaobus.org/oversight/standards/auditing-standards",
         access: "Free",
         sections: ["AUD"],
-        summary: "The standards for audits of US public companies, readable online and as downloadable PDFs, organised by the periods they apply to.",
+        summary: "The standards for audits of US public companies, readable online and as downloadable PDFs, organized by the periods they apply to.",
         howToUse: "Read the standards on audit reports and critical audit matters alongside your notes.",
       },
       {
@@ -214,7 +214,7 @@ export const RESOURCE_GROUPS: ResourceGroup[] = [
         url: "https://www.gao.gov/yellowbook",
         access: "Free",
         sections: ["AUD"],
-        summary: "Standards for audits of US government entities and organisations receiving government funds.",
+        summary: "Standards for audits of US government entities and organizations receiving government funds.",
         howToUse: "Focus on how it differs from standards for private-company audits.",
       },
       {
@@ -223,7 +223,7 @@ export const RESOURCE_GROUPS: ResourceGroup[] = [
         url: "https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200",
         access: "Free",
         sections: ["AUD"],
-        summary: "The federal rules behind single audits of organisations that spend federal awards.",
+        summary: "The federal rules behind single audits of organizations that spend federal awards.",
         howToUse: "Read the audit requirements subpart; skip the grant administration detail.",
       },
       {
@@ -276,7 +276,7 @@ export const RESOURCE_GROUPS: ResourceGroup[] = [
         access: "Free",
         sections: ["REG", "TCP"],
         summary: "Partnership formation, partner basis, distributions and the sale of a partnership interest.",
-        howToUse: "Use it to check basis and distribution rules after practising partnership MCQs.",
+        howToUse: "Use it to check basis and distribution rules after practicing partnership MCQs.",
       },
       {
         name: "Publication 542 — Corporations",
@@ -345,7 +345,7 @@ export const RESOURCE_GROUPS: ResourceGroup[] = [
         url: "https://www.nist.gov/cyberframework",
         access: "Free",
         sections: ["ISC"],
-        summary: "The US government's framework for managing cybersecurity risk, organised into core functions.",
+        summary: "The US government's framework for managing cybersecurity risk, organized into core functions.",
         howToUse: "Learn the functions and what each covers.",
       },
       {
@@ -354,7 +354,7 @@ export const RESOURCE_GROUPS: ResourceGroup[] = [
         url: "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final",
         access: "Free",
         sections: ["ISC"],
-        summary: "The detailed catalogue of security and privacy controls that many control frameworks map to.",
+        summary: "The detailed catalog of security and privacy controls that many control frameworks map to.",
         howToUse: "Use it as a reference for control families, not to read cover to cover.",
       },
       {

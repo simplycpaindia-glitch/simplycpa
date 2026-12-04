@@ -164,7 +164,7 @@ export default async function StateBoardPage({ params }: { params: Promise<{ sta
             </p>
           </Section>
 
-          <Section title="The licence">
+          <Section title="The license">
             <p>{b.licensureNote}</p>
             <PathwayLine j={j} />
             <p className="text-sm text-ink-400">
@@ -262,7 +262,7 @@ function DirectBoardPage({ d }: { d: DirectBoard }) {
           <h1 className="font-display text-4xl font-medium text-ink-950 text-balance">{d.name}: CPA Exam requirements</h1>
           <p className="mt-4 text-lg leading-relaxed text-ink-800">
             {d.name}&apos;s board publishes its own CPA Exam requirements and takes applications directly. Its page at NASBA covers only the
-            application steps, so we don&apos;t summarise requirements here yet.
+            application steps, so we don&apos;t summarize requirements here yet.
           </p>
           <p className="mt-3 text-sm text-ink-400">
             <a href={d.source} target="_blank" rel="noopener noreferrer" className={link}>
@@ -292,7 +292,7 @@ function DirectBoardPage({ d }: { d: DirectBoard }) {
             <ol className="flex list-decimal flex-col gap-2 pl-5">
               <li>Open the board&apos;s website from NASBA&apos;s page and read its education, residency and Social Security number rules.</li>
               <li>
-                Compare with the boards we have summarised on the{" "}
+                Compare with the boards we have summarized on the{" "}
                 <Link href="/state-boards" className={link}>
                   state boards page
                 </Link>

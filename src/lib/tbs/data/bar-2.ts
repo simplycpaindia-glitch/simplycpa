@@ -91,7 +91,7 @@ export const barSimulations2: Simulation[] = [
       row("Scanned PDF copies of paper invoices", pick(DATA, "Unstructured"), "Images with no machine-readable fields until extracted."),
       row("The text of customer complaint emails", pick(DATA, "Unstructured"), "Free text without a predefined model."),
     ],
-    takeaway: "Structured data fits a table; semi-structured data carries its own tags; unstructured data needs extraction before it can be analysed.",
+    takeaway: "Structured data fits a table; semi-structured data carries its own tags; unstructured data needs extraction before it can be analyzed.",
   },
 
   // ── Area II ──

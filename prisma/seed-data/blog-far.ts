@@ -45,7 +45,7 @@ export const farPosts: BlogSeed[] = [
 <tr><td rowspan="4">Enhancing</td><td>Comparability</td><td>Lets users identify similarities and differences between entities and periods. Consistency helps achieve it.</td></tr>
 <tr><td>Verifiability</td><td>Independent, knowledgeable observers could reach consensus that the depiction is faithful.</td></tr>
 <tr><td>Timeliness</td><td>Available in time to influence decisions.</td></tr>
-<tr><td>Understandability</td><td>Classified, characterised and presented clearly for users with reasonable knowledge of business.</td></tr>
+<tr><td>Understandability</td><td>Classified, characterized and presented clearly for users with reasonable knowledge of business.</td></tr>
 </tbody>
 </table>
 <p>The pervasive <strong>cost constraint</strong> asks whether the benefits of reporting information justify the costs of providing and using it.</p>
@@ -110,8 +110,8 @@ ${sources([
       "Inventory, revaluation, impairment, development costs, leases, contingencies, consolidation and cash flow classification — the US GAAP vs IFRS differences the CPA Exam expects you to know.",
     crux: [
       "Who sets them: US GAAP is set by the FASB; IFRS by the International Accounting Standards Board (IASB). India's Ind AS is converged with IFRS.",
-      "Rules vs principles: US GAAP has more detailed, industry-specific guidance; IFRS relies more on broad principles and judgement.",
-      "Biggest differences: LIFO (US only), revaluation of PP&E (IFRS only), impairment reversals (IFRS only), development costs (capitalised under IFRS) and the lessee model.",
+      "Rules vs principles: US GAAP has more detailed, industry-specific guidance; IFRS relies more on broad principles and judgment.",
+      "Biggest differences: LIFO (US only), revaluation of PP&E (IFRS only), impairment reversals (IFRS only), development costs (capitalized under IFRS) and the lessee model.",
       "Contingencies: \"Probable\" means likely to occur under US GAAP, but more likely than not under IFRS.",
       "On the exam: FAR is a US GAAP exam, but IFRS differences can be tested in specific areas — learn the headline differences, not IFRS in depth.",
     ],
@@ -124,14 +124,14 @@ ${sources([
 <thead><tr><th>Area</th><th>US GAAP</th><th>IFRS</th></tr></thead>
 <tbody>
 <tr><td>Inventory cost formula</td><td>FIFO, weighted average and LIFO allowed</td><td>LIFO prohibited (IAS 2)</td></tr>
-<tr><td>Inventory write-down reversal</td><td>Prohibited</td><td>Required if net realisable value recovers</td></tr>
+<tr><td>Inventory write-down reversal</td><td>Prohibited</td><td>Required if net realizable value recovers</td></tr>
 <tr><td>Property, plant and equipment</td><td>Cost model only</td><td>Cost or revaluation model (IAS 16)</td></tr>
 <tr><td>Investment property</td><td>No separate category; cost model</td><td>Cost or fair value model (IAS 40)</td></tr>
 <tr><td>Component depreciation</td><td>Permitted</td><td>Required for significant parts</td></tr>
 <tr><td>Impairment of long-lived assets</td><td>Two steps: recoverability test with undiscounted cash flows, then loss = carrying amount − fair value</td><td>One step: loss = carrying amount − recoverable amount (higher of fair value less costs of disposal and value in use)</td></tr>
 <tr><td>Impairment reversal</td><td>Prohibited for assets held and used</td><td>Required (except goodwill)</td></tr>
 <tr><td>Goodwill impairment</td><td>Tested at the reporting unit level; one-step test</td><td>Tested at the cash-generating unit level</td></tr>
-<tr><td>Development costs</td><td>Generally expensed (software has specific rules)</td><td>Capitalised when the IAS 38 criteria are met</td></tr>
+<tr><td>Development costs</td><td>Generally expensed (software has specific rules)</td><td>Capitalized when the IAS 38 criteria are met</td></tr>
 <tr><td>Lessee accounting</td><td>Dual model: finance and operating leases (ASC 842)</td><td>Single model (IFRS 16)</td></tr>
 <tr><td>Contingent liabilities</td><td>Accrue if <em>probable</em> (likely) and estimable; minimum of a range if no best estimate</td><td>Provide if <em>probable</em> (more likely than not); midpoint of an equally likely range</td></tr>
 <tr><td>Consolidation model</td><td>Variable interest entity model plus voting interest model</td><td>Single control model (IFRS 10)</td></tr>
@@ -141,7 +141,7 @@ ${sources([
 </table>
 
 <div class="callout callout-example">
-<p><strong>Example — impairment:</strong> An asset has a carrying amount of $500,000, undiscounted future cash flows of $520,000, fair value of $430,000 and value in use of $450,000. Under US GAAP, the undiscounted cash flows exceed the carrying amount, so the asset passes the recoverability test — <strong>no impairment</strong>. Under IFRS, recoverable amount is $450,000 (the higher of fair value less costs of disposal and value in use), so an impairment of <strong>$50,000</strong> is recognised.</p>
+<p><strong>Example — impairment:</strong> An asset has a carrying amount of $500,000, undiscounted future cash flows of $520,000, fair value of $430,000 and value in use of $450,000. Under US GAAP, the undiscounted cash flows exceed the carrying amount, so the asset passes the recoverability test — <strong>no impairment</strong>. Under IFRS, recoverable amount is $450,000 (the higher of fair value less costs of disposal and value in use), so an impairment of <strong>$50,000</strong> is recognized.</p>
 </div>
 
 <h2>IFRS 18 is coming</h2>
@@ -150,7 +150,7 @@ ${sources([
 <h2>How to study it</h2>
 <ul>
 <li>Learn US GAAP first. IFRS questions usually ask "how would this differ under IFRS?", so you need the US answer before the difference makes sense.</li>
-<li>Memorise the table above. Most IFRS questions come from these headline areas.</li>
+<li>Memorize the table above. Most IFRS questions come from these headline areas.</li>
 <li>If you're an Indian CA, read our <a href="/blog/us-gaap-vs-ind-as-key-differences">US GAAP vs Ind AS</a> comparison — the differences are almost identical.</li>
 </ul>
 
@@ -167,13 +167,13 @@ ${sources([
     title: "Accounting for Bonds Payable and the Effective Interest Method",
     category: "Concepts Explained",
     excerpt:
-      "How bonds are priced, why they're issued at a discount or premium, and how the effective interest method amortises it — with a full worked schedule and journal entries.",
+      "How bonds are priced, why they're issued at a discount or premium, and how the effective interest method amortizes it — with a full worked schedule and journal entries.",
     crux: [
       "Issue price: The present value of the principal plus the present value of the interest payments, discounted at the market rate.",
       "Discount or premium: Coupon rate below the market rate means a discount; above means a premium.",
-      "Effective interest method: Interest expense = carrying amount × market rate. The difference from the cash coupon is the amortisation.",
+      "Effective interest method: Interest expense = carrying amount × market rate. The difference from the cash coupon is the amortization.",
       "Carrying amount: Moves towards face value each period — up for a discount, down for a premium.",
-      "Issue costs: Shown as a direct deduction from the bond's carrying amount and amortised as interest expense.",
+      "Issue costs: Shown as a direct deduction from the bond's carrying amount and amortized as interest expense.",
     ],
     content: `
 <h2>Pricing a bond</h2>
@@ -194,7 +194,7 @@ ${sources([
 </ul>
 
 <table>
-<thead><tr><th>Year</th><th>Cash paid (8%)</th><th>Interest expense (10% × opening carrying amount)</th><th>Discount amortised</th><th>Closing carrying amount</th></tr></thead>
+<thead><tr><th>Year</th><th>Cash paid (8%)</th><th>Interest expense (10% × opening carrying amount)</th><th>Discount amortized</th><th>Closing carrying amount</th></tr></thead>
 <tbody>
 <tr><td>1</td><td>$8,000</td><td>$9,242</td><td>$1,242</td><td>$93,660</td></tr>
 <tr><td>2</td><td>$8,000</td><td>$9,366</td><td>$1,366</td><td>$95,026</td></tr>
@@ -213,12 +213,12 @@ ${sources([
 </div>
 
 <h2>Why the effective interest method</h2>
-<p>ASC 835-30 requires the interest method, because it produces a constant rate of interest on the carrying amount. The straight-line method — equal amortisation each year — may be used only if the results are not materially different.</p>
+<p>ASC 835-30 requires the interest method, because it produces a constant rate of interest on the carrying amount. The straight-line method — equal amortization each year — may be used only if the results are not materially different.</p>
 
 <h2>Other rules worth knowing</h2>
 <ul>
 <li><strong>Bonds issued between interest dates:</strong> the buyer pays accrued interest since the last payment date, which the issuer refunds on the next coupon.</li>
-<li><strong>Debt issue costs:</strong> presented as a direct deduction from the carrying amount of the debt (like a discount) and amortised as interest expense.</li>
+<li><strong>Debt issue costs:</strong> presented as a direct deduction from the carrying amount of the debt (like a discount) and amortized as interest expense.</li>
 <li><strong>Early extinguishment:</strong> the difference between the reacquisition price and the net carrying amount is a gain or loss in income from continuing operations.</li>
 <li><strong>Fair value option:</strong> an entity may elect to measure the bond at fair value; changes from instrument-specific credit risk go to other comprehensive income.</li>
 <li><strong>Convertible debt:</strong> under ASU 2020-06, most convertible debt is accounted for as a single liability, without separating a conversion feature.</li>
@@ -228,7 +228,7 @@ ${sources([
 <p><strong>Exam shortcut:</strong> For a discount, interest expense is always <em>more</em> than cash paid, and rises each year. For a premium, interest expense is <em>less</em> than cash paid, and falls each year. If your schedule doesn't do this, you've used the wrong rate.</p>
 </div>
 
-<p>Practise more in our <a href="/cpa/far/long-term-debt">FAR long-term debt</a> notes.</p>
+<p>Practice more in our <a href="/cpa/far/long-term-debt">FAR long-term debt</a> notes.</p>
 
 ${sources([
   FASB("835-30", "Interest — Imputation of Interest"),
@@ -245,10 +245,10 @@ ${sources([
       "How goodwill is measured in an acquisition, the one-step impairment test at the reporting unit, the optional qualitative assessment and the private company alternative — with worked numbers.",
     crux: [
       "Goodwill: Consideration transferred + fair value of any non-controlling interest + fair value of any previously held interest − fair value of identifiable net assets.",
-      "Not amortised (public companies): Goodwill is tested for impairment at least annually and when a triggering event occurs.",
+      "Not amortized (public companies): Goodwill is tested for impairment at least annually and when a triggering event occurs.",
       "One-step test: Impairment = carrying amount of the reporting unit − its fair value, capped at the goodwill allocated to it.",
       "Optional qualitative screen: If it's not more likely than not that fair value is below carrying amount, no quantitative test is needed.",
-      "Private companies: May elect to amortise goodwill over up to 10 years and test only when a triggering event occurs. Impairment losses are never reversed.",
+      "Private companies: May elect to amortize goodwill over up to 10 years and test only when a triggering event occurs. Impairment losses are never reversed.",
     ],
     content: `
 <h2>Measuring goodwill</h2>
@@ -258,7 +258,7 @@ ${sources([
 <li>the fair value of any non-controlling interest (NCI) in the acquiree, <strong>plus</strong></li>
 <li>the acquisition-date fair value of any equity interest the acquirer already held,</li>
 </ul>
-<p>over the fair value of the <strong>identifiable</strong> assets acquired and liabilities assumed. If the net assets exceed the total, the result is a <strong>bargain purchase gain</strong>, recognised in earnings after the acquirer re-checks its measurements.</p>
+<p>over the fair value of the <strong>identifiable</strong> assets acquired and liabilities assumed. If the net assets exceed the total, the result is a <strong>bargain purchase gain</strong>, recognized in earnings after the acquirer re-checks its measurements.</p>
 
 <div class="callout callout-example">
 <p><strong>Example:</strong> Parent pays $800,000 for 80% of Sub. The fair value of the 20% NCI is $200,000. Sub's identifiable net assets have a fair value of $900,000.<br>
@@ -269,7 +269,7 @@ Goodwill = $800,000 + $200,000 − $900,000 = <strong>$100,000</strong>.</p>
 <ol>
 <li><strong>Allocate goodwill</strong> to reporting units — an operating segment or one level below.</li>
 <li><strong>Optional qualitative assessment</strong> ("step zero"): consider macroeconomic conditions, industry and market factors, cost pressures, overall financial performance and entity-specific events. If it's <em>not more likely than not</em> that the unit's fair value is less than its carrying amount, stop.</li>
-<li><strong>Quantitative test:</strong> compare the reporting unit's fair value with its carrying amount, including goodwill. If carrying amount exceeds fair value, recognise an impairment loss equal to the excess — <strong>but not more than the goodwill allocated to that unit</strong>.</li>
+<li><strong>Quantitative test:</strong> compare the reporting unit's fair value with its carrying amount, including goodwill. If carrying amount exceeds fair value, recognize an impairment loss equal to the excess — <strong>but not more than the goodwill allocated to that unit</strong>.</li>
 </ol>
 <p>This one-step test was introduced by ASU 2017-04, which removed the old "Step 2" (calculating the implied fair value of goodwill).</p>
 
@@ -287,12 +287,12 @@ Goodwill = $800,000 + $200,000 − $900,000 = <strong>$100,000</strong>.</p>
 
 <h2>Other intangible assets</h2>
 <ul>
-<li><strong>Finite-lived intangibles</strong> (customer lists, patents) are amortised over their useful lives and tested under ASC 360's recoverability model when there's a triggering event.</li>
-<li><strong>Indefinite-lived intangibles</strong> (some trademarks, licences) are not amortised; they're tested at least annually by comparing fair value with carrying amount.</li>
+<li><strong>Finite-lived intangibles</strong> (customer lists, patents) are amortized over their useful lives and tested under ASC 360's recoverability model when there's a triggering event.</li>
+<li><strong>Indefinite-lived intangibles</strong> (some trademarks, licenses) are not amortized; they're tested at least annually by comparing fair value with carrying amount.</li>
 </ul>
 
 <h2>Private company alternatives</h2>
-<p>Private companies may elect to <strong>amortise goodwill</strong> on a straight-line basis over 10 years (or less if more appropriate) and to test for impairment only when a triggering event occurs, at the entity or reporting unit level. They may also elect to evaluate triggering events only at the reporting date.</p>
+<p>Private companies may elect to <strong>amortize goodwill</strong> on a straight-line basis over 10 years (or less if more appropriate) and to test for impairment only when a triggering event occurs, at the entity or reporting unit level. They may also elect to evaluate triggering events only at the reporting date.</p>
 
 <div class="callout callout-tip">
 <p><strong>Exam trap:</strong> A goodwill impairment loss can never be reversed under US GAAP — not even if the reporting unit's fair value recovers in the next quarter.</p>
@@ -315,22 +315,22 @@ ${sources([
     excerpt:
       "The acquisition method step by step, non-controlling interest, acquisition costs, contingent consideration and the basic consolidation elimination — with a worked example.",
     crux: [
-      "Acquisition method: Identify the acquirer, set the acquisition date, recognise and measure identifiable assets, liabilities and any non-controlling interest, then recognise goodwill or a bargain purchase gain.",
+      "Acquisition method: Identify the acquirer, set the acquisition date, recognize and measure identifiable assets, liabilities and any non-controlling interest, then recognize goodwill or a bargain purchase gain.",
       "Fair value: Identifiable assets and liabilities are generally measured at acquisition-date fair value.",
       "Acquisition costs: Legal, advisory and valuation fees are expensed as incurred — they are not part of goodwill.",
-      "Contingent consideration: Recognised at fair value on day one. Liability-classified amounts are remeasured through earnings; equity-classified amounts are not.",
-      "Consolidation: Eliminate the parent's investment against the subsidiary's equity, step up net assets to fair value, recognise goodwill and NCI, and remove intercompany balances.",
+      "Contingent consideration: Recognized at fair value on day one. Liability-classified amounts are remeasured through earnings; equity-classified amounts are not.",
+      "Consolidation: Eliminate the parent's investment against the subsidiary's equity, step up net assets to fair value, recognize goodwill and NCI, and remove intercompany balances.",
     ],
     content: `
 <h2>Is it a business?</h2>
-<p>ASC 805 applies only if the acquired set is a <strong>business</strong>. A screen applies first: if substantially all of the fair value of the gross assets acquired is concentrated in a single identifiable asset or group of similar assets, the set is not a business and is accounted for as an <strong>asset acquisition</strong> (no goodwill; transaction costs capitalised).</p>
+<p>ASC 805 applies only if the acquired set is a <strong>business</strong>. A screen applies first: if substantially all of the fair value of the gross assets acquired is concentrated in a single identifiable asset or group of similar assets, the set is not a business and is accounted for as an <strong>asset acquisition</strong> (no goodwill; transaction costs capitalized).</p>
 
 <h2>The acquisition method in four steps</h2>
 <ol>
 <li><strong>Identify the acquirer</strong> — the entity that obtains control.</li>
 <li><strong>Determine the acquisition date</strong> — the date control is obtained, usually the closing date.</li>
-<li><strong>Recognise and measure</strong> the identifiable assets acquired, liabilities assumed and any non-controlling interest (NCI), generally at fair value. This includes intangibles the acquiree never recorded, such as customer relationships and trade names.</li>
-<li><strong>Recognise goodwill or a bargain purchase gain.</strong></li>
+<li><strong>Recognize and measure</strong> the identifiable assets acquired, liabilities assumed and any non-controlling interest (NCI), generally at fair value. This includes intangibles the acquiree never recorded, such as customer relationships and trade names.</li>
+<li><strong>Recognize goodwill or a bargain purchase gain.</strong></li>
 </ol>
 
 <h2>Special rules</h2>
@@ -340,7 +340,7 @@ ${sources([
 <tr><td>Acquisition-related costs (legal, due diligence, valuation fees)</td><td>Expensed as incurred</td></tr>
 <tr><td>Costs to issue debt or equity for the deal</td><td>Debt: reduce the carrying amount of the debt. Equity: reduce additional paid-in capital.</td></tr>
 <tr><td>Contingent consideration (earn-outs)</td><td>Fair value at acquisition date, included in consideration. Liability-classified: remeasured each period through earnings. Equity-classified: not remeasured.</td></tr>
-<tr><td>Measurement period</td><td>Up to one year to finalise provisional amounts, with adjustments recognised in the period they're determined</td></tr>
+<tr><td>Measurement period</td><td>Up to one year to finalize provisional amounts, with adjustments recognized in the period they're determined</td></tr>
 <tr><td>Previously held equity interest (step acquisition)</td><td>Remeasured to fair value at the acquisition date; gain or loss in earnings</td></tr>
 <tr><td>Contracts with customers acquired</td><td>Measured under ASC 606 as if the acquirer had originated them (ASU 2021-08)</td></tr>
 </tbody>
@@ -358,7 +358,7 @@ ${sources([
 
 <h2>After the acquisition date</h2>
 <ul>
-<li>Fair value step-ups are depreciated or amortised in consolidation (the land step-up here isn't, because land isn't depreciated).</li>
+<li>Fair value step-ups are depreciated or amortized in consolidation (the land step-up here isn't, because land isn't depreciated).</li>
 <li>Consolidated net income is attributed between the parent and the NCI.</li>
 <li>All intercompany sales, receivables, payables, dividends and unrealised profits are eliminated — see our <a href="/blog/advanced-consolidation-intercompany-eliminations">advanced consolidation</a> guide.</li>
 <li>Changes in the parent's ownership that don't lose control are equity transactions — no gain or loss.</li>

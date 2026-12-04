@@ -60,9 +60,11 @@ export const LATE_NOVEMBER_2026: PulseArticle[] = [
       { label: "AICPA: Find out when you'll get your CPA Exam score", url: "https://www.aicpa-cima.com/resources/article/find-out-when-youll-get-your-cpa-exam-score" },
     ],
     related: [
-      { label: "Score release date finder", href: "/cpa-score-release-dates" },
+      { label: "Score release dates", href: "/cpa-score-release-dates" },
+      { label: "Credit window calculator", href: "/tools/cpa-credit-window-calculator" },
       { label: "Exam countdown", href: "/tools/cpa-exam-countdown" },
       { label: "CPA Exam pass rates", href: "/cpa-exam-pass-rates" },
+      { label: "Retake strategy", href: "/blog/cpa-exam-retake-strategy-failed-attempt" },
     ],
   },
   {
@@ -111,6 +113,7 @@ export const LATE_NOVEMBER_2026: PulseArticle[] = [
     related: [
       { label: "REG study topics", href: "/cpa/reg" },
       { label: "Circular 230 and tax practitioner ethics", href: "/blog/circular-230-tax-practitioner-ethics" },
+      { label: "Tax deadlines for the 2027 filing season", href: "/blog/tax-deadlines-2027" },
     ],
   },
   {
@@ -119,7 +122,7 @@ export const LATE_NOVEMBER_2026: PulseArticle[] = [
     category: "accounting-regulation",
     status: "confirmed",
     summary:
-      "The IRS announced 331 grants (282 VITA and 49 TCE) totalling $58 million to organisations that prepare federal tax returns free of charge.",
+      "The IRS announced 331 grants (282 VITA and 49 TCE) totaling $58 million to organizations that prepare federal tax returns free of charge.",
     eventDate: "2026-11-18",
     published: "2026-11-29",
     verified: "2026-11-29",
@@ -132,8 +135,8 @@ export const LATE_NOVEMBER_2026: PulseArticle[] = [
         type: "list",
         items: [
           "Total grants: $58 million across 331 awards.",
-          "VITA: 282 grants totalling $46 million.",
-          "TCE: 49 grants totalling $12 million.",
+          "VITA: 282 grants totaling $46 million.",
+          "TCE: 49 grants totaling $12 million.",
           "The IRS received 474 applications for the 2027 filing season.",
           "In the 2026 filing season, VITA and TCE sites prepared more than 2.9 million returns.",
         ],
@@ -170,7 +173,7 @@ export const LATE_NOVEMBER_2026: PulseArticle[] = [
     body: [
       {
         type: "p",
-        text: "On 18 November 2026 the IRS Advisory Council (IRSAC) issued its annual public report, IRS Publication 5316 (news release IR-2026-142). IRSAC is a federal advisory committee that gives the IRS an organised public forum for discussing tax administration.",
+        text: "On 18 November 2026 the IRS Advisory Council (IRSAC) issued its annual public report, IRS Publication 5316 (news release IR-2026-142). IRSAC is a federal advisory committee that gives the IRS an organized public forum for discussing tax administration.",
       },
       { type: "h2", text: "Topics the report covers" },
       {

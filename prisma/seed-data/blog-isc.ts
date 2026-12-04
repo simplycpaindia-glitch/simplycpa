@@ -25,12 +25,12 @@ export const iscPosts: BlogSeed[] = [
     title: "Data Analytics for Accountants: Descriptive vs Predictive vs Prescriptive",
     category: "Information Systems",
     excerpt:
-      "The four types of analytics with accounting examples, the analytics workflow from question to visualisation, data quality, and how analytics shows up in BAR, ISC and AUD.",
+      "The four types of analytics with accounting examples, the analytics workflow from question to visualization, data quality, and how analytics shows up in BAR, ISC and AUD.",
     crux: [
-      "Descriptive: What happened? — summaries, dashboards, ageing reports.",
+      "Descriptive: What happened? — summaries, dashboards, aging reports.",
       "Diagnostic: Why did it happen? — drill-downs, variance analysis, correlations.",
       "Predictive: What will happen? — forecasting, regression, credit-risk scoring.",
-      "Prescriptive: What should we do? — optimisation and recommendations, such as inventory reorder points.",
+      "Prescriptive: What should we do? — optimization and recommendations, such as inventory reorder points.",
       "Garbage in, garbage out: Analytics are only as good as the data's completeness, accuracy, consistency and timeliness — which is why data governance matters.",
     ],
     content: `
@@ -38,10 +38,10 @@ export const iscPosts: BlogSeed[] = [
 <table>
 <thead><tr><th>Type</th><th>Question</th><th>Accounting example</th><th>Typical techniques</th></tr></thead>
 <tbody>
-<tr><td>Descriptive</td><td>What happened?</td><td>Monthly sales by region; accounts receivable ageing</td><td>Aggregation, summary statistics, dashboards</td></tr>
+<tr><td>Descriptive</td><td>What happened?</td><td>Monthly sales by region; accounts receivable aging</td><td>Aggregation, summary statistics, dashboards</td></tr>
 <tr><td>Diagnostic</td><td>Why did it happen?</td><td>Why gross margin fell in Q3 — mix, price or cost?</td><td>Drill-down, variance analysis, correlation</td></tr>
 <tr><td>Predictive</td><td>What is likely to happen?</td><td>Cash flow forecast; probability that a customer defaults</td><td>Regression, time-series forecasting, classification models</td></tr>
-<tr><td>Prescriptive</td><td>What should we do about it?</td><td>Optimal reorder quantity; which customers to offer early-payment discounts</td><td>Optimisation, simulation, decision rules</td></tr>
+<tr><td>Prescriptive</td><td>What should we do about it?</td><td>Optimal reorder quantity; which customers to offer early-payment discounts</td><td>Optimization, simulation, decision rules</td></tr>
 </tbody>
 </table>
 <p>Complexity — and value — generally increase from descriptive to prescriptive.</p>
@@ -51,11 +51,11 @@ export const iscPosts: BlogSeed[] = [
 <li><strong>Ask the question</strong> — what decision will the analysis support?</li>
 <li><strong>Get the data</strong> — identify sources; extract, transform and load (ETL) it into a usable form.</li>
 <li><strong>Prepare the data</strong> — clean duplicates, missing values and inconsistent formats; validate totals against the ledger.</li>
-<li><strong>Analyse</strong> — apply the right technique.</li>
-<li><strong>Communicate</strong> — visualise and explain the result to the decision-maker.</li>
+<li><strong>Analyze</strong> — apply the right technique.</li>
+<li><strong>Communicate</strong> — visualize and explain the result to the decision-maker.</li>
 </ol>
 
-<h2>Choosing a visualisation</h2>
+<h2>Choosing a visualization</h2>
 <ul>
 <li><strong>Line chart</strong> — trends over time.</li>
 <li><strong>Bar chart</strong> — comparing categories.</li>
@@ -153,7 +153,7 @@ ${sources([AICPA_BLUEPRINTS, ["PCAOB — AS 2201, An Audit of Internal Control O
 <thead><tr><th></th><th>Application controls</th><th>IT general controls</th></tr></thead>
 <tbody>
 <tr><td>Scope</td><td>A specific application or business process</td><td>The IT environment as a whole</td></tr>
-<tr><td>Focus</td><td>Completeness, accuracy, validity and authorisation of transactions</td><td>Integrity of programs, data and operations</td></tr>
+<tr><td>Focus</td><td>Completeness, accuracy, validity and authorization of transactions</td><td>Integrity of programs, data and operations</td></tr>
 <tr><td>Examples</td><td>Credit limit check, three-way match, automated depreciation calculation</td><td>User access reviews, change approval, backup monitoring</td></tr>
 <tr><td>Typical owner</td><td>Business process owner</td><td>IT</td></tr>
 </tbody>
@@ -179,7 +179,7 @@ ${sources([AICPA_BLUEPRINTS, ["PCAOB — AS 2201, An Audit of Internal Control O
 <h3>Output controls</h3>
 <ul>
 <li>Reconciling output totals to input or control totals.</li>
-<li>Distributing reports only to authorised users.</li>
+<li>Distributing reports only to authorized users.</li>
 <li>Exception reports reviewed by management.</li>
 </ul>
 
@@ -247,12 +247,12 @@ ${sources([AICPA_BLUEPRINTS, ["PCAOB — AS 2201, An Audit of Internal Control O
 <p>Controls can also be classified as administrative (policies, training), technical (logical) or physical (locks, badges). "Defense in depth" layers them so one failure doesn't expose everything.</p>
 
 <h2>NIST Cybersecurity Framework 2.0</h2>
-<p>Released in February 2024, CSF 2.0 organises cybersecurity outcomes into six functions:</p>
+<p>Released in February 2024, CSF 2.0 organizes cybersecurity outcomes into six functions:</p>
 <ol>
 <li><strong>Govern</strong> — strategy, roles, policy and oversight (new in 2.0).</li>
 <li><strong>Identify</strong> — assets, risks and improvement.</li>
 <li><strong>Protect</strong> — safeguards such as identity management, training, data security and platform security.</li>
-<li><strong>Detect</strong> — finding and analysing possible attacks.</li>
+<li><strong>Detect</strong> — finding and analyzing possible attacks.</li>
 <li><strong>Respond</strong> — acting on a detected incident.</li>
 <li><strong>Recover</strong> — restoring assets and operations.</li>
 </ol>
@@ -294,7 +294,7 @@ ${sources([NIST_CSF, ["US SEC — Cybersecurity Risk Management, Strategy, Gover
 <table>
 <thead><tr><th>Objective</th><th>Definition</th><th>Example of loss</th></tr></thead>
 <tbody>
-<tr><td><strong>Confidentiality</strong></td><td>Preserving authorised restrictions on information access and disclosure, including protecting personal privacy and proprietary information</td><td>Customer card data stolen</td></tr>
+<tr><td><strong>Confidentiality</strong></td><td>Preserving authorized restrictions on information access and disclosure, including protecting personal privacy and proprietary information</td><td>Customer card data stolen</td></tr>
 <tr><td><strong>Integrity</strong></td><td>Guarding against improper information modification or destruction, including ensuring non-repudiation and authenticity</td><td>An attacker changes a supplier's bank account in the vendor master file</td></tr>
 <tr><td><strong>Availability</strong></td><td>Ensuring timely and reliable access to and use of information</td><td>Ransomware takes the ERP system down during the year-end close</td></tr>
 </tbody>
@@ -308,7 +308,7 @@ ${sources([NIST_CSF, ["US SEC — Cybersecurity Risk Management, Strategy, Gover
 <ul>
 <li>Encryption at rest and in transit</li>
 <li>Role-based access, least privilege</li>
-<li>Data classification and labelling</li>
+<li>Data classification and labeling</li>
 <li>Data loss prevention tools</li>
 <li>Secure disposal of media</li>
 </ul>
@@ -338,7 +338,7 @@ ${sources([NIST_CSF, ["US SEC — Cybersecurity Risk Management, Strategy, Gover
 <li><strong>Moderate</strong> — serious adverse effect.</li>
 <li><strong>High</strong> — severe or catastrophic adverse effect.</li>
 </ul>
-<p>Each system is categorised by the highest impact level across the three objectives (the "high-water mark"), which drives the baseline of controls selected from NIST SP 800-53.</p>
+<p>Each system is categorized by the highest impact level across the three objectives (the "high-water mark"), which drives the baseline of controls selected from NIST SP 800-53.</p>
 
 <h2>Encryption essentials</h2>
 <ul>
@@ -361,11 +361,11 @@ ${sources([["NIST — FIPS 199, Standards for Security Categorization of Federal
     title: "Database Management and Data Governance for CPA ISC",
     category: "Information Systems",
     excerpt:
-      "Relational databases, keys and normalisation, basic SQL, data warehouses vs data lakes, data governance roles, the data life cycle and the controls that keep financial data reliable.",
+      "Relational databases, keys and normalization, basic SQL, data warehouses vs data lakes, data governance roles, the data life cycle and the controls that keep financial data reliable.",
     crux: [
       "Relational databases: Data is stored in tables (relations) linked by keys — a primary key identifies each record; a foreign key links to another table.",
-      "Normalisation: Organising tables to reduce redundancy and anomalies; first, second and third normal forms are the ones to know.",
-      "SQL: SELECT … FROM … WHERE … to query; JOIN to combine tables; GROUP BY with aggregates to summarise.",
+      "Normalization: Organizing tables to reduce redundancy and anomalies; first, second and third normal forms are the ones to know.",
+      "SQL: SELECT … FROM … WHERE … to query; JOIN to combine tables; GROUP BY with aggregates to summarize.",
       "Warehouses vs lakes: A data warehouse holds structured, cleaned data for reporting; a data lake holds raw data in any format.",
       "Governance: Data owners decide access and use, data stewards maintain quality and definitions, and custodians (usually IT) operate the storage and controls.",
     ],
@@ -378,7 +378,7 @@ ${sources([["NIST — FIPS 199, Standards for Security Categorization of Federal
 <li><strong>Referential integrity</strong> means a foreign key must match an existing primary key — you can't post an invoice to a customer that doesn't exist.</li>
 </ul>
 
-<h2>Normalisation</h2>
+<h2>Normalization</h2>
 <table>
 <thead><tr><th>Normal form</th><th>Rule</th></tr></thead>
 <tbody>
@@ -387,9 +387,9 @@ ${sources([["NIST — FIPS 199, Standards for Security Categorization of Federal
 <tr><td>Third (3NF)</td><td>2NF, and no non-key field depends on another non-key field (no transitive dependency)</td></tr>
 </tbody>
 </table>
-<p>Normalisation prevents update, insert and delete anomalies — for example, a customer's address stored on every invoice would have to be changed in hundreds of places.</p>
+<p>Normalization prevents update, insert and delete anomalies — for example, a customer's address stored on every invoice would have to be changed in hundreds of places.</p>
 
-<h2>SQL you should recognise</h2>
+<h2>SQL you should recognize</h2>
 <div class="callout callout-example">
 <p><code>SELECT c.customer_name, SUM(i.amount) AS total_billed<br>
 FROM invoices i<br>
@@ -405,7 +405,7 @@ HAVING SUM(i.amount) &gt; 100000;</code></p>
 <thead><tr><th></th><th>Operational database (OLTP)</th><th>Data warehouse (OLAP)</th><th>Data lake</th></tr></thead>
 <tbody>
 <tr><td>Purpose</td><td>Process day-to-day transactions</td><td>Reporting and analysis</td><td>Store large volumes of raw data</td></tr>
-<tr><td>Data</td><td>Current, normalised</td><td>Historical, cleaned, structured (often denormalised star schemas)</td><td>Structured, semi-structured and unstructured</td></tr>
+<tr><td>Data</td><td>Current, normalized</td><td>Historical, cleaned, structured (often denormalised star schemas)</td><td>Structured, semi-structured and unstructured</td></tr>
 <tr><td>Schema</td><td>Defined in advance</td><td>Defined in advance (schema-on-write)</td><td>Applied when read (schema-on-read)</td></tr>
 </tbody>
 </table>
@@ -471,8 +471,8 @@ ${sources([AICPA_BLUEPRINTS, NIST_GLOSSARY, ["NIST — SP 800-53 Rev. 5 (system 
 <h3>Four deployment models</h3>
 <ul>
 <li><strong>Public</strong> — open to the general public, owned by a provider.</li>
-<li><strong>Private</strong> — for one organisation, on or off premises.</li>
-<li><strong>Community</strong> — shared by organisations with common concerns.</li>
+<li><strong>Private</strong> — for one organization, on or off premises.</li>
+<li><strong>Community</strong> — shared by organizations with common concerns.</li>
 <li><strong>Hybrid</strong> — two or more of the above, bound together.</li>
 </ul>
 
@@ -523,7 +523,7 @@ ${sources([["NIST — SP 800-145, The NIST Definition of Cloud Computing", "http
 <table>
 <thead><tr><th></th><th>Business continuity plan (BCP)</th><th>Disaster recovery plan (DRP)</th></tr></thead>
 <tbody>
-<tr><td>Scope</td><td>The whole organisation — people, facilities, suppliers, processes</td><td>IT systems, applications and data</td></tr>
+<tr><td>Scope</td><td>The whole organization — people, facilities, suppliers, processes</td><td>IT systems, applications and data</td></tr>
 <tr><td>Goal</td><td>Continue critical operations during and after a disruption</td><td>Restore technology to support those operations</td></tr>
 <tr><td>Relationship</td><td colspan="2">The DRP is one component of the broader BCP</td></tr>
 </tbody>
@@ -532,7 +532,7 @@ ${sources([["NIST — SP 800-145, The NIST Definition of Cloud Computing", "http
 <h2>Business impact analysis (BIA)</h2>
 <p>The BIA, described in NIST SP 800-34, is the foundation of contingency planning. It:</p>
 <ol>
-<li>Identifies the organisation's mission-critical processes and the systems that support them.</li>
+<li>Identifies the organization's mission-critical processes and the systems that support them.</li>
 <li>Determines the impact of an outage over time (financial, operational, legal, reputational).</li>
 <li>Sets recovery priorities and the resources needed.</li>
 </ol>

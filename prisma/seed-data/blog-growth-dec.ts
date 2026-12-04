@@ -48,7 +48,7 @@ export const growthPostsDec: BlogSeed[] = [
 </ul>
 
 <h2>The learning path, step by step</h2>
-<p>The whole loop is summarised in <a href="/blog/accounting-cycle-steps">the accounting cycle in 8 steps</a>.</p>
+<p>The whole loop is summarized in <a href="/blog/accounting-cycle-steps">the accounting cycle in 8 steps</a>.</p>
 <ol>
 <li><strong><a href="/blog/accounting-equation-explained">The accounting equation</a>.</strong> Assets = Liabilities + Equity. Every transaction you will ever record keeps it in balance.</li>
 <li><strong><a href="/blog/debits-and-credits-explained">Debits and credits</a>.</strong> The left and right sides of every account, and which accounts increase on which side.</li>
@@ -415,7 +415,7 @@ ${BASICS_HUB}
 <p>Some businesses reverse accruals on the first day of the next period, so the January payroll can be recorded normally without splitting it. It is a bookkeeping convenience and doesn't change the results.</p>
 
 <h2>On the CPA Exam</h2>
-<p>FAR tests accruals and deferrals constantly, often by asking for the effect of a missed adjustment on net income, assets or liabilities. Practise with <a href="/cpa/far/balance-sheet-and-income-statement-preparation">balance sheet and income statement preparation</a>.</p>
+<p>FAR tests accruals and deferrals constantly, often by asking for the effect of a missed adjustment on net income, assets or liabilities. Practice with <a href="/cpa/far/balance-sheet-and-income-statement-preparation">balance sheet and income statement preparation</a>.</p>
 <p>Next: <a href="/blog/closing-entries-explained">closing entries</a>.</p>
 `,
   },
@@ -550,7 +550,7 @@ ${BASICS_HUB}
     title: "How Long Does It Take to Become a CPA? A Realistic Timeline",
     category: "CPA Basics",
     excerpt:
-      "From first accounting class to licence: education, the four exam sections, the ethics exam and experience. Typical timelines for US students, career changers and Indian graduates.",
+      "From first accounting class to license: education, the four exam sections, the ethics exam and experience. Typical timelines for US students, career changers and Indian graduates.",
     crux: [
       "Typical total: About five to seven years from starting a bachelor's degree, or one and a half to three years after graduating with the right credits.",
       "Exam alone: Most candidates take 12 to 18 months to pass all four sections, inside a 30-month credit window.",
@@ -562,7 +562,7 @@ ${BASICS_HUB}
 <p>Becoming a Certified Public Accountant (CPA) has four parts: education, the CPA Exam, experience and, in most states, an ethics requirement. They overlap, so the total is shorter than the sum. Here is how long each usually takes.</p>
 
 <h2>1. Education: 4 to 5 years (or already done)</h2>
-<p>Every state requires at least a bachelor's degree with a set number of accounting and business credits. Historically a licence needed 150 semester hours, about a year beyond a typical 120-hour bachelor's. Since 2024 most states have added a pathway that licenses at 120 hours with an extra year of experience instead. See <a href="/blog/cpa-three-licensure-pathways-explained">the three licensure pathways</a> and our <a href="/cpa-licensure-pathways">state-by-state tracker</a>.</p>
+<p>Every state requires at least a bachelor's degree with a set number of accounting and business credits. Historically a license needed 150 semester hours, about a year beyond a typical 120-hour bachelor's. Since 2024 most states have added a pathway that licenses at 120 hours with an extra year of experience instead. See <a href="/blog/cpa-three-licensure-pathways-explained">the three licensure pathways</a> and our <a href="/cpa-licensure-pathways">state-by-state tracker</a>.</p>
 <p>Many states let you <em>sit</em> for the exam before you meet the full licensing requirement, often at 120 hours or in your final semester.</p>
 
 <h2>2. The CPA Exam: 12 to 18 months for most</h2>
@@ -582,7 +582,7 @@ ${BASICS_HUB}
 
 <h2>Three typical timelines</h2>
 <table>
-<thead><tr><th>Candidate</th><th>Path</th><th>Typical time to licence</th></tr></thead>
+<thead><tr><th>Candidate</th><th>Path</th><th>Typical time to license</th></tr></thead>
 <tbody>
 <tr><td>US accounting major</td><td>Bachelor's (4 years), exam in the first year of work, two years' experience on the 120-hour pathway</td><td>About 6 years from starting college; 2 years after graduating</td></tr>
 <tr><td>Career changer with a non-accounting degree</td><td>6 to 12 months of extra accounting credits, then exam and experience</td><td>2.5 to 4 years</td></tr>
@@ -606,10 +606,10 @@ ${sources([
   },
   {
     slug: "cpa-three-licensure-pathways-explained",
-    title: "The 120-Hour CPA Pathway Explained: The Three Routes to a CPA Licence",
+    title: "The 120-Hour CPA Pathway Explained: The Three Routes to a CPA License",
     category: "CPA Basics",
     excerpt:
-      "The CPA licence used to require 150 credit hours. Most states now offer three routes. What each pathway requires, how mobility works, and how to check your state.",
+      "The CPA license used to require 150 credit hours. Most states now offer three routes. What each pathway requires, how mobility works, and how to check your state.",
     crux: [
       "The change: The model law's ninth edition (July 2025) lets states license CPAs with a bachelor's degree and two years' experience, instead of requiring 150 credit hours.",
       "Pathway 1: A master's degree (in accounting or a related field) plus one year of experience.",
@@ -618,10 +618,10 @@ ${sources([
       "Always: Pass the CPA Exam. Most states also require an ethics exam or course.",
     ],
     content: `
-<p>For about two decades, almost every US state required 150 semester hours of college education for a Certified Public Accountant (CPA) licence: a bachelor's degree plus roughly another year. That requirement is the main reason many accounting graduates delayed or skipped the CPA. It has now changed in most states.</p>
+<p>For about two decades, almost every US state required 150 semester hours of college education for a Certified Public Accountant (CPA) license: a bachelor's degree plus roughly another year. That requirement is the main reason many accounting graduates delayed or skipped the CPA. It has now changed in most states.</p>
 
 <h2>What changed</h2>
-<p>The Uniform Accountancy Act (UAA) is the model law that the American Institute of CPAs (AICPA) and the National Association of State Boards of Accountancy (NASBA) publish for states to adopt. Its ninth edition, published in July 2025, recognizes three routes to a licence, and states have been passing laws to match. Each state still decides its own rules, so the dates differ.</p>
+<p>The Uniform Accountancy Act (UAA) is the model law that the American Institute of CPAs (AICPA) and the National Association of State Boards of Accountancy (NASBA) publish for states to adopt. Its ninth edition, published in July 2025, recognizes three routes to a license, and states have been passing laws to match. Each state still decides its own rules, so the dates differ.</p>
 
 <h2>The three pathways</h2>
 <table>
@@ -634,8 +634,8 @@ ${sources([
 </table>
 <p>The trade-off is simple: the third pathway swaps the fifth year of college for a second year of work. For most graduates that is cheaper, because they are paid during that year instead of paying tuition.</p>
 
-<h2>Mobility: practising in other states</h2>
-<p>CPAs often work across state lines. Model rules now base mobility on the individual (a licence earned through any of the three pathways) rather than on whether the state they licensed in requires 150 hours. Most states have updated their mobility rules alongside the pathway change, but check the specific state if you plan to move or serve clients elsewhere.</p>
+<h2>Mobility: practicing in other states</h2>
+<p>CPAs often work across state lines. Model rules now base mobility on the individual (a license earned through any of the three pathways) rather than on whether the state they licensed in requires 150 hours. Most states have updated their mobility rules alongside the pathway change, but check the specific state if you plan to move or serve clients elsewhere.</p>
 
 <h2>How to check your state</h2>
 <ol>
@@ -665,9 +665,9 @@ ${sources([
     crux: [
       "Demand: The Bureau of Labor Statistics projects steady growth for accountants and auditors, with well over 100,000 openings a year, many from retirements.",
       "Pay: The median annual wage for accountants and auditors is above the median for all occupations.",
-      "AI's effect: It automates routine entry, matching and first-draft analysis. Judgement, review, advice and accountability for the numbers remain human jobs.",
-      "Skills that hold value: Accounting judgement, data and systems skills, communication and professional scepticism.",
-      "The CPA: The licence is required for signing audit opinions and is a strong signal for senior roles.",
+      "AI's effect: It automates routine entry, matching and first-draft analysis. Judgment, review, advice and accountability for the numbers remain human jobs.",
+      "Skills that hold value: Accounting judgment, data and systems skills, communication and professional scepticism.",
+      "The CPA: The license is required for signing audit opinions and is a strong signal for senior roles.",
     ],
     content: `
 <p>"Is accounting dying because of AI?" is one of the most-asked questions on student forums. The short answer: the routine parts of the work are being automated, and the demand for people who can judge, review and explain the numbers is holding up. Here is what the official data says, and how to position yourself.</p>
@@ -683,8 +683,8 @@ ${sources([
 <tbody>
 <tr><td>Data entry and invoice coding</td><td>Reviewing and correcting automated output</td></tr>
 <tr><td>Bank and intercompany matching</td><td>Designing and testing controls over automated processes</td></tr>
-<tr><td>First drafts of memos and variance commentary</td><td>Judgement on estimates, revenue, leases and impairment</td></tr>
-<tr><td>Sampling large populations</td><td>Analysing full data sets and investigating exceptions</td></tr>
+<tr><td>First drafts of memos and variance commentary</td><td>Judgment on estimates, revenue, leases and impairment</td></tr>
+<tr><td>Sampling large populations</td><td>Analyzing full data sets and investigating exceptions</td></tr>
 <tr><td>Routine tax return preparation</td><td>Tax planning, advice and representation</td></tr>
 </tbody>
 </table>
@@ -692,7 +692,7 @@ ${sources([
 
 <h2>Skills worth building</h2>
 <ul>
-<li><strong>Core accounting judgement:</strong> revenue, leases, consolidations, tax. AI is only as good as the person checking it. Start with our <a href="/blog/accounting-for-beginners-complete-guide">accounting basics</a> if you're new.</li>
+<li><strong>Core accounting judgment:</strong> revenue, leases, consolidations, tax. AI is only as good as the person checking it. Start with our <a href="/blog/accounting-for-beginners-complete-guide">accounting basics</a> if you're new.</li>
 <li><strong>Data skills:</strong> Excel to an advanced level, then SQL and a visualization tool. See <a href="/blog/excel-skills-for-accountants">Excel skills for accountants</a> and <a href="/blog/data-analytics-for-accountants-descriptive-predictive-prescriptive">data analytics for accountants</a>.</li>
 <li><strong>Systems and controls:</strong> how ERP systems, IT general controls and SOC reports work. The CPA Exam's ISC Discipline covers this; see <a href="/blog/it-general-controls-itgcs">IT general controls</a>.</li>
 <li><strong>Using AI well:</strong> prompting, checking output and protecting client data. See <a href="/blog/ai-prompts-for-accountants-and-cpa-candidates">AI prompts for accountants</a>.</li>
@@ -700,10 +700,10 @@ ${sources([
 </ul>
 
 <h2>Where the CPA fits</h2>
-<p>Only licensed CPAs (through their firms) can sign audit opinions on US financial statements, and many controller, CFO and partner roles expect the licence. It remains the clearest signal of technical competence in US accounting. See <a href="/blog/do-you-need-a-cpa-to-be-an-accountant">do you need a CPA to be an accountant?</a> and <a href="/blog/public-vs-private-accounting">public vs private accounting</a>.</p>
+<p>Only licensed CPAs (through their firms) can sign audit opinions on US financial statements, and many controller, CFO and partner roles expect the license. It remains the clearest signal of technical competence in US accounting. See <a href="/blog/do-you-need-a-cpa-to-be-an-accountant">do you need a CPA to be an accountant?</a> and <a href="/blog/public-vs-private-accounting">public vs private accounting</a>.</p>
 
 <h2>Bottom line</h2>
-<p>Accounting is changing, not disappearing. The roles most exposed are the ones that were mostly data handling. Roles that combine accounting judgement with data and systems skills are the ones growing. If you're deciding now, the <a href="/tools/cpa-discipline-selector">Discipline selector</a> shows which CPA Discipline matches the direction you want to go.</p>
+<p>Accounting is changing, not disappearing. The roles most exposed are the ones that were mostly data handling. Roles that combine accounting judgment with data and systems skills are the ones growing. If you're deciding now, the <a href="/tools/cpa-discipline-selector">Discipline selector</a> shows which CPA Discipline matches the direction you want to go.</p>
 
 ${sources([["US Bureau of Labor Statistics: Occupational Outlook Handbook, Accountants and Auditors", BLS_ACCOUNTANTS]])}
 `,

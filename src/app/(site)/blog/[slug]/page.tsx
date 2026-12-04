@@ -102,7 +102,7 @@ export default async function BlogPostPage({
       datePublished: post.publishedAt?.toISOString(),
       dateModified: post.updatedAt.toISOString(),
       ...(post.coverImageUrl && { image: post.coverImageUrl }),
-      // Articles are credited to SimplyCPA as an organisation (see /editorial-standards).
+      // Articles are credited to SimplyCPA as an organization (see /editorial-standards).
       author: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "SimplyCPA", url: SITE_URL },
       publisher: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "SimplyCPA", url: SITE_URL },
     },

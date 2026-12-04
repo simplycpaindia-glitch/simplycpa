@@ -41,12 +41,12 @@ export const indiaPosts2: BlogSeed[] = [
     title: "How to Become a US CPA From India: Step-by-Step Process",
     category: "Indian Students",
     excerpt:
-      "A ten-step checklist from collecting your mark sheets to receiving your licence — with what to do at each step, how long it takes and the mistakes that cause delays.",
+      "A ten-step checklist from collecting your mark sheets to receiving your license — with what to do at each step, how long it takes and the mistakes that cause delays.",
     crux: [
       "Steps 1–3: Collect official documents, get an NIES evaluation (about six weeks once complete, $250), and choose a board whose rules you meet.",
       "Steps 4–6: Apply through NASBA's CPA Portal, receive a Notice to Schedule for each section, and pay NASBA's $460 India fee per section.",
       "Steps 7–8: Book Prometric at least 5 days ahead (45 recommended) and pass all four sections within your board's credit window — 30 months in most.",
-      "Steps 9–10: Pass the ethics exam if your board requires one, complete verified experience and apply for the licence.",
+      "Steps 9–10: Pass the ethics exam if your board requires one, complete verified experience and apply for the license.",
       "Biggest delays: Universities slow to send sealed transcripts, applying to a board you don't qualify for, and letting an NTS expire.",
     ],
     content: `
@@ -78,10 +78,10 @@ export const indiaPosts2: BlogSeed[] = [
 <p>Most boards require an ethics exam after passing — usually the AICPA's self-study ethics course — within a set period.</p>
 
 <h2>Step 10: Experience and licensure</h2>
-<p>Complete the board's experience requirement (usually one year verified by a licensed CPA; two years under the 120-hour pathway) and the licensure education requirement (150 hours, or 120 where the new pathway applies), then apply for your licence. See <a href="/blog/passing-cpa-exam-vs-getting-cpa-licence">passing vs licensure</a>.</p>
+<p>Complete the board's experience requirement (usually one year verified by a licensed CPA; two years under the 120-hour pathway) and the licensure education requirement (150 hours, or 120 where the new pathway applies), then apply for your license. See <a href="/blog/passing-cpa-exam-vs-getting-cpa-licence">passing vs licensure</a>.</p>
 
 <div class="callout callout-tip">
-<p><strong>Typical timeline:</strong> documents and evaluation 2–3 months → application and NTS a few weeks → exam 12–18 months → licence once experience is complete (often overlapping with the exam).</p>
+<p><strong>Typical timeline:</strong> documents and evaluation 2–3 months → application and NTS a few weeks → exam 12–18 months → license once experience is complete (often overlapping with the exam).</p>
 </div>
 
 ${sources([NIES_REQ, NIES_FAQ, NASBA_FAQ, NASBA_INTL, NASBA_PATHWAYS])}
@@ -92,9 +92,9 @@ ${sources([NIES_REQ, NIES_FAQ, NASBA_FAQ, NASBA_INTL, NASBA_PATHWAYS])}
     title: "US CPA 120 Credits vs 150 Credits: Exam Eligibility and Licensure",
     category: "CPA Basics",
     excerpt:
-      "Why 120 semester hours often gets you into the exam but 150 has traditionally been needed for the licence, the new 120-hour licensure pathway, which states have adopted it, and what it means for Indian candidates.",
+      "Why 120 semester hours often gets you into the exam but 150 has traditionally been needed for the license, the new 120-hour licensure pathway, which states have adopted it, and what it means for Indian candidates.",
     crux: [
-      "Exam vs licence: Many boards let you sit for the exam with 120 semester hours (a bachelor's) but have required 150 for the licence.",
+      "Exam vs license: Many boards let you sit for the exam with 120 semester hours (a bachelor's) but have required 150 for the license.",
       "Three licensure pathways (UAA, 2025): Graduate degree in accounting + 1 year of experience; bachelor's + 30 extra hours (150) + 1 year; or — new — bachelor's in accounting (120) + 2 years of experience.",
       "Adoption: The AICPA reports that about half of states have adopted the third pathway; for example, Virginia from January 1, 2026 and Texas from August 1, 2026.",
       "Mobility: The model law is moving to an individual-based practice privilege, so mobility depends on the CPA's own credentials rather than the home state's.",
@@ -102,10 +102,10 @@ ${sources([NIES_REQ, NIES_FAQ, NASBA_FAQ, NASBA_INTL, NASBA_PATHWAYS])}
     ],
     content: `
 <h2>Where 120 and 150 come from</h2>
-<p>A US bachelor's degree is about 120 semester hours. For decades, most states required <strong>150 hours</strong> — roughly a bachelor's plus a fifth year — for CPA licensure, while allowing candidates to <strong>sit for the exam</strong> at 120 hours. That two-tier system is why many candidates pass the exam before they're eligible for a licence.</p>
+<p>A US bachelor's degree is about 120 semester hours. For decades, most states required <strong>150 hours</strong> — roughly a bachelor's plus a fifth year — for CPA licensure, while allowing candidates to <strong>sit for the exam</strong> at 120 hours. That two-tier system is why many candidates pass the exam before they're eligible for a license.</p>
 
 <h2>The three pathways in the Uniform Accountancy Act</h2>
-<p>In 2025 NASBA and the AICPA updated the Uniform Accountancy Act (UAA) — the model law states use — to recognise three routes to licensure:</p>
+<p>In 2025 NASBA and the AICPA updated the Uniform Accountancy Act (UAA) — the model law states use — to recognize three routes to licensure:</p>
 <table>
 <thead><tr><th>Pathway</th><th>Education</th><th>Experience</th><th>Exam</th></tr></thead>
 <tbody>
@@ -125,7 +125,7 @@ ${sources([NIES_REQ, NIES_FAQ, NASBA_FAQ, NASBA_INTL, NASBA_PATHWAYS])}
 <p>New York's board page also describes a 120-semester-hour licensure pathway from November 21, 2026. NASBA maintains a current list and map of jurisdictions on its New Licensure Pathways page — check it before you plan.</p>
 
 <h2>Mobility changes too</h2>
-<p>Previously, a CPA's ability to practise in another state depended on whether their home state was "substantially equivalent". The updated UAA moves to an <strong>individual-based practice privilege</strong>: mobility depends on the individual's own education, exam and experience. That reassures candidates who license through the 120-hour route.</p>
+<p>Previously, a CPA's ability to practice in another state depended on whether their home state was "substantially equivalent". The updated UAA moves to an <strong>individual-based practice privilege</strong>: mobility depends on the individual's own education, exam and experience. That reassures candidates who license through the 120-hour route.</p>
 
 <h2>What it means for Indian candidates</h2>
 <ul>
@@ -178,11 +178,11 @@ ${FEE_TABLE}
 </tbody>
 </table>
 
-<h2>Think about the licence now</h2>
+<h2>Think about the license now</h2>
 <p>Exam rules and licensure rules differ. Before you commit, check:</p>
 <ul>
 <li>Does the board require 150 hours for licensure, or has it adopted the 120-hour + two-years pathway?</li>
-<li>Does it accept experience gained outside the US, and must the verifying CPA hold that state's licence?</li>
+<li>Does it accept experience gained outside the US, and must the verifying CPA hold that state's license?</li>
 <li>Is there an ethics exam, and is a US Social Security number required to license?</li>
 </ul>
 <p>You can transfer exam credit to another board later in many cases (Montana, for example, grants credit for sections passed elsewhere if earned under rules matching its own), but it's simpler to choose a board you can license with.</p>
@@ -205,7 +205,7 @@ ${sources([NASBA_STATES, NIES_UNDECIDED, NASBA_INTL, STATE("Montana", "montana")
       "Specific courses: Some boards require named content — Colorado wants an audit course focused on US GAAS; Guam specifies economics, finance and business law within business hours.",
       "Timing: Some boards let you sit before finishing (Alaska, Guam, Massachusetts); others require everything complete at application (Washington, Colorado).",
       "Evaluator: Many boards accept only NIES; others also accept NACES members or named agencies.",
-      "Exam vs licence: Always compare both — licensure often needs 150 hours or the new 120-hours-plus-experience pathway.",
+      "Exam vs license: Always compare both — licensure often needs 150 hours or the new 120-hours-plus-experience pathway.",
     ],
     content: `
 <h2>Key terms</h2>
@@ -230,7 +230,7 @@ ${FEE_TABLE}
 <li><strong>Degree requirement</strong> — some boards require the bachelor's to be conferred (or equivalent) before you sit.</li>
 <li><strong>Timing</strong> — can you sit before finishing?</li>
 <li><strong>Evaluator</strong> — is your evaluator accepted?</li>
-<li><strong>Licensure</strong> — what does the licence need, and can you meet it?</li>
+<li><strong>Licensure</strong> — what does the license need, and can you meet it?</li>
 </ol>
 
 <h2>Upcoming changes to watch</h2>
@@ -253,7 +253,7 @@ ${sources([NASBA_STATES, STATE("Colorado", "colorado"), STATE("New York", "new-y
     excerpt:
       "What NIES does with ICAI coursework, which boards accept or reject it, the documents ICAI must send, and how CAs should plan their evaluation to avoid surprises.",
     crux: [
-      "Case by case: NIES says it evaluates coursework from accounting professional organisations case by case — it isn't automatically converted to semester hours.",
+      "Case by case: NIES says it evaluates coursework from accounting professional organizations case by case — it isn't automatically converted to semester hours.",
       "What NIES needs: Official ICAI certificates and examination information, plus study plans, syllabi or course descriptions, sent in a sealed envelope by ICAI.",
       "Board acceptance varies: New York, Alaska, Massachusetts and New Hampshire don't accept CA coursework; Montana says it may be acceptable alongside a completed academic pathway.",
       "Academic degrees still matter most: Your B.Com, M.Com and other university degrees are the basis of most evaluations.",
@@ -261,7 +261,7 @@ ${sources([NASBA_STATES, STATE("Colorado", "colorado"), STATE("New York", "new-y
     ],
     content: `
 <h2>The NIES position</h2>
-<p>NASBA International Evaluation Services (NIES) states: "We will evaluate coursework from accounting professional organizations on a case-by-case basis. If you have coursework from the Institute of Chartered Accountants or a similar organization, please have your official certificates and examination information along with study plans, syllabi, or course descriptions sent in a sealed envelope from the issuing organization." NIES also notes that certain jurisdictions will accept credits from professional organisations if they're determined to be equivalent to academic study at an accredited US institution.</p>
+<p>NASBA International Evaluation Services (NIES) states: "We will evaluate coursework from accounting professional organizations on a case-by-case basis. If you have coursework from the Institute of Chartered Accountants or a similar organization, please have your official certificates and examination information along with study plans, syllabi, or course descriptions sent in a sealed envelope from the issuing organization." NIES also notes that certain jurisdictions will accept credits from professional organizations if they're determined to be equivalent to academic study at an accredited US institution.</p>
 
 <h2>What boards say</h2>
 <table>
@@ -425,11 +425,11 @@ ${sources([NIES, NIES_FAQ, ["NASBA — NIES services and fees", "https://nasba.o
     title: "Can an Indian B.Com Degree Meet US CPA Education Requirements?",
     category: "Indian Students",
     excerpt:
-      "How B.Com papers typically map to accounting and business credits, why three- and four-year degrees evaluate differently, what NEP 2020's four-year programmes mean, and how to check your own degree.",
+      "How B.Com papers typically map to accounting and business credits, why three- and four-year degrees evaluate differently, what NEP 2020's four-year programs mean, and how to check your own degree.",
     crux: [
       "Two tests: Total semester hours (often 120 or a US-equivalent bachelor's) and the mix of accounting and business credits.",
       "Credit mix: B.Com papers in accounting, auditing, taxation and cost accounting generally go toward accounting hours; economics, law, statistics and management toward business hours — the evaluator decides.",
-      "Duration matters: Three-year degrees often evaluate below 120 hours; four-year undergraduate programmes introduced under NEP 2020 may fare better.",
+      "Duration matters: Three-year degrees often evaluate below 120 hours; four-year undergraduate programs introduced under NEP 2020 may fare better.",
       "What a B.Com alone can do: Meet some boards' requirements (subject to evaluation) — for example, Alaska's 15-accounting-hour option or Montana's 24 + 24 credit rule.",
       "Check before you plan: An NIES evaluation — or its undecided service — is the only reliable answer for your specific degree.",
     ],
@@ -452,7 +452,7 @@ ${sources([NIES, NIES_FAQ, ["NASBA — NIES services and fees", "https://nasba.o
 <p>This is a guide only — evaluators classify each course using its syllabus, and some boards count only upper-level accounting courses.</p>
 
 <h2>Three-year vs four-year degrees</h2>
-<p>A US bachelor's degree is typically four years and about 120 semester hours. Because a traditional Indian B.Com is three years, it often evaluates to fewer hours or may not be treated as equivalent to a US bachelor's degree. India's National Education Policy 2020 introduced four-year undergraduate programmes (with honours and research options) under the University Grants Commission's curriculum and credit framework; a four-year degree is more likely to reach the 120-hour threshold, though only the evaluation decides.</p>
+<p>A US bachelor's degree is typically four years and about 120 semester hours. Because a traditional Indian B.Com is three years, it often evaluates to fewer hours or may not be treated as equivalent to a US bachelor's degree. India's National Education Policy 2020 introduced four-year undergraduate programs (with honours and research options) under the University Grants Commission's curriculum and credit framework; a four-year degree is more likely to reach the 120-hour threshold, though only the evaluation decides.</p>
 
 <h2>Where a B.Com alone may work</h2>
 <ul>
@@ -464,7 +464,7 @@ ${sources([NIES, NIES_FAQ, ["NASBA — NIES services and fees", "https://nasba.o
 
 <h2>If your B.Com falls short</h2>
 <ul>
-<li>Add an M.Com, MBA or targeted recognised coursework, then add it to your NIES report ($135 within five years).</li>
+<li>Add an M.Com, MBA or targeted recognized coursework, then add it to your NIES report ($135 within five years).</li>
 <li>For licensure, plan for 150 hours or a state with the 120-hours-plus-two-years pathway.</li>
 </ul>
 
@@ -487,11 +487,11 @@ ${sources([NIES_REQ, NIES_UNDECIDED, STATE("Alaska", "alaska"), STATE("Guam", "g
     excerpt:
       "What NASBA and the boards say (and don't say) about distance and online degrees, why recognition and verifiable documents matter most, and how to protect yourself before relying on one.",
     crux: [
-      "No published distance-specific rule: NASBA's NIES pages don't distinguish distance, online or regular study — they focus on recognised institutions and verifiable official documents.",
-      "Recognition matters: NIES may verify documents with institutions and government bodies and won't evaluate documents it can't verify. In India, distance and online programmes are regulated by the University Grants Commission.",
+      "No published distance-specific rule: NASBA's NIES pages don't distinguish distance, online or regular study — they focus on recognized institutions and verifiable official documents.",
+      "Recognition matters: NIES may verify documents with institutions and government bodies and won't evaluate documents it can't verify. In India, distance and online programs are regulated by the University Grants Commission.",
       "Credits are still assessed course by course: A distance B.Com has the same three-year structure, so the same 120-hour question applies.",
-      "Board views can differ: Some boards may scrutinise the institution's accreditation or the mode of study — check before applying.",
-      "Protect yourself: Confirm the programme was UGC-recognised for that mode and year, and request official sealed transcripts like any other degree.",
+      "Board views can differ: Some boards may scrutinize the institution's accreditation or the mode of study — check before applying.",
+      "Protect yourself: Confirm the program was UGC-recognized for that mode and year, and request official sealed transcripts like any other degree.",
     ],
     content: `
 <h2>What NASBA says</h2>
@@ -504,17 +504,17 @@ ${sources([NIES_REQ, NIES_UNDECIDED, STATE("Alaska", "alaska"), STATE("Guam", "g
 <p>In short, the mode of study isn't the deciding factor in NIES's published rules — the recognition of the institution and the verifiability of the records are.</p>
 
 <h2>Recognition in India</h2>
-<p>In India, open and distance learning (ODL) and online programmes are regulated by the University Grants Commission (UGC), through its Distance Education Bureau. Institutions need recognition for each programme and mode. A distance B.Com from a university recognised by the UGC for that programme and period is a recognised Indian degree; one from an unrecognised provider may not be evaluable at all.</p>
+<p>In India, open and distance learning (ODL) and online programs are regulated by the University Grants Commission (UGC), through its Distance Education Bureau. Institutions need recognition for each program and mode. A distance B.Com from a university recognized by the UGC for that program and period is a recognized Indian degree; one from an unrecognised provider may not be evaluable at all.</p>
 
 <h2>How credits are assessed</h2>
 <p>Like a regular B.Com, a distance B.Com is normally three years, so the same questions apply: does it reach 120 semester hours or US bachelor's equivalence, and does it contain enough accounting and business credits? Many CA students take a distance B.Com alongside CA; if so, plan for the same credit top-up (M.Com, MBA or targeted courses) that regular B.Com graduates often need.</p>
 
 <h2>Board-level scrutiny</h2>
-<p>Boards rely on evaluators, but some also set rules about accreditation of the institution. A board may question a programme if the evaluator flags concerns. Ask NIES — or the board — before you invest in further steps, especially if your degree came from a less widely known provider.</p>
+<p>Boards rely on evaluators, but some also set rules about accreditation of the institution. A board may question a program if the evaluator flags concerns. Ask NIES — or the board — before you invest in further steps, especially if your degree came from a less widely known provider.</p>
 
 <h2>Checklist before relying on a distance or online degree</h2>
 <ol>
-<li>Confirm the university and programme were recognised by the UGC for that mode during your years of study.</li>
+<li>Confirm the university and program were recognized by the UGC for that mode during your years of study.</li>
 <li>Request official mark sheets and the degree certificate, sent directly by the university.</li>
 <li>Keep syllabi for accounting and business papers.</li>
 <li>If the university can't issue official documents, ask about NIES's education verification service (an additional fee, with no standard turnaround).</li>

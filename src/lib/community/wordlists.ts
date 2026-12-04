@@ -1,8 +1,8 @@
 /**
  * Word and phrase lists for the automatic post checks. These lists are necessarily
  * explicit. All entries are lowercase and are compared against text that has already
- * been normalised by `normaliseForMatching` (accents removed, l33t-speak decoded,
- * letter runs collapsed), so each entry is passed through the same normaliser.
+ * been normalized by `normaliseForMatching` (accents removed, l33t-speak decoded,
+ * letter runs collapsed), so each entry is passed through the same normalizer.
  *
  * EXACT lists match whole words only, which avoids the "Scunthorpe problem"
  * (e.g. "assets", "assessment", "analysis", "therapist", "cocktail" are safe).

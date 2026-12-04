@@ -72,7 +72,7 @@ export default async function BlogCategoryPage({ params }: { params: Promise<{ c
         <span aria-hidden>/</span>
         <span>{name}</span>
       </nav>
-      <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-gold-700">Knowledge Centre</p>
+      <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-gold-700">Knowledge Center</p>
       <h1 className="font-display text-4xl font-medium text-ink-950 text-balance">{name}</h1>
       <p className="mt-3 max-w-2xl leading-relaxed text-ink-400">
         {blogCategoryBlurb(name)} {posts.length} {posts.length === 1 ? "article" : "articles"}.

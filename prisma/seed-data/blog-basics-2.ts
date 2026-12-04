@@ -18,10 +18,10 @@ export const basicsPosts2: BlogSeed[] = [
     title: "The Accounting Cycle: 8 Steps From Transaction to Financial Statements",
     category: "Accounting Basics",
     excerpt:
-      "The eight steps every business repeats each period, from analysing a transaction to closing the books, with what happens at each step and where beginners go wrong.",
+      "The eight steps every business repeats each period, from analyzing a transaction to closing the books, with what happens at each step and where beginners go wrong.",
     crux: [
       "What it is: The sequence of steps that turns individual transactions into financial statements, repeated every period.",
-      "During the period: Analyse transactions, journalize them and post them to the ledger.",
+      "During the period: Analyze transactions, journalize them and post them to the ledger.",
       "At period end: Prepare a trial balance, record adjusting entries, prepare an adjusted trial balance and the financial statements.",
       "To finish: Close the temporary accounts and, optionally, prepare a post-closing trial balance.",
       "Software: Accounting systems automate posting and closing, but the logic is the same.",
@@ -34,7 +34,7 @@ ${HUB}
 <table>
 <thead><tr><th>#</th><th>Step</th><th>What happens</th><th>Lesson</th></tr></thead>
 <tbody>
-<tr><td>1</td><td>Analyse transactions</td><td>Decide which accounts a source document (invoice, receipt, bank statement) affects, and by how much</td><td><a href="/blog/accounting-equation-explained">Accounting equation</a></td></tr>
+<tr><td>1</td><td>Analyze transactions</td><td>Decide which accounts a source document (invoice, receipt, bank statement) affects, and by how much</td><td><a href="/blog/accounting-equation-explained">Accounting equation</a></td></tr>
 <tr><td>2</td><td>Journalize</td><td>Record each transaction as a journal entry with equal debits and credits</td><td><a href="/blog/journal-entries-examples">Journal entries</a></td></tr>
 <tr><td>3</td><td>Post to the ledger</td><td>Copy each journal line to its account so every account has a running balance</td><td><a href="/blog/t-accounts-explained">T-accounts</a></td></tr>
 <tr><td>4</td><td>Unadjusted trial balance</td><td>List every balance and check debits equal credits</td><td><a href="/blog/trial-balance-explained">Trial balance</a></td></tr>
@@ -61,7 +61,7 @@ ${HUB}
 </ul>
 
 <h2>The cycle in accounting software</h2>
-<p>Software merges steps 2 and 3 (an entry is posted the moment it is saved), produces trial balances and statements on demand, and closes the year with one command. What it can't do is step 1 and step 5: deciding what a transaction is and what needs adjusting. Those are the judgement steps, and they are what accounting exams test.</p>
+<p>Software merges steps 2 and 3 (an entry is posted the moment it is saved), produces trial balances and statements on demand, and closes the year with one command. What it can't do is step 1 and step 5: deciding what a transaction is and what needs adjusting. Those are the judgment steps, and they are what accounting exams test.</p>
 
 ${sources([["FASB: Concepts Statements (the conceptual framework)", FASB_CONCEPTS]])}
 `,
@@ -290,7 +290,7 @@ ${HUB}
 </ul>
 
 <h2>What goes into inventory cost</h2>
-<p>The purchase price plus costs to bring goods to a saleable condition and location: freight-in, import duties, and (for manufacturers) direct materials, direct labour and allocated overhead. Freight-out to customers is a selling expense, not inventory.</p>
+<p>The purchase price plus costs to bring goods to a saleable condition and location: freight-in, import duties, and (for manufacturers) direct materials, direct labor and allocated overhead. Freight-out to customers is a selling expense, not inventory.</p>
 
 <h2>Cost-flow assumptions</h2>
 <p>FIFO, last-in first-out (LIFO) and weighted average give different numbers when prices change. LIFO is allowed under US GAAP but not IFRS. See <a href="/blog/fifo-vs-lifo-vs-weighted-average">FIFO vs LIFO vs weighted average</a> and the <a href="/cpa/far/inventory">FAR inventory topic</a>.</p>
@@ -380,7 +380,7 @@ ${sources([
       "Accruals record revenue and expenses before cash moves; deferrals record cash before the revenue or expense. The four combinations, their journal entries and how to tell them apart.",
     crux: [
       "Accrual: The revenue or expense happens first; cash follows later (accrued revenue, accrued expense).",
-      "Deferral: Cash moves first; the revenue or expense is recognised later (unearned revenue, prepaid expense).",
+      "Deferral: Cash moves first; the revenue or expense is recognized later (unearned revenue, prepaid expense).",
       "Balance sheet: Accruals create receivables and payables; deferrals create prepaid assets and unearned revenue liabilities.",
       "Test: Ask which came first, the cash or the economic event.",
       "Why it matters: Missing one misstates profit in two periods.",
@@ -410,7 +410,7 @@ ${HUB}
 <li><strong>Accrued revenue:</strong> interest earned on a note receivable but not yet received; consulting finished on 30 December, billed in January.</li>
 <li><strong>Accrued expense:</strong> December utilities billed in January; wages for the last days of the year; interest on a loan payable.</li>
 <li><strong>Unearned revenue:</strong> annual software subscriptions paid upfront; gift cards; customer deposits.</li>
-<li><strong>Prepaid expense:</strong> insurance premiums; rent paid in advance; annual software licences you buy.</li>
+<li><strong>Prepaid expense:</strong> insurance premiums; rent paid in advance; annual software licenses you buy.</li>
 </ul>
 
 <h2>How deferrals unwind</h2>
@@ -421,7 +421,7 @@ ${HUB}
 </ul>
 
 <h2>What happens if you miss one</h2>
-<p>Forgetting to accrue $3,000 of December wages overstates December profit by $3,000 and understates January profit by $3,000 when they're paid. Total profit over the two months is right; each month is wrong. Auditors look for these cut-off errors in the first weeks after year-end. Practise the entries in <a href="/blog/adjusting-entries-explained">adjusting entries explained</a>.</p>
+<p>Forgetting to accrue $3,000 of December wages overstates December profit by $3,000 and understates January profit by $3,000 when they're paid. Total profit over the two months is right; each month is wrong. Auditors look for these cut-off errors in the first weeks after year-end. Practice the entries in <a href="/blog/adjusting-entries-explained">adjusting entries explained</a>.</p>
 <p>Unearned revenue is also where <a href="/blog/revenue-recognition-five-step-model">revenue recognition (ASC 606)</a> begins: the liability is called a contract liability.</p>
 `,
   },
@@ -479,7 +479,7 @@ ${HUB}
 <h2>4. Balance sheet</h2>
 <p>Cash of $7,000 (from the cash flow statement), receivables of $8,000, equipment of $15,000 less $2,000 accumulated depreciation, payables of $3,000, the $12,000 loan, and retained earnings of $18,000 (from the equity statement), alongside whatever contributed capital and other balances the business started with.</p>
 
-<h2>The links, summarised</h2>
+<h2>The links, summarized</h2>
 <ol>
 <li>Net income (income statement) → retained earnings (equity statement).</li>
 <li>Closing retained earnings → equity on the balance sheet.</li>

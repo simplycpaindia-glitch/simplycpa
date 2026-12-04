@@ -69,7 +69,7 @@ export const auditPosts: BlogSeed[] = [
 <li><strong>Basis for Opinion</strong> — states that the audit was conducted under generally accepted auditing standards (GAAS), that the auditor is independent and has met other ethical responsibilities, and that the evidence obtained is sufficient and appropriate.</li>
 <li>Where applicable: <strong>Substantial Doubt About Going Concern</strong>, <strong>Key Audit Matters</strong>, <strong>Emphasis of Matter</strong> or <strong>Other Matter</strong> sections.</li>
 <li><strong>Responsibilities of Management</strong> for the financial statements, including the going concern evaluation.</li>
-<li><strong>Auditor's Responsibilities</strong> for the audit — reasonable assurance, professional judgement and scepticism, risk assessment, internal control, and communication with those charged with governance.</li>
+<li><strong>Auditor's Responsibilities</strong> for the audit — reasonable assurance, professional judgment and scepticism, risk assessment, internal control, and communication with those charged with governance.</li>
 <li><strong>Other information</strong> included in an annual report, where applicable.</li>
 <li><strong>Signature</strong>, <strong>city and state</strong>, and <strong>date</strong> — no earlier than the date sufficient appropriate evidence was obtained.</li>
 </ol>
@@ -217,7 +217,7 @@ ${sources([
 <tr><td>Confirming receivables with customers</td><td>Existence</td></tr>
 <tr><td>Searching for unrecorded liabilities (reviewing payments after year-end)</td><td>Completeness</td></tr>
 <tr><td>Examining title deeds or loan agreements</td><td>Rights and obligations</td></tr>
-<tr><td>Reviewing the ageing of receivables and the allowance</td><td>Valuation</td></tr>
+<tr><td>Reviewing the aging of receivables and the allowance</td><td>Valuation</td></tr>
 <tr><td>Examining shipping documents a few days either side of year-end</td><td>Cutoff</td></tr>
 <tr><td>Reading disclosures against the framework's checklist</td><td>Presentation</td></tr>
 </tbody>
@@ -232,7 +232,7 @@ ${sources([
 <thead><tr><th>Area</th><th>Key risk</th><th>Assertion</th><th>Practical procedure</th></tr></thead>
 <tbody>
 <tr><td>Revenue</td><td>Sales recorded before goods ship to hit a target</td><td>Cutoff, occurrence</td><td>Match the last and first shipments around year-end to invoices and the ledger</td></tr>
-<tr><td>Receivables</td><td>Old balances that won't be collected</td><td>Valuation</td><td>Review the ageing; test cash received after year-end; challenge the allowance</td></tr>
+<tr><td>Receivables</td><td>Old balances that won't be collected</td><td>Valuation</td><td>Review the aging; test cash received after year-end; challenge the allowance</td></tr>
 <tr><td>Inventory</td><td>Goods held on consignment counted as owned</td><td>Rights and obligations</td><td>Review consignment agreements; confirm goods held by third parties</td></tr>
 <tr><td>Inventory</td><td>Obsolete stock carried at cost</td><td>Valuation</td><td>Compare cost with recent selling prices; review slow-moving reports</td></tr>
 <tr><td>Payables</td><td>Invoices left unrecorded to boost profit</td><td>Completeness</td><td>Examine payments and invoices received after year-end; obtain supplier statements</td></tr>
@@ -330,18 +330,18 @@ ${sources([
       "Five components: Control environment, risk assessment, control activities, information and communication, and monitoring activities.",
       "17 principles: Spread across the five components; all must be present and functioning for internal control to be effective.",
       "Three objectives: Operations, reporting and compliance.",
-      "Where it's required: SEC rules require management of public companies to assess internal control over financial reporting using a suitable recognised framework — in practice, almost always COSO.",
+      "Where it's required: SEC rules require management of public companies to assess internal control over financial reporting using a suitable recognized framework — in practice, almost always COSO.",
     ],
     content: `
 <h2>Why COSO matters</h2>
-<p>Section 404 of the Sarbanes-Oxley Act requires management of US public companies to report on the effectiveness of their internal control over financial reporting (ICFR). The Securities and Exchange Commission (SEC) requires that assessment to use a suitable, recognised control framework. The framework published by the Committee of Sponsoring Organizations of the Treadway Commission (COSO) is the one almost everyone uses — and it's the framework the CPA Exam expects you to know.</p>
+<p>Section 404 of the Sarbanes-Oxley Act requires management of US public companies to report on the effectiveness of their internal control over financial reporting (ICFR). The Securities and Exchange Commission (SEC) requires that assessment to use a suitable, recognized control framework. The framework published by the Committee of Sponsoring Organizations of the Treadway Commission (COSO) is the one almost everyone uses — and it's the framework the CPA Exam expects you to know.</p>
 
 <h2>The five components</h2>
 <table>
 <thead><tr><th>Component</th><th>What it covers</th><th>Principles</th></tr></thead>
 <tbody>
 <tr><td>Control environment</td><td>Integrity and ethical values, board oversight, structure and authority, commitment to competence, accountability — the "tone at the top"</td><td>1–5</td></tr>
-<tr><td>Risk assessment</td><td>Specifying objectives, identifying and analysing risks, considering fraud risk, assessing significant changes</td><td>6–9</td></tr>
+<tr><td>Risk assessment</td><td>Specifying objectives, identifying and analyzing risks, considering fraud risk, assessing significant changes</td><td>6–9</td></tr>
 <tr><td>Control activities</td><td>Selecting control activities, general controls over technology, deploying through policies and procedures</td><td>10–12</td></tr>
 <tr><td>Information and communication</td><td>Using relevant, quality information; communicating internally and externally</td><td>13–15</td></tr>
 <tr><td>Monitoring activities</td><td>Ongoing and separate evaluations; communicating deficiencies</td><td>16–17</td></tr>
@@ -354,8 +354,8 @@ ${sources([
 
 <h2>Examples of control activities</h2>
 <ul>
-<li>Authorisation and approval (purchase orders above a limit need a manager's sign-off).</li>
-<li>Segregation of duties — separating authorisation, recording and custody of assets.</li>
+<li>Authorization and approval (purchase orders above a limit need a manager's sign-off).</li>
+<li>Segregation of duties — separating authorization, recording and custody of assets.</li>
 <li>Reconciliations (bank reconciliations reviewed by someone independent of cash).</li>
 <li>Physical controls over assets and IT access controls.</li>
 </ul>
@@ -397,8 +397,8 @@ ${sources([
 <ul>
 <li><strong>Financial:</strong> recurring operating losses, working capital deficiencies, negative operating cash flows, adverse key ratios.</li>
 <li><strong>Debt:</strong> default on loans, breaches of covenants, inability to refinance, arrears in dividends.</li>
-<li><strong>Operational:</strong> loss of key management, a major customer, a key licence or a principal supplier; labour difficulties.</li>
-<li><strong>Other:</strong> legal proceedings or new legislation that could jeopardise the business; uninsured catastrophes.</li>
+<li><strong>Operational:</strong> loss of key management, a major customer, a key license or a principal supplier; labor difficulties.</li>
+<li><strong>Other:</strong> legal proceedings or new legislation that could jeopardize the business; uninsured catastrophes.</li>
 </ul>
 
 <h2>The evaluation step by step</h2>
@@ -437,14 +437,14 @@ ${sources([
   },
   {
     slug: "subsequent-events-type-1-vs-type-2",
-    title: "Subsequent Events: Type I (Recognised) vs Type II (Non-Recognised)",
+    title: "Subsequent Events: Type I (Recognized) vs Type II (Non-Recognized)",
     category: "Auditing",
     excerpt:
       "Events after the balance sheet date either adjust the numbers or only need disclosure. Here's the test that tells them apart, with examples and the auditor's procedures.",
     crux: [
       "Subsequent events: Events between the balance sheet date and the date the financial statements are issued (or available to be issued).",
-      "Type I — recognised: Give more evidence about conditions that existed at the balance sheet date. Adjust the financial statements.",
-      "Type II — non-recognised: Arise from conditions that came into existence after the balance sheet date. Disclose them if material; don't adjust.",
+      "Type I — recognized: Give more evidence about conditions that existed at the balance sheet date. Adjust the financial statements.",
+      "Type II — non-recognized: Arise from conditions that came into existence after the balance sheet date. Disclose them if material; don't adjust.",
       "The test: Did the underlying condition exist at year-end? Yes = Type I; no = Type II.",
       "Auditor's role: Perform procedures up to the report date and, if a later event is disclosed, consider dual-dating the report.",
     ],
@@ -453,7 +453,7 @@ ${sources([
 <p>US GAAP (ASC 855, Subsequent Events) splits post-year-end events by asking one question: <strong>did the condition exist at the balance sheet date?</strong></p>
 
 <table>
-<thead><tr><th></th><th>Type I — recognised</th><th>Type II — non-recognised</th></tr></thead>
+<thead><tr><th></th><th>Type I — recognized</th><th>Type II — non-recognized</th></tr></thead>
 <tbody>
 <tr><td>Condition existed at year-end?</td><td>Yes</td><td>No</td></tr>
 <tr><td>Accounting</td><td>Adjust the financial statements</td><td>Disclose if material; no adjustment</td></tr>
@@ -485,7 +485,7 @@ ${sources([
 <h2>Subsequently discovered facts</h2>
 <p>Facts discovered <em>after</em> the report is released are a different topic. If they existed at the report date and would have changed the report, the auditor discusses them with management and, if the statements are revised, takes steps to prevent continued reliance on the old report.</p>
 
-<p>Practise this in <a href="/cpa/aud/written-representations-and-completing-the-audit">completing the audit</a> and <a href="/cpa/far/notes-subsequent-events-and-going-concern">FAR subsequent events</a>.</p>
+<p>Practice this in <a href="/cpa/aud/written-representations-and-completing-the-audit">completing the audit</a> and <a href="/cpa/far/notes-subsequent-events-and-going-concern">FAR subsequent events</a>.</p>
 
 ${sources([
   ["FASB — ASC 855, Subsequent Events", "https://asc.fasb.org/855"],
@@ -503,7 +503,7 @@ ${sources([
     crux: [
       "Meaning: Applying a procedure to less than 100% of a population so the auditor can conclude about the whole population.",
       "Attribute sampling: Used for tests of controls — estimates a deviation rate.",
-      "Variables and monetary-unit sampling (MUS): Used for substantive tests — estimate a dollar misstatement. MUS favours larger items.",
+      "Variables and monetary-unit sampling (MUS): Used for substantive tests — estimate a dollar misstatement. MUS favors larger items.",
       "Sampling risk: Concluding from a sample differently than you would from the whole population. The dangerous direction is accepting a balance or relying on a control that you shouldn't.",
       "Sample size goes up when: Tolerable misstatement or deviation falls, expected misstatement rises, or the auditor wants more confidence.",
     ],
@@ -584,9 +584,9 @@ ${sources([
     title: "The Fraud Triangle and the Auditor's Responsibility for Fraud",
     category: "Auditing",
     excerpt:
-      "Pressure, opportunity and rationalisation; the two kinds of fraud auditors care about; and the procedures every audit must include whatever the risk assessment says.",
+      "Pressure, opportunity and rationalization; the two kinds of fraud auditors care about; and the procedures every audit must include whatever the risk assessment says.",
     crux: [
-      "Fraud triangle: Incentive or pressure, opportunity, and attitude or rationalisation — fraud risk is highest when all three are present.",
+      "Fraud triangle: Incentive or pressure, opportunity, and attitude or rationalization — fraud risk is highest when all three are present.",
       "Two types that matter to auditors: Fraudulent financial reporting (cooking the books) and misappropriation of assets (theft).",
       "Auditor's responsibility: Reasonable — not absolute — assurance that the financial statements are free of material misstatement, whether from error or fraud.",
       "Presumed risks: Improper revenue recognition is presumed a fraud risk (rebuttable); management override of controls is present in every audit (not rebuttable).",
@@ -597,9 +597,9 @@ ${sources([
 <ul>
 <li><strong>Incentive or pressure</strong> — bonus targets, debt covenants, analyst expectations, personal financial trouble.</li>
 <li><strong>Opportunity</strong> — weak controls, complex transactions, ineffective oversight by the board, management able to override controls.</li>
-<li><strong>Attitude or rationalisation</strong> — "I'll pay it back", "everyone does it", a culture that tolerates aggressive accounting.</li>
+<li><strong>Attitude or rationalization</strong> — "I'll pay it back", "everyone does it", a culture that tolerates aggressive accounting.</li>
 </ul>
-<p>Auditors rarely observe rationalisation directly, so they focus on the incentives and opportunities they can see.</p>
+<p>Auditors rarely observe rationalization directly, so they focus on the incentives and opportunities they can see.</p>
 
 <h2>Two types of fraud</h2>
 <table>
@@ -659,7 +659,7 @@ ${sources([
 <table>
 <thead><tr><th>Rule</th><th>Core requirement</th></tr></thead>
 <tbody>
-<tr><td>Integrity and Objectivity (1.100)</td><td>No knowing misrepresentation, conflicts of interest must be managed, no subordinating judgement to others</td></tr>
+<tr><td>Integrity and Objectivity (1.100)</td><td>No knowing misrepresentation, conflicts of interest must be managed, no subordinating judgment to others</td></tr>
 <tr><td>Independence (1.200)</td><td>Required for attest engagements — audits, reviews, examinations and some agreed-upon procedures</td></tr>
 <tr><td>General Standards (1.300)</td><td>Professional competence, due care, planning and supervision, sufficient relevant data</td></tr>
 <tr><td>Compliance With Standards (1.310) and Accounting Principles (1.320)</td><td>Follow standards issued by designated bodies; don't report that statements follow GAAP if they materially depart from it (unless unusual circumstances justify it)</td></tr>
@@ -728,7 +728,7 @@ ${sources([
     excerpt:
       "CAMs under PCAOB rules and KAMs under international and Indian standards both tell readers where the audit was hardest. Here's how they differ, who must report them and what they say.",
     crux: [
-      "CAM (US public companies): A matter communicated to the audit committee that relates to material accounts or disclosures and involved especially challenging, subjective or complex auditor judgement.",
+      "CAM (US public companies): A matter communicated to the audit committee that relates to material accounts or disclosures and involved especially challenging, subjective or complex auditor judgment.",
       "KAM (international and India): Matters of most significance in the audit, selected from those communicated to those charged with governance.",
       "Who must report: CAMs are required in PCAOB audits, with exemptions such as emerging growth companies. KAMs are required for listed entities under ISA 701, and SA 701 in India.",
       "Content: Each matter is identified, with why it was significant, how it was addressed and where it's disclosed.",
@@ -736,14 +736,14 @@ ${sources([
     ],
     content: `
 <h2>Why they exist</h2>
-<p>A traditional audit report said almost the same thing for every company. Investors wanted to know where the auditor spent its judgement. The PCAOB's answer was the <strong>critical audit matter</strong> (CAM), required in AS 3101 for audits of large accelerated filers from fiscal years ending on or after June 30, 2019, and for other covered companies from December 15, 2020. Internationally, ISA 701 introduced <strong>key audit matters</strong> (KAMs); India's equivalent is SA 701.</p>
+<p>A traditional audit report said almost the same thing for every company. Investors wanted to know where the auditor spent its judgment. The PCAOB's answer was the <strong>critical audit matter</strong> (CAM), required in AS 3101 for audits of large accelerated filers from fiscal years ending on or after June 30, 2019, and for other covered companies from December 15, 2020. Internationally, ISA 701 introduced <strong>key audit matters</strong> (KAMs); India's equivalent is SA 701.</p>
 
 <h2>Side by side</h2>
 <table>
 <thead><tr><th></th><th>CAM (PCAOB AS 3101)</th><th>KAM (ISA 701 / SA 701 / AU-C 701)</th></tr></thead>
 <tbody>
 <tr><td>Applies to</td><td>Audits of SEC issuers, except emerging growth companies, brokers and dealers, registered investment companies (other than business development companies) and employee benefit plans</td><td>Listed entities under ISA 701 and SA 701; under AICPA AU-C 701, only when the auditor is engaged to report them</td></tr>
-<tr><td>Selection</td><td>Communicated (or required to be) to the audit committee; relates to material accounts or disclosures; especially challenging, subjective or complex judgement</td><td>Of most significance in the audit, from matters communicated to those charged with governance</td></tr>
+<tr><td>Selection</td><td>Communicated (or required to be) to the audit committee; relates to material accounts or disclosures; especially challenging, subjective or complex judgment</td><td>Of most significance in the audit, from matters communicated to those charged with governance</td></tr>
 <tr><td>If none</td><td>The report must say there are no CAMs</td><td>Rare for listed entities; the report must say so</td></tr>
 <tr><td>Description</td><td>Identify the CAM, explain why it's a CAM, describe how it was addressed, refer to the relevant accounts and disclosures</td><td>Similar: why it was significant and how it was addressed</td></tr>
 </tbody>
@@ -759,7 +759,7 @@ ${sources([
 </ul>
 
 <h2>CAMs vs emphasis-of-matter paragraphs</h2>
-<p>An emphasis-of-matter paragraph points to something already disclosed that is fundamental to users' understanding. A CAM or KAM explains auditor judgement. A going-concern matter is reported in its own section and, under PCAOB rules, the auditor may cross-reference it from the CAM section rather than repeat it.</p>
+<p>An emphasis-of-matter paragraph points to something already disclosed that is fundamental to users' understanding. A CAM or KAM explains auditor judgment. A going-concern matter is reported in its own section and, under PCAOB rules, the auditor may cross-reference it from the CAM section rather than repeat it.</p>
 
 <div class="callout callout-tip">
 <p><strong>For Indian CAs:</strong> If you've drafted KAMs under SA 701, you already understand most of the CAM concept. The main differences are the PCAOB's definition, its exemptions, and the requirement to state explicitly when there are no CAMs.</p>
@@ -788,7 +788,7 @@ ${sources([
     ],
     content: `
 <h2>The core distinction</h2>
-<p>Under AU-C 706, both paragraphs are added to an auditor's report at the auditor's judgement (or when another standard requires one). The difference is whether the matter is <strong>inside</strong> the financial statements.</p>
+<p>Under AU-C 706, both paragraphs are added to an auditor's report at the auditor's judgment (or when another standard requires one). The difference is whether the matter is <strong>inside</strong> the financial statements.</p>
 
 <table>
 <thead><tr><th></th><th>Emphasis-of-matter</th><th>Other-matter</th></tr></thead>
@@ -824,7 +824,7 @@ ${sources([
 <h2>Going concern is different</h2>
 <p>Substantial doubt about going concern has its own required section — "Substantial Doubt About the Entity's Ability to Continue as a Going Concern" — under AU-C 570, rather than a general emphasis-of-matter paragraph. See <a href="/blog/going-concern-in-auditing">going concern in auditing</a>.</p>
 
-<p>Practise report wording in our <a href="/cpa/aud/audit-reports">AUD audit reports</a> notes.</p>
+<p>Practice report wording in our <a href="/cpa/aud/audit-reports">AUD audit reports</a> notes.</p>
 
 ${sources([
   AICPA_SAS,
@@ -837,9 +837,9 @@ ${sources([
     title: "SOC 1 vs SOC 2 Reports: Purpose, Scope and Differences",
     category: "Auditing",
     excerpt:
-      "What service organisation control reports are, who uses SOC 1 and SOC 2, the difference between Type 1 and Type 2, and why they matter for ISC and AUD.",
+      "What service organization control reports are, who uses SOC 1 and SOC 2, the difference between Type 1 and Type 2, and why they matter for ISC and AUD.",
     crux: [
-      "SOC 1: Reports on a service organisation's controls relevant to its user entities' internal control over financial reporting. Used by user entities and their auditors.",
+      "SOC 1: Reports on a service organization's controls relevant to its user entities' internal control over financial reporting. Used by user entities and their auditors.",
       "SOC 2: Reports on controls relevant to security, availability, processing integrity, confidentiality or privacy (the Trust Services Criteria). Used by customers, regulators and partners.",
       "Type 1: Fairness of the system description and suitability of control design, as of a point in time.",
       "Type 2: Adds operating effectiveness of controls over a period, usually 6–12 months. It's the version user auditors can rely on to reduce control risk.",
@@ -847,16 +847,16 @@ ${sources([
     ],
     content: `
 <h2>Why SOC reports exist</h2>
-<p>Companies outsource payroll, cloud hosting, claims processing and much more to <strong>service organisations</strong>. Their auditors still need assurance about controls they can't see. Rather than every customer's auditor visiting the provider, the provider hires a CPA firm to report once, and shares that System and Organization Controls (SOC) report with its customers.</p>
+<p>Companies outsource payroll, cloud hosting, claims processing and much more to <strong>service organizations</strong>. Their auditors still need assurance about controls they can't see. Rather than every customer's auditor visiting the provider, the provider hires a CPA firm to report once, and shares that System and Organization Controls (SOC) report with its customers.</p>
 
 <h2>SOC 1 vs SOC 2 vs SOC 3</h2>
 <table>
 <thead><tr><th></th><th>SOC 1</th><th>SOC 2</th><th>SOC 3</th></tr></thead>
 <tbody>
-<tr><td>Subject</td><td>Controls relevant to user entities' financial reporting</td><td>Controls relevant to security, availability, processing integrity, confidentiality and privacy</td><td>Same as SOC 2, summarised</td></tr>
-<tr><td>Criteria</td><td>Control objectives set by the service organisation</td><td>AICPA Trust Services Criteria</td><td>AICPA Trust Services Criteria</td></tr>
+<tr><td>Subject</td><td>Controls relevant to user entities' financial reporting</td><td>Controls relevant to security, availability, processing integrity, confidentiality and privacy</td><td>Same as SOC 2, summarized</td></tr>
+<tr><td>Criteria</td><td>Control objectives set by the service organization</td><td>AICPA Trust Services Criteria</td><td>AICPA Trust Services Criteria</td></tr>
 <tr><td>Intended users</td><td>User entities and their auditors</td><td>Knowledgeable users — customers, prospects, regulators</td><td>General use</td></tr>
-<tr><td>Typical example</td><td>A payroll processor</td><td>A cloud software or data centre provider</td><td>A trust seal on a website</td></tr>
+<tr><td>Typical example</td><td>A payroll processor</td><td>A cloud software or data center provider</td><td>A trust seal on a website</td></tr>
 </tbody>
 </table>
 
@@ -869,9 +869,9 @@ ${sources([
 
 <h2>Things the user auditor must check</h2>
 <ul>
-<li><strong>Period covered</strong> — does it overlap the client's fiscal year? If there's a gap, a bridge letter from the service organisation and other procedures may be needed.</li>
-<li><strong>Complementary user entity controls (CUECs)</strong> — controls the user entity must operate itself for the service organisation's controls to work. The user auditor tests these at the client.</li>
-<li><strong>Subservice organisations</strong> — under the <em>carve-out</em> method they're excluded from the report; under the <em>inclusive</em> method they're covered.</li>
+<li><strong>Period covered</strong> — does it overlap the client's fiscal year? If there's a gap, a bridge letter from the service organization and other procedures may be needed.</li>
+<li><strong>Complementary user entity controls (CUECs)</strong> — controls the user entity must operate itself for the service organization's controls to work. The user auditor tests these at the client.</li>
+<li><strong>Subservice organizations</strong> — under the <em>carve-out</em> method they're excluded from the report; under the <em>inclusive</em> method they're covered.</li>
 <li><strong>Exceptions and the opinion</strong> — deviations noted in testing and any modified opinion from the service auditor.</li>
 </ul>
 
@@ -899,7 +899,7 @@ ${sources([
       "Fixed assets: Ind AS 16 allows the revaluation model; US GAAP requires historical cost.",
       "Impairment: Ind AS 36 reverses impairment losses (except goodwill) when recoverable amount increases; US GAAP prohibits reversals for assets held and used.",
       "Leases: US GAAP (ASC 842) keeps finance and operating leases for lessees; Ind AS 116 uses a single on-balance-sheet model.",
-      "Provisions: \"Probable\" means likely to occur under US GAAP, but more likely than not under Ind AS 37 — so US GAAP recognises fewer contingent liabilities.",
+      "Provisions: \"Probable\" means likely to occur under US GAAP, but more likely than not under Ind AS 37 — so US GAAP recognizes fewer contingent liabilities.",
     ],
     content: `
 <h2>Why this matters</h2>
@@ -915,7 +915,7 @@ ${sources([
 <tr><td>Component depreciation</td><td>Permitted, not required</td><td>Required for significant components</td></tr>
 <tr><td>Impairment test</td><td>Two-step for assets held and used: recoverability using undiscounted cash flows, then fair value</td><td>One step: carrying amount vs recoverable amount (higher of fair value less costs of disposal and value in use)</td></tr>
 <tr><td>Impairment reversal</td><td>Prohibited for assets held and used</td><td>Required (except goodwill) when recoverable amount increases</td></tr>
-<tr><td>Development costs</td><td>Generally expensed (software has specific rules)</td><td>Capitalised when Ind AS 38 criteria are met</td></tr>
+<tr><td>Development costs</td><td>Generally expensed (software has specific rules)</td><td>Capitalized when Ind AS 38 criteria are met</td></tr>
 <tr><td>Lessee accounting</td><td>Dual model: finance and operating leases (ASC 842)</td><td>Single model: almost all leases are financed (Ind AS 116)</td></tr>
 <tr><td>Contingent liabilities</td><td>Accrue if <em>probable</em> (likely to occur) and estimable; use the minimum of a range if no best estimate</td><td>Provide if <em>probable</em> (more likely than not); use the midpoint of an equally likely range</td></tr>
 <tr><td>Extraordinary items</td><td>Not permitted</td><td>Not permitted</td></tr>
@@ -923,7 +923,7 @@ ${sources([
 </table>
 
 <div class="callout callout-example">
-<p><strong>Example:</strong> A machine was impaired by ₹10 lakh in 2025. In 2026 its recoverable amount rises above the reduced carrying amount. Under Ind AS 36 you reverse the loss (up to the carrying amount net of depreciation had no impairment been recognised). Under US GAAP you do nothing — the written-down amount is the new cost basis.</p>
+<p><strong>Example:</strong> A machine was impaired by ₹10 lakh in 2025. In 2026 its recoverable amount rises above the reduced carrying amount. Under Ind AS 36 you reverse the loss (up to the carrying amount net of depreciation had no impairment been recognized). Under US GAAP you do nothing — the written-down amount is the new cost basis.</p>
 </div>
 
 <h2>Exam habits to build</h2>

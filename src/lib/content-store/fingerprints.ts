@@ -1,4 +1,5 @@
 import { createHash } from "node:crypto";
+import legacyIds from "../../../prisma/seed-data/legacy-ids.json";
 import type { SubjectSeed } from "../../../prisma/seed-data/types";
 import { far } from "../../../prisma/seed-data/far";
 import { aud } from "../../../prisma/seed-data/aud";
@@ -21,12 +22,21 @@ import { mcqBank } from "../../../prisma/seed-data/mcq-bank";
  * sheet:<s>/<t>, faq:<id>, blog:<slug>, source:<url>.
  */
 export const shortHash = (s: string) => createHash("sha1").update(s).digest("hex").slice(0, 16);
+
+/**
+ * Question and FAQ IDs are hashes of their wording. When wording changes without the item
+ * becoming a different question (the December 2026 switch to US spelling), the old ID is kept
+ * here, so saved progress, the mistake book and Question of the Day links still find it.
+ * Maps the ID the new wording would get to the ID it had before.
+ */
+const LEGACY = legacyIds as Record<string, string>;
+export const stableId = (id: string) => LEGACY[id] ?? id;
 const fingerprint = (v: unknown) => shortHash(JSON.stringify(v));
 
 export const subjectSeeds: SubjectSeed[] = [far, aud, reg, bar, isc, tcp];
 
 /** The FAQ id the site uses, also its key here. */
-export const faqId = (question: string) => `faq${shortHash(question)}`;
+export const faqId = (question: string) => stableId(`faq${shortHash(question)}`);
 
 export function contentFingerprints(): Record<string, string> {
   const out: Record<string, string> = {};

@@ -30,7 +30,7 @@ export const keywordPosts: BlogSeed[] = [
       "Passing score: 75 on a 0–99 scaled score — not 75% of questions correct.",
     ],
     content: `
-<p>The single most-asked question after walking out of a Prometric centre is "when will my score come out?" The American Institute of Certified Public Accountants (AICPA) publishes a schedule of <em>target</em> score release dates, and the answer depends on two things: which section you took, and when your exam data reached the AICPA.</p>
+<p>The single most-asked question after walking out of a Prometric center is "when will my score come out?" The American Institute of Certified Public Accountants (AICPA) publishes a schedule of <em>target</em> score release dates, and the answer depends on two things: which section you took, and when your exam data reached the AICPA.</p>
 
 <h2>How score release actually works</h2>
 <ul>
@@ -89,7 +89,7 @@ export const keywordPosts: BlogSeed[] = [
 </div>
 
 <h2>Testing from India?</h2>
-<p>Candidates who sit at a Prometric centre in India are on exactly the same schedule — there is no separate international release. Your score still reaches you through the board or NASBA portal you applied with.</p>
+<p>Candidates who sit at a Prometric center in India are on exactly the same schedule — there is no separate international release. Your score still reaches you through the board or NASBA portal you applied with.</p>
 
 <h2>What your score means</h2>
 <p>Scores run from 0 to 99, and 75 is a pass. It is a scaled score, not a percentage of questions answered correctly. Once you pass a section, it starts your credit window — see our guide to <a href="/blog/cpa-exam-eligibility-requirements">CPA eligibility requirements</a> for how long you have to pass the rest.</p>
@@ -107,26 +107,26 @@ ${sources([
     title: "What Is a CPA? Full Form, Meaning and What CPAs Actually Do",
     category: "CPA Basics",
     excerpt:
-      "CPA stands for Certified Public Accountant — a state-issued licence in the US. Here's what the letters mean, what only a CPA can do, and how you become one.",
+      "CPA stands for Certified Public Accountant — a state-issued license in the US. Here's what the letters mean, what only a CPA can do, and how you become one.",
     crux: [
-      "Full form: CPA = Certified Public Accountant — a licence issued by a US state board of accountancy, not a degree.",
+      "Full form: CPA = Certified Public Accountant — a license issued by a US state board of accountancy, not a degree.",
       "What only CPAs can do: Sign audit and review reports and run firms that offer attest services. CPAs also have unlimited representation rights before the IRS.",
       "How to qualify: The \"three Es\" — Education (usually 150 credit hours for licensure), the Exam (four sections) and Experience (usually 1–2 years).",
       "The exam: Three Core sections (FAR, AUD, REG) plus one Discipline (BAR, ISC or TCP).",
-      "Pay: The US Bureau of Labor Statistics puts the median accountant and auditor salary at $83,680 (May 2025) and says a CPA licence may improve job prospects.",
+      "Pay: The US Bureau of Labor Statistics puts the median accountant and auditor salary at $83,680 (May 2025) and says a CPA license may improve job prospects.",
     ],
     content: `
 <h2>CPA full form</h2>
-<p><strong>CPA</strong> stands for <strong>Certified Public Accountant</strong>. It is a licence issued by a US state board of accountancy — not a degree and not a membership. Every state (plus Washington DC and the US territories) runs its own board, which is why you will hear people talk about being "licensed in Illinois" or "licensed in Colorado".</p>
+<p><strong>CPA</strong> stands for <strong>Certified Public Accountant</strong>. It is a license issued by a US state board of accountancy — not a degree and not a membership. Every state (plus Washington DC and the US territories) runs its own board, which is why you will hear people talk about being "licensed in Illinois" or "licensed in Colorado".</p>
 
 <h2>What can a CPA do that other accountants can't?</h2>
-<p>Most accounting work — bookkeeping, management reporting, budgeting, tax preparation — does not legally require a licence. A small set of work does:</p>
+<p>Most accounting work — bookkeeping, management reporting, budgeting, tax preparation — does not legally require a license. A small set of work does:</p>
 <ul>
 <li><strong>Signing audit and review reports</strong> on financial statements. Only a licensed CPA (through a registered firm) can issue an opinion that a company's financial statements are fairly presented.</li>
 <li><strong>Certifying financial statements</strong> filed with regulators such as the Securities and Exchange Commission (SEC).</li>
 <li><strong>Representing taxpayers before the Internal Revenue Service (IRS)</strong> without limitation — a right CPAs share with attorneys and enrolled agents.</li>
 </ul>
-<p>Beyond the legal monopoly, the licence is a hiring signal. Big 4 audit and tax practices, US-facing global capability centres in India, and controller or chief financial officer tracks in multinationals often list it as required or strongly preferred.</p>
+<p>Beyond the legal monopoly, the license is a hiring signal. Big 4 audit and tax practices, US-facing global capability centers in India, and controller or chief financial officer tracks in multinationals often list it as required or strongly preferred.</p>
 
 <h2>The "three Es": how you become a CPA</h2>
 <ol>
@@ -146,14 +146,14 @@ ${sources([
 <p>…plus one Discipline of your choice: <a href="/cpa/bar">Business Analysis and Reporting (BAR)</a>, <a href="/cpa/isc">Information Systems and Controls (ISC)</a>, or <a href="/cpa/tcp">Tax Compliance and Planning (TCP)</a>. Each section is a four-hour computer-based test.</p>
 
 <h2>Is it worth it?</h2>
-<p>According to the US Bureau of Labor Statistics (BLS), the median annual pay for accountants and auditors was <strong>$83,680</strong> in May 2025. The lowest 10% earned less than $56,020 and the highest 10% more than $144,090. The BLS projects employment to grow 5% over 2025–35, faster than average, and notes that becoming a licensed CPA may improve job prospects. Pay depends heavily on location, industry and seniority. In practice, the licence matters most for promotion into the senior roles at the top of that range.</p>
+<p>According to the US Bureau of Labor Statistics (BLS), the median annual pay for accountants and auditors was <strong>$83,680</strong> in May 2025. The lowest 10% earned less than $56,020 and the highest 10% more than $144,090. The BLS projects employment to grow 5% over 2025–35, faster than average, and notes that becoming a licensed CPA may improve job prospects. Pay depends heavily on location, industry and seniority. In practice, the license matters most for promotion into the senior roles at the top of that range.</p>
 
 <h2>CPA vs CA, CMA and EA</h2>
 <p>CPA is often compared with India's Chartered Accountant (CA), the Certified Management Accountant (CMA) and the Enrolled Agent (EA). They certify different things — read <a href="/blog/cpa-vs-ca-what-actually-matters">CPA vs CA</a> and <a href="/blog/enrolled-agent-vs-cpa">Enrolled Agent vs CPA</a> for side-by-side comparisons.</p>
 
 ${sources([
   ["US Bureau of Labor Statistics — Accountants and Auditors (Occupational Outlook Handbook)", "https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm"],
-  ["IRS — Circular 230 (who may practise before the IRS)", "https://www.irs.gov/tax-professionals/circular-230-tax-professionals"],
+  ["IRS — Circular 230 (who may practice before the IRS)", "https://www.irs.gov/tax-professionals/circular-230-tax-professionals"],
   ["AICPA & CIMA — CPA Exam", "https://www.aicpa-cima.com/resources/landing/cpa-exam"],
 ])}
 `,
@@ -195,10 +195,10 @@ ${sources([
 <p>For specific rules, go to the source: the FASB's Accounting Standards Codification (free basic view) for US GAAP, the AICPA's auditing standards, PCAOB standards for public company audits, and IRS publications for tax. Learning to navigate them also prepares you for research tasks in simulations.</p>
 
 <h2>6. Scholarships</h2>
-<p>The AICPA Foundation and many state CPA societies run scholarships for accounting students and exam candidates. Most are limited to US residents or students at US universities, so check eligibility before you apply. Some review providers also run their own scholarship programmes.</p>
+<p>The AICPA Foundation and many state CPA societies run scholarships for accounting students and exam candidates. Most are limited to US residents or students at US universities, so check eligibility before you apply. Some review providers also run their own scholarship programs.</p>
 
 <h2>7. SimplyCPA (that's us)</h2>
-<p>Everything on this site is free: <a href="/cpa">study material and revision notes for every topic</a> in all six sections, organised to match the blueprints, a <a href="/quick-sheets">set of quick sheets</a> and topic-wise practice questions. We built it because good material shouldn't be locked behind a paywall.</p>
+<p>Everything on this site is free: <a href="/cpa">study material and revision notes for every topic</a> in all six sections, organized to match the blueprints, a <a href="/quick-sheets">set of quick sheets</a> and topic-wise practice questions. We built it because good material shouldn't be locked behind a paywall.</p>
 
 <div class="callout callout-tip">
 <p><strong>A simple free-material plan:</strong> read the blueprint → study topic by topic using free notes → drill practice questions after each topic → sit the AICPA sample test before the real exam.</p>
@@ -224,8 +224,8 @@ ${sources([
     crux: [
       "Exam fees: $268.59 per section (NASBA's 2026 figure), so about $1,075 for all four — plus the board's application fee for each section ($96–$171 on the boards we checked) and a one-time education evaluation fee.",
       "Testing in India: NASBA adds an international administration fee of $460 per section — about $1,840 for four sections.",
-      "After you pass: An ethics exam (most states) and the licence fee; Indian candidates also pay for a credential evaluation ($250 at NIES).",
-      "Realistic totals: About $1,900–$2,600 for a US candidate using free material (including ethics and licence); about $3,650–$4,000 for an Indian candidate before any review course.",
+      "After you pass: An ethics exam (most states) and the license fee; Indian candidates also pay for a credential evaluation ($250 at NIES).",
+      "Realistic totals: About $1,900–$2,600 for a US candidate using free material (including ethics and license); about $3,650–$4,000 for an Indian candidate before any review course.",
       "Biggest risk: Retakes — each failed section means paying the exam and international fees again.",
     ],
     content: `
@@ -251,7 +251,7 @@ ${sources([
 <h2>4. After you pass</h2>
 <ul>
 <li><strong>Ethics exam:</strong> most states require an ethics exam — usually the AICPA's self-study course — which costs a few hundred dollars.</li>
-<li><strong>Licence fee:</strong> set by your state board; varies widely.</li>
+<li><strong>License fee:</strong> set by your state board; varies widely.</li>
 <li><strong>Credential evaluation</strong> (international candidates): $250 at NASBA International Evaluation Services; other approved agencies set their own prices.</li>
 </ul>
 
@@ -260,7 +260,7 @@ ${sources([
 
 <h2>Realistic totals</h2>
 <ul>
-<li><strong>Minimum (US candidate, all first-time passes, free material):</strong> about $1,900–$2,600 including ethics and licence.</li>
+<li><strong>Minimum (US candidate, all first-time passes, free material):</strong> about $1,900–$2,600 including ethics and license.</li>
 <li><strong>Typical (with a review course):</strong> several thousand dollars more, depending on the course.</li>
 <li><strong>Indian candidate (all first-time passes, before any review course):</strong> about $1,550–$1,900 in exam, application and board evaluation fees, plus $1,840 in international fees, plus $250 for NIES — roughly <strong>$3,650–$4,000</strong>. See <a href="/blog/how-much-does-us-cpa-cost-for-indian-student">the full India breakdown</a>.</li>
 </ul>
@@ -327,15 +327,15 @@ ${sources([
     excerpt:
       "What is an EA in accounting, how it differs from a CPA, and when the faster, tax-only credential makes more sense.",
     crux: [
-      "EA meaning: An Enrolled Agent is a tax practitioner authorised by the IRS to represent taxpayers — a federal credential, not tied to any state.",
+      "EA meaning: An Enrolled Agent is a tax practitioner authorized by the IRS to represent taxpayers — a federal credential, not tied to any state.",
       "The exam: The three-part Special Enrollment Examination (SEE), tax only. No degree or experience is required.",
-      "CPA by contrast: A state licence covering tax, audit, attest and advisory, with education, exam and experience requirements.",
+      "CPA by contrast: A state license covering tax, audit, attest and advisory, with education, exam and experience requirements.",
       "Pick the EA if: Your work is purely US tax, or you don't yet meet CPA education rules — common for Indian B.Com graduates in US tax outsourcing.",
       "Pick the CPA if: You want audit, financial reporting, controllership or the widest range of senior roles.",
     ],
     content: `
 <h2>What is an enrolled agent?</h2>
-<p>An <strong>Enrolled Agent (EA)</strong> is a tax practitioner authorised by the US Department of the Treasury, through the Internal Revenue Service (IRS), to represent taxpayers. "Enrolled" refers to being enrolled to practise before the IRS. It's a federal credential, so it isn't tied to a state.</p>
+<p>An <strong>Enrolled Agent (EA)</strong> is a tax practitioner authorized by the US Department of the Treasury, through the Internal Revenue Service (IRS), to represent taxpayers. "Enrolled" refers to being enrolled to practice before the IRS. It's a federal credential, so it isn't tied to a state.</p>
 
 <h2>The key differences</h2>
 <table>
@@ -359,7 +359,7 @@ ${sources([
 <ul>
 <li>Your work is, and will stay, purely tax — US individual or business returns, IRS notices, audits and collections.</li>
 <li>You don't meet CPA education requirements yet. The EA has none, which makes it a practical first credential for many Indian B.Com graduates working in US tax outsourcing.</li>
-<li>You want a recognised credential in months rather than years.</li>
+<li>You want a recognized credential in months rather than years.</li>
 </ul>
 
 <h2>When the CPA makes more sense</h2>
@@ -383,13 +383,13 @@ ${sources([
     title: "The FAR Exam: Format, Blueprint Weights and How to Pass",
     category: "Study Strategy",
     excerpt:
-      "FAR has the lowest pass rate of the Core sections. Here's its structure, what the 2026 blueprint emphasises and how much study time to plan.",
+      "FAR has the lowest pass rate of the Core sections. Here's its structure, what the 2026 blueprint emphasizes and how much study time to plan.",
     crux: [
       "Format: Four hours — 50 multiple-choice questions and 7 task-based simulations, each worth 50% of the score.",
       "Content: Financial Reporting (30–40%), Select Balance Sheet Accounts (30–40%) and Select Transactions (25–35%).",
       "Difficulty: About 42% of candidates passed in 2025 — the lowest of the three Core sections.",
       "Study time: Plan for at least 120 hours, about eight weeks at 15 hours a week.",
-      "Strategy: Practise questions after every topic, start simulations in week one, and finish with a full timed mock exam.",
+      "Strategy: Practice questions after every topic, start simulations in week one, and finish with a full timed mock exam.",
     ],
     content: `
 <p>Financial Accounting and Reporting (FAR) is the section candidates fear most — and with reason. It covers the widest range of material, and its 2025 pass rate of about 42%, published by the AICPA, is the lowest of the three Core sections (AUD was about 48% and REG about 63%).</p>
@@ -443,13 +443,13 @@ ${sources([
     title: "The AUD Exam: Format, Blueprint Weights and How to Pass",
     category: "Study Strategy",
     excerpt:
-      "Auditing and Attestation is the most judgement-heavy CPA section and the only one that tests evaluation. Here's how it's built and how to prepare.",
+      "Auditing and Attestation is the most judgment-heavy CPA section and the only one that tests evaluation. Here's how it's built and how to prepare.",
     crux: [
       "Format: Four hours — 78 multiple-choice questions and 7 task-based simulations.",
       "Content: Ethics (15–25%), Risk Assessment (25–35%), Further Procedures and Evidence (30–40%), Conclusions and Reporting (10–20%).",
-      "What's different: AUD is the only section that tests the evaluation skill level, so you need precise knowledge and judgement.",
+      "What's different: AUD is the only section that tests the evaluation skill level, so you need precise knowledge and judgment.",
       "Pass rate: About 48% in 2025, according to the AICPA.",
-      "Study time: Plan for 110–140 hours. Learn the audit flow — planning, risk, response, evidence, report — and memorise report wording.",
+      "Study time: Plan for 110–140 hours. Learn the audit flow — planning, risk, response, evidence, report — and memorize report wording.",
     ],
     content: `
 <p>Auditing and Attestation (AUD) tests whether you can think like an auditor: assess risk, choose procedures, weigh evidence and decide what kind of report to issue. Its 2025 pass rate, published by the AICPA, was about 48%.</p>
@@ -473,7 +473,7 @@ ${sources([
 <tr><td>IV. Forming Conclusions and Reporting</td><td>10–20%</td></tr>
 </tbody>
 </table>
-<p>AUD is the only section that tests the <strong>evaluation</strong> skill level (5–15%), and it has the highest share of remembering and understanding (30–40%). You need to know the standards precisely <em>and</em> apply judgement.</p>
+<p>AUD is the only section that tests the <strong>evaluation</strong> skill level (5–15%), and it has the highest share of remembering and understanding (30–40%). You need to know the standards precisely <em>and</em> apply judgment.</p>
 
 <h2>What changed for 2026</h2>
 <p>The 2026 blueprint updates Area I to reflect the AICPA's new quality management standards — Statement on Quality Management Standards (SQMS) No. 1 — which took effect for firms on December 15, 2025. The overall structure is unchanged.</p>
@@ -485,14 +485,14 @@ ${sources([
 <ul>
 <li><a href="/cpa/aud/audit-planning-and-materiality">Planning and materiality</a> — see also our explainer on <a href="/blog/what-is-materiality-in-auditing">what materiality means</a>.</li>
 <li><a href="/cpa/aud/assessing-risk-of-material-misstatement">Assessing the risk of material misstatement</a> and <a href="/cpa/aud/understanding-the-entity-and-internal-control">internal control</a>.</li>
-<li><a href="/cpa/aud/audit-reports">Audit reports</a> — modified opinions and emphasis-of-matter paragraphs are favourite simulation material.</li>
+<li><a href="/cpa/aud/audit-reports">Audit reports</a> — modified opinions and emphasis-of-matter paragraphs are favorite simulation material.</li>
 <li><a href="/cpa/aud/professional-ethics-and-independence">Ethics and independence</a> and <a href="/cpa/aud/audit-sampling">audit sampling</a>.</li>
 </ul>
 
 <h2>Strategy tips</h2>
 <ul>
 <li>Learn the logic of the audit process — planning → risk → response → evidence → report. Most questions make sense once you know where in that flow you are.</li>
-<li>Memorise report wording and the triggers for each type of opinion; these are near-certain to appear.</li>
+<li>Memorize report wording and the triggers for each type of opinion; these are near-certain to appear.</li>
 <li>Read every question asking "which is <em>not</em>…" or "most likely" twice. AUD wording is deliberately precise.</li>
 </ul>
 
@@ -507,9 +507,9 @@ ${sources([
     title: "Do You Need a CPA to Be an Accountant?",
     category: "Career",
     excerpt:
-      "No — most accounting jobs don't legally require a licence. But a few important ones do, and the licence shapes how far and how fast you can go.",
+      "No — most accounting jobs don't legally require a license. But a few important ones do, and the license shapes how far and how fast you can go.",
     crux: [
-      "Short answer: No — bookkeeping, management accounting, FP&A and most tax preparation need no licence.",
+      "Short answer: No — bookkeeping, management accounting, FP&A and most tax preparation need no license.",
       "What does need a CPA: Signing audit or review reports, owning an attest firm and using the protected title \"CPA\".",
       "IRS representation: CPAs, attorneys and enrolled agents all have unlimited rights — so an EA is an alternative for pure tax work.",
       "Where it matters in practice: Promotion to manager in public accounting, and controller or CFO roles in industry.",
@@ -517,7 +517,7 @@ ${sources([
     ],
     content: `
 <h2>The short answer</h2>
-<p>No. Anyone can work as an accountant. Bookkeeping, accounts payable and receivable, management accounting, budgeting, financial planning and analysis, and most tax preparation can be done without a licence.</p>
+<p>No. Anyone can work as an accountant. Bookkeeping, accounts payable and receivable, management accounting, budgeting, financial planning and analysis, and most tax preparation can be done without a license.</p>
 
 <h2>What does require a CPA?</h2>
 <ul>
@@ -527,11 +527,11 @@ ${sources([
 </ul>
 <p>Unlimited representation before the IRS is available to CPAs, attorneys and enrolled agents — so for pure tax representation, an <a href="/blog/enrolled-agent-vs-cpa">enrolled agent</a> is an alternative.</p>
 
-<h2>Where the licence matters in practice</h2>
+<h2>Where the license matters in practice</h2>
 <ul>
 <li><strong>Public accounting:</strong> you can join a firm without it, but promotion to manager and beyond usually assumes you're licensed or close to it.</li>
 <li><strong>Industry:</strong> controller, finance director and chief financial officer roles commonly list it as preferred.</li>
-<li><strong>Pay:</strong> the US Bureau of Labor Statistics puts the median salary for accountants and auditors at $83,680 (May 2025), with the top 10% above $144,090, and notes that a CPA licence may improve job prospects. The licence is what tends to unlock the senior roles at the top of that range.</li>
+<li><strong>Pay:</strong> the US Bureau of Labor Statistics puts the median salary for accountants and auditors at $83,680 (May 2025), with the top 10% above $144,090, and notes that a CPA license may improve job prospects. The license is what tends to unlock the senior roles at the top of that range.</li>
 </ul>
 
 <h2>How long does it take to become an accountant vs a CPA?</h2>
@@ -542,7 +542,7 @@ ${sources([
 
 ${sources([
   ["US Bureau of Labor Statistics — Accountants and Auditors (Occupational Outlook Handbook)", "https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm"],
-  ["IRS — Circular 230 (who may practise before the IRS)", "https://www.irs.gov/tax-professionals/circular-230-tax-professionals"],
+  ["IRS — Circular 230 (who may practice before the IRS)", "https://www.irs.gov/tax-professionals/circular-230-tax-professionals"],
 ])}
 `,
   },
@@ -554,16 +554,16 @@ ${sources([
       "Public accounting means serving clients at a firm; private accounting means working inside one company. Here's how the work, hours, pay and progression compare.",
     crux: [
       "Public accounting: Working for a firm (Big 4, mid-tier or small practice) that sells audit, tax and advisory services to many clients.",
-      "Private accounting: Working in the finance team of one organisation — also called industry or corporate.",
+      "Private accounting: Working in the finance team of one organization — also called industry or corporate.",
       "Trade-off: Public gives variety, structured training and a clear ladder, with busy seasons. Private gives steadier hours and depth in one business.",
       "Common path: Start in public for 2–5 years (it also earns licensing experience), then move to industry. Going the other way is harder.",
-      "In India: Public often means a firm's US tax or audit practice; private often means a global capability centre (GCC).",
+      "In India: Public often means a firm's US tax or audit practice; private often means a global capability center (GCC).",
     ],
     content: `
 <h2>The definitions</h2>
 <ul>
 <li><strong>Public accounting</strong> — you work for an accounting firm (the Big 4, a mid-tier firm or a small practice) that sells audit, tax and advisory services to many clients.</li>
-<li><strong>Private accounting</strong> (also called "industry" or "corporate") — you work in the finance team of a single organisation: a company, a bank, a non-profit or a government body.</li>
+<li><strong>Private accounting</strong> (also called "industry" or "corporate") — you work in the finance team of a single organization: a company, a bank, a non-profit or a government body.</li>
 </ul>
 
 <h2>Side by side</h2>
@@ -574,19 +574,19 @@ ${sources([
 <tr><td>Hours</td><td>Seasonal peaks ("busy season", January–April)</td><td>More even; peaks at month-end and year-end close</td></tr>
 <tr><td>Learning curve</td><td>Steep and structured; strong training</td><td>Depends heavily on the employer</td></tr>
 <tr><td>Progression</td><td>Clear ladder: associate → senior → manager → partner</td><td>Less formal; driven by openings</td></tr>
-<tr><td>CPA licence</td><td>Effectively required for promotion</td><td>Preferred for senior roles</td></tr>
+<tr><td>CPA license</td><td>Effectively required for promotion</td><td>Preferred for senior roles</td></tr>
 <tr><td>Typical exit</td><td>To industry after 2–5 years</td><td>Rarely back to public</td></tr>
 </tbody>
 </table>
 
 <h2>Why so many people start in public</h2>
-<p>Two or three years in a firm gives you exposure to dozens of businesses, a recognised brand on your CV and — in most states — the verified experience you need for a CPA licence. Moving from public to private later is common and easy. The reverse is much harder.</p>
+<p>Two or three years in a firm gives you exposure to dozens of businesses, a recognized brand on your CV and — in most states — the verified experience you need for a CPA license. Moving from public to private later is common and easy. The reverse is much harder.</p>
 
 <h2>Why some people go straight to private</h2>
 <p>Steadier hours, deeper ownership of one set of numbers and, often, a clearer view of how finance drives business decisions. If you know the industry you want, it can be the faster route to a senior role in it.</p>
 
 <h2>In India</h2>
-<p>For Indian candidates, "public" often means the US tax or audit practice of a Big 4 or mid-tier firm, while "private" often means a global capability centre supporting a US multinational. A CPA licence is valued in both — see <a href="/blog/is-us-cpa-worth-it-for-an-indian-ca">is US CPA worth it</a>.</p>
+<p>For Indian candidates, "public" often means the US tax or audit practice of a Big 4 or mid-tier firm, while "private" often means a global capability center supporting a US multinational. A CPA license is valued in both — see <a href="/blog/is-us-cpa-worth-it-for-an-indian-ca">is US CPA worth it</a>.</p>
 
 ${sources([
   ["US Bureau of Labor Statistics — Accountants and Auditors: what they do and work environment", "https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm"],
@@ -653,9 +653,9 @@ ${sources([
       "A promissory note is a signed, written promise to pay. Here's what makes one negotiable under the Uniform Commercial Code — and how it's tested in REG.",
     crux: [
       "Meaning: A signed, written promise by a maker to pay a fixed amount of money to a payee, on demand or at a set date.",
-      "Note vs draft: A note is a promise to pay (two parties); a draft, such as a cheque, is an order to pay (three parties). An IOU is neither.",
+      "Note vs draft: A note is a promise to pay (two parties); a draft, such as a check, is an order to pay (three parties). An IOU is neither.",
       "Negotiable if: Written, signed, an unconditional promise, a fixed amount of money, payable on demand or at a definite time, and payable to order or bearer.",
-      "Why it matters: A holder in due course takes a negotiable note free of most personal defences, but not real defences like forgery.",
+      "Why it matters: A holder in due course takes a negotiable note free of most personal defenses, but not real defenses like forgery.",
       "On the exam: Negotiability is tested in REG business law; accounting for notes receivable at present value is tested in FAR.",
     ],
     content: `
@@ -665,7 +665,7 @@ ${sources([
 <h2>Note vs draft vs IOU</h2>
 <ul>
 <li>A <strong>note</strong> is a <em>promise</em> to pay — two parties: maker and payee.</li>
-<li>A <strong>draft</strong> (such as a cheque) is an <em>order</em> to pay — three parties: drawer, drawee and payee.</li>
+<li>A <strong>draft</strong> (such as a check) is an <em>order</em> to pay — three parties: drawer, drawee and payee.</li>
 <li>An <strong>IOU</strong> merely acknowledges a debt. It contains no promise to pay, so it isn't a negotiable instrument.</li>
 </ul>
 
@@ -685,10 +685,10 @@ ${sources([
 </div>
 
 <h2>Why negotiability matters</h2>
-<p>A negotiable note can be transferred to a <strong>holder in due course</strong> — someone who took it for value, in good faith, and without notice of problems. That holder takes it free of most "personal" defences the maker could have raised against the original payee (such as breach of contract or ordinary fraud in the inducement), though not "real" defences such as forgery, infancy or discharge in bankruptcy.</p>
+<p>A negotiable note can be transferred to a <strong>holder in due course</strong> — someone who took it for value, in good faith, and without notice of problems. That holder takes it free of most "personal" defenses the maker could have raised against the original payee (such as breach of contract or ordinary fraud in the inducement), though not "real" defenses such as forgery, infancy or discharge in bankruptcy.</p>
 
 <h2>Accounting for notes</h2>
-<p>In <a href="/cpa/far/cash-receivables-and-bad-debts">FAR</a>, notes receivable are recorded at present value. If a note carries no interest or an unreasonably low rate, the difference between face value and present value is recognised as a discount and amortised to interest income using the effective-interest method.</p>
+<p>In <a href="/cpa/far/cash-receivables-and-bad-debts">FAR</a>, notes receivable are recorded at present value. If a note carries no interest or an unreasonably low rate, the difference between face value and present value is recognized as a discount and amortized to interest income using the effective-interest method.</p>
 
 <h2>Where it's tested</h2>
 <p>Negotiable instruments and secured transactions sit in the business law portion of <a href="/cpa/reg">REG</a>; see our topics on <a href="/cpa/reg/debtor-creditor-and-bankruptcy">debtor-creditor relationships</a> and <a href="/cpa/reg/business-law-contracts">contracts</a>.</p>
@@ -757,18 +757,18 @@ ${sources([
     excerpt:
       "Materiality decides what an auditor cares about. Here's the current AICPA definition, how planning and performance materiality are set, and how AUD tests it.",
     crux: [
-      "Meaning: Misstatements, including omissions, are material if there is a substantial likelihood that, individually or together with other misstatements, they would influence the judgement of a reasonable user of the financial statements.",
-      "Determination: Before detailed testing, the auditor sets materiality using an appropriate benchmark (such as profit, revenue or total assets), a suitable percentage and professional judgement, considering both the size and the nature of potential misstatements.",
+      "Meaning: Misstatements, including omissions, are material if there is a substantial likelihood that, individually or together with other misstatements, they would influence the judgment of a reasonable user of the financial statements.",
+      "Determination: Before detailed testing, the auditor sets materiality using an appropriate benchmark (such as profit, revenue or total assets), a suitable percentage and professional judgment, considering both the size and the nature of potential misstatements.",
       "Overall and performance materiality: Overall materiality applies to the financial statements as a whole. Performance materiality is set lower, to reduce the risk that undetected and uncorrected misstatements together exceed overall materiality. A lower level may also be set for specific balances, transaction classes or disclosures.",
       "Qualitative materiality: Even a small misstatement can be material if it involves fraud, hides a regulatory violation or turns a loss into a profit.",
       "Audit impact: Materiality drives the nature, timing and extent of audit procedures, and how the auditor evaluates misstatements found and their effect on the audit opinion.",
     ],
     content: `
 <h2>The definition</h2>
-<p>Under US auditing standards (AU-C 320), misstatements — including omissions — are <strong>material</strong> if there is a <em>substantial likelihood</em> that, individually or in total, they would influence the judgement made by a reasonable user based on the financial statements.</p>
+<p>Under US auditing standards (AU-C 320), misstatements — including omissions — are <strong>material</strong> if there is a <em>substantial likelihood</em> that, individually or in total, they would influence the judgment made by a reasonable user based on the financial statements.</p>
 <p>This wording came from Statement on Auditing Standards (SAS) No. 138, effective for audits of periods ending on or after December 15, 2020. It replaced the older "could reasonably be expected to influence" language and brought the AICPA's definition into line with the Financial Accounting Standards Board (FASB), the Public Company Accounting Oversight Board (PCAOB), the Securities and Exchange Commission (SEC) and US courts.</p>
 
-<h2>Materiality is a judgement, not a formula</h2>
+<h2>Materiality is a judgment, not a formula</h2>
 <p>Auditors commonly start from a benchmark and apply a percentage. Typical starting points are:</p>
 <table>
 <thead><tr><th>Benchmark</th><th>Typical range</th><th>Used when</th></tr></thead>
@@ -795,7 +795,7 @@ ${sources([
 <ul>
 <li><strong>Overall materiality</strong> = 5% × $4,000,000 = <strong>$200,000</strong>.</li>
 <li><strong>Performance materiality</strong> — the auditor expects a few misstatements based on prior years and sets it at 70%: <strong>$140,000</strong>. Sample sizes and scoping for each account are driven by this lower figure.</li>
-<li><strong>Specific materiality</strong> for related-party disclosures, which the lender scrutinises: <strong>$50,000</strong>.</li>
+<li><strong>Specific materiality</strong> for related-party disclosures, which the lender scrutinizes: <strong>$50,000</strong>.</li>
 <li><strong>Clearly trivial threshold</strong> — 5% of overall: <strong>$10,000</strong>. Misstatements below this aren't accumulated.</li>
 </ul>
 <p>At the end of the audit, the auditor has accumulated uncorrected misstatements of $120,000 (an inventory overstatement of $90,000 and an unrecorded accrual of $30,000). That's below $200,000, so the statements aren't materially misstated <em>quantitatively</em> — but the auditor still asks management to correct them, considers qualitative factors, and reassesses whether the remaining undetected misstatement could push the total over materiality.</p>
@@ -834,7 +834,7 @@ ${sources([
       "Meaning: Contribution margin = Sales − Variable costs — what each sale contributes to fixed costs and then profit.",
       "Ratio: Contribution margin ÷ Sales.",
       "Break-even: Fixed costs ÷ contribution margin per unit (in units), or ÷ the ratio (in sales dollars).",
-      "Versus gross margin: Contribution margin separates costs by behaviour (variable costing); gross margin uses absorption costing.",
+      "Versus gross margin: Contribution margin separates costs by behavior (variable costing); gross margin uses absorption costing.",
       "Uses: Special orders, product mix under a constraint, margin of safety and operating leverage — tested in BAR.",
     ],
     content: `
@@ -849,7 +849,7 @@ ${sources([
 </ul>
 
 <h2>Worked example</h2>
-<p>A company sells a product for $50. Variable costs (materials, direct labour, sales commission) are $30 per unit. Fixed costs are $200,000 a year.</p>
+<p>A company sells a product for $50. Variable costs (materials, direct labor, sales commission) are $30 per unit. Fixed costs are $200,000 a year.</p>
 <ul>
 <li>Contribution margin per unit = $50 − $30 = <strong>$20</strong></li>
 <li>Contribution margin ratio = $20 ÷ $50 = <strong>40%</strong></li>
@@ -867,7 +867,7 @@ ${sources([
 </div>
 
 <h2>Contribution margin vs gross margin</h2>
-<p>Gross margin (sales minus cost of goods sold) uses <em>absorption costing</em>, so it includes fixed manufacturing overhead and excludes variable selling costs. Contribution margin uses <em>variable costing</em>: it separates costs by behaviour, not by function. That's why contribution margin is the right tool for short-term decisions.</p>
+<p>Gross margin (sales minus cost of goods sold) uses <em>absorption costing</em>, so it includes fixed manufacturing overhead and excludes variable selling costs. Contribution margin uses <em>variable costing</em>: it separates costs by behavior, not by function. That's why contribution margin is the right tool for short-term decisions.</p>
 
 <h2>Where it's used</h2>
 <ul>

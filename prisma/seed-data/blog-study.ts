@@ -2,7 +2,7 @@ import type { BlogSeed } from "./blog";
 import { sources } from "./blog-keywords";
 import { AICPA_BLUEPRINTS, AICPA_PASS, NASBA_FAQ } from "./blog-india";
 
-const AICPA_SAMPLE: [string, string] = ["AICPA & CIMA — Practise with the CPA Exam sample tests", "https://www.aicpa-cima.com/resources/article/get-familiar-with-the-cpa-exam-by-practicing-with-our-sample-tests"];
+const AICPA_SAMPLE: [string, string] = ["AICPA & CIMA — Practice with the CPA Exam sample tests", "https://www.aicpa-cima.com/resources/article/get-familiar-with-the-cpa-exam-by-practicing-with-our-sample-tests"];
 const AICPA_SCORING: [string, string] = ["AICPA & CIMA — CPA Exam scoring and pass rates", "https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates"];
 const NASBA_STRATEGY: [string, string] = ["NASBA — How to strategically approach each section of the CPA Exam", "https://nasba.org/blog/2026/04/01/how-to-strategically-approach-each-section-of-the-cpa-exam/"];
 const ICAI_SCHEME: [string, string] = ["ICAI — Scheme of Education and Training", "https://www.icai.org/post/scheme-of-education-and-training"];
@@ -27,7 +27,7 @@ export const studyPosts: BlogSeed[] = [
       "How the three Core sections compare on content, format and pass rates, the case for starting with each, how your Discipline choice affects the order, and sequences that work for Indian candidates.",
     crux: [
       "FAR first: The broadest section with the lowest pass rate (about 42% in 2025); its content supports AUD and BAR.",
-      "AUD first: Largely standalone and judgement-heavy (about 48%); a good start if you're an auditor or a CA with audit experience.",
+      "AUD first: Largely standalone and judgment-heavy (about 48%); a good start if you're an auditor or a CA with audit experience.",
       "REG first: Highest Core pass rate (about 63%); best if TCP is your Discipline or you work in US tax.",
       "Pair with your Discipline: FAR → BAR, REG → TCP; ISC pairs naturally with AUD.",
       "What matters more than order: Start with the section where you have the most momentum, and keep moving — the 30-month credit window rewards steady progress.",
@@ -41,7 +41,7 @@ export const studyPosts: BlogSeed[] = [
 <tbody>
 <tr><td>Focus</td><td>US GAAP financial reporting, including governmental and not-for-profit</td><td>Audit process, ethics, attestation, reporting</td><td>US federal tax, business law, ethics</td></tr>
 <tr><td>Format</td><td>50 MCQ, 7 TBS</td><td>78 MCQ, 7 TBS</td><td>72 MCQ, 8 TBS</td></tr>
-<tr><td>Skill emphasis</td><td>Application and analysis (calculations, entries)</td><td>Remembering, understanding and judgement — the only section testing evaluation</td><td>Application (computations) and rules recall</td></tr>
+<tr><td>Skill emphasis</td><td>Application and analysis (calculations, entries)</td><td>Remembering, understanding and judgment — the only section testing evaluation</td><td>Application (computations) and rules recall</td></tr>
 <tr><td>2025 pass rate</td><td>About 42%</td><td>About 48%</td><td>About 63%</td></tr>
 </tbody>
 </table>
@@ -95,7 +95,7 @@ ${sources([AICPA_BLUEPRINTS, AICPA_PASS, NASBA_FAQ, NASBA_STRATEGY])}
     excerpt:
       "What each Discipline covers, its content weights, format and pass rate, how each maps to careers in India, and a simple framework for choosing — plus the testing-window rules.",
     crux: [
-      "Same licence: All three Disciplines lead to the same CPA licence — the choice is about fit and career.",
+      "Same license: All three Disciplines lead to the same CPA license — the choice is about fit and career.",
       "BAR: Advanced financial reporting, data and business analysis, and state and local governments — the deepest technical section; about 42% passed in 2025.",
       "ISC: Information systems, data management, security and privacy, and SOC engagements; about 68% passed in 2025, scored 60% MCQ / 40% TBS.",
       "TCP: Advanced individual and entity tax compliance and planning; about 78% passed in 2025.",
@@ -111,10 +111,10 @@ ${DISCIPLINE_WEIGHTS}
 <p>An extension of FAR: financial statement analysis, budgeting and variance analysis, data analytics, and technical topics such as business combinations, derivatives, pensions and stock compensation, plus governmental accounting. Suits financial reporting, technical accounting, valuation, FP&amp;A and assurance careers. It's widely regarded as the most demanding Discipline, and its pass rate is the lowest of the three.</p>
 
 <h3>ISC — Information Systems and Controls</h3>
-<p>IT governance, data management, cybersecurity, privacy and SOC 1/SOC 2 engagements. Suits IT audit, technology risk, SOX and controls work — a growing area in Indian delivery centres. Candidates with IT or process backgrounds often find it intuitive.</p>
+<p>IT governance, data management, cybersecurity, privacy and SOC 1/SOC 2 engagements. Suits IT audit, technology risk, SOX and controls work — a growing area in Indian delivery centers. Candidates with IT or process backgrounds often find it intuitive.</p>
 
 <h3>TCP — Tax Compliance and Planning</h3>
-<p>Deeper US tax for individuals (including gift tax and personal financial planning) and entities (C and S corporations, partnerships, trusts, exempt organisations), with a planning focus. The clear choice for US tax careers. See <a href="/blog/tcp-vs-reg-topics-difficulty-candidate-fit">how TCP differs from REG</a>.</p>
+<p>Deeper US tax for individuals (including gift tax and personal financial planning) and entities (C and S corporations, partnerships, trusts, exempt organizations), with a planning focus. The clear choice for US tax careers. See <a href="/blog/tcp-vs-reg-topics-difficulty-candidate-fit">how TCP differs from REG</a>.</p>
 
 <h2>A simple decision framework</h2>
 <ol>
@@ -146,7 +146,7 @@ ${sources([AICPA_BLUEPRINTS, AICPA_PASS, AICPA_SCORING, NASBA_FAQ])}
       "No official figure: The AICPA doesn't publish study hours — the ranges here are SimplyCPA estimates based on syllabus size, format and pass rates.",
       "Our ranges: FAR 120–160; AUD 100–140; REG 100–140; BAR 110–150; ISC 80–120; TCP 90–130.",
       "Total: About 400–580 hours for all four sections, depending on your Discipline and background.",
-      "What changes it: Your academic background, CA or work experience, how recently you studied, and whether you practise simulations from the start.",
+      "What changes it: Your academic background, CA or work experience, how recently you studied, and whether you practice simulations from the start.",
       "Weekly maths: 15 hours a week → about 8–10 weeks per section; 20 hours a week → about 6–8 weeks.",
     ],
     content: `
@@ -155,7 +155,7 @@ ${sources([AICPA_BLUEPRINTS, AICPA_PASS, AICPA_SCORING, NASBA_FAQ])}
 <thead><tr><th>Section</th><th>Estimated hours</th><th>Why</th></tr></thead>
 <tbody>
 <tr><td>FAR</td><td>120–160</td><td>Broadest syllabus; heavy on calculations; includes governmental and not-for-profit accounting</td></tr>
-<tr><td>AUD</td><td>100–140</td><td>Many standards to learn precisely; judgement-heavy questions</td></tr>
+<tr><td>AUD</td><td>100–140</td><td>Many standards to learn precisely; judgment-heavy questions</td></tr>
 <tr><td>REG</td><td>100–140</td><td>US tax and business law are new to most Indian candidates</td></tr>
 <tr><td>BAR</td><td>110–150</td><td>Advanced technical accounting plus analysis and governmental topics</td></tr>
 <tr><td>ISC</td><td>80–120</td><td>Conceptual; faster for candidates with IT or controls experience</td></tr>
@@ -183,7 +183,7 @@ ${sources([AICPA_BLUEPRINTS, AICPA_PASS, AICPA_SCORING, NASBA_FAQ])}
 <h2>How to spend the hours</h2>
 <ol>
 <li><strong>Learn (about 50%)</strong> — read notes, watch lectures, work examples topic by topic.</li>
-<li><strong>Practise (about 30%)</strong> — MCQs after every topic and at least one simulation per topic.</li>
+<li><strong>Practice (about 30%)</strong> — MCQs after every topic and at least one simulation per topic.</li>
 <li><strong>Review (about 20%)</strong> — final two weeks of mixed questions, revision sheets and a full timed mock exam.</li>
 </ol>
 
@@ -203,7 +203,7 @@ ${sources([AICPA_BLUEPRINTS, AICPA_PASS])}
     crux: [
       "The goal: Two sections in six months — about 12–13 weeks per section at 12–15 hours a week.",
       "Weekly rhythm: Short weekday sessions (60–90 minutes) for learning, longer weekend blocks for practice and simulations.",
-      "Each section: Weeks 1–9 learn and practise topic by topic; weeks 10–11 mixed review; week 12 full mock exam and weak areas; then sit.",
+      "Each section: Weeks 1–9 learn and practice topic by topic; weeks 10–11 mixed review; week 12 full mock exam and weak areas; then sit.",
       "Busy season: Plan around it — schedule sections outside peak months and keep a minimum of 5 hours a week to stay warm.",
       "Over 12 months: Repeat the framework for sections three and four — finishing well inside the 30-month credit window.",
     ],
@@ -215,7 +215,7 @@ ${sources([AICPA_BLUEPRINTS, AICPA_PASS])}
 <table>
 <thead><tr><th>Month</th><th>Focus</th></tr></thead>
 <tbody>
-<tr><td>Month 1</td><td>Section 1: learn and practise the first third of topics; book your exam date for the end of month 3</td></tr>
+<tr><td>Month 1</td><td>Section 1: learn and practice the first third of topics; book your exam date for the end of month 3</td></tr>
 <tr><td>Month 2</td><td>Section 1: remaining topics; start simulations every weekend</td></tr>
 <tr><td>Month 3</td><td>Section 1: two weeks of mixed review, a full timed mock exam, then sit the exam</td></tr>
 <tr><td>Month 4</td><td>Section 2: start immediately (don't wait for the score); learn first half of topics</td></tr>
@@ -343,7 +343,7 @@ ${sources([ICAI_SCHEME, AICPA_BLUEPRINTS, NASBA_FAQ, AICPA_PASS])}
 
 <h2>2. Make every session count</h2>
 <ul>
-<li><strong>One sub-topic per session</strong> — e.g. "bond premium amortisation", not "long-term debt".</li>
+<li><strong>One sub-topic per session</strong> — e.g. "bond premium amortization", not "long-term debt".</li>
 <li><strong>Active recall</strong> — close the notes and write out the rule or journal entry from memory.</li>
 <li><strong>Questions in every session</strong> — even 10 MCQs at the end.</li>
 <li><strong>Review mistakes the same day</strong> — see <a href="/blog/how-to-review-cpa-mcqs-wrong-answers">how to review MCQs</a>.</li>
@@ -387,7 +387,7 @@ ${sources([AICPA_BLUEPRINTS, NASBA_FAQ, ["US Bureau of Labor Statistics — Acco
     excerpt:
       "What the blueprints contain — areas, groups, topics, representative tasks and skill levels — and how to turn them into a study plan, a checklist and a way to judge your readiness.",
     crux: [
-      "What they are: The official AICPA documents that define everything tested in each section — organised by area, group and topic, with score weightings.",
+      "What they are: The official AICPA documents that define everything tested in each section — organized by area, group and topic, with score weightings.",
       "Representative tasks: Each topic lists tasks with a skill level — Remembering and Understanding, Application, Analysis or Evaluation.",
       "Use the weights: Allocate study time in proportion to area weights, not to how interesting a topic is.",
       "Use the skill levels: A topic tested at Application needs practice problems; one tested at Remembering needs precise definitions.",
@@ -397,7 +397,7 @@ ${sources([AICPA_BLUEPRINTS, NASBA_FAQ, ["US Bureau of Labor Statistics — Acco
 <h2>What's in a blueprint</h2>
 <p>The AICPA publishes a blueprint for each of the six sections. According to the AICPA, each contains:</p>
 <ul>
-<li>content organised by <strong>Area, Group and Topic</strong>, with score weighting;</li>
+<li>content organized by <strong>Area, Group and Topic</strong>, with score weighting;</li>
 <li><strong>representative task statements</strong> describing what a newly licensed CPA should be able to do;</li>
 <li>the <strong>skill level</strong> for each task;</li>
 <li>reference materials;</li>
@@ -420,12 +420,12 @@ ${sources([AICPA_BLUEPRINTS, NASBA_FAQ, ["US Bureau of Labor Statistics — Acco
 <li><strong>List the areas and weights.</strong> For FAR: Financial Reporting 30–40%, Select Balance Sheet Accounts 30–40%, Select Transactions 25–35%.</li>
 <li><strong>Allocate hours by weight.</strong> If you plan 140 hours for FAR, about 50 go to each of the first two areas and 40 to the third.</li>
 <li><strong>Build a checklist</strong> of every topic and representative task. Tick each one only when you can do the task, not when you've read about it.</li>
-<li><strong>Match practice to skill level.</strong> If a task says "Calculate…", practise calculations; if it says "Identify…", practise recognition.</li>
+<li><strong>Match practice to skill level.</strong> If a task says "Calculate…", practice calculations; if it says "Identify…", practice recognition.</li>
 <li><strong>Find gaps before the exam.</strong> In the final two weeks, go through the checklist and drill any task you can't perform confidently.</li>
 </ol>
 
 <div class="callout callout-example">
-<p><strong>Example:</strong> A FAR representative task asks you to calculate and record lease transactions for a lessee. That tells you to practise building lease amortisation schedules and journal entries — not just to read about lease classification.</p>
+<p><strong>Example:</strong> A FAR representative task asks you to calculate and record lease transactions for a lessee. That tells you to practice building lease amortization schedules and journal entries — not just to read about lease classification.</p>
 </div>
 
 <h2>Keeping current</h2>
@@ -435,7 +435,7 @@ ${sources([AICPA_BLUEPRINTS, NASBA_FAQ, ["US Bureau of Labor Statistics — Acco
 <li>Separate notices explain how specific changes (such as the QC 1000 quality management standard and H.R. 1) are tested.</li>
 </ul>
 
-<p>Our <a href="/cpa">study notes</a> are organised to follow the blueprints, topic by topic.</p>
+<p>Our <a href="/cpa">study notes</a> are organized to follow the blueprints, topic by topic.</p>
 
 ${sources([AICPA_BLUEPRINTS, ["AICPA & CIMA — Learn what to study for the CPA Exam (blueprint downloads)", "https://www.aicpa-cima.com/resources/download/learn-what-is-tested-on-the-cpa-exam"], NASBA_STRATEGY])}
 `,
@@ -449,7 +449,7 @@ ${sources([AICPA_BLUEPRINTS, ["AICPA & CIMA — Learn what to study for the CPA 
     crux: [
       "Ignoring the blueprint: Studying what's interesting instead of what's weighted.",
       "Passive study: Re-reading and highlighting instead of answering questions and recalling from memory.",
-      "Simulations last: TBSs are half your score in most sections — practise them from week one.",
+      "Simulations last: TBSs are half your score in most sections — practice them from week one.",
       "Not reviewing mistakes: Doing thousands of questions without understanding why you got them wrong.",
       "Admin errors: Letting an NTS expire, booking too late, or applying for a section you can't sit within six months.",
     ],
@@ -460,7 +460,7 @@ ${sources([AICPA_BLUEPRINTS, ["AICPA & CIMA — Learn what to study for the CPA 
 <li><strong>Passive learning.</strong> Watching lectures and highlighting feels productive but builds little exam skill. Fix: after every session, close your notes and answer questions.</li>
 <li><strong>Leaving simulations to the end.</strong> TBSs are 50% of the score in five sections (40% in ISC). Fix: one or two simulations per topic from the start.</li>
 <li><strong>Counting questions instead of learning from them.</strong> Fix: review every wrong answer and every lucky guess — see <a href="/blog/how-to-review-cpa-mcqs-wrong-answers">how to review MCQs</a>.</li>
-<li><strong>Memorising answers.</strong> Repeating the same question bank until you remember answers inflates your scores. Fix: track first-attempt accuracy.</li>
+<li><strong>Memorizing answers.</strong> Repeating the same question bank until you remember answers inflates your scores. Fix: track first-attempt accuracy.</li>
 <li><strong>Studying Ind AS or Indian tax by mistake.</strong> Indian candidates often apply familiar rules. Fix: note every US–India difference as you meet it.</li>
 <li><strong>Skipping governmental and not-for-profit accounting.</strong> It's consistently tested in FAR (and BAR). Fix: give it its own block of time.</li>
 <li><strong>No full mock exam.</strong> Fix: take at least one timed, four-hour practice exam — the AICPA's free sample tests use the real interface.</li>

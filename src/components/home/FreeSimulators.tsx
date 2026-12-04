@@ -27,7 +27,7 @@ export function FreeSimulators() {
       <Container>
         <SectionHeading
           eyebrow="Free simulators"
-          title="Practise in exam conditions, free"
+          title="Practice in exam conditions, free"
           description="Task-based simulations (TBS) like the real exam, graded instantly with explanations. No account needed."
         />
         <ul className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">

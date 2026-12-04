@@ -88,9 +88,9 @@ export const farPosts2: BlogSeed[] = [
 </ul>
 
 <h2>Non-cash investing and financing</h2>
-<p>Transactions such as acquiring a building by issuing a mortgage, converting bonds to shares, or recognising a right-of-use asset for a new lease are disclosed separately, not shown in the statement's three sections.</p>
+<p>Transactions such as acquiring a building by issuing a mortgage, converting bonds to shares, or recognizing a right-of-use asset for a new lease are disclosed separately, not shown in the statement's three sections.</p>
 
-<p>Practise further in our <a href="/cpa/far/statement-of-cash-flows">FAR statement of cash flows</a> notes.</p>
+<p>Practice further in our <a href="/cpa/far/statement-of-cash-flows">FAR statement of cash flows</a> notes.</p>
 
 ${sources([FASB("230", "Statement of Cash Flows"), AICPA_BLUEPRINTS])}
 `,
@@ -110,7 +110,7 @@ ${sources([FASB("230", "Statement of Cash Flows"), AICPA_BLUEPRINTS])}
     ],
     content: `
 <h2>Why governments are different</h2>
-<p>Governments raise money through taxes rather than sales, and they're accountable for spending it as the legislature authorised. So GASB standards focus on <strong>accountability</strong>: showing whether resources were raised and spent in line with legal and budgetary limits. On the CPA Exam, state and local government accounting is tested in FAR and in more depth in the <a href="/cpa/bar">BAR</a> Discipline.</p>
+<p>Governments raise money through taxes rather than sales, and they're accountable for spending it as the legislature authorized. So GASB standards focus on <strong>accountability</strong>: showing whether resources were raised and spent in line with legal and budgetary limits. On the CPA Exam, state and local government accounting is tested in FAR and in more depth in the <a href="/cpa/bar">BAR</a> Discipline.</p>
 
 <h2>The fund structure</h2>
 <table>
@@ -125,9 +125,9 @@ ${sources([FASB("230", "Statement of Cash Flows"), AICPA_BLUEPRINTS])}
 
 <h2>Modified accrual in practice</h2>
 <ul>
-<li><strong>Revenues</strong> are recognised when <em>measurable and available</em> — collectible within the current period or soon enough after to pay current liabilities. For property taxes, "available" means collected within 60 days after year-end.</li>
-<li><strong>Expenditures</strong> (not "expenses") are recognised when the liability is incurred. Exception: principal and interest on general long-term debt are recognised when <em>due</em>.</li>
-<li>Capital assets are <strong>expenditures</strong> when bought — they're not capitalised or depreciated in governmental funds.</li>
+<li><strong>Revenues</strong> are recognized when <em>measurable and available</em> — collectible within the current period or soon enough after to pay current liabilities. For property taxes, "available" means collected within 60 days after year-end.</li>
+<li><strong>Expenditures</strong> (not "expenses") are recognized when the liability is incurred. Exception: principal and interest on general long-term debt are recognized when <em>due</em>.</li>
+<li>Capital assets are <strong>expenditures</strong> when bought — they're not capitalized or depreciated in governmental funds.</li>
 <li>Long-term debt is not a fund liability. Bond proceeds are an <strong>other financing source</strong>.</li>
 </ul>
 
@@ -154,11 +154,11 @@ ${sources([FASB("230", "Statement of Cash Flows"), AICPA_BLUEPRINTS])}
 <div class="callout callout-example">
 <p><strong>1.</strong> A city's general fund buys a fire truck for $400,000 cash. In the general fund, the purchase is recorded as:<br>
 (A) a capital asset (B) an expenditure (C) an expense (D) a deferred outflow<br>
-<strong>Answer: B.</strong> Governmental funds record capital outlays as expenditures. The truck is capitalised and depreciated only in the government-wide statements.</p>
-<p><strong>2.</strong> Which fund accounts for resources that must be held intact, with only the earnings used to support the government's programmes?<br>
+<strong>Answer: B.</strong> Governmental funds record capital outlays as expenditures. The truck is capitalized and depreciated only in the government-wide statements.</p>
+<p><strong>2.</strong> Which fund accounts for resources that must be held intact, with only the earnings used to support the government's programs?<br>
 (A) Special revenue (B) Private-purpose trust (C) Permanent (D) Debt service<br>
-<strong>Answer: C.</strong> If the earnings benefit individuals or other organisations rather than the government's own programmes, it would be a private-purpose trust.</p>
-<p><strong>3.</strong> Property taxes levied for the current year are expected to be collected as follows: $900,000 during the year, $40,000 within 60 days after year-end and $60,000 later. How much property tax revenue does the general fund recognise this year?<br>
+<strong>Answer: C.</strong> If the earnings benefit individuals or other organizations rather than the government's own programs, it would be a private-purpose trust.</p>
+<p><strong>3.</strong> Property taxes levied for the current year are expected to be collected as follows: $900,000 during the year, $40,000 within 60 days after year-end and $60,000 later. How much property tax revenue does the general fund recognize this year?<br>
 (A) $900,000 (B) $940,000 (C) $1,000,000 (D) $960,000<br>
 <strong>Answer: B.</strong> Only amounts collected during the year or within 60 days after are "available". The remaining $60,000 is a deferred inflow of resources.</p>
 </div>
@@ -278,7 +278,7 @@ Dr Expenditures 12,300; Cr Vouchers payable 12,300 (record at the <em>actual</em
 <ul>
 <li>They are <strong>not</strong> expenditures and <strong>not</strong> liabilities — the goods haven't been received.</li>
 <li>Under GASB 54, encumbrances aren't a separate fund balance category. The amounts are included in restricted, committed or assigned fund balance, depending on the source of the constraint, and significant encumbrances are disclosed in the notes.</li>
-<li>If appropriations lapse at year-end but the government intends to honour the orders, they're typically re-appropriated in the next year's budget.</li>
+<li>If appropriations lapse at year-end but the government intends to honor the orders, they're typically re-appropriated in the next year's budget.</li>
 </ul>
 
 <h2>Budgetary comparison reporting</h2>
@@ -414,7 +414,7 @@ ${sources([AICPA_BLUEPRINTS, ["US SEC — Beginners' guide to financial statemen
 <ul>
 <li>A percentage says nothing about absolute size — 5% of a tiny base can be immaterial.</li>
 <li>Trend percentages are sensitive to the base year; a bad base year flatters everything after it.</li>
-<li>Comparisons across companies are distorted by different accounting policies (inventory methods, capitalisation choices) and by inflation.</li>
+<li>Comparisons across companies are distorted by different accounting policies (inventory methods, capitalization choices) and by inflation.</li>
 <li>Negative or zero base amounts make percentage changes meaningless.</li>
 </ul>
 

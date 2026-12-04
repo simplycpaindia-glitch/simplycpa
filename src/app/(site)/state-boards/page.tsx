@@ -101,7 +101,7 @@ export default function StateBoardsPage() {
           </table>
         </div>
         <p className="mt-2 text-xs text-ink-400">
-          &quot;SSN to apply&quot; and &quot;Residency&quot; are for the exam application; licence rules can differ. Scroll sideways on a phone to
+          &quot;SSN to apply&quot; and &quot;Residency&quot; are for the exam application; license rules can differ. Scroll sideways on a phone to
           see every column.
         </p>
 
@@ -183,7 +183,7 @@ export default function StateBoardsPage() {
               gives a starting estimate.
             </li>
             <li>
-              <strong>Decide whether you want the licence or only the exam.</strong> Check the pathway column and the board&apos;s
+              <strong>Decide whether you want the license or only the exam.</strong> Check the pathway column and the board&apos;s
               experience rules before you commit.
             </li>
             <li>

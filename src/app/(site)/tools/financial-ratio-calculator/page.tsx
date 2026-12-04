@@ -52,7 +52,7 @@ export default function Page() {
       <h2>Ratios on the CPA Exam</h2>
       <p>
         BAR tests ratio calculation and, more often, interpretation: what a change in a ratio says, or how a transaction affects it.
-        Practise by changing one input (pay off a current liability with cash, say) and predicting each ratio&apos;s direction before you
+        Practice by changing one input (pay off a current liability with cash, say) and predicting each ratio&apos;s direction before you
         look. Paying a current liability with cash, for example, raises a current ratio that started above 1.
       </p>
       <p>

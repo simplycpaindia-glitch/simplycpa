@@ -3,7 +3,7 @@ export type ThemeChoice = "system" | "light" | "dark";
 export const THEME_KEY = "simplycpa:theme";
 
 /**
- * Runs in <head> before first paint so the page never flashes the wrong colours.
+ * Runs in <head> before first paint so the page never flashes the wrong colors.
  * Sets <html data-theme="light|dark"> from the saved choice, else the device setting,
  * and keeps following the device while the choice is "system". Must stay dependency-free.
  */

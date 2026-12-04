@@ -102,7 +102,7 @@ ${sources([FASB("835-30", "Interest — Imputation of Interest"), AICPA_BLUEPRIN
       "LIFO: The newest costs go to cost of goods sold first; allowed under US GAAP but not under IFRS or Ind AS.",
       "Weighted average: Every unit carries the average cost of all units available.",
       "Rising prices: LIFO gives the highest cost of goods sold, the lowest profit and the lowest ending inventory.",
-      "Valuation: FIFO and average use lower of cost and net realisable value; LIFO and the retail method use lower of cost or market.",
+      "Valuation: FIFO and average use lower of cost and net realizable value; LIFO and the retail method use lower of cost or market.",
     ],
     content: `
 <h2>Why cost-flow assumptions exist</h2>
@@ -135,7 +135,7 @@ Available for sale: 400 units, $4,900. <strong>Sold: 250 units.</strong> Ending 
 
 <h2>Valuing inventory at the year end</h2>
 <ul>
-<li><strong>FIFO and weighted average</strong> → <em>lower of cost and net realisable value</em> (NRV = estimated selling price less costs to complete and sell).</li>
+<li><strong>FIFO and weighted average</strong> → <em>lower of cost and net realizable value</em> (NRV = estimated selling price less costs to complete and sell).</li>
 <li><strong>LIFO and the retail inventory method</strong> → <em>lower of cost or market</em>, where market is replacement cost, capped at NRV (ceiling) and floored at NRV less a normal profit margin.</li>
 </ul>
 
@@ -162,7 +162,7 @@ ${sources([FASB("330", "Inventory"), AICPA_BLUEPRINTS])}
     title: "Accrual vs Cash Basis Accounting: Differences and How to Convert",
     category: "Concepts Explained",
     excerpt:
-      "When revenue and expenses are recorded under each basis, why US GAAP requires accrual accounting, and a step-by-step conversion from cash basis to accrual basis — a favourite CPA Exam calculation.",
+      "When revenue and expenses are recorded under each basis, why US GAAP requires accrual accounting, and a step-by-step conversion from cash basis to accrual basis — a favorite CPA Exam calculation.",
     crux: [
       "Cash basis: Revenue when cash is received; expenses when cash is paid.",
       "Accrual basis: Revenue when earned; expenses when incurred — regardless of when cash moves. US GAAP requires it.",
@@ -182,7 +182,7 @@ ${sources([FASB("330", "Inventory"), AICPA_BLUEPRINTS])}
 <p>Accrual accounting shows the resources a business controls and the obligations it owes, and it reports performance in the period it actually happened. Receivables, payables, prepaid expenses, unearned revenue and depreciation all exist because of it. Financial statements prepared under US GAAP must use the accrual basis.</p>
 
 <h2>Converting cash basis to accrual basis</h2>
-<p>The exam's favourite version: you're given cash figures and opening and closing balances, and asked for accrual revenue or expenses.</p>
+<p>The exam's favorite version: you're given cash figures and opening and closing balances, and asked for accrual revenue or expenses.</p>
 <div class="callout callout-example">
 <p><strong>Revenue.</strong> Cash collected from customers $50,000; accounts receivable $8,000 at the start of the year and $12,000 at the end.<br>
 Accrual revenue = $50,000 + $12,000 − $8,000 = <strong>$54,000</strong>. (Receivables went up, so more was earned than collected.)</p>
@@ -376,7 +376,7 @@ ${sources([FASB("260", "Earnings per Share"), AICPA_BLUEPRINTS])}
 <p>For non-financial assets, fair value assumes the asset's <strong>highest and best use</strong> by market participants, even if the company uses it differently.</p>
 
 <h2>Principal market, most advantageous market, and the cost trap</h2>
-<p>Fair value is measured in the <strong>principal market</strong> — the one with the greatest volume of activity for the item. Only if there's no principal market do you use the <strong>most advantageous market</strong>: the one that maximises the net amount received.</p>
+<p>Fair value is measured in the <strong>principal market</strong> — the one with the greatest volume of activity for the item. Only if there's no principal market do you use the <strong>most advantageous market</strong>: the one that maximizes the net amount received.</p>
 <ul>
 <li><strong>Transaction costs</strong> (such as broker commissions) are used to <em>choose</em> the most advantageous market, but are <strong>not deducted</strong> from fair value.</li>
 <li><strong>Transport costs</strong> to get the asset to market <em>are</em> deducted from fair value.</li>
@@ -435,7 +435,7 @@ ${sources([FASB("820", "Fair Value Measurement"), AICPA_BLUEPRINTS])}
 <tr><td>NPV</td><td>Measures the value added in dollars; uses all cash flows and the time value of money</td><td>Needs a required rate; harder to explain than a percentage</td></tr>
 <tr><td>IRR</td><td>An intuitive percentage return</td><td>Assumes cash is reinvested at the IRR; can give multiple answers when cash flows change sign more than once; can rank projects wrongly</td></tr>
 <tr><td>Payback</td><td>Simple; a rough measure of liquidity risk</td><td>Ignores the time value of money (unless discounted payback is used) and anything after the payback date</td></tr>
-<tr><td>PI</td><td>Ranks projects when capital is rationed</td><td>Like IRR, a ratio can favour small projects</td></tr>
+<tr><td>PI</td><td>Ranks projects when capital is rationed</td><td>Like IRR, a ratio can favor small projects</td></tr>
 </tbody>
 </table>
 <p>NPV assumes cash flows are reinvested at the required rate, which is usually more realistic than the IRR's assumption. That's why, when two <strong>mutually exclusive</strong> projects rank differently under NPV and IRR, NPV is preferred.</p>
@@ -515,12 +515,12 @@ ${sources([PCAOB_STANDARDS, AICPA_BLUEPRINTS])}
   },
   {
     slug: "segregation-of-duties-explained",
-    title: "Segregation of Duties Explained: Authorisation, Custody and Recording",
+    title: "Segregation of Duties Explained: Authorization, Custody and Recording",
     category: "Auditing",
     excerpt:
       "Why no one person should control a transaction from start to finish, the three duties to keep apart, what it means in IT systems, and what small companies do when they can't separate them.",
     crux: [
-      "Core rule: Keep authorisation, custody of assets and record-keeping with different people.",
+      "Core rule: Keep authorization, custody of assets and record-keeping with different people.",
       "Why: So one person can't both commit and conceal an error or fraud.",
       "Reconciliation: Ideally a fourth person compares records with actual assets.",
       "IT: Separate developers from production, and system administrators from users who process transactions.",
@@ -532,8 +532,8 @@ ${sources([PCAOB_STANDARDS, AICPA_BLUEPRINTS])}
 
 <h2>The three duties to keep apart</h2>
 <ol>
-<li><strong>Authorisation</strong> — approving transactions (approving a purchase order, a credit limit or a pay rise).</li>
-<li><strong>Custody</strong> — handling the assets (cash, inventory, cheque signing, access to the warehouse).</li>
+<li><strong>Authorization</strong> — approving transactions (approving a purchase order, a credit limit or a pay rise).</li>
+<li><strong>Custody</strong> — handling the assets (cash, inventory, check signing, access to the warehouse).</li>
 <li><strong>Recording</strong> — keeping the books (posting journal entries, maintaining the ledger).</li>
 </ol>
 <p>A fourth function, <strong>reconciliation</strong> — comparing the records with the actual assets, such as a bank reconciliation or an inventory count — is strongest when done by someone independent of all three.</p>
@@ -587,7 +587,7 @@ ${sources([COSO_IC, AICPA_BLUEPRINTS])}
     crux: [
       "Fundamental qualities: FASB's framework names relevance and faithful representation as the two fundamental qualitative characteristics.",
       "Enhancing qualities: Comparability, verifiability, timeliness and understandability; cost is the pervasive constraint.",
-      "Matching: Expenses are recognised in the period of the revenue they help produce — the logic behind accruals and depreciation.",
+      "Matching: Expenses are recognized in the period of the revenue they help produce — the logic behind accruals and depreciation.",
       "Substance over form: Account for the economic reality, not just the legal form — expressed today through faithful representation.",
       "Conservatism: Not a qualitative characteristic in FASB's current framework — it conflicts with neutrality — though some rules still lean prudent.",
     ],
@@ -605,12 +605,12 @@ ${sources([COSO_IC, AICPA_BLUEPRINTS])}
 <h2>The famous principles, one by one</h2>
 <ul>
 <li><strong>Accrual basis</strong> — record effects in the period they occur, not when cash moves. See our <a href="/blog/accrual-vs-cash-basis-accounting">accrual vs cash basis</a> explainer.</li>
-<li><strong>Matching</strong> — recognise expenses in the same period as the revenue they help earn: cost of goods sold with the sale, depreciation over the asset's useful life, commissions with the related revenue. Modern standards get there through asset and liability definitions, but the matching logic is everywhere on the exam.</li>
+<li><strong>Matching</strong> — recognize expenses in the same period as the revenue they help earn: cost of goods sold with the sale, depreciation over the asset's useful life, commissions with the related revenue. Modern standards get there through asset and liability definitions, but the matching logic is everywhere on the exam.</li>
 <li><strong>Going concern</strong> — statements assume the entity will keep operating; management must evaluate whether there's substantial doubt about that within one year after the statements are issued (or available to be issued).</li>
-<li><strong>Historical cost</strong> — many assets are carried at what they cost, while others are measured at fair value; the framework recognises several measurement bases.</li>
+<li><strong>Historical cost</strong> — many assets are carried at what they cost, while others are measured at fair value; the framework recognizes several measurement bases.</li>
 <li><strong>Consistency</strong> — use the same methods from period to period; part of comparability. Changes need justification and disclosure.</li>
 <li><strong>Substance over form</strong> — report the economic reality of a transaction, not just its legal form. A lease that gives control of an asset is reported as a right-of-use asset and liability, even though the lessee doesn't own the asset. In FASB's framework this idea is part of faithful representation.</li>
-<li><strong>Conservatism (prudence)</strong> — "anticipate no profit, provide for all losses". FASB's 2010 framework deliberately <strong>left conservatism out</strong> of the qualitative characteristics, because building in a downward bias conflicts with <strong>neutrality</strong>. Some individual rules still treat gains and losses differently — for example, inventory write-downs and loss contingencies are recognised while gain contingencies aren't — but conservatism is no longer a framework-level principle.</li>
+<li><strong>Conservatism (prudence)</strong> — "anticipate no profit, provide for all losses". FASB's 2010 framework deliberately <strong>left conservatism out</strong> of the qualitative characteristics, because building in a downward bias conflicts with <strong>neutrality</strong>. Some individual rules still treat gains and losses differently — for example, inventory write-downs and loss contingencies are recognized while gain contingencies aren't — but conservatism is no longer a framework-level principle.</li>
 </ul>
 
 <h2>Practice MCQs</h2>

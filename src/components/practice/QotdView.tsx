@@ -24,7 +24,7 @@ export async function QotdView({ date }: { date: string }) {
       <p className="mt-2 text-sm text-ink-400">
         {isToday
           ? "One CPA question a day, with the explanation as soon as you answer."
-          : "From the archive. A good way to keep practising."}
+          : "From the archive. A good way to keep practicing."}
       </p>
 
       <div className="mt-8">

@@ -11,7 +11,7 @@ export const farTermsG: GlossaryTerm[] = [
       "When a company has a firm, noncancelable commitment to buy goods at a fixed price and the market price falls below that price, it recognizes the loss and a liability at the balance sheet date, before the goods are received.",
     takeaways: [
       "If the market price later recovers, a gain is recognized up to the amount of the loss previously recorded.",
-      "Commitments that can be cancelled without penalty don't give rise to a loss.",
+      "Commitments that can be canceled without penalty don't give rise to a loss.",
       "Material commitments are disclosed even when no loss is recognized.",
     ],
     example: "A commitment to buy goods for $500,000 when their market price at year-end is $440,000: recognize a $60,000 loss and liability.",
@@ -269,7 +269,7 @@ export const audTermsG: GlossaryTerm[] = [
     section: "aud",
     topic: "understanding-the-entity-and-internal-control",
     definition:
-      "A compensating control reduces the risk left by a deficiency in another control, such as an owner reviewing all bank statements and cancelled checks in a small business that can't fully segregate duties.",
+      "A compensating control reduces the risk left by a deficiency in another control, such as an owner reviewing all bank statements and canceled checks in a small business that can't fully segregate duties.",
     takeaways: [
       "The auditor must test it before relying on it.",
       "It can reduce the severity of a deficiency, but doesn't remove the deficiency itself.",

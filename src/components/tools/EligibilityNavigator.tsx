@@ -74,7 +74,7 @@ export function EligibilityNavigator({ boardsChecked }: { boardsChecked: string 
         <label className="flex flex-col gap-1.5 text-sm font-medium text-ink-950">
           What do you want?
           <select className={select} value={goal} onChange={(e) => setGoal(e.target.value as Goal)}>
-            <option value="licence">The full CPA licence</option>
+            <option value="licence">The full CPA license</option>
             <option value="exam">To pass the exam first and decide later</option>
           </select>
         </label>
@@ -93,7 +93,7 @@ export function EligibilityNavigator({ boardsChecked }: { boardsChecked: string 
               some let you sit shortly before you graduate.
             </p>
             <p>
-              For the licence, most boards now offer two routes: 150 hours plus one year of experience, or a bachelor&apos;s degree
+              For the license, most boards now offer two routes: 150 hours plus one year of experience, or a bachelor&apos;s degree
               (120 hours) plus two years. Check which routes your state has, and from when, in our tracker.
             </p>
             <Links links={[["120 vs 150 by state", "/cpa-licensure-pathways"], ["How the exam works", "/start-here"]]} />
@@ -135,13 +135,13 @@ export function EligibilityNavigator({ boardsChecked }: { boardsChecked: string 
                 <p>
                   A three-year degree on its own is usually short of the 120 hours that most boards require to sit the exam. You have
                   two routes: apply to a board whose rule is written around accounting and business hours rather than total hours, or
-                  add credits (an M.Com, an MBA or recognised bridge courses) to reach 120.
+                  add credits (an M.Com, an MBA or recognized bridge courses) to reach 120.
                 </p>
               )}
               {hours >= 120 && hours < 150 && (
                 <p>
                   Around 120 hours is enough to sit the exam at most boards, provided the accounting and business course requirements
-                  are met. For the licence, look at boards with the newer route: a bachelor&apos;s degree plus two years of experience.
+                  are met. For the license, look at boards with the newer route: a bachelor&apos;s degree plus two years of experience.
                 </p>
               )}
               {hours >= 150 && (
@@ -165,7 +165,7 @@ export function EligibilityNavigator({ boardsChecked }: { boardsChecked: string 
               )}
               {goal === "licence" ? (
                 <p>
-                  <strong>For the licence</strong> you also need experience verified by a licensed CPA (one year on the 150-hour route,
+                  <strong>For the license</strong> you also need experience verified by a licensed CPA (one year on the 150-hour route,
                   two on the 120-hour route at boards that offer it), and many boards require an ethics exam. Ask early how you would
                   get experience verified if you work in India.
                 </p>
@@ -179,7 +179,7 @@ export function EligibilityNavigator({ boardsChecked }: { boardsChecked: string 
 
             <Panel title="Boards to look at first">
               <p className="text-sm text-ink-400">
-                Summarised from each board&apos;s page on nasba.org, checked {formatIsoDate(`${boardsChecked}-01`).replace(/^1 /, "")}. Read the board&apos;s own page before you
+                Summarized from each board&apos;s page on nasba.org, checked {formatIsoDate(`${boardsChecked}-01`).replace(/^1 /, "")}. Read the board&apos;s own page before you
                 apply; rules change.
               </p>
               <div className="overflow-x-auto">

@@ -83,7 +83,7 @@ export const regBankC: McqBank = {
         { label: "A", text: "To petition the Tax Court immediately", isCorrect: false, rationale: "Tax Court jurisdiction generally follows the 90-day letter (statutory notice of deficiency)." },
         { label: "B", text: "To request a conference with the IRS Independent Office of Appeals", isCorrect: true, rationale: "Correct — the 30-day letter lets the taxpayer protest and go to Appeals." },
         { label: "C", text: "To file a refund suit in district court", isCorrect: false, rationale: "A refund suit requires paying the tax and filing a refund claim first." },
-        { label: "D", text: "To have the deficiency cancelled automatically if no response is sent", isCorrect: false, rationale: "If the taxpayer does not respond, the IRS issues a statutory notice of deficiency." },
+        { label: "D", text: "To have the deficiency canceled automatically if no response is sent", isCorrect: false, rationale: "If the taxpayer does not respond, the IRS issues a statutory notice of deficiency." },
       ],
       explanation: "The 30-day letter proposes adjustments and explains the taxpayer's appeal rights. The taxpayer can agree, or file a protest and request an Appeals conference. If the matter is not resolved, the IRS issues the 90-day letter, which opens the way to Tax Court.",
       difficulty: "EASY",

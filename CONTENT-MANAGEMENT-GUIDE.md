@@ -54,6 +54,7 @@ Add it to the relevant `src/lib/tbs/data/*.ts` file and run `npm run test:tbs`.
 ```
 npm run mcq:validate     # question bank structure
 npm run content:check    # abbreviations are introduced before use
+npm run content:spelling # US spelling only (practice, license, center, -ize)
 npm run test:tbs         # simulations
 npm run test:glossary    # glossary
 npm run test:trackers    # pass rates, score dates, pathways

@@ -12,7 +12,7 @@ export const SITE_TAGLINE = "The Free US CPA Study Library";
 /** Public contact address (shown on /contact and in structured data). */
 export const CONTACT_EMAIL = "simplycpa.india@gmail.com";
 
-/** Brand colours (mirrors globals.css) for places CSS variables can't reach, like generated images. */
+/** Brand colors (mirrors globals.css) for places CSS variables can't reach, like generated images. */
 export const BRAND = {
   ink: "#05070d",
   paper: "#fbfaf7",

@@ -9,7 +9,7 @@ const tools = [
   { icon: Calculator, name: "Fee Estimator", body: "The full cost, from sourced and dated fees.", href: "/fees" },
   { icon: ListChecks, name: "Study Planner", body: "A week-by-week plan to your exam date.", href: "/study-planner" },
   { icon: Timer, name: "Exam Countdown", body: "Days left, and when your score is due.", href: "/tools/cpa-exam-countdown" },
-  { icon: CalendarClock, name: "Score Release Finder", body: "The AICPA's target date for any test date.", href: "/cpa-score-release-dates" },
+  { icon: CalendarClock, name: "Score Release Dates", body: "The AICPA's target date for any test date.", href: "/cpa-score-release-dates" },
 ];
 
 export function ToolsBand() {

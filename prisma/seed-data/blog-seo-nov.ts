@@ -49,15 +49,15 @@ export const seoPostsNov: BlogSeed[] = [
 <ul>
 <li><strong>FAR</strong> is the section most candidates find hardest. It is the broadest: conceptual framework, financial statements, revenue, leases, bonds, pensions, deferred tax, consolidations and governmental and not-for-profit accounting, with a lot of calculation.</li>
 <li><strong>BAR</strong> has a similar pass rate because it goes deeper into the hardest FAR areas (business combinations, derivatives, leases from the lessor side, governmental accounting) and adds cost accounting and data analysis.</li>
-<li><strong>AUD</strong> is less about calculation and more about judgement and wording. Many candidates, especially those without audit experience, find the answer choices frustratingly close.</li>
-<li><strong>REG</strong> is large but rule-based: individual, corporate and partnership tax, plus business law and ethics. Steady memorisation and practice usually pays off.</li>
+<li><strong>AUD</strong> is less about calculation and more about judgment and wording. Many candidates, especially those without audit experience, find the answer choices frustratingly close.</li>
+<li><strong>REG</strong> is large but rule-based: individual, corporate and partnership tax, plus business law and ethics. Steady memorization and practice usually pays off.</li>
 </ul>
 
 <h2>Why the CPA exam feels hard</h2>
 <ol>
 <li><strong>Breadth.</strong> Four sections of four hours each, and each section covers an undergraduate course or more of material.</li>
 <li><strong>Application, not recall.</strong> Most questions describe a situation and ask what follows from it. Knowing the definition is not enough.</li>
-<li><strong>Simulations.</strong> Task-based simulations make up half the score in most sections (40% in ISC). They give you exhibits such as emails, invoices and trial balances and ask you to complete a task. Candidates who only practise MCQs often struggle here.</li>
+<li><strong>Simulations.</strong> Task-based simulations make up half the score in most sections (40% in ISC). They give you exhibits such as emails, invoices and trial balances and ask you to complete a task. Candidates who only practice MCQs often struggle here.</li>
 <li><strong>Time pressure.</strong> Five testlets in four hours, with no going back once a testlet is submitted.</li>
 <li><strong>The 30-month window.</strong> Most boards give you 30 months from your first passed section to pass the rest. Life, work and retakes eat into it. See <a href="/blog/cpa-exam-30-month-rule-explained">the 30-month rule explained</a>.</li>
 <li><strong>Studying alongside a job.</strong> Most candidates work full time. Consistency matters more than intelligence.</li>
@@ -69,7 +69,7 @@ export const seoPostsNov: BlogSeed[] = [
 <li><strong>Review every wrong answer:</strong> write down why the right answer is right and why yours was wrong. This is where most of the learning happens. Our guide on <a href="/blog/how-to-review-cpa-mcqs-wrong-answers">reviewing wrong MCQ answers</a> shows a method.</li>
 <li><strong>Simulations every week,</strong> not only in the final fortnight. Try our <a href="/free-cpa-simulators">free CPA simulators</a>.</li>
 <li><strong>Short daily revision</strong> of earlier topics so they don't fade. Our <a href="/quick-sheets">quick sheets</a> are built for this.</li>
-<li><strong>A timed mock before the exam,</strong> under real conditions, to practise pacing. Use the <a href="/mock-exam">free full mock exams</a>.</li>
+<li><strong>A timed mock before the exam,</strong> under real conditions, to practice pacing. Use the <a href="/mock-exam">free full mock exams</a>.</li>
 </ul>
 
 <h2>Is it harder for Indian candidates?</h2>
@@ -123,7 +123,7 @@ ${sources([
 </ol>
 
 <h2>Does it apply to candidates testing from India?</h2>
-<p>Yes. The rule belongs to your state board, not to where you sit the exam, so it applies in exactly the same way at Prometric centres in India.</p>
+<p>Yes. The rule belongs to your state board, not to where you sit the exam, so it applies in exactly the same way at Prometric centers in India.</p>
 
 ${sources([
   ["NASBA: CPA Examination", NASBA_EXAM],
@@ -138,7 +138,7 @@ ${sources([
     excerpt:
       "The NTS is the document that lets you book a Prometric seat. How you get one, how long it stays valid, what happens if it expires, and the mistakes that cost candidates money.",
     crux: [
-      "What it is: Your authorisation to book a CPA exam appointment for the sections you've paid for.",
+      "What it is: Your authorization to book a CPA exam appointment for the sections you've paid for.",
       "How you get it: Apply to your state board (usually via NASBA), get approved, pay the section fees, then the NTS is issued.",
       "How long it lasts: It varies by board; commonly around six months, and some boards allow longer.",
       "If it expires: The fees for unsat sections are generally lost and you must reapply and pay again.",
@@ -148,7 +148,7 @@ ${sources([
 <p>Once your state board accepts that you're eligible, you can't simply book an exam. You first need a <strong>Notice to Schedule (NTS)</strong>. This guide explains what it is and how to avoid the most expensive mistake candidates make with it.</p>
 
 <h2>What is an NTS?</h2>
-<p>An NTS is the official notice that you are authorised to schedule specific CPA exam sections. It lists the sections you've paid for and carries the details you need to book with Prometric, the company that runs the test centres. Without a valid NTS for a section, you can't book it.</p>
+<p>An NTS is the official notice that you are authorized to schedule specific CPA exam sections. It lists the sections you've paid for and carries the details you need to book with Prometric, the company that runs the test centers. Without a valid NTS for a section, you can't book it.</p>
 
 <h2>How you get one: the usual sequence</h2>
 <ol>
@@ -174,7 +174,7 @@ ${sources([
 <h2>Five practical tips</h2>
 <ol>
 <li><strong>Pay for one or two sections at a time,</strong> not all four, unless you are sure you'll sit all of them before expiry.</li>
-<li><strong>Book early.</strong> Popular centres and weekend slots in Indian cities fill up, especially near quarter-ends.</li>
+<li><strong>Book early.</strong> Popular centers and weekend slots in Indian cities fill up, especially near quarter-ends.</li>
 <li><strong>Remember the Discipline windows.</strong> BAR, ISC and TCP can only be sat in January, April, July or October, so the NTS must cover one of those months.</li>
 <li><strong>Keep your name identical</strong> on the NTS and your passport. A mismatch can mean being turned away on exam day.</li>
 <li><strong>Know the rescheduling rules.</strong> Prometric's reschedule and cancellation fees depend on how close to the appointment you change it.</li>
@@ -220,7 +220,7 @@ ${sources([
 <li><strong>Get an evaluation first.</strong> Find out exactly which accounting and business credits you're missing before paying for any course.</li>
 <li><strong>Take the missing courses</strong> through an accredited college or university. Many offer online, credit-bearing accounting courses.</li>
 <li><strong>Consider a master's in accounting</strong> if you need many credits; it can cover both the accounting credits and the extra hours.</li>
-<li><strong>Check the board accepts the provider.</strong> Not all online courses count as college credit. Ask before you enrol.</li>
+<li><strong>Check the board accepts the provider.</strong> Not all online courses count as college credit. Ask before you enroll.</li>
 </ol>
 
 <h2>Will it be harder to pass without an accounting degree?</h2>
@@ -266,7 +266,7 @@ ${sources([
 <li><strong>12 July 2027:</strong> testing resumes on the new platform, with changes to the user interface.</li>
 <li><strong>13 July 2027:</strong> the last score release on the old schedule, for Core exam files received by 30 June 2027.</li>
 </ul>
-<p>The AICPA gives better accessibility, a faster processing cycle and a more modern experience as the reasons. Once the new interface is published, practise with the AICPA's sample tests so the screens are familiar.</p>
+<p>The AICPA gives better accessibility, a faster processing cycle and a more modern experience as the reasons. Once the new interface is published, practice with the AICPA's sample tests so the screens are familiar.</p>
 
 <h2>3. Slower score releases for a year</h2>
 <p>Because a new interface can change how questions perform, the AICPA needs to recalibrate questions using responses from the new platform. For 12 months after launch, Core sections get one score release per testing window. For example, Core exams taken between 12 July and 30 September 2027 have a target release of 19 October 2027. See <a href="/pulse/cpa-exam-july-2027-new-platform-blackout">the full schedule</a>.</p>
@@ -274,7 +274,7 @@ ${sources([
 
 <h2>4. More 120-hour licensure pathways</h2>
 <p>Most jurisdictions have passed laws allowing licensure with a bachelor's degree (usually 120 semester hours) plus two years of experience, as an alternative to 150 hours plus one year. According to NASBA's list, New York's pathway took effect on 21 November 2026, Arizona's on 31 December 2026, and California, Colorado, Illinois and Indiana's on 1 January 2027. Track every state on our <a href="/cpa-licensure-pathways">120 vs 150 by state</a> page.</p>
-<p>The exam itself is the same whichever pathway you use, and the pathway concerns the licence, not exam eligibility.</p>
+<p>The exam itself is the same whichever pathway you use, and the pathway concerns the license, not exam eligibility.</p>
 
 <h2>5. Auditing standards becoming testable</h2>
 <p>New auditing and quality control standards take effect in late 2026, including the PCAOB's QC 1000. New standards generally become eligible for testing in the exam some months after their effective date, under the AICPA's policy on new pronouncements. See <a href="/blog/pcaob-qc-1000-quality-control-explained">QC 1000 explained</a>.</p>
@@ -341,7 +341,7 @@ ${sources([
 <p>On 2 November 2026 the SEC issued an order (Release No. 34-106791) approving targeted amendments to QC 1000 and related rules and forms, following a PCAOB proposal responding to implementation questions. Read the order on the SEC's site for the detail of each amendment.</p>
 
 <h2>How it is tested on the CPA exam</h2>
-<p>Quality control appears in AUD's first area (ethics, professional responsibilities and general principles). Expect questions on the risk-based approach, the components, and the difference between firm-level quality management and engagement-level quality review. New standards become testable some time after their effective date, so check the AICPA's policy on new pronouncements for your exam date. Practise with our <a href="/cpa/aud">AUD topics</a> and <a href="/cpa/aud/simulations">AUD simulations</a>.</p>
+<p>Quality control appears in AUD's first area (ethics, professional responsibilities and general principles). Expect questions on the risk-based approach, the components, and the difference between firm-level quality management and engagement-level quality review. New standards become testable some time after their effective date, so check the AICPA's policy on new pronouncements for your exam date. Practice with our <a href="/cpa/aud">AUD topics</a> and <a href="/cpa/aud/simulations">AUD simulations</a>.</p>
 
 ${sources([
   ["SEC: Order granting approval of amendments to QC 1000 (Release No. 34-106791, 2 November 2026)", "https://www.sec.gov/files/rules/pcaob/2026/34-106791.pdf"],

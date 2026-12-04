@@ -61,7 +61,7 @@ export default function HomePage() {
     <>
       <JsonLd data={siteJsonLd} />
       {/* Kept short on purpose: the hero's tabs reach everything else (Question of the Day,
-          Study Wall, mock exams, start-here guide) in one click. */}
+          mock exams, start-here guide) in one click. */}
       <Hero />
       <SubjectGrid />
       <FreeSimulators />

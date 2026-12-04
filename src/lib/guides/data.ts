@@ -6,7 +6,7 @@ const CHECKED = "2026-11-17";
 
 const AICPA_BLUEPRINTS = { label: "AICPA & CIMA — CPA Exam Blueprints", url: "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam" };
 const AICPA_PASS = { label: "AICPA & CIMA — CPA Exam scoring and pass rates", url: "https://www.aicpa-cima.com/resources/article/learn-more-about-cpa-exam-scoring-and-pass-rates" };
-const NASBA_LICENCE = { label: "NASBA — How to get a CPA licence", url: "https://nasba.org/licensure/gettingacpalicense/howtogetlicensed/" };
+const NASBA_LICENCE = { label: "NASBA — How to get a CPA license", url: "https://nasba.org/licensure/gettingacpalicense/howtogetlicensed/" };
 const NASBA_PATHWAYS = { label: "NASBA — New CPA licensure pathways", url: "https://nasba.org/pathways/" };
 const NASBA_INDIA = { label: "NASBA — CPA Exam in India", url: INDIA_TEST_CITIES_SOURCE };
 const NIES = { label: "NASBA International Evaluation Services (NIES)", url: "https://nasba.org/products/nasbainternationalevaluationservices/" };
@@ -26,7 +26,7 @@ export const GUIDES: Guide[] = [
     short: "CPA eligibility for Indian students",
     title: "US CPA Eligibility for Indian Students (2026): B.Com, M.Com, CA",
     description:
-      "Can you sit the US CPA Exam after B.Com, M.Com or CA? How 120 and 150 credit hours work, how Indian degrees are evaluated, and the new 120-hour licence route.",
+      "Can you sit the US CPA Exam after B.Com, M.Com or CA? How 120 and 150 credit hours work, how Indian degrees are evaluated, and the new 120-hour license route.",
     eyebrow: "Eligibility",
     h1: "US CPA eligibility for Indian students",
     intro:
@@ -34,24 +34,24 @@ export const GUIDES: Guide[] = [
     checked: CHECKED,
     keyPoints: [
       "To sit the exam: most state boards want about 120 evaluated US semester hours, usually with set amounts of accounting and business credit.",
-      "For the licence: the traditional route is 150 hours plus one year of experience. A growing number of states also accept 120 hours plus two years — see the [state-by-state tracker](/cpa-licensure-pathways).",
+      "For the license: the traditional route is 150 hours plus one year of experience. A growing number of states also accept 120 hours plus two years — see the [state-by-state tracker](/cpa-licensure-pathways).",
       "B.Com: a three-year B.Com is often evaluated below 120 hours on its own. An M.Com, CA or CMA coursework, or extra credits usually close the gap.",
       "CA: Indian CA candidates often reach the hours they need when CA study is evaluated alongside the degree, but evaluation rules differ by agency and board.",
       "Nothing is final until an approved agency evaluates your documents. Try our [eligibility navigator](/tools/cpa-eligibility-navigator) first.",
     ],
     body: [
-      { type: "h2", text: "Two thresholds: sitting for the exam and getting the licence" },
+      { type: "h2", text: "Two thresholds: sitting for the exam and getting the license" },
       {
         type: "p",
-        text: "Exam eligibility and licensure are separate. Each US state board sets the education you need to sit the exam (commonly 120 semester hours) and, separately, what you need for a licence. Many candidates qualify to sit long before they qualify to be licensed.",
+        text: "Exam eligibility and licensure are separate. Each US state board sets the education you need to sit the exam (commonly 120 semester hours) and, separately, what you need for a license. Many candidates qualify to sit long before they qualify to be licensed.",
       },
       {
         type: "table",
         head: ["Stage", "Typical education", "Typical experience"],
         rows: [
           ["Sit the CPA Exam", "About 120 semester hours, with accounting and business credits", "None"],
-          ["Licence — traditional route", "150 semester hours", "About one year, verified by a licensed CPA"],
-          ["Licence — new pathway (where adopted)", "120 semester hours (a bachelor's degree)", "About two years"],
+          ["License — traditional route", "150 semester hours", "About one year, verified by a licensed CPA"],
+          ["License — new pathway (where adopted)", "120 semester hours (a bachelor's degree)", "About two years"],
         ],
         caption: "The details vary by board. Always check your chosen board's current rules.",
       },
@@ -66,7 +66,7 @@ export const GUIDES: Guide[] = [
           "B.Com (three years): often evaluated below 120 hours by itself, so many graduates add an M.Com or additional credits.",
           "B.Com + M.Com: commonly enough to sit, and sometimes enough for 150 hours, depending on the agency and courses.",
           "CA (Inter or Final) with a degree: CA coursework may add credit, but treatment differs between agencies and boards.",
-          "Distance or online degrees: generally acceptable if the university is recognised, but check with the agency first.",
+          "Distance or online degrees: generally acceptable if the university is recognized, but check with the agency first.",
         ],
       },
       { type: "h2", text: "Choosing a state board" },
@@ -87,9 +87,9 @@ export const GUIDES: Guide[] = [
     ],
     faqs: [
       { q: "Can I do US CPA after B.Com in India?", a: "Yes, but a three-year B.Com is often evaluated below the 120 hours most boards require to sit. Many candidates add an M.Com, CA coursework or extra credits. An evaluation confirms your position." },
-      { q: "Is M.Com enough for US CPA eligibility?", a: "B.Com plus M.Com commonly meets the 120-hour requirement to sit the exam, and in some evaluations reaches 150 hours for the licence. It depends on the courses and the agency." },
+      { q: "Is M.Com enough for US CPA eligibility?", a: "B.Com plus M.Com commonly meets the 120-hour requirement to sit the exam, and in some evaluations reaches 150 hours for the license. It depends on the courses and the agency." },
       { q: "Can a CA student take the US CPA Exam?", a: "Often yes, once CA coursework and the degree are evaluated together. See [US CPA eligibility for CA students](/blog/us-cpa-eligibility-for-indian-ca-students) for the details." },
-      { q: "Do I need 150 credits for the CPA?", a: "Not always. Most boards let you sit with about 120, and many states now offer a licence route with 120 hours plus two years of experience. Check the [licensure pathways tracker](/cpa-licensure-pathways)." },
+      { q: "Do I need 150 credits for the CPA?", a: "Not always. Most boards let you sit with about 120, and many states now offer a license route with 120 hours plus two years of experience. Check the [licensure pathways tracker](/cpa-licensure-pathways)." },
       { q: "Do I have to live in the US state I apply to?", a: "No. Residency is generally not required to apply through a board, which is why Indian candidates choose the board whose rules suit them." },
     ],
     sources: [NASBA_LICENCE, NASBA_PATHWAYS, NIES, NASBA_INDIA],
@@ -116,7 +116,7 @@ export const GUIDES: Guide[] = [
       `USA: the median annual wage for accountants and auditors was $${BLS_MEDIAN.toLocaleString("en-US")} in May 2025 (${usdToInrText(BLS_MEDIAN)}), per the US Bureau of Labor Statistics.`,
       `Range: the lowest 10% earned less than $${BLS_P10.toLocaleString("en-US")} and the highest 10% more than $${BLS_P90.toLocaleString("en-US")}.`,
       "India: there is no government or regulator survey of US CPA salaries in India. Any single number is an estimate from job sites or training providers.",
-      "What drives pay in India: the employer type (Big 4, mid-tier, captive centre), US-facing work, licence status and years of experience.",
+      "What drives pay in India: the employer type (Big 4, mid-tier, captive center), US-facing work, license status and years of experience.",
     ],
     body: [
       { type: "h2", text: "Official US data" },
@@ -137,15 +137,15 @@ export const GUIDES: Guide[] = [
       { type: "h2", text: "Why we do not publish a single India figure" },
       {
         type: "p",
-        text: "In India, US CPAs work in Big 4 delivery centres, mid-sized firms serving US clients, global capability centres of US companies and outsourcing providers. Pay varies widely across these, and there is no official dataset. Figures you see online are estimates, and they often contradict each other.",
+        text: "In India, US CPAs work in Big 4 delivery centers, mid-sized firms serving US clients, global capability centers of US companies and outsourcing providers. Pay varies widely across these, and there is no official dataset. Figures you see online are estimates, and they often contradict each other.",
       },
       { type: "h2", text: "What actually moves your pay" },
       {
         type: "list",
         items: [
-          "Employer type: US-facing audit and advisory teams and captive centres of US companies usually pay more than general outsourcing roles.",
-          "Licence, not just passed sections: a licensed CPA can sign off work and often moves faster up the ladder.",
-          "Specialisation: technical accounting, US tax, IT audit and SOC reporting command premiums.",
+          "Employer type: US-facing audit and advisory teams and captive centers of US companies usually pay more than general outsourcing roles.",
+          "License, not just passed sections: a licensed CPA can sign off work and often moves faster up the ladder.",
+          "Specialization: technical accounting, US tax, IT audit and SOC reporting command premiums.",
           "Experience: pay rises with years of relevant US GAAP, GAAS or US tax experience.",
           "Mobility: transfers to the US or the Middle East change the picture entirely — see [US CPA jobs in the USA](/us-cpa-jobs-in-usa-for-indians).",
         ],
@@ -157,9 +157,9 @@ export const GUIDES: Guide[] = [
       },
     ],
     faqs: [
-      { q: "What is the salary of a US CPA in India?", a: "There is no official survey. Pay depends on employer type, role, licence status and experience. We explain the drivers in [US CPA salary in India: roles and career paths](/blog/us-cpa-salary-in-india-roles-experience)." },
+      { q: "What is the salary of a US CPA in India?", a: "There is no official survey. Pay depends on employer type, role, license status and experience. We explain the drivers in [US CPA salary in India: roles and career paths](/blog/us-cpa-salary-in-india-roles-experience)." },
       { q: "What do accountants earn in the USA?", a: `The median annual wage for accountants and auditors was $${BLS_MEDIAN.toLocaleString("en-US")} in May 2025, according to the US Bureau of Labor Statistics.` },
-      { q: "Does a CPA licence increase salary?", a: "The BLS says becoming a licensed CPA may improve job prospects. In practice, a licence also allows you to sign off on certain work, which supports promotion." },
+      { q: "Does a CPA license increase salary?", a: "The BLS says becoming a licensed CPA may improve job prospects. In practice, a license also allows you to sign off on certain work, which supports promotion." },
       { q: "Is US CPA salary higher than CA salary in India?", a: "It depends on the role. CPAs are typically paid more in US-facing roles; CAs in Indian statutory, tax and regulatory work. Many professionals hold both. See [CA vs CPA](/ca-vs-cpa)." },
     ],
     sources: [BLS],
@@ -183,7 +183,7 @@ export const GUIDES: Guide[] = [
     checked: CHECKED,
     keyPoints: [
       "CA (India) is awarded by ICAI and is the standard credential for Indian audit, tax and company law work.",
-      "CPA (USA) is a licence issued by a US state board after passing the Uniform CPA Exam set by the AICPA, and is the credential for US GAAP, US auditing and US tax work.",
+      "CPA (USA) is a license issued by a US state board after passing the Uniform CPA Exam set by the AICPA, and is the credential for US GAAP, US auditing and US tax work.",
       "The CPA Exam is four sections: three Core (FAR, AUD, REG) and one Discipline (BAR, ISC or TCP).",
       "Many Indian professionals hold both: CA for Indian work, CPA for US-facing roles.",
     ],
@@ -195,8 +195,8 @@ export const GUIDES: Guide[] = [
         rows: [
           ["Awarded by", "Institute of Chartered Accountants of India (ICAI)", "A US state board of accountancy, after the AICPA's Uniform CPA Exam"],
           ["Exams", "Foundation, Intermediate and Final levels", "Four sections: FAR, AUD, REG and one of BAR, ISC or TCP"],
-          ["Where you can sit", "India", `Prometric centres in ${INDIA_TEST_CITIES.length} Indian cities, the US and other countries`],
-          ["Practical experience", "Articleship (practical training) under a practising CA", "Usually one or two years, depending on the licensure route, verified by a CPA"],
+          ["Where you can sit", "India", `Prometric centers in ${INDIA_TEST_CITIES.length} Indian cities, the US and other countries`],
+          ["Practical experience", "Articleship (practical training) under a practicing CA", "Usually one or two years, depending on the licensure route, verified by a CPA"],
           ["Core technical content", "Ind AS, Indian tax, Indian company law", "US GAAP, US auditing standards, US federal tax and business law"],
           ["Best for", "Indian statutory audit, tax and compliance", "US-facing audit, reporting, tax and advisory"],
         ],
@@ -212,7 +212,7 @@ export const GUIDES: Guide[] = [
         items: [
           "Your work, or target work, involves US clients, US subsidiaries or Big 4 US-facing teams.",
           "You want to work in the US, or in markets that value US credentials.",
-          "You want to specialise in US GAAP reporting, SOX controls, US tax or IT audit.",
+          "You want to specialize in US GAAP reporting, SOX controls, US tax or IT audit.",
         ],
       },
       {
@@ -250,7 +250,7 @@ export const GUIDES: Guide[] = [
       "Pace: at 15 hours a week, that is about 7–9 months of study, before revision and gaps between sections.",
       "Credit window: most boards give you 30 months from passing your first section to pass the rest.",
       "Disciplines (BAR, ISC, TCP) are tested only in set windows each quarter, which can add waiting time.",
-      "Before and after: allow time for credential evaluation before you apply, and for experience and an ethics exam (if required) before the licence.",
+      "Before and after: allow time for credential evaluation before you apply, and for experience and an ethics exam (if required) before the license.",
     ],
     body: [
       { type: "h2", text: "Study hours by section" },
@@ -274,7 +274,7 @@ export const GUIDES: Guide[] = [
           { title: "Evaluation and application (1–3 months)", body: "Credential evaluation, board application and your Notice to Schedule." },
           { title: "First section (2–3 months)", body: "Many start with FAR. Use the [section order planner](/tools/cpa-section-order) to choose." },
           { title: "Remaining sections (6–12 months)", body: "Keep gaps short so early passes do not expire under your board's credit window." },
-          { title: "Licence (after passing)", body: "Complete the experience requirement and any ethics exam your board requires." },
+          { title: "License (after passing)", body: "Complete the experience requirement and any ethics exam your board requires." },
         ],
       },
       {
@@ -287,7 +287,7 @@ export const GUIDES: Guide[] = [
       { q: "Can I finish the US CPA in 6 months?", a: "Some full-time candidates pass all four sections in about six months, but most people working full-time take 12 to 18 months." },
       { q: "How long is the CPA credit window?", a: "Most boards now give 30 months from the date you pass your first section to pass the remaining sections. Check your board's rule." },
       { q: "How many hours should I study for the CPA?", a: "Plan for roughly 400–550 hours in total, more for FAR and BAR, less for TCP if you have just passed REG." },
-      { q: "How long after passing do I get my CPA licence?", a: "It depends on your board's experience requirement (often one or two years) and any ethics exam, plus processing time." },
+      { q: "How long after passing do I get my CPA license?", a: "It depends on your board's experience requirement (often one or two years) and any ethics exam, plus processing time." },
     ],
     sources: [AICPA_BLUEPRINTS, NASBA_LICENCE, { label: "AICPA & CIMA — CPA Exam score release timeline", url: "https://www.aicpa-cima.com/resources/article/find-out-when-youll-get-your-cpa-exam-score" }],
     related: [
@@ -388,7 +388,7 @@ export const GUIDES: Guide[] = [
           "There are 65,000 new H-1B visas or statuses a year (up to 6,800 reserved for Chile and Singapore), plus 20,000 for people with a US master's degree or higher.",
           "Employers register candidates in March. For fiscal year 2027 the registration fee was $215, and USCIS has since said both caps were reached.",
           "Initial stay is up to three years, extendable to six years in total.",
-          "Universities, their affiliated nonprofits and some research organisations are exempt from the cap.",
+          "Universities, their affiliated nonprofits and some research organizations are exempt from the cap.",
         ],
       },
       {
@@ -410,17 +410,17 @@ export const GUIDES: Guide[] = [
       { type: "h2", text: "Route 2: an intracompany transfer (L-1)" },
       {
         type: "p",
-        text: "If you work for a company abroad that has a qualifying relationship (parent, branch, subsidiary or affiliate) with a US company, it may transfer you after you have worked for it for one continuous year in the previous three. L-1A (managers and executives) allows up to seven years in total; L-1B (specialised knowledge) up to five. Note that many Indian member firms of global networks are separate legal entities, so check whether a qualifying relationship exists.",
+        text: "If you work for a company abroad that has a qualifying relationship (parent, branch, subsidiary or affiliate) with a US company, it may transfer you after you have worked for it for one continuous year in the previous three. L-1A (managers and executives) allows up to seven years in total; L-1B (specialized knowledge) up to five. Note that many Indian member firms of global networks are separate legal entities, so check whether a qualifying relationship exists.",
       },
       { type: "h2", text: "Route 3: study in the US first" },
       {
         type: "p",
-        text: "A master's degree from a US institution qualifies you for the separate 20,000-place advanced degree allocation in the H-1B lottery, and US credits can also help you reach 150 hours for a licence. It is a large investment, so weigh it carefully.",
+        text: "A master's degree from a US institution qualifies you for the separate 20,000-place advanced degree allocation in the H-1B lottery, and US credits can also help you reach 150 hours for a license. It is a large investment, so weigh it carefully.",
       },
-      { type: "h2", text: "The CPA licence and US jobs" },
+      { type: "h2", text: "The CPA license and US jobs" },
       {
         type: "p",
-        text: "The BLS notes that any accountant who files a report with the SEC must be a licensed CPA, and that a licence may improve job prospects. US employers often value licensed CPAs for audit and tax roles. Check whether your board's experience rules let you complete licensure from India before you move.",
+        text: "The BLS notes that any accountant who files a report with the SEC must be a licensed CPA, and that a license may improve job prospects. US employers often value licensed CPAs for audit and tax roles. Check whether your board's experience rules let you complete licensure from India before you move.",
       },
     ],
     faqs: [
@@ -439,18 +439,18 @@ export const GUIDES: Guide[] = [
     ],
     related: [
       { label: "US CPA salary in India and the USA", href: "/us-cpa-salary-in-india" },
-      { label: "Where a US CPA is recognised abroad", href: "/us-cpa-recognition-abroad" },
+      { label: "Where a US CPA is recognized abroad", href: "/us-cpa-recognition-abroad" },
       { label: "CPA licensure pathways", href: "/cpa-licensure-pathways" },
     ],
   },
   {
     slug: "us-cpa-recognition-abroad",
     short: "US CPA recognition abroad",
-    title: "Where Is the US CPA Recognised? Mutual Recognition Agreements (2026)",
+    title: "Where Is the US CPA Recognized? Mutual Recognition Agreements (2026)",
     description:
       "The countries and bodies with mutual recognition agreements with US CPAs — including CPA Australia, CPA Canada and Chartered Accountants Ireland — and what that means for Indians.",
     eyebrow: "Working abroad",
-    h1: "Where the US CPA is recognised",
+    h1: "Where the US CPA is recognized",
     intro:
       "Mutual recognition agreements let qualified accountants move between countries without completely re-qualifying. Here are the agreements US CPAs have, from NASBA, and what they mean if you are planning a career outside India.",
     checked: CHECKED,
@@ -478,7 +478,7 @@ export const GUIDES: Guide[] = [
       },
       {
         type: "p",
-        text: "NASBA describes these agreements as letting qualified accountants from the other country practise in the US without completely re-credentialing, with similar recognition for US CPAs in that country.",
+        text: "NASBA describes these agreements as letting qualified accountants from the other country practice in the US without completely re-credentialing, with similar recognition for US CPAs in that country.",
       },
       { type: "h2", text: "What about the Middle East and other markets?" },
       {
@@ -489,7 +489,7 @@ export const GUIDES: Guide[] = [
       {
         type: "list",
         items: [
-          "Your US CPA is earned through a US state board, wherever you sat the exam, so the agreements apply to the licence you hold.",
+          "Your US CPA is earned through a US state board, wherever you sat the exam, so the agreements apply to the license you hold.",
           "If you plan to move to one of these countries, read that body's agreement for its extra requirements.",
           "If you plan to work in the US itself, see [US CPA jobs in the USA](/us-cpa-jobs-in-usa-for-indians).",
         ],
@@ -497,8 +497,8 @@ export const GUIDES: Guide[] = [
     ],
     faqs: [
       { q: "Is the US CPA valid in Canada and Australia?", a: "CPA Canada, CPA Australia and CA ANZ have mutual recognition agreements with the US, which give a route to recognition, subject to each agreement's conditions." },
-      { q: "Is the US CPA recognised in India?", a: "ICAI is not on NASBA's list of mutual recognition agreements, so a US CPA does not make you an Indian CA. Employers in India still value it for US-facing work." },
-      { q: "Is the US CPA recognised in Dubai and the UAE?", a: "There is no mutual recognition agreement listed for the UAE, but many employers there hire US CPAs for audit and finance roles." },
+      { q: "Is the US CPA recognized in India?", a: "ICAI is not on NASBA's list of mutual recognition agreements, so a US CPA does not make you an Indian CA. Employers in India still value it for US-facing work." },
+      { q: "Is the US CPA recognized in Dubai and the UAE?", a: "There is no mutual recognition agreement listed for the UAE, but many employers there hire US CPAs for audit and finance roles." },
     ],
     sources: [MRA],
     related: [
@@ -519,7 +519,7 @@ export const GUIDES: Guide[] = [
       "Both are respected international accounting qualifications, but they point to different markets. Here is a factual comparison to help you choose.",
     checked: CHECKED,
     keyPoints: [
-      "US CPA: four exam sections, then a licence from a US state board with work experience.",
+      "US CPA: four exam sections, then a license from a US state board with work experience.",
       "ACCA: nine Applied Knowledge and Applied Skills exams, Strategic Professional exams, an Ethics and Professional Skills module, and 36 months of supervised experience.",
       "CPA is built around US GAAP, US auditing and US tax; ACCA around IFRS and international standards.",
       "ACCA says its qualification is changing from 2027, so check its site for the latest structure.",
@@ -533,7 +533,7 @@ export const GUIDES: Guide[] = [
           ["Awarded by", "A US state board, after the AICPA's Uniform CPA Exam", "ACCA (Association of Chartered Certified Accountants), UK-based"],
           ["Exams", "4 sections: FAR, AUD, REG + one of BAR, ISC or TCP", "9 Applied Knowledge and Applied Skills exams, then Strategic Professional exams"],
           ["Ethics", "Tested in AUD and REG; some boards also need an ethics exam", "Ethics and Professional Skills module, about 20 hours"],
-          ["Experience", "Usually one or two years, depending on the licence route", "36 months of supervised experience in an accounting or finance role"],
+          ["Experience", "Usually one or two years, depending on the license route", "36 months of supervised experience in an accounting or finance role"],
           ["Exemptions", "None; all four sections must be passed", "Possible for the nine AK and AS exams for relevant prior qualifications; none for Strategic Professional"],
           ["Standards focus", "US GAAP, US GAAS and PCAOB, US federal tax", "IFRS and international standards"],
         ],
@@ -566,22 +566,22 @@ export const GUIDES: Guide[] = [
     related: [
       { label: "CA vs CPA", href: "/ca-vs-cpa" },
       { label: "CPA vs CFA", href: "/cpa-vs-cfa" },
-      { label: "Where the US CPA is recognised", href: "/us-cpa-recognition-abroad" },
+      { label: "Where the US CPA is recognized", href: "/us-cpa-recognition-abroad" },
     ],
   },
   {
     slug: "cpa-vs-cfa",
     short: "CPA vs CFA",
-    title: "CPA vs CFA (2026): Accounting Licence or Investment Charter?",
+    title: "CPA vs CFA (2026): Accounting License or Investment Charter?",
     description:
       "US CPA vs CFA compared: what each covers, exam structure, experience requirements and pass rates from the AICPA and CFA Institute, and which suits your career.",
     eyebrow: "Comparison",
     h1: "CPA vs CFA: which one is for you?",
     intro:
-      "The CPA is an accounting licence; the CFA is an investment management charter. They overlap in financial reporting but lead to different careers.",
+      "The CPA is an accounting license; the CFA is an investment management charter. They overlap in financial reporting but lead to different careers.",
     checked: CHECKED,
     keyPoints: [
-      "CPA: four exam sections and a state licence, focused on accounting, audit and tax.",
+      "CPA: four exam sections and a state license, focused on accounting, audit and tax.",
       "CFA: three levels, each a 4.5-hour exam, focused on investment analysis and portfolio management.",
       "CFA charterholders need 4,000 hours of relevant work experience over at least three years.",
       "CFA Institute reports 10-year average pass rates of 41% (Level I), 45% (Level II) and 52% (Level III).",
@@ -595,7 +595,7 @@ export const GUIDES: Guide[] = [
           ["Awarded by", "A US state board, after the AICPA's Uniform CPA Exam", "CFA Institute"],
           ["Exams", "4 sections, 4 hours each", "3 levels, 4.5 hours each"],
           ["Focus", "Financial reporting, audit, US tax and business law", "Investment analysis, valuation, portfolio management and ethics"],
-          ["Experience", "Usually one or two years for the licence", "4,000 hours over at least three years"],
+          ["Experience", "Usually one or two years for the license", "4,000 hours over at least three years"],
           ["Pass rates", "About 42%–78% by section in 2025 (AICPA)", "10-year averages: 41%, 45% and 52% by level"],
           ["Typical careers", "Audit, accounting, tax, controllership", "Equity research, asset management, investment banking"],
         ],
@@ -624,7 +624,7 @@ export const GUIDES: Guide[] = [
 ];
 
 // ---------------------------------------------------------------------------------------
-// City guides: one per Indian city with a Prometric CPA test centre (from NASBA's list).
+// City guides: one per Indian city with a Prometric CPA test center (from NASBA's list).
 
 type CityInfo = { name: string; slug: string; state: string; nearby: string[] };
 
@@ -646,14 +646,14 @@ export function cityGuide(c: CityInfo): Guide {
   return {
     slug: c.slug,
     short: `US CPA in ${c.name}`,
-    title: `US CPA in ${c.name} (2026): Test Centre, Fees and Free Preparation`,
+    title: `US CPA in ${c.name} (2026): Test Center, Fees and Free Preparation`,
     description: `Taking the US CPA Exam in ${c.name}: the Prometric test city, booking steps, the India testing fee in rupees, and free study resources for candidates in ${c.state}.`,
     eyebrow: `${c.state}`,
     h1: `US CPA in ${c.name}`,
-    intro: `${c.name} is one of the ${INDIA_TEST_CITIES.length} Indian cities where you can sit the US CPA Exam at a Prometric test centre. Here is how to sit it there, what it costs in rupees, and how to prepare for free.`,
+    intro: `${c.name} is one of the ${INDIA_TEST_CITIES.length} Indian cities where you can sit the US CPA Exam at a Prometric test center. Here is how to sit it there, what it costs in rupees, and how to prepare for free.`,
     checked: CHECKED,
     keyPoints: [
-      `${c.name} has a Prometric CPA test centre, listed by NASBA. Candidates from ${c.nearby.join(", ")} often test here.`,
+      `${c.name} has a Prometric CPA test center, listed by NASBA. Candidates from ${c.nearby.join(", ")} often test here.`,
       `Testing in India adds an international fee of $${fee} per section (${usdToInrText(fee)}), on top of the board's exam fees.`,
       "You first need eligibility through a US state board and a Notice to Schedule before you can book.",
       "All preparation can be done from home: SimplyCPA's notes, questions, simulations and mock exams are free.",
@@ -666,12 +666,12 @@ export function cityGuide(c: CityInfo): Guide {
           { title: "Check eligibility", body: "Use the [eligibility navigator](/tools/cpa-eligibility-navigator) and read [eligibility for Indian students](/us-cpa-eligibility-for-indian-students)." },
           { title: "Apply to a state board", body: "Choose a board that allows testing in India — compare them in [state boards](/state-boards)." },
           { title: "Register for international testing", body: `Pay the India testing fee of $${fee} per section when you register for testing outside the US.` },
-          { title: `Book a seat in ${c.name}`, body: `Use [Prometric's CPA locator](${PROMETRIC_LOCATOR}) to choose the ${c.name} centre and a date.` },
+          { title: `Book a seat in ${c.name}`, body: `Use [Prometric's CPA locator](${PROMETRIC_LOCATOR}) to choose the ${c.name} center and a date.` },
         ],
       },
       {
         type: "p",
-        text: `If ${c.name}'s seats are full, the other Indian test cities are ${otherCities(c.name).join(", ")}. See [CPA exam centres in India](/cpa-exam-centres-india).`,
+        text: `If ${c.name}'s seats are full, the other Indian test cities are ${otherCities(c.name).join(", ")}. See [CPA exam centers in India](/cpa-exam-centres-india).`,
       },
       { type: "h2", text: "What it costs in rupees" },
       {
@@ -689,14 +689,14 @@ export function cityGuide(c: CityInfo): Guide {
       },
     ],
     faqs: [
-      { q: `Is there a US CPA exam centre in ${c.name}?`, a: `Yes. NASBA lists ${c.name} among the Indian cities with Prometric CPA test centres. Check Prometric's locator for current seats.` },
+      { q: `Is there a US CPA exam center in ${c.name}?`, a: `Yes. NASBA lists ${c.name} among the Indian cities with Prometric CPA test centers. Check Prometric's locator for current seats.` },
       { q: `How much does it cost to take the CPA Exam in ${c.name}?`, a: `On top of the board's fees, testing in India costs $${fee} per section (${usdToInrText(fee)}). See [US CPA fees in rupees](/us-cpa-fees-in-inr) for the full breakdown.` },
       { q: `Do I need coaching in ${c.name} to pass the CPA?`, a: "No. Many candidates self-study. SimplyCPA's notes, practice questions, simulations and mock exams are free and work from anywhere." },
-      { q: `Which Indian cities have CPA test centres?`, a: `${indiaTestCitiesText()}.` },
+      { q: `Which Indian cities have CPA test centers?`, a: `${indiaTestCitiesText()}.` },
     ],
-    sources: [NASBA_INDIA, { label: "Prometric — CPA Exam test centre locator", url: PROMETRIC_LOCATOR }],
+    sources: [NASBA_INDIA, { label: "Prometric — CPA Exam test center locator", url: PROMETRIC_LOCATOR }],
     related: [
-      { label: "CPA exam centres in India", href: "/cpa-exam-centres-india" },
+      { label: "CPA exam centers in India", href: "/cpa-exam-centres-india" },
       { label: "US CPA fees in rupees", href: "/us-cpa-fees-in-inr" },
       { label: "Eligibility for Indian students", href: "/us-cpa-eligibility-for-indian-students" },
       ...CITY_INFO.filter((o) => o.slug !== c.slug).slice(0, 3).map((o) => ({ label: `US CPA in ${o.name}`, href: `/us-cpa-in/${o.slug}` })),

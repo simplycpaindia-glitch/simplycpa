@@ -3,7 +3,7 @@
  * so they never disagree. Re-check against the sources when updating.
  */
 
-/** Indian cities with Prometric CPA test centres, as listed by NASBA. */
+/** Indian cities with Prometric CPA test centers, as listed by NASBA. */
 export const INDIA_TEST_CITIES = [
   "Ahmedabad",
   "Bengaluru",
