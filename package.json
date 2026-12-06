@@ -15,6 +15,7 @@
     "test:learning": "tsx prisma/test-learning.ts",
     "test:tbs": "tsx prisma/test-tbs.ts && tsx prisma/test-sim-tools.ts",
     "test:glossary": "tsx prisma/test-glossary.ts",
+    "test:extras": "tsx prisma/test-topic-extras.ts",
     "test:my-study": "tsx prisma/test-my-study.ts",
     "test:community": "tsx prisma/test-community-moderation.ts && tsx prisma/test-community-stats.ts",
     "types:generate": "prisma generate",

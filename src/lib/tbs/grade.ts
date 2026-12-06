@@ -1,4 +1,5 @@
 import type { Cell, GradeResult, PublicCell, PublicSimulation, Simulation } from "./types";
+import { SIM_APPROACHES } from "./approaches";
 
 /** "$1,250", "1250.00", "(300)" and "-300" all parse; blank is 0. */
 export function parseAmount(input: string): number | null {
@@ -53,6 +54,10 @@ export function cellCorrect(cell: Cell, input: string): boolean {
 }
 
 /** A row scores only when every cell in it is right. */
+function approachFor(sim: Simulation): string[] | undefined {
+  return sim.approach ?? SIM_APPROACHES[`${sim.subject}/${sim.slug}`];
+}
+
 export function grade(sim: Simulation, answers: string[][]): GradeResult {
   const rows = sim.rows.map((row, r) => {
     const cells = row.cells.map((cell, c) => ({
@@ -61,7 +66,7 @@ export function grade(sim: Simulation, answers: string[][]): GradeResult {
     }));
     return { correct: cells.every((c) => c.correct), cells, explanation: row.explanation };
   });
-  return { correct: rows.filter((r) => r.correct).length, total: rows.length, rows, takeaway: sim.takeaway, ...(sim.approach && { approach: sim.approach }) };
+  return { correct: rows.filter((r) => r.correct).length, total: rows.length, rows, takeaway: sim.takeaway, ...(approachFor(sim) && { approach: approachFor(sim) }) };
 }
 
 export function toPublic(sim: Simulation): PublicSimulation {

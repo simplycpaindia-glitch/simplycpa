@@ -16,10 +16,11 @@ type Entry = { date: string; kind: "Feature" | "Content" | "Correction"; text: R
 
 /** Newest first. Add a "Correction" entry whenever a reported error is fixed. */
 const ENTRIES: Entry[] = [
+  { date: "2026-12-06", kind: "Content", text: <>Every topic page now ends with common exam traps, related topics and where the rules live, many with worked journal entries. Every simulation shows a step-by-step approach after you check your answers.</> },
   { date: "2026-12-06", kind: "Feature", text: <>Readiness estimate on <Link href="/dashboard">Your progress</Link>, weighted by the exam blueprint, and a 20-question &ldquo;practice my weak areas&rdquo; set for each section.</> },
-  { date: "2026-12-06", kind: "Feature", text: <>Topic pages can now read the notes aloud with your browser&apos;s own voice, and some show worked journal entries, common exam traps and where the rules live.</> },
+  { date: "2026-12-06", kind: "Feature", text: <>Topic pages can now read the notes aloud with your browser&apos;s own voice.</> },
   { date: "2026-12-06", kind: "Feature", text: <>Pages you have opened stay readable offline, and the site can be installed on your phone&apos;s home screen.</> },
-  { date: "2026-12-06", kind: "Feature", text: <>Simulations can show a step-by-step approach after you check your answers. Research simulations link to the free official sources.</> },
+  { date: "2026-12-06", kind: "Feature", text: <>Research simulations link to the free official sources.</> },
   { date: "2026-12-06", kind: "Content", text: <>New <Link href="/exam-day-guide">exam-day guide</Link> for candidates sitting at Indian Prometric centers.</> },
   { date: "2026-12-04", kind: "Feature", text: <>Simulations open in an exam-style workspace: exhibits on tabs, an optional timer, a calculator and a scratch spreadsheet, with credit for each correct answer.</> },
   { date: "2026-12-04", kind: "Feature", text: <>Tutor mode for practice questions: check each answer as you go, with why each option is right or wrong.</> },

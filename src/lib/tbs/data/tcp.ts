@@ -53,7 +53,7 @@ const tcpSimulations1: Simulation[] = [
       row("Traditional IRA with deductible contributions", [pick(YES_NO, "Yes"), pick(YES_NO, "Yes")], "The deduction now is matched by ordinary income tax on withdrawals later."),
       row("Health flexible spending account funded by salary reduction", [pick(YES_NO, "Yes"), pick(YES_NO, "No")], "Salary reductions are excluded from income, and reimbursements of qualified medical costs are tax-free."),
     ],
-    takeaway: "A health savings account is the only one taxed favourably at all three points: going in, growing and coming out. Roth accounts and 529 plans give no deduction now in return for tax-free withdrawals.",
+    takeaway: "A health savings account is the only one taxed favorably at all three points: going in, growing and coming out. Roth accounts and 529 plans give no deduction now in return for tax-free withdrawals.",
   },
   {
     slug: "roth-conversion-and-required-distributions",
