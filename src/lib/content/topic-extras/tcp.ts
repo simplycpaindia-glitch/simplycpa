@@ -63,7 +63,7 @@ export const TCP_EXTRAS: Record<string, TopicExtras> = {
   },
   "partnership-planning": {
     traps: [
-      "Special allocations need substantial economic effect to be respected.",
+      "A special allocation is respected only if it has substantial economic effect; otherwise the item is reallocated according to the partners' interests in the partnership.",
       "Contributed property with a built-in gain or loss must have that gain or loss allocated to the contributing partner when recognized.",
       "A Section 754 election lets the partnership adjust inside basis when an interest is sold or property is distributed, and it applies to all later years.",
       "A general partner's distributive share of trade or business income is generally subject to self-employment tax.",
@@ -94,7 +94,7 @@ export const TCP_EXTRAS: Record<string, TopicExtras> = {
   "retirement-planning-strategies": {
     traps: [
       "Roth conversions are taxed now in exchange for tax-free withdrawals later: they work best in low-income years.",
-      "Net unrealized appreciation on employer stock taken as a lump-sum distribution is taxed at capital gain rates when the stock is sold.",
+      "With employer stock in a lump-sum distribution, the plan's cost basis is ordinary income when distributed, but the net unrealized appreciation is taxed only when the stock is sold, as long-term capital gain.",
       "Most non-spouse beneficiaries must empty an inherited account within ten years.",
       "A SEP is simple to run for a small employer, but contributions must be made for eligible employees at the same percentage as for the owner.",
     ],
@@ -106,7 +106,7 @@ export const TCP_EXTRAS: Record<string, TopicExtras> = {
       "Shareholder-employees must take reasonable compensation before distributions; the IRS can recharacterize distributions as wages.",
       "Health insurance for a more-than-2% shareholder is included in their wages, though they may deduct it above the line.",
       "Losses need stock and debt basis. A shareholder's guarantee of a corporate loan doesn't create debt basis; a direct loan does.",
-      "Too much passive investment income for three years in a row, with accumulated earnings and profits from C corporation years, terminates the election.",
+      "Passive investment income above 25% of gross receipts for three years in a row, while the company has accumulated earnings and profits from C corporation years, terminates the election.",
     ],
     related: ["partnership-planning", "entity-choice-and-structuring", "entity-distributions-and-liquidations"],
     citations: [irc("1362"), irc("1366"), irc("1368"), irc("1375")],
@@ -114,7 +114,7 @@ export const TCP_EXTRAS: Record<string, TopicExtras> = {
   "tax-research-and-documentation": {
     traps: [
       "Primary authority: the Code, regulations, court decisions and IRS rulings. Secondary sources such as articles and treatises explain it but aren't authority.",
-      "Legislative regulations carry more weight than interpretive ones; temporary regulations are binding until replaced.",
+      "Legislative regulations carry more weight than interpretive ones. Temporary regulations carry the same force as final ones, but those issued since late 2007 expire three years after they are issued.",
       "A private letter ruling binds the IRS only for the taxpayer who asked for it.",
       "Document the facts, the issue, the authorities considered (including those against), and the conclusion.",
     ],

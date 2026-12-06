@@ -16,9 +16,9 @@ export const REG_EXTRAS: Record<string, TopicExtras> = {
   },
   "business-law-contracts": {
     traps: [
-      "Under the common law, an acceptance must mirror the offer. Under the UCC, between merchants, additional terms can become part of the contract unless they materially alter it or are objected to.",
+      "Under the common law, an acceptance must mirror the offer. Under the UCC, between merchants, additional terms become part of the contract unless the offer limits acceptance to its terms, they materially alter it, or the offeror objects in time.",
       "An offer that says it is firm for a time isn't binding without consideration, except a merchant's signed firm offer under the UCC (up to three months).",
-      "The statute of frauds requires a writing for sales of goods of $500 or more, interests in land, promises to pay another's debt, and contracts that can't be performed within one year.",
+      "The statute of frauds requires a writing for, among others, sales of goods of $500 or more, interests in land, promises to pay another's debt, and contracts that can't be performed within one year.",
       "Past consideration and a promise to do what you're already obliged to do are not consideration.",
     ],
     related: ["business-law-agency-and-business-structures", "debtor-creditor-and-bankruptcy"],
@@ -38,7 +38,7 @@ export const REG_EXTRAS: Record<string, TopicExtras> = {
     traps: [
       "A practitioner who learns of a client's error must tell the client and explain the consequences, but doesn't have to correct it or tell the IRS.",
       "Returning a client's records can't be made conditional on paying the fee, beyond what state law allows.",
-      "Contingent fees are generally banned, except for IRS examinations of an original return, claims for refund only about interest and penalties, and judicial proceedings.",
+      "Contingent fees are generally banned. The exceptions: an IRS examination of an original return, an amended return or refund claim filed within 120 days of a written notice of examination, a claim only about interest or penalties, and judicial proceedings.",
       "A preparer can rely in good faith on client information, but must ask questions when it looks wrong or incomplete.",
     ],
     related: ["federal-tax-procedures-and-penalties", "irs-procedures-and-appeals"],
@@ -51,7 +51,7 @@ export const REG_EXTRAS: Record<string, TopicExtras> = {
   "debtor-creditor-and-bankruptcy": {
     traps: [
       "A security interest attaches when value is given, the debtor has rights in the collateral and there is a security agreement. Perfection (usually filing) is what protects it against others.",
-      "A purchase-money security interest in consumer goods is perfected automatically on attachment.",
+      "A purchase-money security interest in consumer goods is perfected automatically on attachment, except for goods such as cars covered by a certificate-of-title law.",
       "A surety can use most of the debtor's defenses, but not the debtor's lack of capacity or bankruptcy.",
       "Preferential transfers to ordinary creditors within 90 days before filing (one year for insiders) can be recovered by the trustee.",
     ],
@@ -123,7 +123,7 @@ export const REG_EXTRAS: Record<string, TopicExtras> = {
   },
   "irs-procedures-and-appeals": {
     traps: [
-      "The normal statute of limitations is three years from the later of the due date or the filing date; six years if gross income is understated by more than 25%; no limit for fraud or no return.",
+      "The normal statute of limitations is three years from the later of the due date or the filing date; six years if more than 25% of the gross income reported is left out; no limit for fraud or no return.",
       "The Tax Court is the only court where you can litigate without paying the tax first.",
       "A 30-day letter lets you go to IRS Appeals; a 90-day letter (statutory notice of deficiency) starts the clock for filing in Tax Court.",
       "The burden of proof shifts to the IRS only if the taxpayer brings credible evidence, kept records and cooperated.",
@@ -155,7 +155,7 @@ export const REG_EXTRAS: Record<string, TopicExtras> = {
     traps: [
       "Since 2018, like-kind exchanges apply only to real property held for business or investment.",
       "Boot received triggers gain up to the lesser of the boot and the realized gain. Debt relief counts as boot received.",
-      "In a deferred exchange, the replacement property must be identified within 45 days and received within 180 days.",
+      "In a deferred exchange, the replacement property must be identified within 45 days and received within 180 days (or by the return due date, with extensions, if that is earlier).",
       "Depreciation recapture on personal property (Section 1245) is ordinary income, up to the depreciation taken.",
     ],
     related: ["property-transactions-basis-and-cost-recovery", "individual-taxation-gross-income"],
