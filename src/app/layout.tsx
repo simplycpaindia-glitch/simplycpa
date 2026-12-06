@@ -3,6 +3,10 @@ import { Inter, Fraunces } from "next/font/google";
 import "./globals.css";
 import { themeInitScript } from "@/lib/theme";
 import { SITE_URL } from "@/lib/site";
+import { ServiceWorkerRegister } from "@/components/site/ServiceWorkerRegister";
+
+// Cloudflare Web Analytics (free, cookie-free). Loads only when the token is set in the build environment.
+const CF_BEACON_TOKEN = process.env.NEXT_PUBLIC_CF_BEACON_TOKEN;
 
 const inter = Inter({
   variable: "--font-inter",
@@ -29,9 +33,9 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "SimplyCPA",
     locale: "en_US",
-    alternateLocale: ["en_IN"],
   },
   twitter: { card: "summary_large_image" },
+  appleWebApp: { title: "SimplyCPA", statusBarStyle: "default" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -47,9 +51,23 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         {/* Not in metadata.alternates: each page's own alternates (canonical) would replace it. */}
         <link rel="alternate" type="application/rss+xml" title="SimplyCPA — articles and The CPA Pulse" href="/feed.xml" />
+        {/* Google AdSense (site verification + ads). Plain <script> so it lands in <head> as AdSense expects. */}
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5850324193099189"
+          crossOrigin="anonymous"
+        />
       </head>
       <body className="min-h-full flex flex-col bg-paper-50 text-ink-950">
         {children}
+        <ServiceWorkerRegister />
+        {CF_BEACON_TOKEN && (
+          <script
+            defer
+            src="https://static.cloudflareinsights.com/beacon.min.js"
+            data-cf-beacon={JSON.stringify({ token: CF_BEACON_TOKEN })}
+          />
+        )}
       </body>
     </html>
   );

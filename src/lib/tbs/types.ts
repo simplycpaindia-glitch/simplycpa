@@ -47,11 +47,13 @@ export type Simulation = {
   rows: Row[];
   /** The one thing to remember, shown after grading. */
   takeaway: string;
+  /** Optional: how to work through it, step by step, shown after grading. */
+  approach?: string[];
 };
 
 export type PublicCell = { kind: "select"; options: readonly string[] } | { kind: "number" } | { kind: "research" };
 
-export type PublicSimulation = Omit<Simulation, "rows" | "takeaway"> & {
+export type PublicSimulation = Omit<Simulation, "rows" | "takeaway" | "approach"> & {
   rows: { label: string; cells: PublicCell[] }[];
 };
 
@@ -60,4 +62,5 @@ export type GradeResult = {
   total: number;
   rows: { correct: boolean; cells: { correct: boolean; expected: string }[]; explanation: string }[];
   takeaway: string;
+  approach?: string[];
 };

@@ -114,6 +114,7 @@ export function SimulationPlayer({ sim }: { sim: PublicSimulation }) {
   return (
     <div>
       <p className="mb-4 text-sm leading-relaxed text-ink-800">{sim.instructions}</p>
+      {sim.format === "research" && <ResearchSources subject={sim.subject} />}
 
       {stacked ? (
         <ol className="flex flex-col gap-3">
@@ -176,6 +177,16 @@ export function SimulationPlayer({ sim }: { sim: PublicSimulation }) {
             <p className="mt-2 text-sm leading-relaxed text-ink-800">
               <span className="font-medium">Key point:</span> {result.takeaway}
             </p>
+            {result.approach && result.approach.length > 0 && (
+              <div className="mt-3 border-t border-ink-950/10 pt-3">
+                <p className="text-sm font-medium text-ink-950">How to approach it</p>
+                <ol className="mt-1.5 list-decimal space-y-1 pl-5 text-sm leading-relaxed text-ink-800">
+                  {result.approach.map((step, i) => (
+                    <li key={i}>{step}</li>
+                  ))}
+                </ol>
+              </div>
+            )}
             <Button variant="outline" size="sm" className="mt-4" onClick={retry}>
               <RotateCcw className="size-4" /> Try again
             </Button>
@@ -192,6 +203,41 @@ export function SimulationPlayer({ sim }: { sim: PublicSimulation }) {
           </div>
         )}
       </div>
+    </div>
+  );
+}
+
+/** Free, official places to practice finding references. Links only: nothing is copied from them. */
+const RESEARCH_SOURCES: Record<PublicSimulation["subject"], { label: string; href: string; note: string }[]> = {
+  far: [{ label: "FASB Accounting Standards Codification, Basic View", href: "https://asc.fasb.org/", note: "free with registration" }],
+  bar: [{ label: "FASB Accounting Standards Codification, Basic View", href: "https://asc.fasb.org/", note: "free with registration" }],
+  aud: [{ label: "PCAOB auditing standards", href: "https://pcaobus.org/oversight/standards/auditing-standards", note: "for public companies; AU-C sections are in the AICPA's Professional Standards" }],
+  isc: [{ label: "PCAOB auditing standards", href: "https://pcaobus.org/oversight/standards/auditing-standards", note: "free" }],
+  reg: [
+    { label: "Internal Revenue Code (Title 26)", href: "https://www.law.cornell.edu/uscode/text/26", note: "free" },
+    { label: "IRS forms and instructions", href: "https://www.irs.gov/forms-instructions", note: "free" },
+  ],
+  tcp: [
+    { label: "Internal Revenue Code (Title 26)", href: "https://www.law.cornell.edu/uscode/text/26", note: "free" },
+    { label: "IRS forms and instructions", href: "https://www.irs.gov/forms-instructions", note: "free" },
+  ],
+};
+
+function ResearchSources({ subject }: { subject: PublicSimulation["subject"] }) {
+  const sources = RESEARCH_SOURCES[subject];
+  return (
+    <div className="mb-4 rounded-lg border border-ink-950/10 p-3 text-sm">
+      <p className="font-medium text-ink-950">Practice searching the real source</p>
+      <ul className="mt-1 space-y-1">
+        {sources.map((src) => (
+          <li key={src.href} className="text-ink-800">
+            <a href={src.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+              {src.label}
+            </a>{" "}
+            <span className="text-ink-400">({src.note})</span>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }

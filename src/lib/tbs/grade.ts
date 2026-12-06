@@ -61,7 +61,7 @@ export function grade(sim: Simulation, answers: string[][]): GradeResult {
     }));
     return { correct: cells.every((c) => c.correct), cells, explanation: row.explanation };
   });
-  return { correct: rows.filter((r) => r.correct).length, total: rows.length, rows, takeaway: sim.takeaway };
+  return { correct: rows.filter((r) => r.correct).length, total: rows.length, rows, takeaway: sim.takeaway, ...(sim.approach && { approach: sim.approach }) };
 }
 
 export function toPublic(sim: Simulation): PublicSimulation {

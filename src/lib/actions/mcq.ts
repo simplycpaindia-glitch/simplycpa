@@ -113,3 +113,62 @@ export async function getReviewQuestions(ids: string[]) {
   // Keep the order asked for (most overdue first).
   return clean.flatMap((id) => rows.filter((r) => r.id === id));
 }
+
+/** Size of a "weak areas" practice set, and its mix. */
+const WEAK_SET_SIZE = 20;
+
+/**
+ * A practice set aimed at the reader's gaps in one section: about half from their weakest
+ * topics, about a third from mistake-book questions due for review, the rest from anywhere
+ * in the section. Topics and due questions come from the reader's browser; the questions
+ * are chosen here, without answers.
+ */
+export async function getWeakAreaSet(input: { subject: string; weakTopicIds: string[]; dueIds: string[] }) {
+  const strings = (x: unknown, max: number) => (Array.isArray(x) ? x.filter((v): v is string => typeof v === "string").slice(0, max) : []);
+  const weakTopicIds = strings(input.weakTopicIds, 5);
+  const dueIds = strings(input.dueIds, 200);
+  const subject = typeof input.subject === "string" ? input.subject : "";
+
+  const pool = await prisma.mCQ.findMany({
+    where: { status: "PUBLISHED", topic: { subjectId: subject, isComingSoon: false } },
+    select: { id: true, topicId: true },
+  });
+  if (pool.length === 0) return [];
+
+  const shuffle = <T,>(xs: T[]) => {
+    const a = [...xs];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  };
+  const inSection = new Set(pool.map((q) => q.id));
+  const picked = new Set<string>();
+  const add = (ids: string[], n: number) => {
+    for (const id of ids) {
+      if (picked.size >= WEAK_SET_SIZE || n <= 0) break;
+      if (!picked.has(id)) {
+        picked.add(id);
+        n--;
+      }
+    }
+  };
+
+  add(shuffle(dueIds.filter((id) => inSection.has(id))), Math.round(WEAK_SET_SIZE * 0.3));
+  const weak = new Set(weakTopicIds);
+  add(shuffle(pool.filter((q) => weak.has(q.topicId)).map((q) => q.id)), Math.round(WEAK_SET_SIZE * 0.5));
+  add(shuffle(pool.map((q) => q.id)), WEAK_SET_SIZE);
+
+  const ids = [...picked];
+  const rows = await prisma.mCQ.findMany({
+    where: { id: { in: ids } },
+    select: {
+      id: true,
+      question: true,
+      difficulty: true,
+      options: { select: { id: true, label: true, text: true }, orderBy: { label: "asc" } },
+    },
+  });
+  return shuffle(rows);
+}

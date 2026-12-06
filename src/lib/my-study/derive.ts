@@ -7,7 +7,7 @@ import { streakFrom } from "@/lib/qotd";
 import type { StudyData } from "@/lib/my-study/store";
 
 /** The topic list the pages pass in, built from the content files at build time. */
-export type TopicRef = { id: string; slug: string; title: string; mcqCount: number };
+export type TopicRef = { id: string; slug: string; title: string; mcqCount: number; /** Blueprint area, e.g. "Area I: Financial Reporting". */ area?: string };
 export type SubjectRef = { id: string; slug: string; shortName: string; topics: TopicRef[] };
 
 export function topicProgressMap(data: StudyData, topics: { id: string; mcqCount: number }[]): Map<string, TopicProgress> {
@@ -73,4 +73,73 @@ export function weakestTopics(data: StudyData, min = 3, limit = 5) {
     .map(([topicId, e]) => ({ topicId, pct: Math.round((e.correct / e.total) * 100), total: e.total }))
     .sort((a, b) => a.pct - b.pct)
     .slice(0, limit);
+}
+
+/** Fewest different questions answered in a section before a readiness estimate is shown. */
+export const READINESS_MIN_ANSWERED = 30;
+/** Answers older than this count half as much: recent form matters more. */
+const RECENT_DAYS = 30;
+
+export type AreaReadiness = { area: string; weight: number; accuracy: number; coverage: number; answered: number };
+export type SectionReadiness =
+  | { ready: false; answered: number }
+  | { ready: true; answered: number; pct: number; areas: AreaReadiness[] };
+
+/**
+ * An estimate of how prepared the reader is for one section, not a predicted score:
+ *   per blueprint area, accuracy on each question's latest answer (answers from the last
+ *   30 days count double), scaled down where the area's topics haven't been touched
+ *   (× 0.6 with none touched, × 1 with all), then averaged by the area's exam weight.
+ */
+export function sectionReadiness(
+  data: StudyData,
+  subject: SubjectRef,
+  weightOf: (area: string) => number | undefined,
+  now = Date.now(),
+): SectionReadiness {
+  const topicArea = new Map(subject.topics.map((t) => [t.id, t.area ?? "Other topics"]));
+  const latest = new Map<string, { t: string; c: boolean; at: number }>();
+  for (const a of data.attempts) {
+    if (!topicArea.has(a.t)) continue;
+    const prev = latest.get(a.m);
+    if (!prev || a.at > prev.at) latest.set(a.m, a);
+  }
+  const answered = latest.size;
+  if (answered < READINESS_MIN_ANSWERED) return { ready: false, answered };
+
+  const touched = new Set([...latest.values()].map((a) => a.t));
+  for (const id of Object.keys(data.studied)) touched.add(id);
+
+  const areas = new Map<string, { topics: string[] }>();
+  for (const t of subject.topics) {
+    const key = t.area ?? "Other topics";
+    areas.set(key, { topics: [...(areas.get(key)?.topics ?? []), t.id] });
+  }
+
+  const out: AreaReadiness[] = [];
+  for (const [area, { topics }] of areas) {
+    const weight = weightOf(area);
+    if (!weight) continue;
+    let w = 0;
+    let right = 0;
+    let n = 0;
+    for (const a of latest.values()) {
+      if (topicArea.get(a.t) !== area) continue;
+      const k = now - a.at <= RECENT_DAYS * 86_400_000 ? 1 : 0.5;
+      w += k;
+      if (a.c) right += k;
+      n++;
+    }
+    out.push({
+      area,
+      weight,
+      accuracy: w > 0 ? right / w : 0,
+      coverage: topics.filter((id) => touched.has(id)).length / topics.length,
+      answered: n,
+    });
+  }
+  const totalWeight = out.reduce((s, a) => s + a.weight, 0);
+  if (totalWeight === 0) return { ready: false, answered };
+  const score = out.reduce((s, a) => s + a.weight * a.accuracy * (0.6 + 0.4 * a.coverage), 0) / totalWeight;
+  return { ready: true, answered, pct: Math.round(score * 100), areas: out };
 }

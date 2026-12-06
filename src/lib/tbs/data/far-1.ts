@@ -154,6 +154,13 @@ export const farArea1: Simulation[] = [
       row("Net income", num(172500), "202,500 − 30,000 = 172,500."),
     ],
     takeaway: "Discontinued operations sit below income from continuing operations, net of their own tax (intraperiod tax allocation), so continuing operations are taxed on their own pretax income.",
+    approach: [
+      "Read the instructions first: they tell you where the gain and the interest go, which saves you guessing.",
+      "Sort the exhibit into layers before calculating: sales and cost of goods sold, then operating expenses, then other income and expense, then discontinued operations.",
+      "Work top-down and reuse each subtotal: each line builds on the one above, so one early slip carries down. Check the first two before moving on.",
+      "Tax only continuing operations at this stage. Keep the discontinued loss aside and apply its own tax effect separately.",
+      "Finish with a cross-check: income from continuing operations less the net-of-tax loss should equal net income.",
+    ],
   },
   {
     slug: "classified-balance-sheet",
@@ -178,6 +185,13 @@ export const farArea1: Simulation[] = [
       row("Land held as the site for a future factory", pick(BS_CLASS, "Noncurrent asset"), "Land held for future use is a long-term investment, not property in current use and not current."),
     ],
     takeaway: "Classify by when an item will be settled or used. Short-term debt is noncurrent only if long-term refinancing is both intended and demonstrated before the statements are issued.",
+    approach: [
+      "Note the three dates in the scenario: the balance sheet date, the end of the operating cycle (one year here) and the issue date.",
+      "For each item ask one question: will it be used or settled within a year of the balance sheet date?",
+      "Watch for restrictions: cash set aside for a long-term purpose is noncurrent even though it is cash.",
+      "Check equity items separately: contra-equity accounts such as treasury stock are never assets.",
+      "For short-term debt, look for refinancing between year-end and the issue date: that is what moves it to noncurrent.",
+    ],
   },
 
   // ── Statement of cash flows ──
@@ -223,6 +237,13 @@ export const farArea1: Simulation[] = [
       row("Net cash provided by operating activities", num(179000), "150,000 + 40,000 + 6,000 − 10,000 − 25,000 + 15,000 − 5,000 + 12,000 − 4,000 = 179,000."),
     ],
     takeaway: "Current asset increases reduce operating cash; current liability increases add to it. Noncash expenses are added back and gains on investing activities are subtracted.",
+    approach: [
+      "Start from net income, then deal with noncash items: add back depreciation and amortization.",
+      "Remove gains and losses on investing items: their cash belongs in investing activities.",
+      "Work through working capital with one rule: an increase in a current asset uses cash (subtract); an increase in a current liability saves cash (add). Decreases do the opposite.",
+      "Keep signs consistent with the instructions: here, decreases in cash are entered as negatives.",
+      "Add every line to get the total, then sense-check it against net income.",
+    ],
   },
   {
     slug: "classifying-cash-flows",

@@ -41,8 +41,8 @@ export async function Hero() {
           Free US CPA exam prep: notes, practice questions and simulators.
         </h1>
         <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-ink-400">
-          Everything for FAR, AUD, REG, BAR, ISC and TCP in one place, plus free tools, official sources and
-          CPA news. Pick what you need below.
+          Simulations, mock exams, flashcards and progress tracking that other prep sites charge for are free
+          here for FAR, AUD, REG, BAR, ISC and TCP, with no sign-up, and written with candidates in India in mind.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">

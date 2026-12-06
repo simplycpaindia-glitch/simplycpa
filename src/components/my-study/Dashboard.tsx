@@ -4,7 +4,8 @@ import Link from "next/link";
 import { Card } from "@/components/ui/Card";
 import { Badge } from "@/components/ui/Badge";
 import { useHydrated, useStudyData } from "@/lib/my-study/store";
-import { mistakeBook, qotdStreak, topicProgressMap, weakestTopics, type SubjectRef } from "@/lib/my-study/derive";
+import { mistakeBook, qotdStreak, READINESS_MIN_ANSWERED, sectionReadiness, topicProgressMap, weakestTopics, type SubjectRef } from "@/lib/my-study/derive";
+import { areaWeightMid } from "@/lib/blueprint";
 import { istDate } from "@/lib/qotd";
 import { countProgress, ProgressSegments } from "@/components/my-study/ProgressSegments";
 import { BackupControls } from "@/components/my-study/BackupControls";
@@ -84,9 +85,21 @@ export function Dashboard({ subjects }: { subjects: SubjectRef[] }) {
               <p className="mt-2 text-xs text-ink-400">
                 {counts.revised} revised · {counts.studied} studied
               </p>
-              <Link href={`/cpa/${s.slug}`} className="mt-3 inline-block text-xs text-ink-400 underline">
-                Continue studying
-              </Link>
+              <Readiness readiness={sectionReadiness(data, s, (a) => areaWeightMid(s.slug, a))} />
+              <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs">
+                <Link href={`/dashboard/practice/${s.slug}`} className="inline-flex min-h-11 items-center font-medium text-ink-950 underline underline-offset-2 sm:min-h-0">
+                  Practice weak areas
+                </Link>
+                <Link href={`/dashboard/final-review/${s.slug}`} className="inline-flex min-h-11 items-center text-ink-400 underline underline-offset-2 hover:text-ink-950 sm:min-h-0">
+                  Final review
+                </Link>
+                <Link href={`/tools/cpa-readiness-check/${s.slug}`} className="inline-flex min-h-11 items-center text-ink-400 underline underline-offset-2 hover:text-ink-950 sm:min-h-0">
+                  Diagnostic
+                </Link>
+                <Link href={`/cpa/${s.slug}`} className="inline-flex min-h-11 items-center text-ink-400 underline underline-offset-2 hover:text-ink-950 sm:min-h-0">
+                  Continue studying
+                </Link>
+              </div>
             </Card>
           );
         })}
@@ -140,6 +153,29 @@ export function Dashboard({ subjects }: { subjects: SubjectRef[] }) {
       </div>
 
       <BackupControls />
+    </div>
+  );
+}
+
+function Readiness({ readiness }: { readiness: ReturnType<typeof sectionReadiness> }) {
+  if (!readiness.ready) {
+    return (
+      <p className="mt-3 text-xs text-ink-400">
+        Readiness: not enough data yet ({readiness.answered} of {READINESS_MIN_ANSWERED} questions answered)
+      </p>
+    );
+  }
+  const weakest = [...readiness.areas].sort((a, b) => a.accuracy * (0.6 + 0.4 * a.coverage) - b.accuracy * (0.6 + 0.4 * b.coverage))[0];
+  return (
+    <div className="mt-3 rounded-md bg-paper-100 px-3 py-2">
+      <p className="flex items-baseline justify-between text-sm">
+        <span className="text-ink-800">Readiness estimate</span>
+        <span className="font-display text-lg tabular-nums text-ink-950">{readiness.pct}%</span>
+      </p>
+      <p className="text-[11px] leading-snug text-ink-400">
+        An estimate from your answers and coverage, weighted by the blueprint. Not a predicted score.
+        {weakest && ` Weakest: ${weakest.area.replace(/^Area [IVX]+:\s*/, "")}.`}
+      </p>
     </div>
   );
 }

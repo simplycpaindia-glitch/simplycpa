@@ -22,6 +22,9 @@ import { formatDate, formatMinutes } from "@/lib/utils";
 import { getSimulations } from "@/lib/tbs";
 import { FORMAT_LABEL } from "@/lib/tbs/types";
 import { termsForTopic } from "@/lib/glossary";
+import { topicExtras } from "@/lib/content/topic-extras";
+import { TopicBlocks } from "@/components/content/TopicBlocks";
+import { ListenButton } from "@/components/content/ListenButton";
 
 export async function generateStaticParams() {
   const topics = await prisma.topic.findMany({ select: { slug: true, subject: { select: { slug: true } } } });
@@ -59,6 +62,15 @@ export async function generateMetadata({
     title: `${data.topic.title} · ${data.subject.shortName}`,
     description: data.topic.shortDescription,
     alternates: { canonical: `/cpa/${data.subject.slug}/${data.topic.slug}` },
+    openGraph: {
+      type: "article",
+      url: `/cpa/${data.subject.slug}/${data.topic.slug}`,
+      title: `${data.topic.title} · ${data.subject.shortName}`,
+      description: data.topic.shortDescription,
+      siteName: "SimplyCPA",
+      section: data.subject.shortName,
+      modifiedTime: (data.topic.studyMaterial?.updatedAt ?? data.topic.updatedAt).toISOString(),
+    },
     // Placeholder pages stay out of search results until their content exists.
     robots: data.topic.isComingSoon ? { index: false, follow: true } : undefined,
   };
@@ -105,6 +117,8 @@ export default async function TopicPage({
   const study = topic.studyMaterial ? withHeadingIds(topic.studyMaterial.content) : null;
   const simulations = getSimulations(subject.slug).filter((s) => s.topic === topic.slug);
   const keyTerms = termsForTopic(subject.slug, topic.slug);
+  const extras = topicExtras(subject.slug, topic.slug);
+  const related = (extras?.related ?? []).map((slug) => siblings.find((t) => t.slug === slug)).filter((t) => t !== undefined);
 
   const tabs = [
     study && {
@@ -113,11 +127,15 @@ export default async function TopicPage({
       content: (
         <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_15rem] lg:gap-12">
           <div className="min-w-0">
-            <div className="mb-6 flex justify-end">
+            <div className="mb-6 flex flex-wrap items-center justify-end gap-3 print:hidden">
+              <ListenButton targetId="study-notes" />
               <ReadingControls />
             </div>
             <OnThisPage headings={study.headings} variant="inline" />
-            <RichContent html={study.html} />
+            <div id="study-notes">
+              <RichContent html={study.html} />
+              {extras && <TopicBlocks extras={extras} subjectSlug={subject.slug} related={related} />}
+            </div>
             {keyTerms.length > 0 && (
               <aside aria-labelledby="key-terms" className="mt-10 rounded-lg border border-ink-950/10 bg-paper-100/60 p-5">
                 <h2 id="key-terms" className="text-sm font-semibold uppercase tracking-wide text-ink-400">Key terms</h2>
@@ -239,6 +257,16 @@ export default async function TopicPage({
       author: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "SimplyCPA", url: SITE_URL },
       publisher: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: "SimplyCPA", url: SITE_URL },
       isAccessibleForFree: true,
+      ...(topic.mcqs.length > 0 && {
+        hasPart: {
+          "@type": "Quiz",
+          name: `${topic.title}: practice questions`,
+          about: { "@type": "Thing", name: topic.title },
+          educationalLevel: "Professional",
+          url: `${SITE_URL}${path}#mcqs`,
+          isAccessibleForFree: true,
+        },
+      }),
     },
     {
       "@context": "https://schema.org",

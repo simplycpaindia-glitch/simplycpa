@@ -29,6 +29,12 @@ export function areaWeight(subject: string, area: string | null | undefined): st
   return AREA_WEIGHTS[subject]?.[areaNumber(area)];
 }
 
+/** The middle of an area's weight range as a fraction: "30–40%" → 0.35. Undefined if unknown. */
+export function areaWeightMid(subject: string, area: string | null | undefined): number | undefined {
+  const m = areaWeight(subject, area)?.match(/(\d+)–(\d+)%/);
+  return m ? (Number(m[1]) + Number(m[2])) / 200 : undefined;
+}
+
 /** Groups topics under their blueprint area, areas in Blueprint order, topics in their own order within each. */
 export function groupByArea<T extends { blueprintArea: string | null; order: number }>(topics: T[]) {
   const groups = new Map<string, T[]>();

@@ -16,7 +16,7 @@ export async function getTopicIndex(): Promise<SubjectRef[]> {
       topics: {
         where: { isComingSoon: false },
         orderBy: { order: "asc" },
-        select: { id: true, slug: true, title: true, _count: { select: { mcqs: { where: { status: "PUBLISHED" } } } } },
+        select: { id: true, slug: true, title: true, blueprintArea: true, _count: { select: { mcqs: { where: { status: "PUBLISHED" } } } } },
       },
     },
   });
@@ -24,6 +24,6 @@ export async function getTopicIndex(): Promise<SubjectRef[]> {
     id: s.id,
     slug: s.slug,
     shortName: s.shortName,
-    topics: s.topics.map((t) => ({ id: t.id, slug: t.slug, title: t.title, mcqCount: t._count.mcqs })),
+    topics: s.topics.map((t) => ({ id: t.id, slug: t.slug, title: t.title, mcqCount: t._count.mcqs, area: t.blueprintArea ?? undefined })),
   }));
 }

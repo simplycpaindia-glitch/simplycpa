@@ -156,6 +156,7 @@ export const LATE_NOVEMBER_2026: PulseArticle[] = [
       },
     ],
     related: [
+      { label: "REG: filing status, credits and AMT", href: "/cpa/reg/filing-status-credits-and-amt" },
       { label: "US federal income tax basics", href: "/blog/us-federal-income-tax-basics-cpa-reg" },
       { label: "Get ready for the 2027 filing season", href: "/pulse/irs-get-ready-2027-filing-season" },
     ],

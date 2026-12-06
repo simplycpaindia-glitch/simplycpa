@@ -60,6 +60,7 @@ export const PULSE_ARTICLES: PulseArticle[] = [
       },
     ],
     related: [
+      { label: "REG: tax procedures and penalties", href: "/cpa/reg/federal-tax-procedures-and-penalties" },
       { label: "1099 vs W-2 and the 2026 thresholds", href: "/blog/form-1099-vs-w-2" },
       { label: "Tax deadlines for the 2027 filing season", href: "/blog/tax-deadlines-2027" },
       { label: "Payroll journal entries", href: "/blog/payroll-journal-entries" },

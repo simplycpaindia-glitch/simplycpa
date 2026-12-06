@@ -23,6 +23,10 @@ export default async function MistakeBookPage() {
         className="mt-3"
         description={`Every question you get wrong comes back ${INTERVALS[0]} day later, then ${INTERVALS[1]}, then ${INTERVALS[2]}. Answering just before you'd forget is what makes it stick. Three spaced correct answers clear it; a wrong one starts it over.`}
       />
+      <p className="mt-4 text-sm">
+        <Link href="/dashboard/mistakes/flashcards" className="underline underline-offset-2">Flashcards from my mistakes</Link>
+        <span className="text-ink-400">: key terms from the topics you&apos;re getting wrong.</span>
+      </p>
       <MistakeBookView subjects={subjects} />
     </Container>
   );

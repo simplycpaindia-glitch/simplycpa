@@ -87,6 +87,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/cpa-exam-centres-india",
     "/about",
     "/editorial-standards",
+    "/changelog",
+    "/exam-day-guide",
     "/contact",
     "/privacy",
     "/terms",
