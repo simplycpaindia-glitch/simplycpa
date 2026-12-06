@@ -48,6 +48,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <head>
+        {/* Google tag (GTM-P32N6X2X). Plain <script>s first in <head>, as Google's install guide asks. */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P32N6X2X" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());",
+          }}
+        />
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         {/* Not in metadata.alternates: each page's own alternates (canonical) would replace it. */}
         <link rel="alternate" type="application/rss+xml" title="SimplyCPA — articles and The CPA Pulse" href="/feed.xml" />
