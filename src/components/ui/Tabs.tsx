@@ -6,9 +6,12 @@ import { cn } from "@/lib/utils";
 export function Tabs({
   tabs,
   defaultTab,
+  keepMounted = false,
 }: {
   tabs: { id: string; label: string; content: React.ReactNode }[];
   defaultTab?: string;
+  /** Render every panel (inactive ones hidden), so all of the content is in the page's HTML for readers and search engines. */
+  keepMounted?: boolean;
 }) {
   const [active, setActive] = useState(defaultTab ?? tabs[0]?.id);
   const activeTab = tabs.find((t) => t.id === active) ?? tabs[0];
@@ -56,9 +59,17 @@ export function Tabs({
           </button>
         ))}
       </div>
-      <div role="tabpanel" id={`${activeTab?.id}-panel`} aria-labelledby={activeTab?.id} className="pt-6">
-        {activeTab?.content}
-      </div>
+      {keepMounted ? (
+        tabs.map((tab) => (
+          <div key={tab.id} role="tabpanel" id={`${tab.id}-panel`} aria-labelledby={tab.id} hidden={tab.id !== activeTab?.id} className="pt-6">
+            {tab.content}
+          </div>
+        ))
+      ) : (
+        <div role="tabpanel" id={`${activeTab?.id}-panel`} aria-labelledby={activeTab?.id} className="pt-6">
+          {activeTab?.content}
+        </div>
+      )}
     </div>
   );
 }

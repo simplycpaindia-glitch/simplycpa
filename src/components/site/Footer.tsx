@@ -63,6 +63,7 @@ const columns: { title: string; links: { label: string; href: string }[] }[] = [
       { label: "Pass Rates", href: "/cpa-exam-pass-rates" },
       { label: "Score Release Dates", href: "/cpa-score-release-dates" },
       { label: "120 vs 150 by State", href: "/cpa-licensure-pathways" },
+      { label: "FASB ASU Tracker", href: "/fasb-asu-updates" },
       { label: "Official Sources", href: "/sources" },
     ],
   },

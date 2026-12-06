@@ -88,6 +88,7 @@ export function MobileNav({
             <MobileLink href="/cpa-exam-pass-rates" onClick={() => setOpen(false)}>Pass Rates</MobileLink>
             <MobileLink href="/cpa-score-release-dates" onClick={() => setOpen(false)}>Score Release Dates</MobileLink>
             <MobileLink href="/cpa-licensure-pathways" onClick={() => setOpen(false)}>120 vs 150 by State</MobileLink>
+            <MobileLink href="/fasb-asu-updates" onClick={() => setOpen(false)}>FASB ASU Tracker</MobileLink>
             <MobileLink href="/free-cpa-resources" onClick={() => setOpen(false)}>Free CPA Resources</MobileLink>
             <MobileLink href="/sources" onClick={() => setOpen(false)}>Official Sources</MobileLink>
             <MobileLink href="/glossary" onClick={() => setOpen(false)}>CPA Glossary</MobileLink>

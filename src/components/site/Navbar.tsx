@@ -57,6 +57,7 @@ export async function Navbar() {
               <DropdownLink href="/study-planner" label="Study Planner" sub="A week-by-week plan to your exam" />
               <DropdownLink href="/tools/cpa-exam-countdown" label="Exam Countdown" sub="Days left and score dates" />
               <DropdownLink href="/cpa-score-release-dates" label="Score Release Dates" sub="When you'll get your score" />
+              <DropdownLink href="/fasb-asu-updates" label="FASB ASU Tracker" sub="Every 2025–2026 update and when it applies" />
               <DropdownLink href="/tools#calculate" label="Accounting Calculators" sub="Bonds, leases, depreciation, NPV, EPS" />
               <DropdownLink href="/tools" label="All tools →" />
             </NavSection>

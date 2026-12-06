@@ -5,6 +5,7 @@ import { RESOURCES_CHECKED } from "@/lib/free-resources";
 import { PASS_RATES_CHECKED } from "@/lib/trackers/pass-rates";
 import { SCORE_RELEASE_CHECKED } from "@/lib/trackers/score-release";
 import { PATHWAYS_CHECKED } from "@/lib/trackers/pathways";
+import { ASU_CHECKED } from "@/lib/trackers/asu";
 import { allSimulations } from "@/lib/tbs";
 import { glossary } from "@/lib/glossary";
 import { pulseArticles, pulseLastChanged } from "@/lib/pulse";
@@ -66,6 +67,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/cpa-exam-pass-rates": new Date(PASS_RATES_CHECKED),
     "/cpa-score-release-dates": new Date(SCORE_RELEASE_CHECKED),
     "/cpa-licensure-pathways": new Date(PATHWAYS_CHECKED),
+    "/fasb-asu-updates": new Date(ASU_CHECKED),
     ...Object.fromEntries(GUIDES.map((g) => [`/${g.slug}`, new Date(g.checked)])),
     ...Object.fromEntries(CITY_INFO.map((c) => [`/us-cpa-in/${c.slug}`, undefined])),
   };

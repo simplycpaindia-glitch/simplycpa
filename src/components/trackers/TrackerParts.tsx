@@ -6,6 +6,7 @@ export const TRACKERS = [
   { href: "/cpa-exam-pass-rates", title: "CPA Exam pass rates", blurb: "Every section, every quarter, from the AICPA." },
   { href: "/cpa-score-release-dates", title: "Score release dates", blurb: "When you'll get your score — with a date finder." },
   { href: "/cpa-licensure-pathways", title: "120 vs 150 hours by state", blurb: "New licensure pathways, and which states let you test in India." },
+  { href: "/fasb-asu-updates", title: "FASB ASU tracker", blurb: "Every 2025–2026 standard, its effective date and exam section." },
 ] as const;
 
 /** Where the numbers come from, and when we last checked them. */
