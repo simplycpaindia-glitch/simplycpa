@@ -55,6 +55,7 @@ export default async function SubjectQuickSheetsPage({
             <Link
               key={t.id}
               href={`/quick-sheets/${subject.slug}/${t.slug}`}
+              prefetch={false}
               className="group flex items-center justify-between gap-4 py-4 hover:bg-ink-950/[0.02] -mx-2 px-2 rounded-md"
             >
               <span className="text-sm font-medium text-ink-950">{t.title}</span>

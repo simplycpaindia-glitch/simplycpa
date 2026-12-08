@@ -1,0 +1,33 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Permanent redirect of the default Netlify subdomain onto the canonical host.
+# The `from` URL includes the hostname, so this does not match www.simplycpa.in,
+# the apex domain (that redirect is configured on the site), or deploy previews
+# (deploy-preview-*--simplycpa.netlify.app). `force` is required because the
+# Next.js runtime claims these paths with a server handler.
+# The edge function in netlify/edge-functions answers the same host before the
+# cache and that handler; this rule covers any request that still reaches CDN redirects.
+
+[[redirects]]
+  from = "https://simplycpa.netlify.app"
+  to = "https://www.simplycpa.in"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://simplycpa.netlify.app/*"
+  to = "https://www.simplycpa.in/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://simplycpa.netlify.app"
+  to = "https://www.simplycpa.in"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://simplycpa.netlify.app/*"
+  to = "https://www.simplycpa.in/:splat"
+  status = 301
+  force = true

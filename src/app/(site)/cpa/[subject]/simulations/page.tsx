@@ -79,13 +79,14 @@ export default async function SimulationsPage({ params }: PageProps<"/cpa/[subje
                 return (
                   <div key={topic.slug}>
                     <h3 className="font-display text-lg font-medium text-ink-950">
-                      <Link href={`/cpa/${subject.slug}/${topic.slug}`} className="hover:underline">{topic.title}</Link>
+                      <Link href={`/cpa/${subject.slug}/${topic.slug}`} prefetch={false} className="hover:underline">{topic.title}</Link>
                     </h3>
                     <ul className="mt-2 grid gap-2 sm:grid-cols-2">
                       {list.map((s) => (
                         <li key={s.slug}>
                           <Link
                             href={`/cpa/${subject.slug}/simulations/${s.slug}`}
+                            prefetch={false}
                             className="flex h-full flex-col rounded-lg border border-ink-950/10 p-4 hover:border-ink-950/30"
                           >
                             <span className="font-medium text-ink-950">{s.title}</span>

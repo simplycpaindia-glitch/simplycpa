@@ -188,7 +188,7 @@ function ResultSection({ title, children }: { title: string; children: React.Rea
 
 function ResultRow({ href, tag, title, body }: { href: string; tag: string; title: string; body: string }) {
   return (
-    <Link href={href} className="py-3 hover:bg-ink-950/[0.02] -mx-2 px-2 rounded-md">
+    <Link href={href} prefetch={false} className="py-3 hover:bg-ink-950/[0.02] -mx-2 px-2 rounded-md">
       <div className="flex items-center gap-2">
         <Badge tone="neutral">{tag}</Badge>
       </div>

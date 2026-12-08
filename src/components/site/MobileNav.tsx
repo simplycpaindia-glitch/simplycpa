@@ -130,7 +130,7 @@ function MobileLink({
   onClick?: () => void;
 }) {
   return (
-    <Link href={href} onClick={onClick} className="py-3 text-base font-medium text-ink-950">
+    <Link href={href} prefetch={false} onClick={onClick} className="py-3 text-base font-medium text-ink-950">
       {children}
     </Link>
   );

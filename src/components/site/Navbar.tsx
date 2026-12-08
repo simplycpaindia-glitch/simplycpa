@@ -15,7 +15,7 @@ export async function Navbar() {
   return (
     <header className="sticky top-0 z-40 border-b border-ink-950/10 bg-paper-50/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-        <Link href="/" className="inline-flex min-h-11 items-center font-display text-xl font-semibold tracking-tight shrink-0">
+        <Link href="/" prefetch={false} className="inline-flex min-h-11 items-center font-display text-xl font-semibold tracking-tight shrink-0">
           Simply<span className="text-gold-700">CPA</span>
         </Link>
 
@@ -65,6 +65,7 @@ export async function Navbar() {
 
           <Link
             href="/indian-candidates"
+            prefetch={false}
             className="whitespace-nowrap px-2.5 py-2 text-sm font-medium text-ink-800 hover:text-ink-950 xl:px-3"
           >
             CPA for Indians
@@ -72,6 +73,7 @@ export async function Navbar() {
 
           <Link
             href="/pulse"
+            prefetch={false}
             className="whitespace-nowrap px-2.5 py-2 text-sm font-medium text-ink-800 hover:text-ink-950 xl:px-3"
           >
             CPA News
@@ -149,6 +151,9 @@ function DropdownLink({ href, label, sub }: { href: string; label: string; sub?:
   return (
     <Link
       href={href}
+      // The menus stay in the DOM under the header, so default viewport prefetch
+      // would request every item on each page load.
+      prefetch={false}
       className="rounded-md px-2 py-1.5 hover:bg-ink-950/5"
     >
       <span className="block text-sm font-medium text-ink-950">{label}</span>

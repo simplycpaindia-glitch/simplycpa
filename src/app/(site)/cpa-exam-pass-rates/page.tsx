@@ -37,7 +37,9 @@ export default function PassRatesPage() {
       url: `${SITE_URL}${PATH}`,
       isBasedOn: PASS_RATES_SOURCE,
       creator: { "@type": "Organization", name: "AICPA", url: "https://www.aicpa-cima.com" },
-      publisher: { "@id": `${SITE_URL}/#organization` },
+      // Google rejects a bare @id here. Terms allow personal study use and forbid republishing.
+      publisher: { "@type": "Organization", name: "SimplyCPA", url: SITE_URL },
+      license: `${SITE_URL}/terms`,
       dateModified: PASS_RATES_CHECKED,
       temporalCoverage: `${previous.year}-01-01/${latest.year}-12-31`,
       variableMeasured: "Percentage of candidates who passed each CPA Exam section",

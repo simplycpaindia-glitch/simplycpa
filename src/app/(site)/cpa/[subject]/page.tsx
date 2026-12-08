@@ -152,20 +152,20 @@ export default async function SubjectPage({
                   <tr key={topic.id} className="hover:bg-ink-950/[0.02]">
                     <td className="px-4 py-3 text-ink-400">{i + 1}</td>
                     <td className="px-4 py-3">
-                      <Link href={base} className="font-medium text-ink-950 hover:underline">
+                      <Link href={base} prefetch={false} className="font-medium text-ink-950 hover:underline">
                         {topic.title}
                       </Link>
                       <TopicStateBadge topicId={topic.id} mcqCount={topic.mcqs.length} />
                       <p className="mt-0.5 text-xs text-ink-400 line-clamp-1">{topic.shortDescription}</p>
                     </td>
                     <td className="px-4 py-3 text-center">
-                      <Link href={base} className="inline-block py-1 font-medium text-ink-800 underline-offset-2 hover:underline">
+                      <Link href={base} prefetch={false} className="inline-block py-1 font-medium text-ink-800 underline-offset-2 hover:underline">
                         Study<span className="sr-only"> {topic.title}</span>
                       </Link>
                     </td>
                     <td className="px-4 py-3 text-center">
                       {topic.revisionNote ? (
-                        <Link href={`/quick-sheets/${subject.slug}/${topic.slug}`} className="inline-block py-1 font-medium text-ink-800 underline-offset-2 hover:underline">
+                        <Link href={`/quick-sheets/${subject.slug}/${topic.slug}`} prefetch={false} className="inline-block py-1 font-medium text-ink-800 underline-offset-2 hover:underline">
                           Revise<span className="sr-only"> {topic.title}</span>
                         </Link>
                       ) : (
@@ -173,7 +173,7 @@ export default async function SubjectPage({
                       )}
                     </td>
                     <td className="px-4 py-3 text-center">
-                      <Link href={`${base}#mcqs`} className="inline-block py-1 font-medium text-ink-800 underline-offset-2 hover:underline">
+                      <Link href={`${base}#mcqs`} prefetch={false} className="inline-block py-1 font-medium text-ink-800 underline-offset-2 hover:underline">
                         {topic.mcqs.length > 0 ? `${topic.mcqs.length} MCQ${topic.mcqs.length === 1 ? "" : "s"}` : "Practice"}
                         <span className="sr-only"> on {topic.title}</span>
                       </Link>

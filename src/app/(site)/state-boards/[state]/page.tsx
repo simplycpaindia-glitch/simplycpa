@@ -376,7 +376,7 @@ function OtherBoards({ boards }: { boards: { slug: string; name: string }[] }) {
       <ul className="mt-3 flex max-h-[50vh] flex-col gap-1 overflow-y-auto pr-1 text-sm">
         {boards.map((o) => (
           <li key={o.slug}>
-            <Link href={`/state-boards/${o.slug}`} className="block rounded-md px-3 py-1.5 text-ink-800 hover:bg-ink-950/5 hover:text-ink-950">
+            <Link href={`/state-boards/${o.slug}`} prefetch={false} className="block rounded-md px-3 py-1.5 text-ink-800 hover:bg-ink-950/5 hover:text-ink-950">
               {o.name}
             </Link>
           </li>
