@@ -9,8 +9,8 @@ import { sources } from "./blog-keywords";
  * figure at source; otherwise the article says the amount is adjusted.
  */
 
-const AICPA_SSARS = "https://www.aicpa-cima.com/resources/download/ssars-currently-effective";
-const AICPA_SSAE = "https://www.aicpa-cima.com/resources/download/attestation-standards-currently-effective";
+const AICPA_SSARS = "https://www.aicpa-cima.com/resources/landing/accounting-and-review-services-committee";
+const AICPA_SSAE = "https://www.aicpa-cima.com/resources/landing/auditing-standards-board";
 const BLUEPRINTS = "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam";
 
 export const gapPostsDec: BlogSeed[] = [
@@ -66,7 +66,7 @@ export const gapPostsDec: BlogSeed[] = [
 <p>The Indian equivalent standard is Ind AS 21, which uses the same functional-currency idea. Study the BAR treatment on <a href="/cpa/bar/foreign-currency-translation">the BAR foreign currency page</a>.</p>
 
 ${sources([
-  ["AICPA & CIMA — BAR CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/download/bar-cpa-exam-blueprint"],
+  ["AICPA & CIMA — BAR CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"],
   ["FASB — Accounting Standards Codification (Topic 830, Foreign Currency Matters)", "https://asc.fasb.org/"],
   ["IFRS Foundation — List of IFRS Accounting Standards (IAS 21)", "https://www.ifrs.org/issued-standards/list-of-standards/"],
 ])}
@@ -129,7 +129,7 @@ ${sources([
 <p>Practice on the <a href="/cpa/bar/stock-compensation">BAR stock compensation page</a> and see how options affect diluted EPS in <a href="/blog/basic-vs-diluted-eps">basic vs diluted EPS</a>.</p>
 
 ${sources([
-  ["AICPA & CIMA — BAR CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/download/bar-cpa-exam-blueprint"],
+  ["AICPA & CIMA — BAR CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"],
   ["FASB — Accounting Standards Updates Issued (ASU 2016-09, 2018-07, 2024-01)", "https://www.fasb.org/standards/accounting-standard-updates"],
   ["FASB — Accounting Standards Codification (Topic 718)", "https://asc.fasb.org/"],
 ])}
@@ -193,7 +193,7 @@ ${sources([
 <p>Practice on the <a href="/cpa/far/not-for-profit-accounting">FAR not-for-profit page</a> and compare government reporting in <a href="/blog/gasb-statements-103-104-105-explained">GASB 103 to 105</a>.</p>
 
 ${sources([
-  ["AICPA & CIMA — FAR CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/download/far-cpa-exam-blueprint"],
+  ["AICPA & CIMA — FAR CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"],
   ["FASB — Accounting Standards Updates Issued (ASU 2016-14, 2018-08, 2020-07)", "https://www.fasb.org/standards/accounting-standard-updates"],
 ])}
 `,
@@ -251,7 +251,7 @@ ${sources([
 
 ${sources([
   ["AICPA & CIMA — Statements on Standards for Accounting and Review Services currently effective", AICPA_SSARS],
-  ["AICPA & CIMA — AUD CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/download/aud-cpa-exam-blueprint"],
+  ["AICPA & CIMA — AUD CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"],
   ["AICPA & CIMA — Learn what is tested on the CPA Exam", BLUEPRINTS],
 ])}
 `,
@@ -314,7 +314,7 @@ ${sources([
 ${sources([
   ["US GAO — Yellow Book: Government Auditing Standards", "https://www.gao.gov/yellowbook"],
   ["eCFR — 2 CFR Part 200 (Uniform Guidance), Subpart F: Audit Requirements", "https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200"],
-  ["AICPA & CIMA — AUD CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/download/aud-cpa-exam-blueprint"],
+  ["AICPA & CIMA — AUD CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"],
 ])}
 `,
   },
@@ -366,7 +366,7 @@ ${sources([
 
 ${sources([
   ["AICPA & CIMA — Attestation standards currently effective (SSAEs)", AICPA_SSAE],
-  ["AICPA & CIMA — AUD CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/download/aud-cpa-exam-blueprint"],
+  ["AICPA & CIMA — AUD CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"],
   ["AICPA & CIMA — 2017 Trust Services Criteria (with revised points of focus, 2022)", "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"],
 ])}
 `,
@@ -436,7 +436,7 @@ ${sources([
 
 ${sources([
   ["Uniform Law Commission — Uniform Commercial Code", "https://www.uniformlaws.org/acts/ucc"],
-  ["AICPA & CIMA — REG CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/download/reg-cpa-exam-blueprint"],
+  ["AICPA & CIMA — REG CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"],
 ])}
 `,
   },
@@ -499,7 +499,7 @@ ${sources([
 ${sources([
   ["United States Courts — Bankruptcy Basics (Chapters 7, 11 and 13)", "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics"],
   ["United States Code — Title 11, Bankruptcy", "https://uscode.house.gov/browse/prelim@title11&edition=prelim"],
-  ["AICPA & CIMA — REG CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/download/reg-cpa-exam-blueprint"],
+  ["AICPA & CIMA — REG CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"],
 ])}
 `,
   },
@@ -555,7 +555,7 @@ ${sources([
 ${sources([
   ["Supreme Court of the United States — South Dakota v. Wayfair, Inc., 585 U.S. (2018), opinion", "https://www.supremecourt.gov/opinions/17pdf/17-494_j4el.pdf"],
   ["United States Code — 15 U.S.C. 381 (Public Law 86-272)", "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title15-section381&num=0&edition=prelim"],
-  ["AICPA & CIMA — TCP CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/download/tcp-cpa-exam-blueprint"],
+  ["AICPA & CIMA — TCP CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"],
 ])}
 `,
   },
@@ -679,7 +679,7 @@ ${sources([
   ["EUR-Lex — Regulation (EU) 2016/679 (General Data Protection Regulation)", "https://eur-lex.europa.eu/eli/reg/2016/679/oj"],
   ["State of California Department of Justice — California Consumer Privacy Act", "https://oag.ca.gov/privacy/ccpa"],
   ["Ministry of Electronics and Information Technology, Government of India — Digital Personal Data Protection Act, 2023", "https://www.meity.gov.in/data-protection-framework"],
-  ["AICPA & CIMA — ISC CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/download/isc-cpa-exam-blueprint"],
+  ["AICPA & CIMA — ISC CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"],
 ])}
 `,
   },

@@ -13,6 +13,15 @@ export const understandingInternalControl: TopicContent = {
 <li>The applicable financial reporting framework, the entity's accounting policies, and reasons for any changes.</li>
 <li>How <strong>inherent risk factors</strong> — complexity, subjectivity, change, uncertainty, and susceptibility to management bias or fraud — affect the financial statements.</li>
 </ul>
+<h3>Economic conditions</h3>
+<p>The blueprint expects auditors to apply basic economics when they assess inherent risk. Examples:</p>
+<ul>
+<li><strong>Falling demand or a recession:</strong> slower-moving inventory (valuation), weaker customers (collectibility of receivables), possible goodwill impairment and going-concern doubts.</li>
+<li><strong>Rising interest rates:</strong> higher borrowing costs, pressure on debt covenants, lower fair values of fixed-rate investments.</li>
+<li><strong>Inflation and supply shortages:</strong> margin pressure that can create incentives to manipulate results, and changes in inventory cost.</li>
+<li><strong>Price-sensitive (elastic) demand:</strong> a price increase may cut revenue sharply, so management's forecasts of higher sales at higher prices need skepticism.</li>
+</ul>
+<p>The economics itself is covered in the Business Analysis and Reporting (BAR) topic on <a href="/cpa/bar/economic-concepts-and-risk-management">economics, strategy and enterprise risk management</a>.</p>
 <p>Risk assessment procedures are: <strong>inquiries</strong> of management and others (including internal audit and in-house legal counsel), <strong>analytical procedures</strong>, and <strong>observation and inspection</strong>.</p>
 
 <h2>The components of internal control</h2>

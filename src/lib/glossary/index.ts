@@ -35,8 +35,9 @@ import { disciplineTermsK } from "./data/disciplines-k";
 import { audTermsL, farTermsL } from "./data/far-aud-l";
 import { regTermsL } from "./data/reg-l";
 import { disciplineTermsL } from "./data/disciplines-l";
+import { disciplineTermsM } from "./data/disciplines-m";
 
-export const glossary: GlossaryTerm[] = [...farTerms, ...farTermsB, ...farTermsC, ...farTermsD, ...farTermsE, ...farTermsF, ...farTermsG, ...farTermsH, ...farTermsI, ...farTermsJ, ...farTermsK, ...farTermsL, ...audTerms, ...audTermsB, ...audTermsC, ...audTermsD, ...audTermsE, ...audTermsF, ...audTermsG, ...audTermsH, ...audTermsI, ...audTermsJ, ...audTermsK, ...audTermsL, ...regTerms, ...regTermsB, ...regTermsC, ...regTermsD, ...regTermsE, ...regTermsF, ...regTermsG, ...regTermsH, ...regTermsI, ...regTermsJ, ...regTermsK, ...regTermsL, ...disciplineTerms, ...disciplineTermsB, ...disciplineTermsC, ...disciplineTermsD, ...disciplineTermsE, ...disciplineTermsF, ...disciplineTermsG, ...disciplineTermsH, ...disciplineTermsI, ...disciplineTermsJ, ...disciplineTermsK, ...disciplineTermsL].sort((a, b) =>
+export const glossary: GlossaryTerm[] = [...farTerms, ...farTermsB, ...farTermsC, ...farTermsD, ...farTermsE, ...farTermsF, ...farTermsG, ...farTermsH, ...farTermsI, ...farTermsJ, ...farTermsK, ...farTermsL, ...audTerms, ...audTermsB, ...audTermsC, ...audTermsD, ...audTermsE, ...audTermsF, ...audTermsG, ...audTermsH, ...audTermsI, ...audTermsJ, ...audTermsK, ...audTermsL, ...regTerms, ...regTermsB, ...regTermsC, ...regTermsD, ...regTermsE, ...regTermsF, ...regTermsG, ...regTermsH, ...regTermsI, ...regTermsJ, ...regTermsK, ...regTermsL, ...disciplineTerms, ...disciplineTermsB, ...disciplineTermsC, ...disciplineTermsD, ...disciplineTermsE, ...disciplineTermsF, ...disciplineTermsG, ...disciplineTermsH, ...disciplineTermsI, ...disciplineTermsJ, ...disciplineTermsK, ...disciplineTermsL, ...disciplineTermsM].sort((a, b) =>
   a.term.localeCompare(b.term, "en", { sensitivity: "base" }),
 );
 

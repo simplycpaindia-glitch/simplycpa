@@ -385,7 +385,7 @@ ${sources([
 ${sources([
   ["FASB — Accounting Standards Updates Issued (ASU 2023-07, Segment Reporting)", FASB_LIST],
   ["FASB — Accounting Standards Updates: Effective Dates (ASU 2023-07)", FASB_EFFECTIVE],
-  ["AICPA & CIMA — FAR CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/download/far-cpa-exam-blueprint"],
+  ["AICPA & CIMA — FAR CPA Exam Blueprint", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"],
 ])}
 `,
   },

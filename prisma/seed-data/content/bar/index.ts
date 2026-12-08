@@ -3,6 +3,7 @@ import type { TopicContent } from "../types";
 import { businessCombinationsAdvanced } from "./business-combinations-advanced";
 import { dataAnalytics } from "./data-analytics-for-accounting";
 import { derivativesHedging } from "./derivatives-and-hedge-accounting";
+import { economicsRiskStrategy } from "./economic-concepts-and-risk-management";
 import { employeeBenefitPlans } from "./employee-benefit-plan-accounting";
 import { forecastingValuation } from "./financial-forecasting-and-projections";
 import { financialStatementAnalysis } from "./financial-statement-analysis";
@@ -10,6 +11,7 @@ import { foreignCurrency } from "./foreign-currency-translation";
 import { governmentWideAcfr } from "./government-wide-financial-statements";
 import { governmentalFunds } from "./governmental-fund-accounting";
 import { lessorAccounting } from "./lease-accounting-lessor";
+import { managerialCostAccounting } from "./managerial-and-cost-accounting";
 import { publicCompanyReporting } from "./public-company-reporting-topics";
 import { revenueSpecificArrangements } from "./revenue-for-specific-industries";
 import { stockCompensation } from "./stock-compensation";
@@ -18,6 +20,7 @@ export const barContent: Record<string, TopicContent> = {
   "business-combinations-advanced": businessCombinationsAdvanced,
   "data-analytics-for-accounting": dataAnalytics,
   "derivatives-and-hedge-accounting": derivativesHedging,
+  "economic-concepts-and-risk-management": economicsRiskStrategy,
   "employee-benefit-plan-accounting": employeeBenefitPlans,
   "financial-forecasting-and-projections": forecastingValuation,
   "financial-statement-analysis": financialStatementAnalysis,
@@ -25,6 +28,7 @@ export const barContent: Record<string, TopicContent> = {
   "government-wide-financial-statements": governmentWideAcfr,
   "governmental-fund-accounting": governmentalFunds,
   "lease-accounting-lessor": lessorAccounting,
+  "managerial-and-cost-accounting": managerialCostAccounting,
   "public-company-reporting-topics": publicCompanyReporting,
   "revenue-for-specific-industries": revenueSpecificArrangements,
   "stock-compensation": stockCompensation,

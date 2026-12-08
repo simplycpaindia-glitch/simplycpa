@@ -41,6 +41,24 @@ export const multiJurisdictional: TopicContent = {
 <li><strong>Nonresident aliens</strong> are taxed on income effectively connected with a US trade or business at graduated rates, and on US-source investment income (dividends, some interest, royalties) at a flat <strong>30%</strong> withholding rate unless a <strong>tax treaty</strong> reduces it.</li>
 </ul>
 
+<h2>Source of income</h2>
+<p>The Tax Compliance and Planning (TCP) blueprint says international questions focus on <strong>income sourcing and allocation</strong>, not on specific foreign laws or treaties. Sourcing matters because the foreign tax credit is limited to the US tax on <em>foreign-source</em> income, and because nonresidents are taxed only on US-source income.</p>
+<table>
+<thead><tr><th>Type of income</th><th>Generally sourced</th></tr></thead>
+<tbody>
+<tr><td>Compensation for services</td><td>Where the services are performed</td></tr>
+<tr><td>Interest</td><td>Residence of the payer (the borrower)</td></tr>
+<tr><td>Dividends</td><td>Where the paying corporation is organized (a US corporation pays US-source dividends)</td></tr>
+<tr><td>Rents and royalties</td><td>Where the property is located or the intangible is used</td></tr>
+<tr><td>Gain on real property</td><td>Where the property is located</td></tr>
+<tr><td>Gain on purchased inventory</td><td>Where title passes</td></tr>
+<tr><td>Gain on inventory the taxpayer produces</td><td>Where the production takes place</td></tr>
+<tr><td>Gain on other personal property (such as stock)</td><td>Residence of the seller</td></tr>
+</tbody>
+</table>
+<p><strong>Allocation and apportionment:</strong> deductions are allocated to the income they relate to, and general expenses (such as interest and research costs) are apportioned between US- and foreign-source income. Shifting deductions to foreign-source income lowers the foreign tax credit limitation.</p>
+<div class="callout callout-example"><p><strong>EXAMPLE:</strong> A US corporation has worldwide taxable income of $1,000,000, of which $200,000 is foreign-source general income, and US tax before credits of $210,000. It paid $50,000 of foreign income tax. The limitation is $210,000 × $200,000 ÷ $1,000,000 = $42,000, so $42,000 is credited this year and $8,000 carries back 1 year or forward 10.</p></div>
+
 <h2>US international taxation — corporations</h2>
 <ul>
 <li>US corporations are taxed on worldwide income, but a <strong>100% dividends received deduction</strong> (Section 245A) applies to the foreign-source portion of dividends from foreign corporations owned 10% or more — a partly territorial system.</li>

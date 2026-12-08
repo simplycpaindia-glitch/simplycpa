@@ -23,6 +23,7 @@ const GOV = [
 ] as const;
 
 import { barSimulations2 } from "./bar-2";
+import { barSimulations3 } from "./bar-3";
 
 const barSimulations1: Simulation[] = [
   // ── Area I: Business analysis ──
@@ -364,4 +365,4 @@ const barSimulations1: Simulation[] = [
   },
 ];
 
-export const barSimulations: Simulation[] = [...barSimulations1, ...barSimulations2];
+export const barSimulations: Simulation[] = [...barSimulations1, ...barSimulations2, ...barSimulations3];

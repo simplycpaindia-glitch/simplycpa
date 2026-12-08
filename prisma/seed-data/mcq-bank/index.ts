@@ -33,6 +33,7 @@ import { tcpBankB } from "./tcp-b";
 import { tcpBankC } from "./tcp-c";
 import { tcpBankD } from "./tcp-d";
 import { tcpBankE } from "./tcp-e";
+import { notesReviewBankDec } from "./notes-review-dec";
 
 /**
  * Every question bank, merged into one lookup keyed by topic slug.
@@ -77,6 +78,7 @@ const banks: McqBank[] = [
   tcpBankC,
   tcpBankD,
   tcpBankE,
+  notesReviewBankDec,
 ];
 
 export const mcqBank: McqBank = banks.reduce<McqBank>((merged, bank) => {

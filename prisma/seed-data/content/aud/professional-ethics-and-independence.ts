@@ -93,6 +93,27 @@ export const ethicsIndependence: TopicContent = {
 <li>Government audits under <em>Government Auditing Standards</em> (the Yellow Book) apply their own conceptual framework and prohibit certain nonaudit services.</li>
 </ul>
 
+<h2>Members in business and other members</h2>
+<p>Parts 2 and 3 of the Code apply to members who work for an employer rather than a certified public accounting firm, and to members who are retired or between jobs. Independence doesn't apply to them, but integrity, objectivity, due care and acts discreditable do.</p>
+<ul>
+<li><strong>Conflicts of interest:</strong> a member in business who identifies a conflict (for example, being asked to approve a contract with a supplier owned by a relative) evaluates the threat, applies safeguards such as disclosure to and approval by the employer, or withdraws from the activity.</li>
+<li><strong>Pressure to breach the rules:</strong> a member pressured by a supervisor to misstate records should discuss it with higher levels of management or those charged with governance, consult legal counsel or the AICPA, and consider leaving the employer. Knowingly preparing misleading records is an act discreditable.</li>
+<li><strong>Gifts and entertainment:</strong> offering or accepting them can threaten objectivity unless reasonable in the circumstances.</li>
+<li><strong>Subordination of judgment:</strong> a member who disagrees with a supervisor about how to report a transaction should document the matter and escalate it if the supervisor's position would cause a material misstatement.</li>
+<li><strong>Other members (Part 3):</strong> mainly the acts discreditable rule, such as failing to file a tax return or pay a tax liability, or misusing the certified public accountant title.</li>
+</ul>
+
+<h2>Independence beyond the AICPA: who sets which rule</h2>
+<table>
+<thead><tr><th>Engagement</th><th>Rules that apply</th><th>Key differences from the AICPA Code</th></tr></thead>
+<tbody>
+<tr><td>Audit of an issuer (public company)</td><td>SEC and PCAOB rules, plus the AICPA Code for AICPA members</td><td>Bans bookkeeping, financial information system design, valuation and appraisal, actuarial services, internal audit outsourcing, management and human resources functions, broker-dealer and investment services, legal services and expert services unrelated to the audit. The audit committee must pre-approve all services. Partner rotation and cooling-off periods apply.</td></tr>
+<tr><td>Audit under <em>Government Auditing Standards</em> (the Yellow Book)</td><td>The GAO's independence standards, plus the AICPA Code</td><td>Uses a conceptual framework. Auditors may not assume management responsibilities, and management must have the skills, knowledge and experience to oversee any nonaudit service. Significant threats must be documented with the safeguards applied. The 2024 revision is effective for financial audits of periods beginning on or after December 15, 2025.</td></tr>
+<tr><td>Audit of an employee benefit plan filed with the Department of Labor (Form 5500)</td><td>The Department of Labor's interpretive bulletin (Code of Federal Regulations (CFR), title 29, section 2509.75-9), plus the AICPA Code</td><td>Independence is impaired by <strong>any direct</strong>, or a <strong>material indirect</strong>, financial interest in the plan <em>or the plan sponsor</em>; by being connected with the plan or sponsor as a promoter, underwriter, investment adviser, voting trustee, director, officer or employee during the engagement period; or by maintaining the plan's financial records.</td></tr>
+</tbody>
+</table>
+<div class="callout callout-warning"><p><strong>COMMON TRAP:</strong> When several sets of rules apply, follow the <strong>most restrictive</strong>. An immaterial direct investment in a plan sponsor may look harmless, but the Department of Labor treats any direct financial interest as impairing independence.</p></div>
+
 <h2>How it is tested</h2>
 <ul>
 <li>Decide whether a relationship or service impairs independence.</li>

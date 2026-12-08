@@ -83,7 +83,7 @@ export const securityFundamentals: TopicContent = {
 <ul>
 <li><strong>National Institute of Standards and Technology (NIST) Cybersecurity Framework 2.0</strong> — six functions: <strong>Govern</strong> (added in 2.0), <strong>Identify</strong>, <strong>Protect</strong>, <strong>Detect</strong>, <strong>Respond</strong>, <strong>Recover</strong>.</li>
 <li><strong>International Organization for Standardization (ISO)</strong> standard 27001 — requirements for an information security management system (certifiable).</li>
-<li><strong>Center for Internet Security (CIS) Critical Security Controls</strong> — a prioritized set of safeguards.</li>
+<li><strong>Center for Internet Security (CIS) Critical Security Controls, version 8.1</strong> — 18 prioritized controls (such as inventory of enterprise assets, inventory of software, data protection, secure configuration, account and access management, vulnerability management, audit log management, malware defenses, data recovery, security awareness training, service provider management and incident response), each broken into specific safeguards. Safeguards are grouped into three <strong>Implementation Groups</strong>: Implementation Group 1 (IG1) is essential cyber hygiene for every organization, and Implementation Group 2 (IG2) and Implementation Group 3 (IG3) add safeguards for more complex, higher-risk environments. Version 8.1 added a "Govern" security function to align with the NIST Cybersecurity Framework 2.0.</li>
 <li>NIST Special Publication 800-53 — a detailed control catalog.</li>
 </ul>
 

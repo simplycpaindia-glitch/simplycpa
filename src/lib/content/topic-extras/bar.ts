@@ -175,4 +175,39 @@ export const BAR_EXTRAS: Record<string, TopicExtras> = {
     related: ["public-company-reporting-topics", "employee-benefit-plan-accounting"],
     citations: [{ label: "FASB ASC 718: Compensation, stock compensation", href: CODIFICATION }],
   },
+  "managerial-and-cost-accounting": {
+    journalEntries: [
+      {
+        title: "Close underapplied overhead to cost of goods sold",
+        lines: [
+          ["Cost of goods sold", "14,000", ""],
+          ["Manufacturing overhead", "", "14,000"],
+        ],
+        note: "Actual overhead exceeded the overhead applied with the predetermined rate. If the amount is material, prorate it across work in process, finished goods and cost of goods sold instead.",
+      },
+    ],
+    traps: [
+      "Absorption and variable costing differ only in fixed manufacturing overhead; variable selling costs are period costs under both.",
+      "When inventory grows, absorption-costing income is higher than variable-costing income by the fixed overhead deferred in the extra units.",
+      "The high-low method uses the highest and lowest activity levels, not the highest and lowest costs.",
+      "Price and rate variances use actual quantity; quantity and efficiency variances use standard price and the standard quantity allowed for actual output.",
+      "Joint costs and other sunk costs are irrelevant to a sell-or-process-further decision.",
+    ],
+    related: ["financial-forecasting-and-projections", "financial-statement-analysis", "economic-concepts-and-risk-management"],
+  },
+  "economic-concepts-and-risk-management": {
+    traps: [
+      "A change in a good's own price moves along the demand curve; it doesn't shift the curve.",
+      "Raising the price of a product with elastic demand lowers total revenue; with inelastic demand it raises revenue.",
+      "Strengths and weaknesses are internal; opportunities and threats are external.",
+      "The current COSO ERM framework (2017) has five components and 20 principles; the 2004 cube with eight components is superseded.",
+      "Unexpected inflation helps borrowers with fixed-rate debt and hurts lenders.",
+    ],
+    related: ["financial-forecasting-and-projections", "derivatives-and-hedge-accounting", "managerial-and-cost-accounting"],
+    citations: [
+      { label: "COSO: Enterprise Risk Management — Integrating with Strategy and Performance (2017)", href: "https://www.coso.org/" },
+      { label: "US Bureau of Labor Statistics: Consumer Price Index", href: "https://www.bls.gov/cpi/" },
+      { label: "Board of Governors of the Federal Reserve System: Monetary policy", href: "https://www.federalreserve.gov/monetarypolicy.htm" },
+    ],
+  },
 };

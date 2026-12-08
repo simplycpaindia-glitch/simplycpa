@@ -71,6 +71,10 @@
   "hash": "222181bef90c27e4",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:attestation-engagements-examination-review-aup": {
+  "hash": "182c6ff73da345fd",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "blog:aud-exam-complete-guide": {
   "hash": "748a6b7866db21c8",
   "date": "2026-10-11T15:46:29.000Z"
@@ -91,13 +95,21 @@
   "hash": "81648c2545448d3c",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:auditor-independence-sec-pcaob-gao-department-of-labor": {
+  "hash": "807729f089205729",
+  "date": "2026-12-08T05:37:50.998Z"
+ },
  "blog:bank-reconciliation-explained": {
   "hash": "d2c199dea6210d67",
   "date": "2026-12-04T14:11:01.449Z"
  },
+ "blog:bankruptcy-chapter-7-vs-11-vs-13": {
+  "hash": "be491041863080ec",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "blog:bar-exam-complete-guide": {
-  "hash": "44770d2448a743ef",
-  "date": "2026-11-17T04:14:13.000Z"
+  "hash": "86283580cb3ab047",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "blog:bar-vs-far-cpa-exam": {
   "hash": "6d93916922d967a6",
@@ -147,6 +159,10 @@
   "hash": "fce96888bbff5695",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:cecl-credit-losses-asc-326-explained": {
+  "hash": "5a2b9f0ce1ed56be",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "blog:charitable-contributions-itemized-deductions": {
   "hash": "5b9aa941b941b051",
   "date": "2026-10-11T16:34:58.000Z"
@@ -162,6 +178,10 @@
  "blog:circular-230-tax-practitioner-ethics": {
   "hash": "c90be9c454f41da2",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:cis-critical-security-controls-v8-1-cpa-isc": {
+  "hash": "b372992eb40b5a8e",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "blog:closing-entries-explained": {
   "hash": "903e0d8cc0605dca",
@@ -179,9 +199,17 @@
   "hash": "4b3afbcf0025c8e3",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:compilation-review-preparation-engagements-ssars": {
+  "hash": "0ad01327c34afa9d",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "blog:contribution-margin-explained": {
   "hash": "d87bde15204d3841",
   "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:coso-enterprise-risk-management-esg-cpa-bar": {
+  "hash": "38dce4f06bfa97b4",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "blog:coso-internal-control-framework": {
   "hash": "e8a4d84831d17b8f",
@@ -251,6 +279,10 @@
   "hash": "fa71a38982e5f523",
   "date": "2026-10-11T15:46:29.000Z"
  },
+ "blog:crypto-assets-asu-2023-08": {
+  "hash": "04da84414430a895",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "blog:cybersecurity-risks-controls-cpa-isc": {
   "hash": "1d78e724725e5183",
   "date": "2026-10-11T16:34:58.000Z"
@@ -299,9 +331,21 @@
   "hash": "1cb8826215e10e5f",
   "date": "2026-10-11T15:46:29.000Z"
  },
+ "blog:environmental-credits-asu-2026-02": {
+  "hash": "a3299cd24802fc78",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
+ "blog:estate-and-gift-tax-2026-2027": {
+  "hash": "8e12eb3bc9a24d67",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "blog:excel-skills-for-accountants": {
   "hash": "ac0cfa511958acf9",
   "date": "2026-11-17T04:14:13.000Z"
+ },
+ "blog:expense-disaggregation-asu-2024-03": {
+  "hash": "b31d6276591069d1",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "blog:fair-value-hierarchy-level-1-2-3": {
   "hash": "3dac4a9798b986ea",
@@ -319,6 +363,10 @@
   "hash": "2f91486a913134d3",
   "date": "2026-11-17T04:14:13.000Z"
  },
+ "blog:fasb-asu-2025-2026-cpa-candidates-guide": {
+  "hash": "8ed59beb0df351f4",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "blog:fifo-vs-lifo-vs-weighted-average": {
   "hash": "4e7969a8fd891dfb",
   "date": "2026-10-24T06:34:48.000Z"
@@ -330,6 +378,10 @@
  "blog:financial-statement-analysis-ratios-cpa-bar": {
   "hash": "281fd152a9047964",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:foreign-currency-translation-vs-remeasurement": {
+  "hash": "e483ce79ad8bf241",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "blog:form-1099-vs-w-2": {
   "hash": "f174f2db4514a68b",
@@ -351,6 +403,10 @@
   "hash": "aa60ade70fd7e688",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:gasb-statements-103-104-105-explained": {
+  "hash": "1fc841b59fee94b7",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "blog:going-concern-in-auditing": {
   "hash": "18a4530745610b82",
   "date": "2026-10-11T15:46:29.000Z"
@@ -358,6 +414,10 @@
  "blog:goodwill-impairment-us-gaap": {
   "hash": "99672397c6ea42bf",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:government-grants-asu-2025-10-vs-ind-as-20": {
+  "hash": "444226bb448103bc",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "blog:government-wide-vs-fund-financial-statements-gasb": {
   "hash": "288c6698b156541a",
@@ -439,6 +499,14 @@
   "hash": "2287a1748aa91c01",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:interim-reporting-asc-270-asu-2025-11": {
+  "hash": "6ec552a1a639c2af",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
+ "blog:internal-use-software-asu-2025-06": {
+  "hash": "5efd2d45ce405e8d",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "blog:inventory-journal-entries-perpetual-periodic": {
   "hash": "020c7bbea371c88e",
   "date": "2026-12-04T14:11:01.449Z"
@@ -456,8 +524,8 @@
   "date": "2026-10-11T16:34:58.000Z"
  },
  "blog:isc-exam-complete-guide": {
-  "hash": "5baf5bc587a764c8",
-  "date": "2026-11-17T04:14:13.000Z"
+  "hash": "f70178aa44098a3b",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "blog:it-general-controls-itgcs": {
   "hash": "0ffde5e93959f031",
@@ -486,6 +554,10 @@
  "blog:nies-vs-other-credential-evaluation-agencies-cpa": {
   "hash": "3707790d3e8b929d",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:not-for-profit-accounting-basics": {
+  "hash": "7d0249bb200b233d",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "blog:npv-vs-irr-vs-payback": {
   "hash": "202fe335c42d05c3",
@@ -523,6 +595,14 @@
   "hash": "084aece0eeb6c170",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:privacy-regulations-hipaa-gdpr-ccpa-isc": {
+  "hash": "c8a7f90f40950d54",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
+ "blog:process-costing-equivalent-units-weighted-average-fifo": {
+  "hash": "94c96892b2f602b5",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "blog:professional-skepticism-in-auditing": {
   "hash": "1a7ef0c1dfcc42ac",
   "date": "2026-10-24T06:34:48.000Z"
@@ -547,9 +627,21 @@
   "hash": "44d6e3747963213a",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:secured-transactions-ucc-article-9": {
+  "hash": "9ec4d14b32b99a0a",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
+ "blog:segment-reporting-asu-2023-07": {
+  "hash": "abb0973cee804c28",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "blog:segregation-of-duties-explained": {
   "hash": "12352ab9a50defe2",
   "date": "2026-10-24T06:34:48.000Z"
+ },
+ "blog:single-audit-yellow-book-explained": {
+  "hash": "5120af9e95a49b9d",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "blog:soc-1-vs-soc-2-reports": {
   "hash": "7f2a4e56c79dff54",
@@ -559,13 +651,33 @@
   "hash": "1333bbe7ad55175c",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:source-of-income-rules-foreign-tax-credit-cpa-tcp": {
+  "hash": "0d6729b3d89e92d5",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
+ "blog:special-purpose-frameworks-cash-tax-basis": {
+  "hash": "2c0a7a1ba21e63ea",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
+ "blog:state-and-local-tax-nexus-wayfair": {
+  "hash": "a493e8fcdf75313a",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "blog:statement-of-cash-flows-direct-vs-indirect-method": {
   "hash": "6f4a0efc63403805",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:stock-based-compensation-asc-718": {
+  "hash": "3e61f6600492897c",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "blog:subsequent-events-type-1-vs-type-2": {
   "hash": "c31f8ea4ec542245",
   "date": "2026-10-11T15:46:29.000Z"
+ },
+ "blog:supply-demand-elasticity-business-cycle-cpa-bar": {
+  "hash": "19377103fd5c1b4a",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "blog:t-accounts-explained": {
   "hash": "88e59af27f8eca68",
@@ -600,8 +712,8 @@
   "date": "2026-10-11T16:34:58.000Z"
  },
  "blog:tcp-exam-complete-guide": {
-  "hash": "f74afe1497c74a5f",
-  "date": "2026-11-17T04:14:13.000Z"
+  "hash": "7e8975ab08caaa6b",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "blog:tcp-vs-reg-topics-difficulty-candidate-fit": {
   "hash": "ff1b450216e278cc",
@@ -730,6 +842,10 @@
  "blog:us-individual-tax-planning-strategies-cpa-tcp": {
   "hash": "aed06e587c491676",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:variable-interest-entities-vie-explained": {
+  "hash": "ffd7d2a7808f5fe8",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "blog:what-does-a-staff-accountant-do": {
   "hash": "910ad1892cb641c8",
@@ -1651,6 +1767,10 @@
   "hash": "ff5ecaddba7a28e8",
   "date": "2026-10-24T11:06:24.000Z"
  },
+ "sheet:bar/economic-concepts-and-risk-management": {
+  "hash": "a7be49fcf2545f9f",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "sheet:bar/employee-benefit-plan-accounting": {
   "hash": "22c36b0940b6d5b4",
   "date": "2026-10-24T11:06:24.000Z"
@@ -1678,6 +1798,10 @@
  "sheet:bar/lease-accounting-lessor": {
   "hash": "0bc51e4d6709b282",
   "date": "2026-10-24T11:06:24.000Z"
+ },
+ "sheet:bar/managerial-and-cost-accounting": {
+  "hash": "648d9e474bf81821",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "sheet:bar/public-company-reporting-topics": {
   "hash": "04287d07390ad651",
@@ -1708,8 +1832,8 @@
   "date": "2026-10-24T07:52:37.000Z"
  },
  "sheet:far/conceptual-framework-and-financial-statement-presentation": {
-  "hash": "335c7bddf264381e",
-  "date": "2026-10-24T07:52:37.000Z"
+  "hash": "8e924cd83e3d0b62",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "sheet:far/current-liabilities-contingencies-and-commitments": {
   "hash": "957d11ab5c0dcb45",
@@ -2016,8 +2140,8 @@
   "date": "2026-09-27T19:18:39.000Z"
  },
  "study:aud/professional-ethics-and-independence": {
-  "hash": "d05679f18ad75a7f",
-  "date": "2026-09-27T19:18:39.000Z"
+  "hash": "bba0d1d04cc86175",
+  "date": "2026-12-08T05:37:50.998Z"
  },
  "study:aud/related-parties-and-going-concern": {
   "hash": "e814ddf9c1296f89",
@@ -2032,8 +2156,8 @@
   "date": "2026-09-27T19:18:39.000Z"
  },
  "study:aud/understanding-the-entity-and-internal-control": {
-  "hash": "c1bbf14d64ee5318",
-  "date": "2026-09-27T19:18:39.000Z"
+  "hash": "ff811e5248c92361",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "study:aud/written-representations-and-completing-the-audit": {
   "hash": "670ef458a40460b2",
@@ -2050,6 +2174,10 @@
  "study:bar/derivatives-and-hedge-accounting": {
   "hash": "51ae99aad1d7dc76",
   "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:bar/economic-concepts-and-risk-management": {
+  "hash": "5bfdaedfc3451f48",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "study:bar/employee-benefit-plan-accounting": {
   "hash": "2de742631d6d7ada",
@@ -2078,6 +2206,10 @@
  "study:bar/lease-accounting-lessor": {
   "hash": "7c985153c47bd3fe",
   "date": "2026-09-27T19:18:39.000Z"
+ },
+ "study:bar/managerial-and-cost-accounting": {
+  "hash": "71d450768b9aca88",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "study:bar/public-company-reporting-topics": {
   "hash": "9f91d27d239cc20d",
@@ -2108,8 +2240,8 @@
   "date": "2026-09-27T19:18:39.000Z"
  },
  "study:far/conceptual-framework-and-financial-statement-presentation": {
-  "hash": "7e26702fefce63fb",
-  "date": "2026-09-27T19:18:39.000Z"
+  "hash": "02befb6daf83e8fc",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "study:far/current-liabilities-contingencies-and-commitments": {
   "hash": "9d12016bc2092319",
@@ -2204,8 +2336,8 @@
   "date": "2026-09-27T19:18:39.000Z"
  },
  "study:isc/security-fundamentals": {
-  "hash": "ddfba798fee605bd",
-  "date": "2026-09-27T19:18:39.000Z"
+  "hash": "01b1d55a5192d1af",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "study:isc/soc-engagements": {
   "hash": "1922f5f05eb390a5",
@@ -2312,8 +2444,8 @@
   "date": "2026-09-27T19:18:39.000Z"
  },
  "study:tcp/multi-jurisdictional-and-international-basics": {
-  "hash": "95413ebb86c25866",
-  "date": "2026-09-27T19:18:39.000Z"
+  "hash": "8a048b86f19801da",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "study:tcp/partnership-planning": {
   "hash": "6064e83abd41ba8b",
@@ -2340,28 +2472,28 @@
   "date": "2026-09-27T19:18:39.000Z"
  },
  "subject:aud": {
-  "hash": "c5461139c90f2a99",
-  "date": "2026-09-27T19:18:39.000Z"
+  "hash": "aba38f76aec0db4b",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "subject:bar": {
-  "hash": "31b16526055cde1f",
-  "date": "2026-09-27T19:18:39.000Z"
+  "hash": "e49bce44d3a07da5",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "subject:far": {
-  "hash": "de91dc856fca9e66",
-  "date": "2026-09-27T19:18:39.000Z"
+  "hash": "2e1f9c612c1e558f",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "subject:isc": {
-  "hash": "809adb5f754a768a",
-  "date": "2026-09-27T19:18:39.000Z"
+  "hash": "208f2a752eeecff0",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "subject:reg": {
-  "hash": "5072933271f53081",
-  "date": "2026-09-27T19:18:39.000Z"
+  "hash": "92fb4f55c1ac17bd",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "subject:tcp": {
-  "hash": "d3784c00ce867351",
-  "date": "2026-09-27T19:18:39.000Z"
+  "hash": "2e1767073988b966",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "topic:aud/analytical-procedures": {
   "hash": "b1f130165917ca15",
@@ -2380,8 +2512,8 @@
   "date": "2026-11-17T19:44:56.000Z"
  },
  "topic:aud/audit-reports": {
-  "hash": "7bc2c086a906adbe",
-  "date": "2026-11-17T19:44:56.000Z"
+  "hash": "1656dd4eebdb6dfd",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "topic:aud/audit-sampling": {
   "hash": "22c5424fe1b7e2d9",
@@ -2412,8 +2544,8 @@
   "date": "2026-11-17T19:44:56.000Z"
  },
  "topic:aud/professional-ethics-and-independence": {
-  "hash": "c1cbe6384d60fdc7",
-  "date": "2026-11-17T19:44:56.000Z"
+  "hash": "8e601fa370d49ac5",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "topic:aud/related-parties-and-going-concern": {
   "hash": "78865698a08c7a38",
@@ -2447,6 +2579,10 @@
   "hash": "ebeb2465ffeeeff2",
   "date": "2026-11-17T19:44:56.000Z"
  },
+ "topic:bar/economic-concepts-and-risk-management": {
+  "hash": "e62215255b073796",
+  "date": "2026-12-08T05:34:07.739Z"
+ },
  "topic:bar/employee-benefit-plan-accounting": {
   "hash": "3264829ed15f5c09",
   "date": "2026-11-17T19:44:56.000Z"
@@ -2474,6 +2610,10 @@
  "topic:bar/lease-accounting-lessor": {
   "hash": "5c9c6edc7693498c",
   "date": "2026-11-17T19:44:56.000Z"
+ },
+ "topic:bar/managerial-and-cost-accounting": {
+  "hash": "953d702afcafb318",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "topic:bar/public-company-reporting-topics": {
   "hash": "05a657bf2fd83ef4",
@@ -2504,8 +2644,8 @@
   "date": "2026-11-17T19:44:56.000Z"
  },
  "topic:far/conceptual-framework-and-financial-statement-presentation": {
-  "hash": "3b24dea12ff52c26",
-  "date": "2026-11-17T19:44:56.000Z"
+  "hash": "72fefa062084e117",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "topic:far/current-liabilities-contingencies-and-commitments": {
   "hash": "2304ca9a195ab1ab",
@@ -2600,8 +2740,8 @@
   "date": "2026-11-17T19:44:56.000Z"
  },
  "topic:isc/security-fundamentals": {
-  "hash": "cd086e941e9e28ec",
-  "date": "2026-11-17T19:44:56.000Z"
+  "hash": "7424a00187401c54",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "topic:isc/soc-engagements": {
   "hash": "8a53b9e4cd053608",
@@ -2708,8 +2848,8 @@
   "date": "2026-11-17T19:44:56.000Z"
  },
  "topic:tcp/multi-jurisdictional-and-international-basics": {
-  "hash": "fa4ceb784b012cc4",
-  "date": "2026-11-17T19:44:56.000Z"
+  "hash": "c19721cdc65b90bd",
+  "date": "2026-12-08T05:34:07.739Z"
  },
  "topic:tcp/partnership-planning": {
   "hash": "88c7086cff61ddca",

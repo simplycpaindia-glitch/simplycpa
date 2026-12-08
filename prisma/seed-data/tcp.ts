@@ -10,7 +10,7 @@ export const tcp: SubjectSeed = {
     "Tax Compliance and Planning (TCP) extends Taxation and Regulation (REG) into planning: individual tax and personal financial planning, entity compliance, entity planning, and property transactions — updated for the One Big Beautiful Bill Act (OBBBA). It's the natural choice for candidates heading into tax practice.",
   difficulty: "HARD",
   estimatedHours: 85,
-  blueprintUrl: "https://www.aicpa-cima.com/resources/download/tcp-cpa-exam-blueprint",
+  blueprintUrl: "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam",
   order: 6,
   topics: [
     {

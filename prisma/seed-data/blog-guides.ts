@@ -124,7 +124,7 @@ ${sources([BLUEPRINTS, SCORING])}
 <h2>How much study time?</h2>
 <p>Plan for 110–140 hours. Taking BAR within a few months of FAR saves a lot of relearning.</p>
 
-${sources([BLUEPRINTS, SCORING, ["AICPA & CIMA — BAR blueprint", "https://www.aicpa-cima.com/resources/download/bar-cpa-exam-blueprint"]])}
+${sources([BLUEPRINTS, SCORING, ["AICPA & CIMA — BAR blueprint", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"]])}
 `,
   },
   {
@@ -178,7 +178,7 @@ ${sources([BLUEPRINTS, SCORING, ["AICPA & CIMA — BAR blueprint", "https://www.
 <li>Practice in volume. With 82 MCQs worth 60%, question practice pays off more here than in any other section.</li>
 </ol>
 
-${sources([BLUEPRINTS, SCORING, ["AICPA & CIMA — ISC blueprint", "https://www.aicpa-cima.com/resources/download/isc-cpa-exam-blueprint"]])}
+${sources([BLUEPRINTS, SCORING, ["AICPA & CIMA — ISC blueprint", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"]])}
 `,
   },
   {
@@ -229,7 +229,7 @@ ${sources([BLUEPRINTS, SCORING, ["AICPA & CIMA — ISC blueprint", "https://www.
 <h2>How much study time?</h2>
 <p>Plan for 80–110 hours if you have just passed REG, more if REG was a while ago.</p>
 
-${sources([BLUEPRINTS, SCORING, ["AICPA & CIMA — TCP blueprint", "https://www.aicpa-cima.com/resources/download/tcp-cpa-exam-blueprint"]])}
+${sources([BLUEPRINTS, SCORING, ["AICPA & CIMA — TCP blueprint", "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam"]])}
 `,
   },
   {

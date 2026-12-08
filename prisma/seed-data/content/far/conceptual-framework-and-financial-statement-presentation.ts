@@ -103,12 +103,34 @@ export const conceptualFramework: TopicContent = {
 
 <div class="callout callout-warning"><p><strong>COMMON TRAP:</strong> Unrealized gains and losses on <em>equity</em> securities go to net income, not OCI (since ASU 2016-01). Only AFS <em>debt</em> securities use OCI.</p></div>
 
+<h2>Special purpose frameworks</h2>
+<p>Not every entity reports under GAAP. Many small private companies, and entities that answer to a lender or regulator, use a <strong>special purpose framework</strong> (older texts call these other comprehensive bases of accounting). The American Institute of Certified Public Accountants (AICPA) recognizes five:</p>
+<table>
+<thead><tr><th>Framework</th><th>How it recognizes revenue and expenses</th><th>Typical users</th></tr></thead>
+<tbody>
+<tr><td>Cash basis</td><td>When cash is received or paid</td><td>Very small businesses, sole proprietors, some nonprofits</td></tr>
+<tr><td>Modified cash basis</td><td>Cash basis plus modifications that have substantial support, usually by following GAAP for the item (capitalizing and depreciating fixed assets, recording borrowings, accruing income taxes)</td><td>Small entities that want more useful statements without full accrual accounting</td></tr>
+<tr><td>Tax basis</td><td>The basis used for the entity's federal income tax return (for example, Section 179 expensing, no allowance for bad debts)</td><td>Closely held companies and partnerships whose owners focus on taxable income</td></tr>
+<tr><td>Regulatory basis</td><td>Rules set by a regulator (for example, an insurance commissioner)</td><td>Insurance companies, utilities, some governments</td></tr>
+<tr><td>Contractual basis</td><td>Rules set in a contract, such as a loan or joint venture agreement</td><td>Borrowers reporting to a lender; parties to an agreement</td></tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Titles must signal the basis.</strong> Terms such as "balance sheet" and "income statement" imply GAAP. Cash-basis statements are a <em>statement of assets, liabilities and equity arising from cash transactions</em> and a <em>statement of cash receipts and disbursements</em>; tax-basis statements are a <em>statement of assets, liabilities and equity — income tax basis</em> and a <em>statement of revenues and expenses — income tax basis</em>.</li>
+<li><strong>Disclosures:</strong> a summary of significant accounting policies that describes the basis and how it differs from GAAP (the differences don't have to be quantified), plus disclosures similar to GAAP for items that appear in the statements.</li>
+<li>A <strong>statement of cash flows is not required</strong>. If one is presented, it should follow GAAP's format.</li>
+<li>The private company alternatives of the Private Company Council are part of GAAP, not a special purpose framework.</li>
+</ul>
+<div class="callout callout-example"><p><strong>EXAMPLE:</strong> Cash-basis income is $80,000. During the year, accounts receivable rose $6,000, accounts payable rose $4,000 and prepaid insurance rose $1,000. Accrual-basis income = $80,000 + $6,000 (revenue earned but not collected) − $4,000 (expenses incurred but not paid) + $1,000 (cash paid for next year's expense) = $83,000.</p></div>
+<p>How the auditor reports on these statements is covered in the Auditing and Attestation <a href="/cpa/aud/audit-reports">audit reports</a> topic.</p>
+
 <h2>How it is tested</h2>
 <ul>
 <li>Identify which qualitative characteristic a scenario illustrates (for example, "free from error" versus "verifiability").</li>
 <li>Classify a transaction as revenue, gain, OCI, or an owner transaction.</li>
 <li>Pick the correct measurement attribute or fair value level for an asset.</li>
 <li>Name which statements make up a complete set, and what can be combined.</li>
+<li>Choose the title or describe the treatment of an item under the cash, modified cash or tax basis, or convert cash-basis income to accrual.</li>
 </ul>
 
 <div class="callout callout-tip"><p><strong>EXAM TIP:</strong> When a question asks whether something is revenue or a gain, ask "Is this what the company is in business to do?" When it asks about a characteristic, first decide fundamental (relevance, faithful representation) versus enhancing (comparability, verifiability, timeliness, understandability) — most wrong answers mix the two lists.</p></div>
@@ -118,6 +140,13 @@ export const conceptualFramework: TopicContent = {
 <ul>
 <li>The Conceptual Framework is <strong>non-authoritative</strong>; the Financial Accounting Standards Board (FASB) Accounting Standards Codification (ASC) is authoritative Generally Accepted Accounting Principles (GAAP).</li>
 <li>Objective: useful information for investors, lenders, and other creditors.</li>
+</ul>
+
+<h3>Special purpose frameworks</h3>
+<ul>
+<li>Cash, modified cash, tax, regulatory and contractual bases. Titles must not say "balance sheet" or "income statement".</li>
+<li>No statement of cash flows required. Describe the basis and how it differs from Generally Accepted Accounting Principles (GAAP) in the policies note.</li>
+<li>Cash to accrual: + increase in receivables, − increase in payables, + increase in prepaid items.</li>
 </ul>
 
 <h3>Qualitative characteristics</h3>
