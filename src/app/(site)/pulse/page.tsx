@@ -85,7 +85,7 @@ export default async function PulsePage() {
                       <article key={a.slug} className="py-6">
                         <StoryMeta status={a.status} published={a.published} />
                         <h3 className="mt-2 font-display text-xl font-medium leading-snug text-ink-950">
-                          <Link href={`/pulse/${a.slug}`} className="hover:underline">
+                          <Link href={`/pulse/${a.slug}`} prefetch={false} className="hover:underline">
                             {a.title}
                           </Link>
                         </h3>

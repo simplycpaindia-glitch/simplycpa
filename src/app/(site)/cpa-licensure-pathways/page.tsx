@@ -60,7 +60,9 @@ export default function PathwaysPage() {
       url: `${SITE_URL}${PATH}`,
       isBasedOn: [PATHWAYS_SOURCE, INTERNATIONAL_SOURCE],
       creator: { "@type": "Organization", name: "NASBA", url: "https://nasba.org" },
-      publisher: { "@id": `${SITE_URL}/#organization` },
+      // Google rejects a bare @id here. Terms allow personal study use and forbid republishing.
+      publisher: { "@type": "Organization", name: "SimplyCPA", url: SITE_URL },
+      license: `${SITE_URL}/terms`,
       dateModified: PATHWAYS_CHECKED,
       spatialCoverage: "United States",
     },

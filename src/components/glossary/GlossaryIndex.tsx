@@ -74,7 +74,7 @@ export function GlossaryIndex({ entries }: { entries: Entry[] }) {
               .filter((e) => e.letter === l)
               .map((e) => (
                 <li key={e.slug}>
-                  <Link href={`/glossary/${e.slug}`} className="font-medium text-ink-950 underline-offset-2 hover:underline">
+                  <Link href={`/glossary/${e.slug}`} prefetch={false} className="font-medium text-ink-950 underline-offset-2 hover:underline">
                     {e.term}
                   </Link>
                   <span className="ml-2 text-xs font-medium uppercase text-ink-400">{e.section}</span>

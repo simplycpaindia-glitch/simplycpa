@@ -80,7 +80,7 @@ export default function StateBoardsPage() {
                 return (
                   <tr key={row.slug} className="align-top">
                     <th scope="row" className="px-4 py-3 font-medium">
-                      <Link href={`/state-boards/${row.slug}`} className={link}>
+                      <Link href={`/state-boards/${row.slug}`} prefetch={false} className={link}>
                         {row.name}
                       </Link>
                     </th>
@@ -125,7 +125,7 @@ export default function StateBoardsPage() {
                 return (
                   <tr key={b.slug} className="align-top">
                     <th scope="row" className="px-4 py-3 font-medium">
-                      <Link href={`/state-boards/${b.slug}`} className={link}>
+                      <Link href={`/state-boards/${b.slug}`} prefetch={false} className={link}>
                         {b.name}
                       </Link>
                     </th>
@@ -159,7 +159,7 @@ export default function StateBoardsPage() {
         <ul className="mt-5 grid gap-px overflow-hidden rounded-lg border border-ink-950/10 bg-ink-950/10 sm:grid-cols-2 lg:grid-cols-3">
           {BOARDS.map((b) => (
             <li key={b.slug} className="bg-paper-50">
-              <Link href={`/state-boards/${b.slug}`} className="group flex h-full flex-col p-5 hover:bg-paper-100">
+              <Link href={`/state-boards/${b.slug}`} prefetch={false} className="group flex h-full flex-col p-5 hover:bg-paper-100">
                 <span className="font-semibold text-ink-950 group-hover:underline">{b.name}</span>
                 <span className="mt-1.5 text-sm leading-relaxed text-ink-400">{b.summary}</span>
               </Link>

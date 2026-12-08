@@ -94,7 +94,7 @@ export function Footer() {
               <ul className="flex flex-col lg:gap-2">
                 {col.links.map((link) => (
                   <li key={link.href}>
-                    <Link href={link.href} className="inline-flex min-h-11 items-center text-sm text-paper-50/80 hover:text-paper-50 lg:min-h-0">
+                    <Link href={link.href} prefetch={false} className="inline-flex min-h-11 items-center text-sm text-paper-50/80 hover:text-paper-50 lg:min-h-0">
                       {link.label}
                     </Link>
                   </li>

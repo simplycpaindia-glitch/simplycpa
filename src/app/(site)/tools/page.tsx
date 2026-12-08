@@ -42,7 +42,7 @@ export default function ToolsPage() {
               <ul className="mt-5 grid gap-px overflow-hidden rounded-lg border border-ink-950/10 bg-ink-950/10 sm:grid-cols-2 lg:grid-cols-3">
                 {TOOLS.filter((t) => t.stage === stage).map((t) => (
                   <li key={t.href} className="bg-paper-50">
-                    <Link href={t.href} className="group flex h-full flex-col p-5 hover:bg-paper-100">
+                    <Link href={t.href} prefetch={false} className="group flex h-full flex-col p-5 hover:bg-paper-100">
                       <span className="flex items-center gap-2 font-semibold text-ink-950">
                         {t.name}
                         {t.isNew && <Badge tone="gold">New</Badge>}

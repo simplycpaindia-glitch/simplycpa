@@ -59,7 +59,7 @@ export function BlogBrowser({ posts }: { posts: BlogCard[] }) {
 
       <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {posts.map((post) => (
-          <Link key={post.slug} href={`/blog/${post.slug}`} hidden={!matches(post)}>
+          <Link key={post.slug} href={`/blog/${post.slug}`} prefetch={false} hidden={!matches(post)}>
             <Card className="h-full p-6 transition-shadow hover:shadow-md">
               <Badge tone="gold">{post.category}</Badge>
               <h2 className="mt-3 font-display text-xl font-semibold leading-snug text-ink-950">{post.title}</h2>

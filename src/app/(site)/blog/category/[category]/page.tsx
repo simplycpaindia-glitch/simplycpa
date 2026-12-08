@@ -97,7 +97,7 @@ export default async function BlogCategoryPage({ params }: { params: Promise<{ c
 
       <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {posts.map((post) => (
-          <Link key={post.slug} href={`/blog/${post.slug}`}>
+          <Link key={post.slug} href={`/blog/${post.slug}`} prefetch={false}>
             <Card className="h-full p-6 transition-shadow hover:shadow-md">
               <h2 className="font-display text-xl font-semibold leading-snug text-ink-950">{post.title}</h2>
               <p className="mt-2 line-clamp-3 text-sm text-ink-400">{post.excerpt}</p>
