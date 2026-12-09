@@ -31,6 +31,11 @@ export type Guide = {
   /** 3–6 one-line answers shown in a box at the top. */
   keyPoints: string[];
   body: GuideBlock[];
+  /**
+   * Full article HTML for a guide refreshed from the SEO package. When set, GuideView
+   * renders this instead of body, and the FAQ and sources inside it are the visible ones.
+   */
+  articleHtml?: string;
   faqs: GuideFaq[];
   sources: { label: string; url: string }[];
   related: { label: string; href: string }[];

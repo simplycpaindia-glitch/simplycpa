@@ -29,7 +29,7 @@ export default async function PulsePage() {
     isPartOf: { "@id": `${SITE_URL}/#website` },
     mainEntity: {
       "@type": "ItemList",
-      itemListElement: pulseArticles.map((a, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE_URL}/pulse/${a.slug}`, name: a.title })),
+      itemListElement: pulseArticles.map((a, i) => ({ "@type": "ListItem", position: i + 1, name: a.title, item: `${SITE_URL}/pulse/${a.slug}`, url: `${SITE_URL}/pulse/${a.slug}` })),
     },
   };
 

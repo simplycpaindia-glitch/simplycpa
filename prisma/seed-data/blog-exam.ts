@@ -58,7 +58,7 @@ NIES $250 + $96 + 4 × ($268.59 + $96 + $460) = $346 + $3,298 = <strong>about $3
 <ul>
 <li><strong>Rescheduling</strong> — free 61 or more days before the appointment; a Prometric fee within 5–60 days; the full seat fee within 2–5 days; no changes inside 24 hours.</li>
 <li><strong>Score review</strong> — $240; <strong>score appeal</strong> — $550 plus $100 per item (not available in some boards).</li>
-<li><strong>Extra evaluation services</strong> — $135 to add new education within five years; $25 for a duplicate report after one year.</li>
+<li><strong>Extra evaluation services</strong> — NASBA&apos;s evaluation page says NIES no longer adds coursework to an old report. A duplicate report is $25 after one year.</li>
 <li><strong>Review course and study materials</strong> — optional; free resources can cover much of the content.</li>
 <li><strong>Ethics exam and license fee</strong> — set by the board (and, for the ethics course, its provider).</li>
 </ul>
@@ -121,7 +121,7 @@ ${sources([NASBA_INTL, NASBA_STATES, STATE("Washington", "washington"), STATE("C
 <h2>Refunds</h2>
 <p>Application and exam fees are non-refundable, and an expired NTS can't be extended. The international fee is also non-refundable and must be paid each time you test abroad. In extreme circumstances, NASBA has an exception-to-policy process.</p>
 
-<p>See the full picture in <a href="/blog/how-much-does-us-cpa-cost-for-indian-student">US CPA total cost in India</a>.</p>
+<p>See the full picture in <a href="/us-cpa-fees-in-inr">US CPA total cost in India</a>.</p>
 
 ${sources([NASBA_INTL, NASBA_STATES, NASBA_FAQ, NASBA_SCORES, AICPA_FAQ])}
 `,
@@ -180,7 +180,7 @@ ${sources([NASBA_INTL, NASBA_FAQ, AICPA_FAQ, PROMETRIC_INTL])}
       "NIES evaluation: $250, covering all your institutions and listing each course with its US equivalent.",
       "Board education evaluation fee: Paid when you apply to the board — $96 (Colorado, New York, Washington) to $146 (Montana) among the boards we checked.",
       "Exam application fee: Paid per section application — $96 to $171.",
-      "NIES extras: $135 to add education (report under five years old); $25 duplicate after one year; extra fees for verification and translation.",
+      "NIES extras: NASBA's evaluation page says additional-education evaluations are discontinued. A duplicate report is $25 after one year. Verification and translation cost extra.",
       "No refunds: NIES doesn't refund fees, and incomplete files are denied after 90 days.",
     ],
     content: `
@@ -195,7 +195,7 @@ ${sources([NASBA_INTL, NASBA_FAQ, AICPA_FAQ, PROMETRIC_INTL])}
 <thead><tr><th>Service</th><th>Fee</th></tr></thead>
 <tbody>
 <tr><td>International credential evaluation</td><td>$250</td></tr>
-<tr><td>Additional education evaluation (within 5 years)</td><td>$135</td></tr>
+<tr><td>Adding coursework later</td><td>Not offered. NASBA's evaluation page says to apply for a new $250 evaluation.</td></tr>
 <tr><td>Duplicate report (after 1 year)</td><td>$25</td></tr>
 <tr><td>Resend within 1 year if the board doesn't have it</td><td>Free</td></tr>
 <tr><td>Education verification</td><td>Additional fee</td></tr>
@@ -253,7 +253,7 @@ ${sources([NIES, NIES_FEES, ["NASBA — NIES policies", "https://nasba.org/produ
 <p>From India, each section costs roughly $825–$900 in fees. A single retake costs the same again — plus weeks of extra study. Disciplined preparation is the most effective cost control.</p>
 
 <h2>2. Get evaluated once, correctly</h2>
-<p>Start with NIES if you're unsure — it's accepted by the most boards, and its undecided evaluation suggests up to three jurisdictions. A report from an evaluator your board doesn't accept means paying again.</p>
+<p>Start with an evaluator your board accepts. NIES is the only approved evaluator for many boards. A report from an evaluator your board doesn't accept means paying again. NASBA's evaluation page no longer describes an "undecided" or additional-education service; follow that page.</p>
 
 <h2>3. Compare board fees</h2>
 <p>Application fees are charged per section, so differences add up over four sections (and any retakes). Among the boards we checked, application fees ranged from $96 (Colorado, Montana, New York) to $171 (New Hampshire). Choose on eligibility first, then on cost.</p>

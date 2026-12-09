@@ -7,7 +7,7 @@ export const reg: SubjectSeed = {
   shortName: "REG",
   type: "CORE",
   description:
-    "Taxation and Regulation (REG) covers Ethics, Professional Responsibilities and Federal Tax Procedures (10–20%), Business Law (15–25%), Federal Taxation of Property Transactions (5–15%), Individuals (22–32%), and Entities (23–33%). Tax law changes from the One Big Beautiful Bill Act (OBBBA) have been testable since July 1, 2026. It rewards applying rules to numbers, not just reciting them.",
+    "REG is Taxation and Regulation, a CPA Core section. Free notes, 506 MCQs and 36 simulations on tax, business law and ethics. OBBBA testable since 1 July 2026.",
   difficulty: "HARD",
   estimatedHours: 130,
   blueprintUrl: "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam",

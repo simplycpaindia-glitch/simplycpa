@@ -1,4 +1,5 @@
 import type { Guide } from "./types";
+import { applySeo } from "@/lib/seo-package";
 import { INDIA_TEST_CITIES, INDIA_TEST_CITIES_SOURCE, PROMETRIC_LOCATOR, USD_INR, formatInr, indiaTestCitiesText, toInr } from "@/lib/india";
 import { INDIA_INTERNATIONAL_FEE_USD } from "@/lib/trackers/pathways";
 
@@ -111,7 +112,7 @@ export const GUIDES: Guide[] = [
     h1: "US CPA salary in India and the USA",
     intro:
       "Coaching sites quote very different salary figures, often inconsistent even on the same website. Here is what official data actually says, and how to think about pay in India, where no official survey exists.",
-    checked: CHECKED,
+    checked: "2026-12-09",
     keyPoints: [
       `USA: the median annual wage for accountants and auditors was $${BLS_MEDIAN.toLocaleString("en-US")} in May 2025 (${usdToInrText(BLS_MEDIAN)}), per the US Bureau of Labor Statistics.`,
       `Range: the lowest 10% earned less than $${BLS_P10.toLocaleString("en-US")} and the highest 10% more than $${BLS_P90.toLocaleString("en-US")}.`,
@@ -651,7 +652,7 @@ export function cityGuide(c: CityInfo): Guide {
     eyebrow: `${c.state}`,
     h1: `US CPA in ${c.name}`,
     intro: `${c.name} is one of the ${INDIA_TEST_CITIES.length} Indian cities where you can sit the US CPA Exam at a Prometric test center. Here is how to sit it there, what it costs in rupees, and how to prepare for free.`,
-    checked: CHECKED,
+    checked: "2026-12-09",
     keyPoints: [
       `${c.name} has a Prometric CPA test center, listed by NASBA. Candidates from ${c.nearby.join(", ")} often test here.`,
       `Testing in India adds an international fee of $${fee} per section (${usdToInrText(fee)}), on top of the board's exam fees.`,
@@ -704,5 +705,8 @@ export function cityGuide(c: CityInfo): Guide {
   };
 }
 
-export const getGuide = (slug: string) => GUIDES.find((g) => g.slug === slug);
+export const getGuide = (slug: string) => {
+  const guide = GUIDES.find((g) => g.slug === slug);
+  return guide ? applySeo(guide) : undefined;
+};
 export const getCity = (slug: string) => CITY_INFO.find((c) => c.slug === slug);

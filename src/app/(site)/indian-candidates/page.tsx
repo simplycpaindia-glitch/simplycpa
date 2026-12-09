@@ -10,6 +10,7 @@ import { BOARDS_SOURCE, INDIA_BOARDS, PATHWAYS_SOURCE, PROFILES } from "@/lib/in
 import { istDate } from "@/lib/qotd";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CITY_INFO, GUIDES } from "@/lib/guides/data";
+import { applySeo } from "@/lib/seo-package";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/indian-candidates" },
@@ -25,7 +26,7 @@ const sections = [
   },
   {
     title: "CPA after B.Com or M.Com?",
-    body: "Commerce graduates can qualify, but the number that matters is your evaluated US semester hours. Most boards want at least 120 hours to sit for the exam. For the license, the traditional route is 150 hours plus one year of experience, and a growing number of states also accept 120 hours plus two years of experience. A 3-year B.Com on its own is often evaluated below 120 hours. An M.Com, CA or CMA coursework, or additional credits usually close the gap, and a credential evaluation tells you exactly where you stand.",
+    body: "Commerce graduates can qualify, but the number that matters is your evaluated US semester hours. Most boards want at least 120 hours to sit for the exam. For the license, the traditional route is 150 hours plus one year of experience, and a growing number of states also accept 120 hours plus two years of experience. A 3-year B.Com on its own is often evaluated below 120 hours. An M.Com or other university credits usually close the gap. NASBA's pages for most boards say CA or CMA coursework is professional training and is not accepted toward those hours. A credential evaluation tells you exactly where you stand.",
   },
   {
     title: "CPA vs CA vs ACCA vs CMA",
@@ -41,7 +42,7 @@ const sections = [
   },
   {
     title: "What does credential evaluation involve?",
-    body: "Most state boards require your Indian degree(s) to be evaluated by an agency that belongs to NACES (National Association of Credential Evaluation Services), which converts your qualifications into US semester-hour equivalents. NASBA's own International Evaluation Services (NIES) is one option built specifically to help place international candidates with a suitable state board.",
+    body: "Your board accepts only certain evaluators. Many of the boards Indian candidates use accept only NASBA's NIES. Others name specific agencies, and some accept any NACES member. The report converts your degrees into US semester hours. Check your board's list before you order one.",
   },
   {
     title: "How much does it cost, really?",
@@ -110,14 +111,24 @@ export default async function IndianCandidatesPage() {
 
         <section aria-labelledby="guides" className="mt-12">
           <h2 id="guides" className="font-display text-2xl font-medium text-ink-950">Guides for Indian candidates</h2>
+          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-800">
+            New to the exam? Start with the short{" "}
+            <Link href="/blog/us-cpa-in-india-complete-guide-for-beginners" className="text-gold-700 underline underline-offset-2">
+              beginner roadmap
+            </Link>
+            . This page is the longer guide.
+          </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-            {GUIDES.map((g) => (
-              <li key={g.slug}>
-                <Link href={`/${g.slug}`} className="text-gold-700 underline underline-offset-2">
-                  {g.h1}
+            {GUIDES.map((g) => {
+              const guide = applySeo(g);
+              return (
+              <li key={guide.slug}>
+                <Link href={`/${guide.slug}`} className="text-gold-700 underline underline-offset-2">
+                  {guide.h1}
                 </Link>
               </li>
-            ))}
+              );
+            })}
           </ul>
           <p className="mt-4 text-sm text-ink-800">
             City guides:{" "}
@@ -270,8 +281,8 @@ export default async function IndianCandidatesPage() {
             <li><strong>The license:</strong> 130 hours is short of 150, so this candidate would either add 20 more hours or use a board with the 120 hours + two years of experience route, such as Washington, where it is already in effect.</li>
           </ul>
           <p className="mt-3 text-sm text-ink-400">
-            For your own degrees, an NIES evaluation (or its undecided evaluation, which suggests up to three boards you qualify for) is the
-            only reliable answer. Read more: <Link href="/blog/can-indian-bcom-degree-meet-us-cpa-requirements" className="underline underline-offset-2">can a B.Com meet the requirements?</Link>{" "}
+            For your own degrees, an evaluation from an agency your board accepts is the only reliable answer. NASBA&apos;s evaluation page
+            no longer describes an &quot;undecided&quot; service. Read more: <Link href="/blog/can-indian-bcom-degree-meet-us-cpa-requirements" className="underline underline-offset-2">can a B.Com meet the requirements?</Link>{" "}
             and <Link href="/blog/how-indian-ca-qualifications-are-evaluated-for-cpa" className="underline underline-offset-2">how CA qualifications are evaluated</Link>.
           </p>
         </section>

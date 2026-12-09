@@ -20,6 +20,10 @@ const nextConfig: NextConfig = {
       { source: "/admin", destination: "/admin/moderation", permanent: false },
       { source: "/admin/journal", destination: "/admin/moderation", permanent: false },
       { source: "/admin/comments", destination: "/admin/moderation", permanent: false },
+      // Consolidated by the December 2026 SEO package. 301 so the old URL passes its signals on.
+      { source: "/blog/us-cpa-exam-centres-in-india-booking", destination: "/cpa-exam-centres-india", statusCode: 301 },
+      { source: "/blog/how-much-does-us-cpa-cost-for-indian-student", destination: "/us-cpa-fees-in-inr", statusCode: 301 },
+      { source: "/blog/cpa-vs-ca-what-actually-matters", destination: "/ca-vs-cpa", statusCode: 301 },
     ];
   },
 };

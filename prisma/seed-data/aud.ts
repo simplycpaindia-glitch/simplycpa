@@ -7,7 +7,7 @@ export const aud: SubjectSeed = {
   shortName: "AUD",
   type: "CORE",
   description:
-    "Auditing and Attestation (AUD) tests the audit process end to end: Ethics, Professional Responsibilities and General Principles (15–25%), Assessing Risk and Developing a Planned Response (25–35%), Performing Further Procedures and Obtaining Evidence (30–40%), and Forming Conclusions and Reporting (10–20%). About half the score comes from task-based simulations, so knowing how procedures fit together matters as much as definitions.",
+    "AUD is Auditing and Attestation, a CPA Core section. Free notes on 18 topics, 510 MCQs and 40 simulations covering ethics, risk, evidence and reporting.",
   difficulty: "HARD",
   estimatedHours: 110,
   blueprintUrl: "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam",

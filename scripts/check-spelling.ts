@@ -76,7 +76,10 @@ function skipped(text: string, start: number, end: number): boolean {
 function* files(dir: string): Generator<string> {
   for (const name of readdirSync(dir)) {
     const p = join(dir, name);
-    if (statSync(p).isDirectory()) yield* files(p);
+    if (statSync(p).isDirectory()) {
+      if (name === "generated" || name === "node_modules") continue;
+      yield* files(p);
+    }
     else if (/\.tsx?$/.test(name)) yield p;
   }
 }

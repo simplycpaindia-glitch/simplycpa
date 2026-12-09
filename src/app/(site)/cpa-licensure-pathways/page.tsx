@@ -6,6 +6,8 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { RelatedTrackers, SourceNote } from "@/components/trackers/TrackerParts";
 import { SITE_URL } from "@/lib/site";
 import { formatIsoDate, todayIst } from "@/lib/utils";
+import { RichContent } from "@/components/content/RichContent";
+import { absoluteTitle, faqJsonLd, omitSection, seoPage } from "@/lib/seo-package";
 import {
   INDIA_INTERNATIONAL_FEE_USD,
   INTERNATIONAL_SOURCE,
@@ -21,12 +23,12 @@ import {
 export const revalidate = 86400;
 
 const PATH = "/cpa-licensure-pathways";
-const TITLE = "120 vs 150 Credit Hours: New CPA Licensure Pathways by State";
-const DESCRIPTION =
-  "Which US states have adopted the new 120-hour CPA licensure pathway and when it takes effect, from NASBA's tracker — plus which states let you sit the CPA Exam in India.";
+const seo = seoPage(PATH)!;
+const TITLE = seo.title;
+const DESCRIPTION = seo.description;
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: absoluteTitle(TITLE),
   description: DESCRIPTION,
   alternates: { canonical: PATH },
 };
@@ -50,7 +52,8 @@ export default function PathwaysPage() {
   const count = (s: PathwayStatus) => rows.filter((r) => r.status === s).length;
   const noIndia = rows.filter((r) => !r.testsInIndia).map((r) => r.name);
 
-  const jsonLd = [
+  const faqLd = faqJsonLd(seo.faqs);
+  const jsonLd = [faqLd,
     {
       "@context": "https://schema.org",
       "@type": "Dataset",
@@ -74,7 +77,7 @@ export default function PathwaysPage() {
         { "@type": "ListItem", position: 2, name: "CPA licensure pathways by state", item: `${SITE_URL}${PATH}` },
       ],
     },
-  ];
+  ].filter(Boolean);
 
   return (
     <Container className="py-16">
@@ -92,9 +95,10 @@ export default function PathwaysPage() {
         ]}
         checked={PATHWAYS_CHECKED}
       >
-        NASBA&apos;s list is current as of {formatIsoDate(PATHWAYS_SOURCE_AS_OF)}. The dates are when each law takes effect;
-        NASBA notes that board rules will further define the new requirements, so confirm with the board before relying on a
-        pathway.
+        NASBA&apos;s list below is the extract current as of {formatIsoDate(PATHWAYS_SOURCE_AS_OF)}. On 9 December 2026 that
+        list is still a Smartsheet linked from nasba.org/pathways, which has to be opened in a browser, so these dates were
+        not re-read from the sheet on deploy day. Wyoming is on the extract as listed, with no effective date published.
+        Confirm the sheet, and your board, before you rely on a pathway.
       </SourceNote>
 
       <section className="mt-10 max-w-3xl text-ink-800">
@@ -187,6 +191,9 @@ export default function PathwaysPage() {
         </p>
       </section>
 
+      <div className="mt-12 max-w-3xl">
+        <RichContent html={omitSection(seo.html, "Every jurisdiction")} />
+      </div>
       <RelatedTrackers current={PATH} />
     </Container>
   );

@@ -6,13 +6,15 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { SITE_URL } from "@/lib/site";
 import { formatDate, formatIsoDate } from "@/lib/utils";
 import { USD_INR, formatInr, formatUsd, toInr } from "@/lib/india";
+import { RichContent } from "@/components/content/RichContent";
+import { absoluteTitle, faqJsonLd, omitSection, seoPage } from "@/lib/seo-package";
 
 const PATH = "/us-cpa-fees-in-inr";
+const seo = seoPage(PATH)!;
 
 export const metadata: Metadata = {
-  title: "US CPA Fees in INR (2026): The Full Cost in Rupees",
-  description:
-    "What the US CPA Exam costs an Indian candidate in rupees: every fee in USD and INR, totals for passing first time and with retakes, and what's not included. Sourced and dated.",
+  title: absoluteTitle(seo.title),
+  description: seo.description,
   alternates: { canonical: PATH },
 };
 
@@ -44,7 +46,8 @@ export default async function FeesInInrPage() {
 
   const rateLine = `${USD_INR.source}: ₹${USD_INR.rate} per US dollar on ${formatIsoDate(USD_INR.asOf)}`;
 
-  const jsonLd = {
+  const faqLd = faqJsonLd(seo.faqs);
+  const jsonLd = [faqLd, {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
@@ -52,7 +55,7 @@ export default async function FeesInInrPage() {
       { "@type": "ListItem", position: 2, name: "CPA for Indians", item: `${SITE_URL}/indian-candidates` },
       { "@type": "ListItem", position: 3, name: "US CPA fees in INR", item: `${SITE_URL}${PATH}` },
     ],
-  };
+  }].filter(Boolean);
 
   return (
     <>
@@ -64,7 +67,7 @@ export default async function FeesInInrPage() {
             <span>/</span>
             <span className="text-ink-950">Fees in INR</span>
           </div>
-          <h1 className="font-display text-4xl font-medium text-balance text-ink-950">US CPA fees in INR (2026)</h1>
+          <h1 className="font-display text-4xl font-medium text-balance text-ink-950">{seo.h1}</h1>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-400">
             Every fee an Indian candidate pays to sit the US CPA Exam, in dollars and rupees, with the source and the date we last
             checked it.
@@ -160,7 +163,7 @@ export default async function FeesInInrPage() {
           <ul className="mt-3 flex list-disc flex-col gap-2 pl-5 leading-relaxed text-ink-800">
             <li><strong>Your bank&apos;s charges.</strong> Fees are paid in US dollars, usually by international card. Banks add a markup on the exchange rate and charge tax on the conversion, so you will pay somewhat more than the rupee figures here.</li>
             <li><strong>Study material.</strong> Paid review courses vary widely in price. SimplyCPA&apos;s study notes, questions and simulations are free.</li>
-            <li><strong>Rescheduling.</strong> Prometric charges a fee for changing an appointment at short notice; the amount depends on how close to the test date you change it.</li>
+            <li><strong>Rescheduling.</strong> NASBA&apos;s November 2026 Candidate Guide lists $0 more than 60 days ahead, $30 at 31–60 days, and $60 at 5–30 days. Inside five days the Guide&apos;s fee table says $93.61 and a worked example says $90.88, so check the current Guide or Prometric before you reschedule. Nothing can be changed inside 24 hours.</li>
             <li><strong>After the exam.</strong> Many boards require an ethics exam, and every board charges for the license itself. These vary by state.</li>
             <li><strong>Travel.</strong> Getting to one of the {" "}<Link href="/cpa-exam-centres-india" className="underline underline-offset-2">Prometric centers in India</Link>, and a hotel if you need one.</li>
           </ul>
@@ -178,6 +181,10 @@ export default async function FeesInInrPage() {
             Fees vary by state board and change from time to time. Confirm the current amounts on your board&apos;s NASBA page before you pay.
           </p>
         </section>
+
+        <div className="mt-12">
+          <RichContent html={omitSection(omitSection(seo.html, "Every fee, in dollars and rupees"), "Total cost: three worked scenarios")} />
+        </div>
 
         <nav aria-label="More for Indian candidates" className="mt-10 border-t border-ink-950/10 pt-6 text-sm">
           <p className="font-medium text-ink-950">More for Indian candidates</p>

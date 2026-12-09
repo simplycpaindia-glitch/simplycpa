@@ -23,7 +23,7 @@ const steps = [
   {
     n: 3,
     title: "Get your credentials evaluated",
-    body: "Most state boards require a foreign credential evaluation from a NACES-member agency to translate your Indian degree into US semester-hour equivalents.",
+    body: "Your board accepts only certain evaluators. Many accept only NASBA's NIES; others name specific agencies, and some accept NACES members. Check that list before you pay for a report that converts your Indian degree into US semester hours.",
   },
   {
     n: 4,

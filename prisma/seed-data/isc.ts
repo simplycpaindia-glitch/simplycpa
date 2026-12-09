@@ -7,7 +7,7 @@ export const isc: SubjectSeed = {
   shortName: "ISC",
   type: "DISCIPLINE",
   description:
-    "Information Systems and Controls (ISC) sits where auditing meets information technology (IT): Information Systems and Data Management (35–45%), Security, Confidentiality and Privacy (35–45%), and System and Organization Controls (SOC) engagements (15–25%). It fits candidates interested in IT audit, risk, and controls, and rewards process thinking over calculation.",
+    "ISC is the CPA Discipline on Information Systems and Controls. Free notes, 297 MCQs and 24 simulations on IT controls, security, data and SOC engagements.",
   difficulty: "MEDIUM",
   estimatedHours: 80,
   blueprintUrl: "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam",

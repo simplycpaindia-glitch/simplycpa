@@ -440,7 +440,7 @@ ${sources([AICPA_BLUEPRINTS, NASBA_FAQ])}
 <li><strong>CA + ACCA</strong> — common for IFRS-reporting roles; ACCA grants exemptions to CAs.</li>
 </ul>
 
-<p>See also <a href="/blog/cpa-vs-ca-what-actually-matters">CPA vs CA</a> and <a href="/blog/enrolled-agent-vs-cpa">Enrolled Agent vs CPA</a>.</p>
+<p>See also <a href="/ca-vs-cpa">CPA vs CA</a> and <a href="/blog/enrolled-agent-vs-cpa">Enrolled Agent vs CPA</a>.</p>
 
 ${sources([AICPA_BLUEPRINTS, ["IMA — The CMA exam format is evolving (case-based questions)", "https://www.imanet.org/en/cma-case-based-questions"], ["IMA — What do you need to qualify for the CMA certification?", "https://help.imanet.org/s/article/What-do-you-need-to-qualify-for-the-CMA-certification"], ["ACCA — Qualification structure and requirements", "https://www.accaglobal.com/gb/en/student/getting-started/acca-qualification-structure.html"], ["ACCA — Practical experience requirement FAQs", "https://www.accaglobal.com/gb/en/student/practical-experience-per/faqs-practical-experience-requirement.html"]])}
 `,

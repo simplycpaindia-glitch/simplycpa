@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { SITE_URL } from "@/lib/site";
 import { formatIsoDate } from "@/lib/utils";
 import type { Guide, GuideBlock } from "@/lib/guides/types";
+import { RichContent } from "@/components/content/RichContent";
 
 /** Renders inline [label](/href) links in guide text, so data files can link to our pages. */
 function Rich({ text }: { text: string }) {
@@ -163,43 +164,53 @@ export function GuideView({ guide, path, crumbs }: { guide: Guide; path: string;
             Facts checked {formatIsoDate(guide.checked)} against the sources listed below · Free to read, no sign-up or phone number needed
           </p>
 
-          <div className="mt-8 rounded-xl border border-ink-950/10 bg-paper-100 p-5">
-            <p className="text-xs font-semibold uppercase tracking-wider text-gold-700">The short answer</p>
-            <ul className="mt-3 list-disc space-y-2 pl-5 leading-relaxed text-ink-800">
-              {guide.keyPoints.map((k) => (
-                <li key={k}>
-                  <Rich text={k} />
-                </li>
-              ))}
-            </ul>
-          </div>
+          {guide.keyPoints.length > 0 && (
+            <div className="mt-8 rounded-xl border border-ink-950/10 bg-paper-100 p-5">
+              <p className="text-xs font-semibold uppercase tracking-wider text-gold-700">The short answer</p>
+              <ul className="mt-3 list-disc space-y-2 pl-5 leading-relaxed text-ink-800">
+                {guide.keyPoints.map((k) => (
+                  <li key={k}>
+                    <Rich text={k} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
 
-          {guide.body.map((block, i) => (
-            <Block key={i} block={block} />
-          ))}
+          {guide.articleHtml ? (
+            <div className="mt-8">
+              <RichContent html={guide.articleHtml} />
+            </div>
+          ) : (
+            guide.body.map((block, i) => <Block key={i} block={block} />)
+          )}
 
-          <h2 className="mt-14 font-display text-2xl font-medium text-ink-950">Frequently asked questions</h2>
-          <div className="mt-4 flex flex-col divide-y divide-ink-950/10 rounded-xl border border-ink-950/10">
-            {guide.faqs.map((f) => (
-              <details key={f.q} className="group px-5 py-4">
-                <summary className="cursor-pointer font-medium text-ink-950">{f.q}</summary>
-                <p className="mt-2 leading-relaxed text-ink-800">
-                  <Rich text={f.a} />
-                </p>
-              </details>
-            ))}
-          </div>
+          {!guide.articleHtml && (
+            <>
+              <h2 className="mt-14 font-display text-2xl font-medium text-ink-950">Frequently asked questions</h2>
+              <div className="mt-4 flex flex-col divide-y divide-ink-950/10 rounded-xl border border-ink-950/10">
+                {guide.faqs.map((f) => (
+                  <details key={f.q} className="group px-5 py-4">
+                    <summary className="cursor-pointer font-medium text-ink-950">{f.q}</summary>
+                    <p className="mt-2 leading-relaxed text-ink-800">
+                      <Rich text={f.a} />
+                    </p>
+                  </details>
+                ))}
+              </div>
 
-          <h2 className="mt-14 font-display text-xl font-medium text-ink-950">Sources</h2>
-          <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-ink-800">
-            {guide.sources.map((s) => (
-              <li key={s.url}>
-                <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
-                  {s.label}
-                </a>
-              </li>
-            ))}
-          </ul>
+              <h2 className="mt-14 font-display text-xl font-medium text-ink-950">Sources</h2>
+              <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-ink-800">
+                {guide.sources.map((s) => (
+                  <li key={s.url}>
+                    <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+                      {s.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
         </article>
 
         <aside className="lg:sticky lg:top-24 lg:self-start">
