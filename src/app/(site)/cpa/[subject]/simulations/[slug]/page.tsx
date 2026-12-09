@@ -9,6 +9,7 @@ import { SimulationWorkspace } from "@/components/practice/SimulationWorkspace";
 import { allSimulations, getSimulation, getSimulations } from "@/lib/tbs";
 import { toPublic } from "@/lib/tbs/grade";
 import { FORMAT_LABEL } from "@/lib/tbs/types";
+import { RelatedReading } from "@/components/content/RelatedReading";
 
 async function getData(subjectSlug: string, slug: string) {
   const sim = getSimulation(subjectSlug, slug);
@@ -78,6 +79,7 @@ export default async function SimulationPage({ params }: PageProps<"/cpa/[subjec
       <Container className="max-w-6xl py-8">
         <h2 className="sr-only">Simulation</h2>
         <SimulationWorkspace sim={toPublic(sim)} />
+        <RelatedReading path={`/cpa/${subject.slug}/simulations/${sim.slug}`} />
 
         <nav aria-label="More practice" className="mt-12 border-t border-ink-950/10 pt-6 text-sm">
           {siblings.length > 0 && (

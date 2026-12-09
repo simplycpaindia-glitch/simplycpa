@@ -152,9 +152,10 @@ export function EligibilityNavigator({ boardsChecked }: { boardsChecked: string 
               )}
               {edu.ca && (
                 <p>
-                  <strong>About your CA, CMA or CS:</strong> most boards do not count professional qualifications as academic credit.
-                  Montana says professional training may be acceptable alongside a completed academic pathway. Don&apos;t assume the
-                  qualification adds hours until an evaluator confirms it.
+                  <strong>About your CA, CMA or CS:</strong> NASBA&apos;s pages for most boards say Chartered Accountant coursework is
+                  professional training and is not accepted toward the education requirement. Don&apos;t plan on it adding hours.
+                  Montana says professional training may be acceptable alongside a completed academic pathway; Maine and Missouri
+                  use softer wording. Read your board&apos;s page on nasba.org.
                 </p>
               )}
               {background !== "commerce" && (

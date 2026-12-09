@@ -41,7 +41,7 @@ export default async function FaqPage() {
     isPartOf: { "@id": `${SITE_URL}/#website` },
     mainEntity: {
       "@type": "ItemList",
-      itemListElement: categories.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, url: `${SITE_URL}/faq/${c.slug}` })),
+      itemListElement: categories.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: `${SITE_URL}/faq/${c.slug}`, url: `${SITE_URL}/faq/${c.slug}` })),
     },
   };
 

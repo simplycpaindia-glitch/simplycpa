@@ -7,7 +7,7 @@ export const tcp: SubjectSeed = {
   shortName: "TCP",
   type: "DISCIPLINE",
   description:
-    "Tax Compliance and Planning (TCP) extends Taxation and Regulation (REG) into planning: individual tax and personal financial planning, entity compliance, entity planning, and property transactions — updated for the One Big Beautiful Bill Act (OBBBA). It's the natural choice for candidates heading into tax practice.",
+    "TCP is the CPA tax-planning Discipline. Free notes, 324 MCQs and 24 simulations on individual and entity planning, updated for the One Big Beautiful Bill Act.",
   difficulty: "HARD",
   estimatedHours: 85,
   blueprintUrl: "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam",

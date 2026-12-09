@@ -9,6 +9,9 @@ import { formatDate } from "@/lib/utils";
 import { areaWeight, BLUEPRINTS_EDITION, groupByArea } from "@/lib/blueprint";
 import { getSimulations } from "@/lib/tbs";
 import { SectionProgress, TopicScore, TopicStateBadge } from "@/components/my-study/TopicActions";
+import { RichContent } from "@/components/content/RichContent";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { absoluteTitle, faqJsonLd, seoPage, splitPlacement, withLiveCounts } from "@/lib/seo-package";
 
 async function getSubject(slug: string) {
   return prisma.subject.findUnique({
@@ -30,9 +33,12 @@ export async function generateMetadata({
   const { subject: slug } = await params;
   const subject = await getSubject(slug);
   if (!subject) return {};
+  const seo = seoPage(`/cpa/${subject.slug}`);
+  const simCount = getSimulations(subject.slug).length;
+  const mcqCount = subject.topics.reduce((sum, t) => sum + t.mcqs.length, 0);
   return {
-    title: `${subject.shortName} — ${subject.name}`,
-    description: subject.description,
+    title: seo ? absoluteTitle(withLiveCounts(seo.title, subject.topics.length, mcqCount, simCount)) : `${subject.shortName} — ${subject.name}`,
+    description: seo ? withLiveCounts(seo.description, subject.topics.length, mcqCount, simCount) : subject.description,
     alternates: { canonical: `/cpa/${subject.slug}` },
   };
 }
@@ -57,9 +63,13 @@ export default async function SubjectPage({
 
   const totalMcqs = subject.topics.reduce((sum, t) => sum + t.mcqs.length, 0);
   const simulationCount = getSimulations(subject.slug).length;
+  const seo = seoPage(`/cpa/${subject.slug}`);
+  const placed = seo ? splitPlacement(withLiveCounts(seo.html, subject.topics.length, totalMcqs, simulationCount)) : null;
+  const faqLd = seo ? faqJsonLd(seo.faqs) : null;
 
   return (
     <>
+      {faqLd && <JsonLd data={faqLd} />}
       <div className="border-b border-ink-950/10 bg-paper-100 py-12">
         <Container>
           <div className="flex flex-wrap items-center gap-2 text-xs text-ink-400 mb-4">
@@ -75,7 +85,13 @@ export default async function SubjectPage({
             </Badge>
           </div>
           <p className="mt-1 text-lg text-ink-400">{subject.name}</p>
-          <p className="mt-4 max-w-2xl text-ink-400 leading-relaxed">{subject.description}</p>
+          {placed?.before ? (
+            <div className="mt-4 max-w-3xl">
+              <RichContent html={placed.before} />
+            </div>
+          ) : (
+            <p className="mt-4 max-w-2xl text-ink-400 leading-relaxed">{subject.description}</p>
+          )}
 
           <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-400">
             <span>{subject.topics.length} topics</span>
@@ -186,6 +202,11 @@ export default async function SubjectPage({
             ))}
           </table>
         </div>
+        {placed?.after && (
+          <div className="mt-12 max-w-3xl">
+            <RichContent html={placed.after} />
+          </div>
+        )}
         <p className="mt-3 text-xs text-ink-400">
           Area weights are the share of the {subject.shortName} exam from the AICPA&apos;s Uniform CPA Examination Blueprints,{" "}
           {BLUEPRINTS_EDITION}.

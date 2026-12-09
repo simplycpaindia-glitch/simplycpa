@@ -48,7 +48,7 @@ export default async function BlogCategoryPage({ params }: { params: Promise<{ c
       url,
       mainEntity: {
         "@type": "ItemList",
-        itemListElement: posts.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.title, url: `${SITE_URL}/blog/${p.slug}` })),
+        itemListElement: posts.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.title, item: `${SITE_URL}/blog/${p.slug}`, url: `${SITE_URL}/blog/${p.slug}` })),
       },
     },
     {

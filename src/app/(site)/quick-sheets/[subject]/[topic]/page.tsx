@@ -5,6 +5,7 @@ import { Clock } from "lucide-react";
 import { prisma } from "@/lib/prisma";
 import { Container } from "@/components/ui/Container";
 import { RichContent } from "@/components/content/RichContent";
+import { RelatedReading } from "@/components/content/RelatedReading";
 import { Button } from "@/components/ui/Button";
 import { PrintButton } from "@/components/content/PrintButton";
 
@@ -77,6 +78,7 @@ export default async function QuickSheetPage({
 
       <div className="mt-8">
         <RichContent html={topic.revisionNote!.content} />
+        <RelatedReading path={`/quick-sheets/${subject.slug}/${topic.slug}`} />
       </div>
 
       <p className="print-only mt-8 text-xs text-ink-400">

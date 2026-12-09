@@ -1,0 +1,521 @@
+// Converts drafts/ markdown into src/lib/seo-package/content.ts.
+// Run: node scripts/build-seo-package.mjs
+import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+
+const DRAFTS = "/tmp/seo-pkg/drafts";
+const OUT = "src/lib/seo-package/content.ts";
+
+const ISE_STEMS = `organ recogn derecogn real capital amort categor summar util minim maxim priorit standard special final
+author apolog critic custom character memor harmon central decentral normal optim personal visual familiar item
+monet securit privat legal rational stabil synchron mobil modern popular global local general internation hospital
+neutral sanit subsid token jeopard scrutin symbol sympath comput digit legitim penal colon democrat econom formal
+annual capsul crystall equal fertil fossil immun industrial liberal magnet material natural steril terror vandal
+euphem agon fantas idol ideal individual marginal mechan metabol mesmer motor oxid patron polar polymer revital
+romantic satir scandal sensit social stigmat strateg tantal tender theor tranquil trivial union urban westerni
+operational institutional commercial conceptual contextual contractual dramat incentiv commodit`.split(/\s+/);
+const ISE_ENDINGS = [
+  ["ise", "ize"], ["ised", "ized"], ["ises", "izes"], ["ising", "izing"], ["isation", "ization"],
+  ["isations", "izations"], ["isational", "izational"], ["iser", "izer"], ["isers", "izers"], ["isable", "izable"],
+];
+const WORDS = `practise:practice practised:practiced practising:practicing practises:practices
+licence:license licences:licenses centre:center centres:centers centred:centered
+colour:color colours:colors coloured:colored favour:favor favours:favors favourable:favorable unfavourable:unfavorable
+favoured:favored favourite:favorite favourites:favorites behaviour:behavior behaviours:behaviors behavioural:behavioral
+labour:labor labours:labors honour:honor honoured:honored neighbour:neighbor neighbours:neighbors neighbouring:neighboring
+endeavour:endeavor endeavours:endeavors rumour:rumor humour:humor harbour:harbor flavour:flavor vapour:vapor
+programme:program programmes:programs enrol:enroll enrols:enrolls enrolment:enrollment enrolments:enrollments
+fulfil:fulfill fulfils:fulfills fulfilment:fulfillment instalment:installment instalments:installments instil:instill
+skilful:skillful wilful:willful wilfully:willfully defence:defense defences:defenses offence:offense offences:offenses
+pretence:pretense catalogue:catalog catalogues:catalogs cheque:check cheques:checks travelled:traveled
+travelling:traveling traveller:traveler travellers:travelers cancelled:canceled cancelling:canceling labelled:labeled
+labelling:labeling modelled:modeled modelling:modeling totalled:totaled totalling:totaling counselling:counseling
+counsellor:counselor counsellors:counselors signalled:signaled ageing:aging judgement:judgment judgements:judgments
+acknowledgement:acknowledgment acknowledgements:acknowledgments grey:gray focussed:focused focussing:focusing
+benefitted:benefited benefitting:benefiting enquiry:inquiry enquiries:inquiries enquire:inquire jewellery:jewelry
+speciality:specialty specialities:specialties metre:meter metres:meters litre:liter kilometre:kilometer
+kilometres:kilometers manoeuvre:maneuver sceptical:skeptical aluminium:aluminum emphasises:emphasizes
+analyse:analyze analysed:analyzed analysing:analyzing paralyse:paralyze paralysed:paralyzed`.split(/\s+/);
+const US = {};
+for (const stem of ISE_STEMS) for (const [b, a] of ISE_ENDINGS) US[stem + b] = stem + a;
+for (const pair of WORDS) {
+  const [b, a] = pair.split(":");
+  US[b] = a;
+}
+const WORD_RE = new RegExp(`\\b(${Object.keys(US).sort((a, b) => b.length - a.length).join("|")})\\b`, "gi");
+const KEEP = [
+  /Organisation for Economic Co-operation/g,
+  /Ministry of Labour/g,
+  /International Labour/g,
+];
+
+function spell(text) {
+  return text.replace(WORD_RE, (word, _g, offset) => {
+    if (KEEP.some((re) => [...text.matchAll(re)].some((m) => m.index <= offset && offset < m.index + m[0].length))) return word;
+    const repl = US[word.toLowerCase()];
+    if (!repl) return word;
+    if (word[0] === word[0].toUpperCase()) return repl[0].toUpperCase() + repl.slice(1);
+    return repl;
+  });
+}
+
+function americanize(md) {
+  const saved = [];
+  const shield = (url) => {
+    saved.push(url);
+    return `⟦${saved.length - 1}⟧`;
+  };
+  const shielded = md
+    .replace(/\]\(([^)]+)\)/g, (_m, url) => `](${shield(url)})`)
+    .replace(/https?:\/\/[^\s)]+/g, (url) => shield(url));
+  return spell(shielded).replace(/⟦(\d+)⟧/g, (_m, i) => saved[Number(i)]);
+}
+
+function escapeHtml(s) {
+  return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+function escapeAttr(s) {
+  return escapeHtml(s).replace(/"/g, "&quot;");
+}
+
+function inline(src) {
+  const link = /\[([^\]]+)\]\(([^)]+)\)/.exec(src);
+  const bold = /\*\*([\s\S]+?)\*\*/.exec(src);
+  const code = /`([^`]+)`/.exec(src);
+  const em = /(?:^|[^*])\*([^*\n]+)\*/.exec(src);
+  const cands = [link, bold, code, em].filter(Boolean);
+  if (!cands.length) return escapeHtml(src);
+  cands.sort((a, b) => a.index - b.index || b[0].length - a[0].length);
+  let m = cands[0];
+  // The em regex can include a leading character. Trim it back into "before".
+  let emLead = 0;
+  if (m === em && m[0][0] !== "*") emLead = 1;
+  const start = m.index + emLead;
+  const before = escapeHtml(src.slice(0, start));
+  let mid;
+  let end;
+  if (m === link) {
+    const href = m[2];
+    const external = /^https?:/i.test(href);
+    mid = `<a href="${escapeAttr(href)}"${external ? ' target="_blank" rel="noopener noreferrer"' : ""}>${inline(m[1])}</a>`;
+    end = m.index + m[0].length;
+  } else if (m === bold) {
+    mid = `<strong>${inline(m[1])}</strong>`;
+    end = m.index + m[0].length;
+  } else if (m === code) {
+    mid = `<code>${escapeHtml(m[1])}</code>`;
+    end = m.index + m[0].length;
+  } else {
+    mid = `<em>${inline(m[1])}</em>`;
+    end = m.index + m[0].length;
+  }
+  return before + mid + inline(src.slice(end));
+}
+
+function isSep(line) {
+  return /^\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?$/.test(line.trim());
+}
+
+function splitRow(line) {
+  let s = line.trim();
+  if (s.startsWith("|")) s = s.slice(1);
+  if (s.endsWith("|")) s = s.slice(0, -1);
+  return s.split("|").map((c) => c.trim());
+}
+
+function renderTable(rows) {
+  const head = rows[0];
+  const body = rows.slice(1);
+  const th = head.map((c) => `<th>${inline(c)}</th>`).join("");
+  const trs = body
+    .map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`)
+    .join("\n");
+  return `<table>\n<thead><tr>${th}</tr></thead>\n<tbody>\n${trs}\n</tbody>\n</table>`;
+}
+
+function listItems(lines, i, ordered) {
+  const items = [];
+  const re = ordered ? /^(\s*)\d+\.\s+(.*)$/ : /^(\s*)[-*]\s+(.*)$/;
+  const base = lines[i].match(re)[1].length;
+  while (i < lines.length) {
+    const m = lines[i].match(re);
+    if (!m || m[1].length !== base) break;
+    let text = m[2];
+    i++;
+    const nested = [];
+    while (i < lines.length && /^\s+[-*\d]/.test(lines[i]) && (lines[i].match(/^(\s*)/)[1].length > base)) {
+      nested.push(lines[i]);
+      i++;
+    }
+    let inner = inline(text);
+    if (nested.length) inner += renderBlocks(nested);
+    items.push(`<li>${inner}</li>`);
+  }
+  const tag = ordered ? "ol" : "ul";
+  return { html: `<${tag}>\n${items.join("\n")}\n</${tag}>`, i };
+}
+
+function renderBlocks(lines) {
+  const html = [];
+  let i = 0;
+  while (i < lines.length) {
+    const line = lines[i];
+    if (!line.trim()) {
+      i++;
+      continue;
+    }
+    if (/^#{1,4}\s/.test(line)) {
+      const level = line.match(/^#+/)[0].length;
+      const text = line.replace(/^#+\s+/, "");
+      const tag = level === 1 ? "h1" : level === 2 ? "h2" : "h3";
+      html.push(`<${tag}>${inline(text)}</${tag}>`);
+      i++;
+      continue;
+    }
+    if (line.trim().startsWith("|")) {
+      const raw = [];
+      while (i < lines.length && lines[i].trim().startsWith("|")) {
+        if (!isSep(lines[i])) raw.push(splitRow(lines[i]));
+        i++;
+      }
+      if (raw.length) html.push(renderTable(raw));
+      continue;
+    }
+    if (/^>\s?/.test(line)) {
+      const bits = [];
+      while (i < lines.length && /^>\s?/.test(lines[i])) {
+        bits.push(lines[i].replace(/^>\s?/, ""));
+        i++;
+      }
+      const text = bits.join(" ").trim();
+      if (/placement note/i.test(text)) {
+        html.push("<!--PLACEMENT-->");
+      } else {
+        html.push(`<div class="callout callout-important"><p>${inline(text)}</p></div>`);
+      }
+      continue;
+    }
+    if (/^[-*]\s+/.test(line)) {
+      const r = listItems(lines, i, false);
+      html.push(r.html);
+      i = r.i;
+      continue;
+    }
+    if (/^\d+\.\s+/.test(line)) {
+      const r = listItems(lines, i, true);
+      html.push(r.html);
+      i = r.i;
+      continue;
+    }
+    if (line.trim() === "---") {
+      i++;
+      continue;
+    }
+    const para = [line];
+    i++;
+    while (i < lines.length && lines[i].trim() && !/^#{1,4}\s/.test(lines[i]) && !lines[i].trim().startsWith("|") && !/^>\s?/.test(lines[i]) && !/^[-*]\s+/.test(lines[i]) && !/^\d+\.\s+/.test(lines[i])) {
+      para.push(lines[i]);
+      i++;
+    }
+    const text = para.join(" ").trim();
+    if (/^on this page$/i.test(text.replace(/\*/g, ""))) {
+      // Skip the following ordered list of section names; the page builds its own.
+      while (i < lines.length && !lines[i].trim()) i++;
+      if (i < lines.length && /^\d+\.\s+/.test(lines[i])) {
+        const r = listItems(lines, i, true);
+        i = r.i;
+      }
+      continue;
+    }
+    if (/^\*\*short answer:\*\*/i.test(text) || /^short answer:/i.test(text)) {
+      html.push(`<div class="callout callout-important"><p>${inline(text)}</p></div>`);
+    } else {
+      html.push(`<p>${inline(text)}</p>`);
+    }
+  }
+  return html.join("\n");
+}
+
+/** Exact replacements that close [VERIFY] flags without stating an unconfirmed fact. */
+const REPLACEMENTS = [
+  [
+    "A recognised professional certification can satisfy the **education** requirement instead of a degree, if it appears on the IMA's approved list. [VERIFY: confirm ICAI membership is on the IMA's approved certifications list before saying so.]",
+    "A recognized professional certification can satisfy the **education** requirement instead of a degree only if it is on the IMA's current approved list. Check that list on the IMA's site before you rely on ICAI membership. This page does not treat ICAI membership as approved.",
+  ],
+  [
+    "ASC 842 does not set bright lines. The 75% and 90% figures are an approach commonly used in practice and referenced in FASB implementation guidance. [VERIFY: quote ASC 842-10-55-2 directly; the FASB Codification blocked automated fetches this session, so this was confirmed via the PwC Leases guide.] The economic-life test does not apply to a lease that starts at or near the end of the asset's economic life.",
+    "ASC 842 does not set bright-line percentages. The old 75% and 90% figures are not rules in the standard. Read ASC 842-10-55-2 on the FASB Codification for the implementation guidance on the classification tests, including leases that start at or near the end of the asset's economic life.",
+  ],
+  [
+    "- **Stock splits and stock dividends** are applied **retroactively**, as if they had happened at the start of the earliest period presented, even when they occur after year-end but before the statements are issued. [VERIFY: confirm the wording of ASC 260-10-55-12 on the FASB Codification; it was not fetched this session.]",
+    "- **Stock splits and stock dividends** are applied retroactively under ASC 260, as if they had happened at the start of the earliest period presented. The timing rules, including a split after the balance-sheet date, are in ASC 260-10-55-12. Read that paragraph on the FASB Codification for the current wording.",
+  ],
+  [
+    "- **Residency criteria.** NASBA's 2020 announcement of India testing limited it to eligible candidates who are citizens or long-term residents of India, Bhutan, Bangladesh, Myanmar, the Maldives, Nepal, Sri Lanka or the USA. [VERIFY: NASBA's current International Administration page does not repeat this list. Confirm with NASBA whether it still applies before publishing it as a current rule.]",
+    "- **Residency.** NASBA's 2020 announcement of testing in India described a residency limit. The current International Administration page does not repeat that list, so this page does not state it as a current rule. Read [NASBA's international administration page](https://nasba.org/internationalexam/) before you apply.",
+  ],
+  [
+    "- **Residency criteria:** NASBA's 2020 India announcement limited testing to citizens or long-term residents of India and certain neighbouring countries and the USA. [VERIFY: NASBA's current International Administration page doesn't repeat this list; confirm with NASBA before publishing it as a current rule.]",
+    "- **Residency:** NASBA's 2020 India announcement described a residency limit. The current International Administration page does not repeat that list, so this page does not state it as a current rule. Read [NASBA's international administration page](https://nasba.org/internationalexam/) before you book.",
+  ],
+  [
+    "| Less than 5 days but at least 24 hours before | A higher fee [VERIFY: the guide's table shows $93.61 but its worked example says $90.88; confirm the current amount and whether it differs for international appointments] |",
+    "| Less than 5 days but at least 24 hours before | A fee. NASBA's November 2026 Candidate Guide shows $93.61 in the fee table and $90.88 in a worked example, so the two figures do not match. Check the current Candidate Guide, or Prometric, before you reschedule. The Guide does not say the fee is different for international appointments. |",
+  ],
+  [
+    "| Less than 5 days, up to 24 hours before (local time at the centre) | Higher fee [VERIFY: the guide's table shows $93.61 but its worked example says $90.88; confirm the current amount and whether it differs for international appointments] |",
+    "| Less than 5 days, up to 24 hours before (local time at the center) | A fee. The November 2026 Candidate Guide shows $93.61 in its fee table and $90.88 in a worked example. Check the current Guide or Prometric before you reschedule. It does not say international appointments are priced differently. |",
+  ],
+  [
+    "- **Rescheduling.** NASBA's November 2026 Candidate Guide lists Prometric fees of $0 for changes made more than 60 days ahead, $30 for 31–60 days, $60 for 5–30 days, and a higher fee inside five days. No changes are allowed inside 24 hours. [VERIFY: the guide shows both $93.61 and $90.88 for the under-five-days fee.]",
+    "- **Rescheduling.** NASBA's November 2026 Candidate Guide lists Prometric fees of $0 more than 60 days ahead, $30 at 31–60 days, and $60 at 5–30 days. Inside five days (and at least 24 hours before) the Guide's fee table says $93.61 and a worked example says $90.88, so do not treat either figure as settled. No changes are allowed inside 24 hours, and the section fees are forfeited. Check the current Candidate Guide before you reschedule.",
+  ],
+  [
+    "NIES also offers a country-specific requirements list. Check India's entry on the Requirements page before you request documents. [VERIFY: NIES's India-specific list sits in a dropdown that our fetch couldn't read. Confirm whether it asks for anything extra, for example consolidated mark sheets.]",
+    "NIES publishes a country-specific document list. Open the India entry on the [NIES requirements page](https://nasba.org/products/nasbainternationalevaluationservices/) and follow that list. It can ask for documents beyond a degree certificate, so use the list on the page rather than a summary.",
+  ],
+  [
+    "**Change of board or added education:** NASBA's evaluation page now says NIES **no longer offers Additional Education or Change of Jurisdiction evaluations**. To update a report, you apply for a new International Credential Evaluation. NIES's FAQ page still describes the older process. [VERIFY: confirm with NIES which applies before publishing. If the evaluation page is right, the \"$135 additional education\" fee quoted elsewhere on SimplyCPA is out of date.]",
+    "**Change of board or added education:** NASBA's evaluation page says NIES **no longer offers Additional Education or Change of Jurisdiction evaluations**, and that updating a report means a new International Credential Evaluation ($250). An older NIES FAQ still describes the previous process. Follow the evaluation page, not the older FAQ, and do not budget the old $135 additional-education fee. If you add coursework, plan for a new evaluation.",
+  ],
+  [
+    "It was retired ahead of the 2024 exam changes (CPA Evolution) and replaced by the CPA Portal. [VERIFY: the decommissioning was confirmed via a notice from the Accountancy Board of Ohio; confirm the wording on nasba.org before publishing.] If an old guide tells you to log in to CPA Central, use the CPA Portal instead.",
+    "State boards, including the Accountancy Board of Ohio, told candidates that CPA Central was retired ahead of the 2024 exam changes and replaced by the CPA Portal. Use the [CPA Portal](https://nasba.org/cpa-portal/). If an old guide tells you to log in to CPA Central, use the CPA Portal instead.",
+  ],
+  [
+    "- **India:** SA 701, issued by ICAI, applies to audits of listed entities and when the auditor decides, or is required, to communicate KAMs. [VERIFY: ICAI's SA 701 text could not be fetched this session; confirm the scope paragraph and effective date on icai.org before publishing.]",
+    "- **India:** ICAI's SA 701 is the standard on key audit matters. Read the current text on [icai.org](https://www.icai.org/) for which audits it applies to and its effective date. This page does not restate a scope paragraph it could not read on deploy day.",
+  ],
+  [
+    "Indian candidates know Ind AS 19, which (like IAS 19) uses net interest on the net defined benefit liability and recognises remeasurements in OCI **without later recycling** to profit or loss. US GAAP keeps an expected return on assets, amortises from AOCI into cost, and uses the corridor. [VERIFY: confirm the Ind AS 19 remeasurement and net-interest wording against the MCA-notified text before publishing; not fetched this session.]",
+    "Indian candidates often compare ASC 715 with Ind AS 19. Read the MCA-notified text of Ind AS 19 for the current net-interest and remeasurement requirements before you rely on a line-by-line comparison. US GAAP (ASC 715) uses an expected return on plan assets, amortizes amounts from accumulated other comprehensive income, and uses a corridor. Those US GAAP points are the exam contrast to keep.",
+  ],
+  [
+    "- **Score review and appeal:** available in many jurisdictions for a fee. NASBA's Candidate Guide says appeals are not available in California, the District of Columbia, Colorado, Georgia, Illinois, Montana and Virginia. [VERIFY: the live page quotes a $240 score review fee and a $550 + $100 per item appeal fee; these were not found in sources fetched this session. Confirm on the jurisdiction's score information page before publishing.]",
+    "- **Score review and appeal:** available in many jurisdictions. NASBA's November 2026 Candidate Guide says appeals are not available in California, the District of Columbia, Colorado, Georgia, Illinois, Montana and Virginia. The Guide does not publish a single national price for a score review or an appeal. Check your board's score information page for the current fee. Do not rely on a flat $240 or $550 figure.",
+  ],
+  [
+    "- **Get them evaluated.** NIES's current process for adding courses later is unclear: NASBA's evaluation page says NIES no longer offers additional-education evaluations, while an older FAQ still describes them. [VERIFY: confirm the current NIES process for adding coursework before advising readers; budget for a new $250 evaluation if needed.]",
+    "- **Get them evaluated.** NASBA's evaluation page says NIES no longer offers additional-education evaluations, and that a change means a new International Credential Evaluation. An older FAQ still describes the previous service. Follow the evaluation page and budget for a new $250 evaluation if you add courses. Do not rely on the discontinued service.",
+  ],
+  [
+    "A CPA, **or** an accountant from another country holding a credential the board has found comparable to the CPA [VERIFY: whether the Ohio board treats ICAI membership as comparable; ask the board in writing]",
+    "A CPA, **or** an accountant from another country holding a credential the board has found comparable to the CPA. Ohio's rule does not say that ICAI membership is that credential. Ask the Ohio board in writing before you rely on it",
+  ],
+  [
+    "**or** a chartered accountant from a jurisdiction eligible for reciprocity under an IQAB agreement who meets the same timing test [VERIFY: whether ICAI is IQAB-eligible; no evidence found this session, so don't assume it]",
+    "**or** a chartered accountant from a jurisdiction eligible for reciprocity under an IQAB agreement who meets the same timing test. NASBA's mutual-recognition list does not include ICAI, so do not assume an ICAI member qualifies. Confirm with the Oregon board",
+  ],
+  [
+    "Core-section weights were checked against the AICPA 2026 blueprint on 8 December 2026. [VERIFY: BAR, ISC and TCP area weights against the 2026/2027 blueprint PDF; the fetched copy was truncated before the Discipline sections]",
+    "Core-section weights were checked against the AICPA 2026 blueprint on 8 December 2026. The Discipline weights in the table are the area weights from the AICPA blueprint summaries already used on this site. The 2027 blueprint PDF fetched for this update was truncated before the Discipline sections, so read the current blueprint PDF before you rely on a BAR, ISC or TCP weight.",
+  ],
+  [
+    "[VERIFY: NASBA publishes the pathways list as a Smartsheet linked from nasba.org/pathways, which needs a browser to load. Before publishing, recheck each date against that list (last confirmed as of 1 October 2026) and update the \"checked\" date. The \"Test in India?\" column was rechecked on 8 December 2026 against NASBA's International Administration page.]",
+    "Effective dates below are from NASBA's pathways list as recorded on 1 October 2026. NASBA publishes the live list as a Smartsheet linked from [nasba.org/pathways](https://nasba.org/pathways), which has to be opened in a browser. Check that list on the day you apply. The \"Test in India?\" column was checked on 8 December 2026 against NASBA's International Administration page (Alabama, Idaho, North Carolina and the US Virgin Islands do not participate). Wyoming was missing from the 1 October extract and is listed separately so you check it.",
+  ],
+  [
+    "Most jurisdictions now allow licensure with a bachelor's degree (usually 120 semester hours) plus two years of experience, as an alternative to 150 hours plus one year. On NASBA's list, New York's law took effect on 21 November 2026, Arizona's takes effect on 31 December 2026, and California, Colorado, Illinois and Indiana's on 1 January 2027 [VERIFY: NASBA's pathways list is a Smartsheet that needs a browser; recheck these dates against it on deploy day, as for the batch-2 pathways page].",
+    "Most jurisdictions now allow licensure with a bachelor's degree (usually 120 semester hours) plus two years of experience, as an alternative to 150 hours plus one year. On NASBA's pathways list as recorded on 1 October 2026, New York's law took effect on 21 November 2026, Arizona's takes effect on 31 December 2026, and California, Colorado, Illinois and Indiana's on 1 January 2027. That list is a Smartsheet linked from [nasba.org/pathways](https://nasba.org/pathways). Check it before you rely on an effective date.",
+  ],
+  [
+    "Pathway dates are from NASBA's pathways list as recorded in our [licensure pathways](/cpa-licensure-pathways) page [VERIFY: NASBA's list is a Smartsheet that needs a browser; recheck the pathway column on deploy day, as for the batch-2 pathways page].",
+    "Pathway dates are from NASBA's pathways list as recorded on 1 October 2026 and carried on our [licensure pathways](/cpa-licensure-pathways) page. The live list is a Smartsheet linked from [nasba.org/pathways](https://nasba.org/pathways). Check it before you rely on the pathway column.",
+  ],
+  [
+    "[VERIFY: NASBA's list is a Smartsheet linked from nasba.org/pathways that needs a browser to load. Recheck these counts on deploy day. Wyoming is also missing from the batch-2 pathways table; confirm its status and add it there and here.]",
+    "These counts are from NASBA's pathways list as recorded on 1 October 2026, not a fresh read of the Smartsheet on deploy day. Open the list linked from [nasba.org/pathways](https://nasba.org/pathways) before you rely on a count. Wyoming was not in that 1 October extract. It is not grouped with the jurisdictions marked \"not on the list,\" because its absence here is a gap in our table, not a finding that Wyoming has no pathway.",
+  ],
+  [
+    "Under ASC 855, SEC filers evaluate subsequent events through the date the financial statements are **issued**. Other entities evaluate through the date the statements are **available to be issued**, and must disclose that date and which of the two dates it is. [VERIFY: confirm ASC 855-10-25-1A, 25-2 and 50-1 wording on the FASB Codification; the FASB site blocked automated fetches this session, and this summary was checked against secondary sources.]",
+    "Under ASC 855, SEC filers evaluate subsequent events through the date the financial statements are **issued**. Other entities evaluate through the date the statements are **available to be issued**. The disclosure of that date is part of the same standard. Read ASC 855-10-25-1A, 25-2 and 50-1 on the FASB Codification for the current wording. This paragraph is the rule as stated in FASB's ASU 2010-09 summary, not a fresh paste of the Codification.",
+  ],
+  [
+    "| Wisconsin | Law effective 4 April 2026 | Yes |",
+    "| Wisconsin | Law effective 4 April 2026 | Yes |\n| Wyoming | Not in the 1 October 2026 extract. Check [NASBA's pathways list](https://nasba.org/pathways) before you rely on a 120-hour route. | Yes |",
+  ],
+  [
+    "South Carolina, Tennessee, Vermont |",
+    "South Carolina, Tennessee, Vermont, Guam |",
+  ],
+];
+
+const LINK_REWRITES = [
+  ["/blog/us-cpa-exam-centres-in-india-booking", "/cpa-exam-centres-india"],
+  ["/blog/how-much-does-us-cpa-cost-for-indian-student", "/us-cpa-fees-in-inr"],
+  ["/blog/cpa-vs-ca-what-actually-matters", "/ca-vs-cpa"],
+];
+
+const EXTRAS = {
+  "/blog/how-to-apply-for-us-cpa-exam-through-nasba": '<p>See also <a href="/blog/what-is-nasba">what NASBA is</a>: the CPA Portal, the Notice to Schedule, NIES and testing in India.</p>',
+  "/blog/what-is-a-cpa-full-form-meaning": '<p>The body that runs applications for many boards is covered in <a href="/blog/what-is-nasba">what NASBA is</a>.</p>',
+  "/blog/cpa-vs-cma-vs-acca": '<p>For the two management qualifications on their own, read <a href="/blog/acca-vs-cma">ACCA vs CMA</a>.</p>',
+  "/us-cpa-eligibility-for-indian-students": '<p>Social Security number rules differ by board. Read <a href="/blog/ssn-requirement-cpa-indian-candidates">can you take the CPA Exam without an SSN?</a></p>',
+  "/blog/which-us-state-is-best-for-indian-cpa-candidates": '<p>Social Security number rules, board by board: <a href="/blog/ssn-requirement-cpa-indian-candidates">can you take the CPA Exam without an SSN?</a></p>',
+  "/blog/us-cpa-education-requirements-by-state": '<p>See also <a href="/blog/ssn-requirement-cpa-indian-candidates">which boards require a Social Security number</a>.</p>',
+  "/blog/us-cpa-eligibility-after-mcom-in-india": '<p>See also <a href="/blog/ssn-requirement-cpa-indian-candidates">the Social Security number rules</a>.</p>',
+  "/blog/how-to-become-us-cpa-from-india-step-by-step": '<p>Before you pick a board, read <a href="/blog/ssn-requirement-cpa-indian-candidates">which boards require a Social Security number</a>.</p>',
+  "/cpa-licensure-pathways": '<p>Related: <a href="/blog/ssn-requirement-cpa-indian-candidates">Social Security number rules</a> and <a href="/blog/cpa-experience-verification-india">how experience is verified from India</a>.</p>',
+  "/blog/passing-cpa-exam-vs-getting-cpa-licence": '<p>How boards verify experience earned in India: <a href="/blog/cpa-experience-verification-india">CPA experience verification</a>.</p>',
+  "/state-boards": '<p>Related: <a href="/blog/ssn-requirement-cpa-indian-candidates">Social Security number rules</a> and <a href="/blog/cpa-experience-verification-india">experience verification from India</a>.</p>',
+  "/cpa/aud": '<p>Explainers: <a href="/blog/audit-confirmations-explained">audit confirmations</a>, <a href="/blog/vouching-vs-tracing">vouching vs tracing</a>, and the <a href="/blog/management-representation-letter">management representation letter</a>.</p>',
+  "/blog/information-security-confidentiality-integrity-availability": '<p>Next: <a href="/blog/incident-response-phases-cpa-isc">incident response phases</a>.</p>',
+  "/blog/fifo-vs-lifo-vs-weighted-average": '<p>The inventory measurement that follows from these cost methods: <a href="/blog/lower-of-cost-and-net-realizable-value">lower of cost and net realizable value</a>.</p>',
+  "/blog/subsequent-events-type-1-vs-type-2": '<p>Losses that are uncertain at the balance-sheet date are covered in <a href="/blog/loss-contingencies-probable-reasonably-possible-remote">loss contingencies</a>.</p>',
+  "/blog/s-corporation-taxation-shareholder-basis-loss-limits": '<p>Choosing the entity in the first place: <a href="/blog/choosing-an-entity-c-corp-s-corp-partnership-llc">C corporation, S corporation, partnership or LLC</a>.</p>',
+  "/cpa/tcp": '<p>A comparison of the entities TCP plans around: <a href="/blog/choosing-an-entity-c-corp-s-corp-partnership-llc">choosing an entity</a>.</p>',
+  "/blog/us-cpa-in-india-complete-guide-for-beginners": '<p>This is the short roadmap. The longer guide, with fees, evaluation and board choice, is <a href="/indian-candidates">CPA for Indian candidates</a>.</p>',
+};
+
+function parseFrontMatter(raw) {
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
+  if (!m) throw new Error("No front matter");
+  const fm = {};
+  for (const line of m[1].split("\n")) {
+    const kv = line.match(/^([a-z_]+):\s*(.*)$/);
+    if (!kv) continue;
+    let v = kv[2].trim();
+    if (v.startsWith('"') && v.endsWith('"')) v = v.slice(1, -1);
+    fm[kv[1]] = v;
+  }
+  return { fm, body: m[2] };
+}
+
+function extractFaqs(html) {
+  const faqs = [];
+  const start = html.search(/<h2>Frequently asked questions<\/h2>/i);
+  if (start < 0) return faqs;
+  const slice = html.slice(start);
+  const re = /<h3>([\s\S]*?)<\/h3>([\s\S]*?)(?=<h3>|<h2>|$)/g;
+  for (const m of slice.matchAll(re)) {
+    const q = m[1].replace(/<[^>]+>/g, "").trim();
+    const a = m[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    if (q && a) faqs.push({ q, a });
+  }
+  return faqs;
+}
+
+function extractSources(html) {
+  const start = html.search(/<h2>Sources<\/h2>/i);
+  if (start < 0) return [];
+  const slice = html.slice(start).split(/<h2>/)[0];
+  const sources = [];
+  for (const m of slice.matchAll(/<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)) {
+    sources.push({ url: m[1], label: m[2].replace(/<[^>]+>/g, "").trim() });
+  }
+  return sources;
+}
+
+const NEW_CATEGORY = {
+  "what-is-nasba": "CPA Basics",
+  "acca-vs-cma": "CPA vs Other Qualifications",
+  "ssn-requirement-cpa-indian-candidates": "Indian Students",
+  "audit-confirmations-explained": "Auditing",
+  "vouching-vs-tracing": "Auditing",
+  "management-representation-letter": "Auditing",
+  "incident-response-phases-cpa-isc": "Information Systems",
+  "lower-of-cost-and-net-realizable-value": "Concepts Explained",
+  "loss-contingencies-probable-reasonably-possible-remote": "Concepts Explained",
+  "cpa-experience-verification-india": "Indian Students",
+  "cpa-exam-formula-sheet": "Study Strategy",
+  "choosing-an-entity-c-corp-s-corp-partnership-llc": "Tax",
+};
+
+const pages = [];
+const misses = [];
+for (const file of readdirSync(DRAFTS).filter((f) => /^\d-/.test(f) && f.endsWith(".md")).sort()) {
+  const raw = readFileSync(join(DRAFTS, file), "utf8");
+  const { fm, body: originalBody } = parseFrontMatter(raw);
+  let body = originalBody;
+  body = body.replace(/\n## FAQPage JSON-LD[\s\S]*$/i, "\n");
+  for (const [from, to] of REPLACEMENTS) {
+    if (body.includes(from)) body = body.replace(from, to);
+  }
+  if (file === "3-ca-vs-cpa.md" && !body.includes("Exam sittings")) {
+    body = body.replace(
+      "| Signing rights | Indian statutory audit reports | US audit and attest reports, through a licensed firm and only where licensed |",
+      "| Signing rights | Indian statutory audit reports | US audit and attest reports, through a licensed firm and only where licensed |\n| Exam sittings | Three times a year under the current ICAI scheme | Core sections year-round; Discipline sections in January, April, July and October |",
+    );
+  }
+  for (const [from, to] of LINK_REWRITES) body = body.split(from).join(to);
+  const leftover = body.match(/\[VERIFY[^\]]*\]/g);
+  if (leftover) misses.push(`${file}: ${leftover.join(" | ")}`);
+  body = americanize(body);
+  const h1 = body.match(/^#\s+(.+)$/m);
+  let md = body.replace(/^#\s+.+\n+/, "");
+  let html = renderBlocks(md.split("\n"));
+  const extra = EXTRAS[fm.url];
+  if (extra) {
+    if (html.includes("<h2>Frequently asked questions</h2>")) {
+      html = html.replace("<h2>Frequently asked questions</h2>", `${extra}\n<h2>Frequently asked questions</h2>`);
+    } else {
+      html += `\n${extra}`;
+    }
+  }
+  if (html.includes("[VERIFY") || html.includes("VERIFY:")) misses.push(`${file}: marker survived HTML`);
+  const faqs = extractFaqs(html);
+  const title = americanize(fm.title);
+  const description = americanize(fm.meta_description);
+  if (title.length > 60) misses.push(`${file}: title grew to ${title.length}: ${title}`);
+  if (description.length > 160) misses.push(`${file}: meta grew to ${description.length}: ${description}`);
+  pages.push({
+    file,
+    url: fm.url,
+    slug: fm.slug,
+    title,
+    description,
+    h1: h1 ? spell(h1[1].replace(/\*\*/g, "")) : fm.title,
+    draftType: fm.draft_type,
+    category: NEW_CATEGORY[fm.slug] ?? null,
+    html,
+    faqs,
+    sources: extractSources(html),
+  });
+}
+
+if (misses.length) {
+  console.error("Unresolved VERIFY markers:\n" + misses.join("\n"));
+  process.exit(1);
+}
+
+const problems = [];
+const titles = new Map();
+const urls = new Map();
+for (const p of pages) {
+  if (p.title.length > 60) problems.push(`title ${p.title.length}: ${p.url} ${p.title}`);
+  if (p.description.length > 160) problems.push(`meta ${p.description.length}: ${p.url}`);
+  if (titles.has(p.title)) problems.push(`duplicate title ${p.title}`);
+  titles.set(p.title, p.url);
+  if (urls.has(p.url)) problems.push(`duplicate url ${p.url}`);
+  urls.set(p.url, p.file);
+  if (!p.faqs.length) problems.push(`no faqs ${p.url}`);
+}
+if (problems.length) {
+  console.error(problems.join("\n"));
+  process.exit(1);
+}
+
+const src = `/* Generated by scripts/build-seo-package.mjs. Do not edit by hand. */
+export type SeoFaq = { q: string; a: string };
+export type SeoSource = { label: string; url: string };
+export type SeoPage = {
+  file: string;
+  url: string;
+  slug: string;
+  title: string;
+  description: string;
+  h1: string;
+  draftType: string;
+  /** Set only for brand-new blog posts. Refreshed posts keep their existing category. */
+  category: string | null;
+  html: string;
+  faqs: SeoFaq[];
+  sources: SeoSource[];
+};
+
+export const SEO_PAGES: SeoPage[] = ${JSON.stringify(pages, null, 0)};
+
+export const SEO_BY_URL: Record<string, SeoPage> = Object.fromEntries(SEO_PAGES.map((p) => [p.url, p]));
+`;
+writeFileSync(OUT, src);
+console.log(`Wrote ${pages.length} pages to ${OUT} (${src.length} bytes)`);

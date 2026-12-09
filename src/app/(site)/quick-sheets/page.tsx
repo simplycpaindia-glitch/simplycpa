@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 import { Container, SectionHeading } from "@/components/ui/Container";
+import { RelatedReading } from "@/components/content/RelatedReading";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/quick-sheets" },
@@ -44,6 +45,7 @@ export default async function QuickSheetsIndexPage() {
             </Link>
           ))}
         </div>
+        <RelatedReading path="/quick-sheets" />
       </Container>
     </>
   );

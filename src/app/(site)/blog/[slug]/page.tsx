@@ -15,6 +15,8 @@ import { ReadingControls } from "@/components/content/ReadingControls";
 import { withHeadingIds } from "@/lib/content/headings";
 import { linkGlossaryTerms } from "@/lib/content/glossary-links";
 import { blogCategorySlug, blogNextLinks } from "@/lib/blog";
+import { RelatedReading } from "@/components/content/RelatedReading";
+import { absoluteTitle, faqsInHtml, faqJsonLd, seoPage } from "@/lib/seo-package";
 
 async function getPost(slug: string) {
   return prisma.blogPost.findUnique({
@@ -50,8 +52,9 @@ export async function generateMetadata({
   const post = await getPost(slug);
   if (!post) return {};
   const path = `/blog/${post.slug}`;
+  const packaged = seoPage(`/blog/${post.slug}`);
   return {
-    title: post.title,
+    title: packaged ? absoluteTitle(post.title) : post.title,
     description: post.excerpt,
     alternates: { canonical: path },
     openGraph: {
@@ -90,6 +93,8 @@ export default async function BlogPostPage({
   const wasUpdated =
     post.publishedAt && post.updatedAt.getTime() - post.publishedAt.getTime() > 24 * 60 * 60 * 1000;
 
+  const faqs = faqsInHtml(post.content);
+  const faqLd = faqJsonLd(faqs);
   const jsonLd = [
     {
       "@context": "https://schema.org",
@@ -116,6 +121,7 @@ export default async function BlogPostPage({
         { "@type": "ListItem", position: 4, name: post.title, item: url },
       ],
     },
+    ...(faqLd ? [faqLd] : []),
   ];
 
   return (
@@ -140,6 +146,7 @@ export default async function BlogPostPage({
       <div className="mt-4">
         <OnThisPage headings={body.headings} variant="inline" alwaysInline />
         <RichContent html={body.html} />
+        <RelatedReading path={`/blog/${post.slug}`} />
       </div>
       <nav aria-label="Use this next" className="mt-12 rounded-xl border border-ink-950/10 p-5">
         <p className="text-sm font-semibold text-ink-950">Use this next</p>

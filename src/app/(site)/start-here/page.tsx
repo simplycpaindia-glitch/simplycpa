@@ -22,7 +22,7 @@ const steps: { title: string; body: string; links: StepLink[] }[] = [
   },
   {
     title: "Check eligibility",
-    body: "Eligibility is set by individual US state boards, not by nationality or residency. Most want at least 120 US semester hours to sit for the exam. For the license, you'll need either 150 hours plus one year of experience, or, in a growing number of states, 120 hours plus two years. A 3-year Indian B.Com alone is often evaluated below 120 hours, while CA or a postgraduate degree usually closes the gap.",
+    body: "Eligibility is set by individual US state boards, not by nationality or residency. Most want at least 120 US semester hours to sit for the exam. For the license, you'll need either 150 hours plus one year of experience, or, in a growing number of states, 120 hours plus two years. A 3-year Indian B.Com alone is often evaluated below 120 hours. A postgraduate degree can close that gap. NASBA's pages for most boards say CA coursework is professional training and does not.",
     links: [
       { href: "/indian-candidates", label: "Eligibility for Indian candidates" },
       { href: "/blog/us-cpa-eligibility-for-indian-ca-students", label: "Eligibility for CA students" },
