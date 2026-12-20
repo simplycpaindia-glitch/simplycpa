@@ -80,7 +80,7 @@ export const indiaPosts: BlogSeed[] = [
 </ol>
 
 <h2>Testing in India</h2>
-<p>NASBA lists eight Prometric test centers in India: Ahmedabad, Bangalore, Kolkata, Chennai, Hyderabad, Mumbai, New Delhi and Thiruvananthapuram. Candidates from boards that don't take part in international testing — Alabama, Idaho, North Carolina and the US Virgin Islands — must test in the US. Read <a href="/blog/us-cpa-exam-centres-in-india-booking">exam centers in India and booking</a>.</p>
+<p>NASBA lists eight Prometric test centers in India: Ahmedabad, Bangalore, Kolkata, Chennai, Hyderabad, Mumbai, New Delhi and Thiruvananthapuram. Candidates from boards that don't take part in international testing — Alabama, Idaho, North Carolina and the US Virgin Islands — must test in the US. Read <a href="/cpa-exam-centres-india">exam centers in India and booking</a>.</p>
 
 <h2>What it costs</h2>
 <table>
@@ -94,7 +94,7 @@ export const indiaPosts: BlogSeed[] = [
 <tr><td><strong>Total, first-time passes, before review course</strong></td><td><strong>About $3,650–$4,000</strong></td></tr>
 </tbody>
 </table>
-<p>Full breakdown: <a href="/blog/how-much-does-us-cpa-cost-for-indian-student">US CPA total cost in India</a>. Use our <a href="/fees">Fee Estimator</a> for current figures.</p>
+<p>Full breakdown: <a href="/us-cpa-fees-in-inr">US CPA total cost in India</a>. Use our <a href="/fees">Fee Estimator</a> for current figures.</p>
 
 <h2>How long it takes</h2>
 <ul>
@@ -215,7 +215,7 @@ ${sources([NASBA_MRA, ["NASBA — International Qualification Examination (IQEX)
       "The question is credits: Boards set requirements in US semester hours — usually a bachelor's degree or 120 hours, with set accounting and business credits.",
       "Three-year degrees: A three-year B.Com often evaluates to fewer than 120 semester hours, so check before choosing a board.",
       "Boards with flexible routes: Alaska (bachelor's + 15 accounting hours option), Guam (bachelor's + 24 accounting + 24 business hours) and Montana (24 accounting + 24 business hours) are frequently considered by B.Com graduates.",
-      "Closing a gap: Add an M.Com, MBA or other recognized coursework — NIES lets you add new education for $135 within five years of your report.",
+      "Closing a gap: Add an M.Com, MBA or other recognized university coursework. NASBA's evaluation page says NIES no longer adds coursework to an old report; budget for a new evaluation.",
       "Licensure: You'll eventually need 150 hours, or 120 hours plus two years' experience in states with the new pathway.",
     ],
     content: `
@@ -238,14 +238,14 @@ ${STATE_TABLE}
 <ul>
 <li><strong>M.Com or MBA</strong> — the most common route; a two-year master's typically adds enough hours. See <a href="/blog/us-cpa-eligibility-after-mcom-in-india">eligibility after M.Com</a>.</li>
 <li><strong>Additional coursework</strong> — NIES says deficient education can be completed at a recognized institution in your home country or an accredited US school.</li>
-<li><strong>Add it to your report</strong> — NIES's additional education evaluation costs $135 if your original report is less than five years old.</li>
+<li><strong>Get the new coursework evaluated</strong> — NASBA's evaluation page says NIES no longer offers additional-education evaluations. Plan on a new International Credential Evaluation ($250) if you add courses.</li>
 </ul>
 
 <h2>Licensure: plan ahead</h2>
 <p>Passing the exam is only part of it. For a license you'll need 150 hours, or — where adopted — a bachelor's degree in accounting with 120 hours plus two years of experience. Texas's new pathway took effect August 1, 2026, and Virginia's on January 1, 2026; the AICPA reports that about half of states have adopted it. See <a href="/blog/us-cpa-120-credits-vs-150-credits">120 vs 150 credits</a>.</p>
 
 <div class="callout callout-tip">
-<p><strong>Practical sequence:</strong> collect official documents → NIES evaluation (or the undecided evaluation if you're unsure) → choose a board you qualify for → apply → plan the extra credits you'll need for licensure while you study.</p>
+<p><strong>Practical sequence:</strong> collect official documents → NIES evaluation → choose a board you qualify for → apply → plan any extra university credits you'll need for licensure while you study. NASBA's evaluation page says the older additional-education service is no longer offered.</p>
 </div>
 
 ${sources([NIES, NIES_FAQ, STATE("Alaska", "alaska"), STATE("Guam", "guam"), STATE("Montana", "montana"), NASBA_PATHWAYS, ["Texas State Board of Public Accountancy — New pathway for CPA exam and certification", "https://www.tsbpa.texas.gov/news/new-pathway-for-cpa-exam-and-certification/"]])}

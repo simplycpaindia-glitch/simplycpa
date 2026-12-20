@@ -23,6 +23,7 @@ import { taxSeasonPosts } from "./blog-tax-season";
 import { standardsPostsDec } from "./blog-standards-dec";
 import { gapPostsDec } from "./blog-gaps-dec";
 import { notesPostsDec } from "./blog-notes-dec";
+import { SEO_PAGES } from "@/lib/seo-package/content";
 
 export type BlogSeed = {
   slug: string;
@@ -100,13 +101,13 @@ ${sources([
     ],
     content: `
 <h2>1. State selection is a real decision, not a formality</h2>
-<p>Many first-time candidates pick a state board almost at random, then discover mid-application that their specific degree combination doesn't clear that state's requirements. Several boards also reject CA coursework outright. Get a credential evaluation — NASBA's NIES even offers an "undecided" evaluation that suggests up to three jurisdictions you qualify for — <em>before</em> you pick. See <a href="/blog/which-us-state-is-best-for-indian-cpa-candidates">which state is best for Indian candidates</a>.</p>
+<p>Many first-time candidates pick a state board almost at random, then discover mid-application that their specific degree combination doesn't clear that state's requirements. Most boards' NASBA pages say CA coursework is professional training and is not accepted. Get a credential evaluation from an agency your board accepts <em>before</em> you pick. See <a href="/blog/which-us-state-is-best-for-indian-cpa-candidates">which state is best for Indian candidates</a>.</p>
 <h2>2. Evaluation and application timelines can run longer than expected</h2>
 <p>NIES takes about six weeks once it has every document, but documents must come directly from your universities in sealed envelopes, and everything must arrive within 90 days. Board eligibility reviews can take up to six more weeks. The administrative runway before your first exam is often two to four months — plan around it. See <a href="/blog/us-cpa-exam-application-to-result-timeline">the application-to-result timeline</a>.</p>
 <h2>3. Passing ≠ licensed</h2>
 <p>This one catches people off guard. You can pass all four sections and still not be a licensed CPA — most states require a verified experience period first. If your goal is the license (not just the credential-adjacent achievement of passing), plan your experience path alongside your study plan, not after.</p>
 <h2>4. Fees change, and international testing costs more</h2>
-<p>Testing in India carries NASBA's international administration fee of $460 per section on top of the $268.59 exam fee and the board's application fee — and it applies again to every retake. Budget about $825–$900 per section attempt. See <a href="/blog/how-much-does-us-cpa-cost-for-indian-student">the full cost breakdown</a>.</p>
+<p>Testing in India carries NASBA's international administration fee of $460 per section on top of the $268.59 exam fee and the board's application fee — and it applies again to every retake. Budget about $825–$900 per section attempt. See <a href="/us-cpa-fees-in-inr">the full cost breakdown</a>.</p>
 <h2>5. It's genuinely hard, and that's fine</h2>
 <p>In 2025 about 42% of FAR candidates and 48% of AUD candidates passed, according to the AICPA. Pass rates reflect a demanding exam, not a broken one. Structured, topic-by-topic study with real practice — not just re-reading material — is what separates candidates who pass on their first attempt from those who don't.</p>
 
@@ -151,4 +152,34 @@ const allPosts: BlogSeed[] = [
 const duplicate = allPosts.find((post, i) => allPosts.findIndex((p) => p.slug === post.slug) !== i);
 if (duplicate) throw new Error(`Duplicate blog slug in seed data: ${duplicate.slug}`);
 
-export const blogPosts: BlogSeed[] = allPosts.map(withCrux);
+/** Old URLs that 301 to a consolidated page. They stay out of the sitemap. */
+const REDIRECTED_SLUGS = new Set([
+  "us-cpa-exam-centres-in-india-booking",
+  "how-much-does-us-cpa-cost-for-indian-student",
+  "cpa-vs-ca-what-actually-matters",
+]);
+
+const seoBlog = new Map(SEO_PAGES.filter((p) => p.url.startsWith("/blog/")).map((p) => [p.slug, p]));
+
+const merged: BlogSeed[] = [];
+const seen = new Set<string>();
+for (const post of allPosts) {
+  if (REDIRECTED_SLUGS.has(post.slug)) continue;
+  const seo = seoBlog.get(post.slug);
+  seen.add(post.slug);
+  merged.push(
+    seo
+      ? { slug: post.slug, title: seo.title, excerpt: seo.description, category: post.category, content: seo.html, crux: [] }
+      : post,
+  );
+}
+for (const seo of seoBlog.values()) {
+  if (seen.has(seo.slug) || REDIRECTED_SLUGS.has(seo.slug)) continue;
+  if (!seo.category) throw new Error(`New blog post ${seo.slug} has no category`);
+  merged.push({ slug: seo.slug, title: seo.title, excerpt: seo.description, category: seo.category, content: seo.html, crux: [] });
+}
+
+const mergedDuplicate = merged.find((post, i) => merged.findIndex((p) => p.slug === post.slug) !== i);
+if (mergedDuplicate) throw new Error(`Duplicate blog slug after SEO merge: ${mergedDuplicate.slug}`);
+
+export const blogPosts: BlogSeed[] = merged.map((p) => (p.crux.length ? withCrux(p) : p));

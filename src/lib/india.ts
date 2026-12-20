@@ -23,13 +23,13 @@ export const PROMETRIC_LOCATOR = "https://www.prometric.com/exams/cpa/";
  * together; pages show them next to any rupee amount.
  */
 export const USD_INR = {
-  rate: 94.94,
+  rate: 92.5699,
   /** Date the rate applies to. */
-  asOf: "2026-10-23",
+  asOf: "2026-11-30",
   /** Date we last checked it. */
-  checked: "2026-10-26",
-  source: "Reserve Bank of India reference rate (published by FBIL)",
-  sourceUrl: "https://rbi.org.in/home.aspx",
+  checked: "2026-12-09",
+  source: "FBIL reference rate (INR per 1 USD, 1:00 pm)",
+  sourceUrl: "https://www.fbil.org.in/",
 } as const;
 
 export const formatUsd = (n: number) => n.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });

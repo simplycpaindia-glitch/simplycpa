@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { formatDate } from "@/lib/utils";
 import { SITE_URL } from "@/lib/site";
 import { RESOURCE_GROUPS, RESOURCES_CHECKED, type Access } from "@/lib/free-resources";
+import { RelatedReading } from "@/components/content/RelatedReading";
 
 const PATH = "/free-cpa-resources";
 const TITLE = "Free US CPA Exam Resources: Official Blueprints, Sample Tests and Standards";
@@ -45,6 +46,7 @@ export default function FreeCpaResourcesPage() {
           "@type": "ListItem",
           position: i + 1,
           name: r.name,
+          item: r.url,
           url: r.url,
         })),
       },
@@ -141,6 +143,7 @@ export default function FreeCpaResourcesPage() {
           <Link href="/fees" className="underline">fee estimator</Link>.
         </p>
       </div>
+      <RelatedReading path="/free-cpa-resources" />
     </Container>
   );
 }

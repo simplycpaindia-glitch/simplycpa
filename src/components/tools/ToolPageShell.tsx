@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Container } from "@/components/ui/Container";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SITE_URL } from "@/lib/site";
+import { RelatedReading } from "@/components/content/RelatedReading";
 
 /** Shared header, breadcrumb and structured data for the pages under /tools. */
 export function ToolPageShell({
@@ -42,7 +43,10 @@ export function ToolPageShell({
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-400">{intro}</p>
         </Container>
       </div>
-      <Container className="py-10">{children}</Container>
+      <Container className="py-10">
+        {children}
+        <RelatedReading path={path} />
+      </Container>
     </>
   );
 }

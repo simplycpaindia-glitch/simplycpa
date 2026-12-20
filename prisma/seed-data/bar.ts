@@ -7,7 +7,7 @@ export const bar: SubjectSeed = {
   shortName: "BAR",
   type: "DISCIPLINE",
   description:
-    "Business Analysis and Reporting (BAR) covers Business Analysis (40–50%) — ratios, forecasting, valuation, and data analytics — Technical Accounting and Reporting (35–45%), and State and Local Governments under Governmental Accounting Standards Board (GASB) standards (10–20%). It suits candidates heading toward financial reporting, valuation, or advisory work.",
+    "BAR is the CPA Discipline on Business Analysis and Reporting. Free notes, 374 MCQs and 26 simulations on ratios, valuation, technical accounting and GASB.",
   difficulty: "HARD",
   estimatedHours: 90,
   blueprintUrl: "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam",

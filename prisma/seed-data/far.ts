@@ -7,7 +7,7 @@ export const far: SubjectSeed = {
   shortName: "FAR",
   type: "CORE",
   description:
-    "Financial Accounting and Reporting (FAR) tests your ability to prepare and analyze financial statements under US Generally Accepted Accounting Principles (GAAP), plus not-for-profit and governmental reporting. The 2026 blueprint splits it into Financial Reporting (30–40%), Select Balance Sheet Accounts (30–40%), and Select Transactions (25–35%). It's the broadest Core section and usually needs the most study time.",
+    "FAR means Financial Accounting and Reporting, a CPA Core section. Free notes on 20 topics, 520 MCQs and 49 simulations, organized by the 2026 exam blueprint.",
   difficulty: "HARD",
   estimatedHours: 140,
   blueprintUrl: "https://www.aicpa-cima.com/resources/article/learn-what-is-tested-on-the-cpa-exam",

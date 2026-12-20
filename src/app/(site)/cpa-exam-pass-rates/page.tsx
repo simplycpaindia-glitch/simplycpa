@@ -5,6 +5,8 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { RelatedTrackers, SourceNote } from "@/components/trackers/TrackerParts";
 import { SITE_URL } from "@/lib/site";
 import { PASS_RATES, PASS_RATES_CHECKED, PASS_RATES_SOURCE, SECTION_INFO, SECTIONS, type ExamSection } from "@/lib/trackers/pass-rates";
+import { RichContent } from "@/components/content/RichContent";
+import { absoluteTitle, faqJsonLd, omitSection, seoPage } from "@/lib/seo-package";
 
 const PATH = "/cpa-exam-pass-rates";
 const latest = PASS_RATES[0];
@@ -12,11 +14,12 @@ const previous = PASS_RATES[1];
 const latestLabel = `${latest.year} (${latest.quarters[0]}–${latest.quarters[latest.quarters.length - 1]})`;
 const pct = (n: number) => `${n.toFixed(2)}%`;
 
-const TITLE = `CPA Exam Pass Rates ${latest.year}: Every Section, Every Quarter`;
-const DESCRIPTION = `Official CPA Exam pass rates for AUD, FAR, REG, BAR, ISC and TCP — ${latestLabel} and every quarter of ${previous.year} — from the AICPA, with what they mean for planning your sections.`;
+const seo = seoPage(PATH)!;
+const TITLE = seo.title;
+const DESCRIPTION = seo.description;
 
 export const metadata: Metadata = {
-  title: TITLE,
+  title: absoluteTitle(TITLE),
   description: DESCRIPTION,
   alternates: { canonical: PATH },
 };
@@ -28,7 +31,8 @@ export default function PassRatesPage() {
   const change = (s: ExamSection) => latest.rates[s].cumulative - previous.rates[s].cumulative;
   const coreBelowHalf = SECTIONS.filter((s) => SECTION_INFO[s].kind === "Core" && latest.rates[s].cumulative < 50);
 
-  const jsonLd = [
+  const faqLd = faqJsonLd(seo.faqs);
+  const jsonLd = [faqLd,
     {
       "@context": "https://schema.org",
       "@type": "Dataset",
@@ -52,7 +56,7 @@ export default function PassRatesPage() {
         { "@type": "ListItem", position: 2, name: "CPA Exam pass rates", item: `${SITE_URL}${PATH}` },
       ],
     },
-  ];
+  ].filter(Boolean);
 
   return (
     <Container className="py-16">
@@ -192,6 +196,10 @@ export default function PassRatesPage() {
           section of your choice (BAR, ISC or TCP).
         </p>
       </section>
+
+      <div className="mt-12 max-w-3xl">
+        <RichContent html={omitSection(omitSection(seo.html, "2026 pass rates by section and quarter"), "2025 pass rates")} />
+      </div>
 
       <RelatedTrackers current={PATH} />
     </Container>

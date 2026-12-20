@@ -149,7 +149,7 @@ ${sources([
 <p>According to the US Bureau of Labor Statistics (BLS), the median annual pay for accountants and auditors was <strong>$83,680</strong> in May 2025. The lowest 10% earned less than $56,020 and the highest 10% more than $144,090. The BLS projects employment to grow 5% over 2025–35, faster than average, and notes that becoming a licensed CPA may improve job prospects. Pay depends heavily on location, industry and seniority. In practice, the license matters most for promotion into the senior roles at the top of that range.</p>
 
 <h2>CPA vs CA, CMA and EA</h2>
-<p>CPA is often compared with India's Chartered Accountant (CA), the Certified Management Accountant (CMA) and the Enrolled Agent (EA). They certify different things — read <a href="/blog/cpa-vs-ca-what-actually-matters">CPA vs CA</a> and <a href="/blog/enrolled-agent-vs-cpa">Enrolled Agent vs CPA</a> for side-by-side comparisons.</p>
+<p>CPA is often compared with India's Chartered Accountant (CA), the Certified Management Accountant (CMA) and the Enrolled Agent (EA). They certify different things — read <a href="/ca-vs-cpa">CPA vs CA</a> and <a href="/blog/enrolled-agent-vs-cpa">Enrolled Agent vs CPA</a> for side-by-side comparisons.</p>
 
 ${sources([
   ["US Bureau of Labor Statistics — Accountants and Auditors (Occupational Outlook Handbook)", "https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm"],
@@ -262,7 +262,7 @@ ${sources([
 <ul>
 <li><strong>Minimum (US candidate, all first-time passes, free material):</strong> about $1,900–$2,600 including ethics and license.</li>
 <li><strong>Typical (with a review course):</strong> several thousand dollars more, depending on the course.</li>
-<li><strong>Indian candidate (all first-time passes, before any review course):</strong> about $1,550–$1,900 in exam, application and board evaluation fees, plus $1,840 in international fees, plus $250 for NIES — roughly <strong>$3,650–$4,000</strong>. See <a href="/blog/how-much-does-us-cpa-cost-for-indian-student">the full India breakdown</a>.</li>
+<li><strong>Indian candidate (all first-time passes, before any review course):</strong> about $1,550–$1,900 in exam, application and board evaluation fees, plus $1,840 in international fees, plus $250 for NIES — roughly <strong>$3,650–$4,000</strong>. See <a href="/us-cpa-fees-in-inr">the full India breakdown</a>.</li>
 </ul>
 
 <div class="callout callout-important">

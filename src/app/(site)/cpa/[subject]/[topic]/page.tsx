@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SITE_URL } from "@/lib/site";
 import { AboutSimplyCPA, Byline } from "@/components/content/AboutSimplyCPA";
+import { RelatedReading } from "@/components/content/RelatedReading";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, Clock } from "lucide-react";
@@ -312,6 +313,7 @@ export default async function TopicPage({
 
       <Container className="py-10">
         <Tabs tabs={tabs} />
+        <RelatedReading path={path} />
         <AboutSimplyCPA />
 
         {(prevTopic || nextTopic) && (
