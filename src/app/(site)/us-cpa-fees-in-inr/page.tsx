@@ -154,7 +154,9 @@ export default async function FeesInInrPage() {
             </table>
           </div>
           <p className="mt-3 text-sm text-ink-400">
-            Plan your own mix of attempts with the <Link href="/fees" className="underline underline-offset-2">fee estimator</Link>.
+            Plan your own mix of attempts with the <Link href="/fees" className="underline underline-offset-2">interactive fee calculator</Link>.
+            Per-section retake, NTS and score-review fees are listed in{" "}
+            <Link href="/blog/us-cpa-exam-fees-by-section" className="underline underline-offset-2">CPA exam fees per section</Link>.
           </p>
         </section>
 

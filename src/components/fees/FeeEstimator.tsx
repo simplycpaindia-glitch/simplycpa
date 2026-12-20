@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Card } from "@/components/ui/Card";
 import { cn, formatIsoDate } from "@/lib/utils";
 import { USD_INR } from "@/lib/india";
+import { ToolInteractionBoundary } from "@/components/analytics/ToolInteractionBoundary";
 
 export type EstimatorFees = {
   application: number;
@@ -45,6 +46,7 @@ export function FeeEstimator({ fees }: { fees: EstimatorFees }) {
   const rateNum = Number(rate);
 
   return (
+    <ToolInteractionBoundary toolName="fee-estimator" action="calculate">
     <div className="grid gap-6 lg:grid-cols-[1fr_1.1fr]">
       <Card className="p-6">
         <h2 className="font-semibold text-ink-950">Your plan</h2>
@@ -126,6 +128,7 @@ export function FeeEstimator({ fees }: { fees: EstimatorFees }) {
         </p>
       </Card>
     </div>
+    </ToolInteractionBoundary>
   );
 }
 

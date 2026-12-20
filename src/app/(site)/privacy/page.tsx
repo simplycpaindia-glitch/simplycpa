@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Container } from "@/components/ui/Container";
+import { CONTACT_EMAIL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "What SimplyCPA keeps if you join the study wall, what your browser keeps, and who hosts the site. No account is needed to study.",
+  description:
+    "How SimplyCPA uses Google Analytics, AdSense, optional Sentry and PostHog, what we keep if you join the study wall, and how to contact us about privacy.",
   alternates: { canonical: "/privacy" },
 };
 
@@ -12,7 +14,7 @@ export default function PrivacyPage() {
   return (
     <Container className="max-w-2xl py-16 prose-cpa">
       <h1 className="font-display text-3xl font-medium mb-6">Privacy Policy</h1>
-      <p className="text-sm text-ink-400">Last updated 29 November 2026.</p>
+      <p className="text-sm text-ink-400">Last updated 20 December 2026.</p>
 
       <h2>You don&apos;t need an account</h2>
       <p>
@@ -54,10 +56,47 @@ export default function PrivacyPage() {
         browser&apos;s site data removes it.
       </p>
 
-      <h2>Cookies and tracking</h2>
+      <h2>Analytics, advertising and cookies</h2>
       <p>
-        We do not use analytics or third-party advertising trackers. The only cookies are the sign-in cookies set when you
-        sign in to the study wall.
+        We use Google Tag Manager and Google Analytics 4 to measure traffic and engagement, such as which pages are read
+        and which tools are used. Google may set cookies or similar identifiers for that measurement.
+      </p>
+      <p>
+        We also use Google AdSense. Google and its partners use cookies to serve ads on this site, including personalized
+        ads based on your visits to this and other websites. You can opt out of personalized advertising in{" "}
+        <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">
+          Google Ads Settings
+        </a>
+        . Google explains how it uses cookies for ads at{" "}
+        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">
+          How Google uses cookies in advertising
+        </a>
+        .
+      </p>
+      <p>
+        When error monitoring is enabled, Sentry receives technical error reports (such as a failed page load) so we can
+        fix the site. When product analytics is enabled, PostHog records usage events such as page views. Neither tool is
+        required to study, and both stay off unless their keys are set in the hosting environment.
+      </p>
+      <p>
+        Cloudflare Web Analytics may load when a beacon token is configured. It is cookie-free and used only to count
+        visits.
+      </p>
+      <p>
+        Sign-in cookies are set only when you sign in to the study wall. You can block or delete cookies in your browser;
+        ads and some measurement may still run in a more limited form.
+      </p>
+
+      <h2>Your rights, retention and contact</h2>
+      <p>
+        You can ask what personal data we hold about a study-wall account, ask us to correct it, or ask us to delete it.
+        Account deletion is available from <Link href="/account">your account page</Link>. Community posts stay until you
+        or a moderator delete them. Host and analytics providers keep their own logs for the periods in their policies.
+        Browser storage stays on your device until you clear it.
+      </p>
+      <p>
+        For privacy questions, write to{" "}
+        <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> or use the <Link href="/contact">contact page</Link>.
       </p>
 
       <h2>Hosting</h2>

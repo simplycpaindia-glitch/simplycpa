@@ -72,7 +72,7 @@ export const indiaPosts2: BlogSeed[] = [
 <p>Schedule at least 5 days ahead; NASBA recommends 45 days. Rescheduling is free 61 or more days out; within 5–60 days there's a Prometric fee; within 2–5 days you pay the full seat fee; inside 24 hours no changes are possible. See <a href="/blog/how-to-schedule-us-cpa-exam-prometric">scheduling with Prometric</a>.</p>
 
 <h2>Step 8: Pass all four sections</h2>
-<p>Most boards give you 30 months from the release of your first passing score (Washington allows 36). Discipline sections can only be taken in January, April, July and October. Check score release dates in our <a href="/blog/cpa-exam-score-release-dates-2026-2027">score release calendar</a>.</p>
+<p>Most boards give you 30 months from the release of your first passing score (Washington allows 36). Discipline sections can only be taken in January, April, July and October. Check score release dates in our <a href="/cpa-score-release-dates">score release calendar</a>.</p>
 
 <h2>Step 9: Ethics exam</h2>
 <p>Most boards require an ethics exam after passing — usually the AICPA's self-study ethics course — within a set period.</p>

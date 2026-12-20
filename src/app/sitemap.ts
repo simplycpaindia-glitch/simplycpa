@@ -20,9 +20,22 @@ import { ALL_BOARDS, MORE_BOARDS_READ, boardReadDate } from "@/lib/state-boards"
 // Rebuilt at most hourly, so new posts and topics appear without waiting for a deploy.
 export const revalidate = 3600;
 
+/** Fallback last-reviewed date when a URL has no content-specific timestamp. */
+const REVIEWED = new Date("2026-12-20");
+
+function lastmod(value: Date | string | null | undefined): Date {
+  if (!value) return REVIEWED;
+  const d = value instanceof Date ? value : new Date(value);
+  return Number.isNaN(d.getTime()) ? REVIEWED : d;
+}
+
+function entry(path: string, value?: Date | string | null): MetadataRoute.Sitemap[number] {
+  return { url: `${base}${path}`, lastModified: lastmod(value) };
+}
+
 /**
- * lastModified is only set where we know when the content really changed. Stamping every
- * page with "now" on each crawl teaches search engines to ignore the field entirely.
+ * Every sitemap URL carries lastModified: a content date when we have one, otherwise the
+ * 20 December 2026 review date so crawlers never see a URL without lastmod.
  */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [subjects, topics, posts, quickSheetTopics, faqCategories, latest] = await Promise.all([
@@ -55,7 +68,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     return d && (!m || d > m) ? d : m;
   }, undefined);
 
-  const dated: Record<string, Date | null | undefined> = {
+  const dated: Record<string, Date | string | null | undefined> = {
     "": topicMax._max.updatedAt,
     "/cpa": topicMax._max.updatedAt,
     "/quick-sheets": quickSheetMax,
@@ -64,13 +77,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/pulse": new Date(Math.max(new Date(pulseLastChanged()).getTime(), radarMax._max.lastVerified?.getTime() ?? 0)),
     "/sources": sourceMax._max.dateChecked,
     // Trackers change when we re-check their official data.
-    "/free-cpa-resources": new Date(RESOURCES_CHECKED),
-    "/cpa-exam-pass-rates": new Date(PASS_RATES_CHECKED),
-    "/cpa-score-release-dates": new Date(SCORE_RELEASE_CHECKED),
-    "/cpa-licensure-pathways": new Date(PATHWAYS_CHECKED),
-    "/fasb-asu-updates": new Date(ASU_CHECKED),
-    ...Object.fromEntries(GUIDES.map((g) => [`/${g.slug}`, new Date(applySeo(g).checked)])),
-    ...Object.fromEntries(CITY_INFO.map((c) => [`/us-cpa-in/${c.slug}`, new Date("2026-12-09")])),
+    "/free-cpa-resources": RESOURCES_CHECKED,
+    "/cpa-exam-pass-rates": PASS_RATES_CHECKED,
+    "/cpa-score-release-dates": SCORE_RELEASE_CHECKED,
+    "/cpa-licensure-pathways": PATHWAYS_CHECKED,
+    "/fasb-asu-updates": ASU_CHECKED,
+    ...Object.fromEntries(GUIDES.map((g) => [`/${g.slug}`, applySeo(g).checked])),
+    ...Object.fromEntries(CITY_INFO.map((c) => [`/us-cpa-in/${c.slug}`, "2026-12-09"])),
   };
   const undated = [
     "/question-of-the-day",
@@ -101,56 +114,51 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ];
 
   const staticRoutes: MetadataRoute.Sitemap = [
-    ...Object.entries(dated).map(([path, d]) => ({ url: `${base}${path}`, ...(d && { lastModified: d }) })),
-    ...undated.map((path) => ({ url: `${base}${path}` })),
+    ...Object.entries(dated).map(([path, d]) => entry(path, d)),
+    ...undated.map((path) => entry(path, REVIEWED)),
   ];
 
-  const subjectRoutes = subjects.map((s) => ({
-    url: `${base}/cpa/${s.slug}`,
-    lastModified: s.lastUpdated,
-  }));
+  const subjectRoutes = subjects.map((s) => entry(`/cpa/${s.slug}`, s.lastUpdated));
 
-  const topicRoutes = topics.map((t) => ({
-    url: `${base}/cpa/${t.subject.slug}/${t.slug}`,
-    lastModified: t.updatedAt,
-  }));
+  const topicRoutes = topics.map((t) => entry(`/cpa/${t.subject.slug}/${t.slug}`, t.updatedAt));
 
-  const quickSheetSubjects = [...new Set(quickSheetTopics.map((t) => t.subject.slug))].map((slug) => ({
-    url: `${base}/quick-sheets/${slug}`,
-  }));
+  const quickSheetSubjects = [...new Set(quickSheetTopics.map((t) => t.subject.slug))].map((slug) => {
+    const dates = quickSheetTopics.filter((t) => t.subject.slug === slug).map((t) => sheetDate(t)).filter((d): d is Date => !!d);
+    const latestSheet = dates.reduce<Date | undefined>((m, d) => (!m || d > m ? d : m), undefined);
+    return entry(`/quick-sheets/${slug}`, latestSheet ?? quickSheetMax);
+  });
 
-  const quickSheetRoutes = quickSheetTopics.map((t) => ({
-    url: `${base}/quick-sheets/${t.subject.slug}/${t.slug}`,
-    lastModified: sheetDate(t),
-  }));
+  const quickSheetRoutes = quickSheetTopics.map((t) => entry(`/quick-sheets/${t.subject.slug}/${t.slug}`, sheetDate(t)));
 
-  const blogRoutes = posts.map((p) => ({
-    url: `${base}/blog/${p.slug}`,
-    lastModified: p.updatedAt,
-  }));
+  const blogRoutes = posts.map((p) => entry(`/blog/${p.slug}`, p.updatedAt));
 
   const sims = allSimulations();
   const simulationRoutes = [
-    ...[...new Set(sims.map((s) => s.subject))].map((subject) => ({ url: `${base}/cpa/${subject}/simulations` })),
-    ...sims.map((s) => ({ url: `${base}/cpa/${s.subject}/simulations/${s.slug}` })),
+    ...[...new Set(sims.map((s) => s.subject))].map((subject) => entry(`/cpa/${subject}/simulations`)),
+    ...sims.map((s) => entry(`/cpa/${s.subject}/simulations/${s.slug}`)),
   ];
 
   const glossaryRoutes = [
-    { url: `${base}/glossary` },
-    { url: `${base}/glossary/flashcards` },
-    ...["far", "aud", "reg", "bar", "isc", "tcp"].map((s) => ({ url: `${base}/glossary/flashcards/${s}` })),
-    ...glossary.map((t) => ({ url: `${base}/glossary/${t.slug}` }))];
+    entry("/glossary"),
+    entry("/glossary/flashcards"),
+    ...["far", "aud", "reg", "bar", "isc", "tcp"].map((s) => entry(`/glossary/flashcards/${s}`)),
+    ...glossary.map((t) => entry(`/glossary/${t.slug}`)),
+  ];
 
-  const pulseRoutes = pulseArticles.map((a) => ({ url: `${base}/pulse/${a.slug}`, lastModified: new Date(a.updated ?? a.published) }));
+  const pulseRoutes = pulseArticles.map((a) => entry(`/pulse/${a.slug}`, a.updated ?? a.published));
 
-  const faqRoutes = faqCategories.map((c) => ({
-    url: `${base}/faq/${faqCategorySlug(c.category)}`,
-    ...(c._max.updatedAt && { lastModified: c._max.updatedAt }),
-  }));
+  const faqRoutes = faqCategories.map((c) => entry(`/faq/${faqCategorySlug(c.category)}`, c._max.updatedAt));
 
   // Board-direct jurisdictions are noindex (thin until we read the board's own site), so they stay out.
-  const boardRoutes = [{ url: `${base}/state-boards`, lastModified: new Date(MORE_BOARDS_READ) }, ...ALL_BOARDS.map((b) => ({ url: `${base}/state-boards/${b.slug}`, lastModified: new Date(boardReadDate(b)) }))];
-  const blogCategoryRoutes = [...new Set(posts.map((p) => p.category))].map((c) => ({ url: `${base}/blog/category/${blogCategorySlug(c)}` }));
+  const boardRoutes = [
+    entry("/state-boards", MORE_BOARDS_READ),
+    ...ALL_BOARDS.map((b) => entry(`/state-boards/${b.slug}`, boardReadDate(b))),
+  ];
+  const blogCategoryRoutes = [...new Set(posts.map((p) => p.category))].map((c) => {
+    const dates = posts.filter((p) => p.category === c).map((p) => p.updatedAt);
+    const latestPost = dates.reduce<Date | undefined>((m, d) => (!m || d > m ? d : m), undefined);
+    return entry(`/blog/category/${blogCategorySlug(c)}`, latestPost ?? blogMax._max.updatedAt);
+  });
 
   return [...staticRoutes, ...pulseRoutes, ...faqRoutes, ...boardRoutes, ...blogCategoryRoutes, ...subjectRoutes, ...topicRoutes, ...simulationRoutes, ...glossaryRoutes, ...quickSheetSubjects, ...quickSheetRoutes, ...blogRoutes];
 }

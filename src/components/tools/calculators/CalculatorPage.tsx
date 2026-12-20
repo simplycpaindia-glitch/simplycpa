@@ -3,6 +3,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { ToolPageShell } from "@/components/tools/ToolPageShell";
 import { SITE_URL } from "@/lib/site";
 import { CALCULATORS } from "@/lib/tools";
+import { ToolInteractionBoundary } from "@/components/analytics/ToolInteractionBoundary";
 
 export const proseLink = "text-gold-700 underline underline-offset-2";
 
@@ -45,7 +46,9 @@ export function CalculatorPage({
   return (
     <ToolPageShell path={path} crumb={crumb} title={title} intro={intro}>
       <JsonLd data={app} />
-      {calculator}
+      <ToolInteractionBoundary toolName={path.replace("/tools/", "")} action="calculate">
+        {calculator}
+      </ToolInteractionBoundary>
       <article className="mt-16 max-w-3xl border-t border-ink-950/10 pt-10">
         <div className="flex flex-col gap-4 leading-relaxed text-ink-800 [&_h2]:mt-6 [&_h2]:font-display [&_h2]:text-2xl [&_h2]:font-medium [&_h2]:text-ink-950 [&_li]:ml-5 [&_ol]:list-decimal [&_ul]:list-disc">
           {children}

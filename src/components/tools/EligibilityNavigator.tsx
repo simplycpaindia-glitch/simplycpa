@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { INDIA_BOARDS } from "@/lib/india-boards";
 import { formatIsoDate } from "@/lib/utils";
+import { ToolInteractionBoundary } from "@/components/analytics/ToolInteractionBoundary";
 
 type Education = "ug3" | "ug3pg" | "ug4" | "ug3ca" | "ug3pgca";
 type Region = "india" | "us" | "other";
@@ -39,6 +40,7 @@ export function EligibilityNavigator({ boardsChecked }: { boardsChecked: string 
     .filter((b): b is (typeof INDIA_BOARDS)[number] => !!b);
 
   return (
+    <ToolInteractionBoundary toolName="cpa-eligibility-navigator" action="use">
     <div className="grid gap-10 lg:grid-cols-[20rem_minmax(0,1fr)]">
       <form className="flex flex-col gap-5 lg:sticky lg:top-24 lg:self-start" onSubmit={(e) => e.preventDefault()}>
         <label className="flex flex-col gap-1.5 text-sm font-medium text-ink-950">
@@ -224,6 +226,7 @@ export function EligibilityNavigator({ boardsChecked }: { boardsChecked: string 
         )}
       </div>
     </div>
+    </ToolInteractionBoundary>
   );
 }
 

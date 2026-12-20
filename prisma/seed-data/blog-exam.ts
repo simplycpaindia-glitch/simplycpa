@@ -73,10 +73,10 @@ ${sources([NASBA_INTL, NASBA_STATES, STATE("Washington", "washington"), STATE("C
   },
   {
     slug: "us-cpa-exam-fees-by-section",
-    title: "US CPA Exam Fees by Section: FAR, AUD, REG and Discipline",
+    title: "CPA Exam Fees per Section, Retake and NTS",
     category: "CPA Basics",
     excerpt:
-      "What you pay for each of FAR, AUD, REG and your Discipline section — exam fee, application fee and international fee — and the fees for retakes, rescheduling and score reviews.",
+      "What one FAR, AUD, REG or Discipline attempt costs: section fee, board application fee, India testing fee, retakes, an expired NTS, rescheduling and score review.",
     crux: [
       "Same exam fee for every section: $268.59 per section on NASBA's state pages in 2026, whether Core or Discipline.",
       "Application fee: Charged by the board per section application — $96 to $171 among the boards we checked.",
@@ -392,7 +392,7 @@ ${sources([NASBA_INDIA, NASBA_INTL, NASBA_FAQ, AICPA_FAQ, PROMETRIC_INTL])}
 
 <h2>Timing tips</h2>
 <ul>
-<li>Score release batches depend on when the AICPA receives your exam data. Testing one or two days before a cutoff date is safer than testing on it. See the <a href="/blog/cpa-exam-score-release-dates-2026-2027">score release calendar</a>.</li>
+<li>Score release batches depend on when the AICPA receives your exam data. Testing one or two days before a cutoff date is safer than testing on it. See the <a href="/cpa-score-release-dates">score release calendar</a>.</li>
 <li>For Discipline sections, book as soon as your NTS arrives — the testing month fills up.</li>
 <li>Remember the platform change: no exams from July 1 to July 11, 2027.</li>
 </ul>
@@ -456,7 +456,7 @@ ${sources([NASBA_FAQ, NASBA_INTL, PROMETRIC_INTL, AICPA_FAQ])}
 <h2>The credit window</h2>
 <p>Most boards give you 30 months (Washington 36) from the release of your first passing score to pass the remaining sections. If you sit your final section before your earliest credit expires and pass, you keep the credit even if the score is released after the expiry date.</p>
 
-<p>See the <a href="/blog/cpa-exam-score-release-dates-2026-2027">score release calendar</a> and <a href="/blog/how-to-become-us-cpa-from-india-step-by-step">the step-by-step process</a>.</p>
+<p>See the <a href="/cpa-score-release-dates">score release calendar</a> and <a href="/blog/how-to-become-us-cpa-from-india-step-by-step">the step-by-step process</a>.</p>
 
 ${sources([NIES, NASBA_FAQ, NASBA_SCORES, AICPA_RELEASE, STATE("Washington", "washington")])}
 `,
@@ -494,7 +494,7 @@ ${sources([NIES, NASBA_FAQ, NASBA_SCORES, AICPA_RELEASE, STATE("Washington", "wa
 <li>Scores appear in the NASBA candidate portal and CPA Mobile app, generally within 48 hours of the target date. Candidates of the California, Illinois and Maryland boards get scores from their board.</li>
 <li>A score notice is usually available within 72 hours of the advisory score — save it, as it's only available until a set date.</li>
 </ol>
-<p>Core sections have batch releases roughly twice a month; Discipline sections one release about six weeks after each quarterly window. See the <a href="/blog/cpa-exam-score-release-dates-2026-2027">2026–2027 calendar</a>.</p>
+<p>Core sections have batch releases roughly twice a month; Discipline sections one release about six weeks after each quarterly window. See the <a href="/cpa-score-release-dates">2026–2027 calendar</a>.</p>
 
 <h2>The Candidate Performance Report</h2>
 <p>If you fail, you receive a Candidate Performance Report showing your performance in each content area and by item type, rated as stronger, comparable or weaker relative to candidates who scored just above passing (75–80). Use it to target your retake — see <a href="/blog/cpa-exam-retake-strategy-failed-attempt">retake strategy</a>.</p>

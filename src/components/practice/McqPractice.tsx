@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/Button";
 import { submitMcqBatch } from "@/lib/actions/mcq";
 import { recordAnswers, recordSession } from "@/lib/my-study/store";
 import { CONTACT_EMAIL } from "@/lib/site";
+import { trackEvent } from "@/lib/analytics/track";
 
 type Option = { id: string; label: string; text: string };
 type Question = {
@@ -64,6 +65,10 @@ export function McqPractice({
     const saved = localStorage.getItem(MODE_KEY);
     // eslint-disable-next-line react-hooks/set-state-in-effect -- a one-off read of a stored preference
     if (saved === "tutor" || saved === "exam") setPracticeMode(saved);
+  }, []);
+
+  useEffect(() => {
+    trackEvent("tool_interaction", { tool_name: "practice-questions", action: "start" });
   }, []);
 
   function chooseMode(next: PracticeMode) {
