@@ -16,6 +16,8 @@ import { withHeadingIds } from "@/lib/content/headings";
 import { linkGlossaryTerms } from "@/lib/content/glossary-links";
 import { blogCategorySlug, blogNextLinks } from "@/lib/blog";
 import { RelatedReading } from "@/components/content/RelatedReading";
+import { BlogToolCta } from "@/components/blog/BlogToolCta";
+import { blogToolCta } from "@/lib/blog-tool-cta";
 import { absoluteTitle, faqsInHtml, faqJsonLd, seoPage } from "@/lib/seo-package";
 
 async function getPost(slug: string) {
@@ -154,6 +156,7 @@ export default async function BlogPostPage({
       <div className="mt-4">
         <OnThisPage headings={body.headings} variant="inline" alwaysInline />
         <RichContent html={body.html} />
+        <BlogToolCta slug={post.slug} cta={blogToolCta(post)} />
         <RelatedReading path={`/blog/${post.slug}`} />
       </div>
       <nav aria-label="Use this next" className="mt-12 rounded-xl border border-ink-950/10 p-5">

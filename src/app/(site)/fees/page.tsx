@@ -7,9 +7,9 @@ import { formatDate } from "@/lib/utils";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/fees" },
-  title: "CPA Exam Fee Estimator",
+  title: "CPA Exam Fee Calculator for India",
   description:
-    "Estimate the total cost of the US CPA Exam for Indian candidates — application, exam, international administration, and evaluation fees, each with its source and last-verified date.",
+    "Interactive CPA exam fee calculator for India: estimate evaluation, exam and testing fees for your attempts. Full rupee totals are on the fees-in-INR hub.",
 };
 
 const TYPE_LABEL: Record<string, string> = {
@@ -53,13 +53,21 @@ export default async function FeesPage() {
       <div className="border-b border-ink-950/10 bg-paper-100 py-14">
         <Container>
           <SectionHeading as="h1"
-            eyebrow="Fee Estimator"
-            title="What will the CPA Exam cost you?"
-            description="A rough, sourced estimate for candidates testing in India. Every figure below carries its source and the date we last checked it, because these fees change and differ by state."
+            eyebrow="Interactive calculator"
+            title="CPA Exam fee calculator"
+            description="Change attempts, testing location and the dollar-rupee rate to estimate your own total. Every figure below carries its source and the date we last checked it, because these fees change and differ by state."
           />
           {latestVerified && (
             <p className="mt-4 text-xs text-ink-400">Figures last verified {formatDate(latestVerified)}</p>
           )}
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ink-800">
+            Looking for the full India exam cost in dollars and rupees, including first-attempt and retake totals? That
+            canonical breakdown lives on{" "}
+            <Link href="/us-cpa-fees-in-inr" className="font-medium text-gold-700 underline underline-offset-2">
+              CPA fees in India (INR)
+            </Link>
+            . This page is the interactive calculator for your own mix of attempts.
+          </p>
         </Container>
       </div>
 

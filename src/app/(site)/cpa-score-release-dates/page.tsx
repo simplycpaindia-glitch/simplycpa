@@ -92,6 +92,14 @@ export default function ScoreReleasePage() {
         <ScoreReleaseFinder />
       </div>
 
+      <p className="mt-6 max-w-3xl text-sm leading-relaxed text-ink-800">
+        Planning sittings from India in 2027? Use the{" "}
+        <Link href="/blog/us-cpa-exam-dates-score-release-2027" className="text-gold-700 underline underline-offset-2">
+          US CPA exam dates and score release 2027
+        </Link>{" "}
+        guide for the 2027 testing windows, then come back here for the date finder that covers 2026 through mid-2028.
+      </p>
+
       <section className="mt-12 max-w-3xl text-ink-800">
         <h2 className="font-display text-2xl font-medium text-ink-950">How score release works</h2>
         <ul className="mt-4 list-disc space-y-2 pl-5">
@@ -110,9 +118,31 @@ export default function ScoreReleasePage() {
           </li>
           <li>
             The AICPA says you must complete all four sections within 30 months of sitting your first one — longer in
-            some states. Check your state board for exactly when your clock starts.
+            some states. Check your state board for exactly when your clock starts. A slower release from July 2027 does
+            not pause that clock, so leave room on a later Notice to Schedule if you may need a retake.
+          </li>
+          <li>
+            Candidates who sit at a Prometric center in India follow the same AICPA schedule. There is no separate
+            international release.
+          </li>
+          <li>
+            Testing a day or two before a Core cutoff is safer than testing on the cutoff day itself, because the AICPA
+            cannot score the exam until Prometric&apos;s file arrives.
           </li>
         </ul>
+      </section>
+
+      <section className="mt-12 max-w-3xl text-ink-800">
+        <h2 className="font-display text-2xl font-medium text-ink-950">Where your score appears</h2>
+        <p className="mt-4 leading-relaxed">
+          For boards that use NASBA, score notices appear in the{" "}
+          <a href="https://nasba.org/cpa-portal/" target="_blank" rel="noopener noreferrer" className="text-gold-700 underline underline-offset-2">
+            CPA Portal
+          </a>
+          , usually on or within about 48 hours of the target date. California, Illinois and Maryland candidates collect
+          scores from their board&apos;s own site. The passing score is <strong>75</strong> on a 0–99 scaled score, not 75%
+          of questions answered correctly.
+        </p>
       </section>
 
       <section className="mt-12 max-w-3xl">
@@ -147,7 +177,9 @@ export default function ScoreReleasePage() {
         <h2 className="font-display text-2xl font-medium text-ink-950">Discipline sections (BAR, ISC, TCP)</h2>
         <WindowTable caption="Discipline section testing windows and score release dates" rows={DISCIPLINE_WINDOWS} />
         <p className="mt-4 text-sm text-ink-800">
-          Planning sittings from India in 2027? See{" "}
+          From July 2027 a Core score can take several weeks, not days, and there is no Core window shown for 16–31
+          December 2027. Candidates who want a faster Core release may prefer to test before 30 June 2027 (target 13 July
+          2027). See{" "}
           <Link href="/blog/us-cpa-exam-dates-score-release-2027" className="text-gold-700 underline underline-offset-2">
             US CPA exam dates and score release 2027
           </Link>{" "}

@@ -111,10 +111,10 @@ ${sources([NASBA_INTL, NASBA_INDIA, NIES, NASBA_FAQ, AICPA_BLUEPRINTS])}
   },
   {
     slug: "us-cpa-eligibility-for-indian-ca-students",
-    title: "US CPA Eligibility for Indian CA Students",
+    title: "US CPA Eligibility for Indian CAs and ICAI Students",
     category: "Indian Students",
     excerpt:
-      "If you're pursuing CA, your US CPA eligibility depends on your university degree, not your CA progress. Here's what boards accept, how to plan your degree alongside CA, and how to time both.",
+      "Indian Chartered Accountants and ICAI students: NASBA board pages treat CA coursework as professional training that does not count toward US CPA education credits. Plan around your university degree.",
     crux: [
       "Degree first: US boards assess academic education from recognized universities. Several boards say outright that CA coursework counts as professional training, not academic credit.",
       "Board rules: New York, Alaska, Massachusetts and New Hampshire don't accept CA coursework; Montana says it may be acceptable once the academic pathway is complete.",
@@ -156,7 +156,7 @@ ${STATE_TABLE}
 </tbody>
 </table>
 
-<p>Next, read <a href="/blog/can-indian-chartered-accountant-become-us-cpa">can an Indian CA become a US CPA?</a> and <a href="/blog/how-indian-ca-qualifications-are-evaluated-for-cpa">how CA qualifications are evaluated</a>.</p>
+<p>For B.Com, M.Com, MBA and other graduate routes, including the 120-hour and 150-hour rules, see <a href="/us-cpa-eligibility-for-indian-students">US CPA eligibility for Indian graduates</a>. Next, read <a href="/blog/can-indian-chartered-accountant-become-us-cpa">can an Indian CA become a US CPA?</a> and <a href="/blog/how-indian-ca-qualifications-are-evaluated-for-cpa">how CA qualifications are evaluated</a>.</p>
 
 ${sources([NIES_REQ, STATE("New York", "new-york"), STATE("Montana", "montana"), STATE("Alaska", "alaska"), STATE("Massachusetts", "massachusetts"), ICAI_SCHEME, ["NASBA — Undecided evaluation service that NIES offers", "https://nasba.org/blog/2023/03/15/undecided-evaluation-service-that-nies-offers/"]])}
 `,

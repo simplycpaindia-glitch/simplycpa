@@ -25,6 +25,9 @@ const nextConfig: NextConfig = {
       { source: "/blog/us-cpa-exam-centres-in-india-booking", destination: "/cpa-exam-centres-india", statusCode: 301 },
       { source: "/blog/how-much-does-us-cpa-cost-for-indian-student", destination: "/us-cpa-fees-in-inr", statusCode: 301 },
       { source: "/blog/cpa-vs-ca-what-actually-matters", destination: "/ca-vs-cpa", statusCode: 301 },
+      // Score-release dates and India exam-cost articles consolidated onto the canonical hubs.
+      { source: "/blog/cpa-exam-score-release-dates-2026-2027", destination: "/cpa-score-release-dates", statusCode: 301 },
+      { source: "/blog/cpa-exam-cost-2026", destination: "/us-cpa-fees-in-inr", statusCode: 301 },
     ];
   },
 };

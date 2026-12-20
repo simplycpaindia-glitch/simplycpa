@@ -237,7 +237,7 @@ ${sources([AICPA_BLUEPRINTS, AICPA_BLUEPRINT_SUMMARY, AICPA_SCORES, AICPA_UI, NA
     ],
     content: `
 ${REVIEWED}
-<p>This is the 2027 testing and score calendar for Indian candidates. It uses the AICPA’s official score-release page, re-read on 20 December 2026. Every date below is an AICPA <em>target</em> and can change. For a date finder that covers 2026 through mid-2028, use <a href="/cpa-score-release-dates">CPA score release dates</a>. For the combined 2026–2027 article, see <a href="/blog/cpa-exam-score-release-dates-2026-2027">score release dates 2026–2027</a>.</p>
+<p>This is the 2027 testing and score calendar for Indian candidates. It uses the AICPA’s official score-release page, re-read on 20 December 2026. Every date below is an AICPA <em>target</em> and can change. For a date finder that covers 2026 through mid-2028, use <a href="/cpa-score-release-dates">CPA score release dates</a>.</p>
 
 <h2>How 2027 testing is organized</h2>
 <ul>

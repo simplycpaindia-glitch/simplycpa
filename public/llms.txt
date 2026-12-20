@@ -1,0 +1,43 @@
+# SimplyCPA
+
+> SimplyCPA.in is a free US CPA study library for Indian candidates. It covers eligibility, fees in rupees, exam centers in India, score-release dates, licensure pathways, state boards, revision notes, practice questions and exam-style simulators. SimplyCPA is independent and is not affiliated with the AICPA, NASBA, Prometric or ICAI.
+
+Use the canonical host https://www.simplycpa.in. Confirm fees, eligibility and dates with NASBA, the AICPA and the chosen state board before you apply or pay. The shared FBIL USD/INR rate used on the site is ₹92.5699 as of 30 November 2026.
+
+## Core hubs
+
+- [Roadmap](https://www.simplycpa.in/roadmap): Step-by-step path from India to the US CPA Exam.
+- [CPA for Indian candidates](https://www.simplycpa.in/indian-candidates): Process, boards, evaluation and testing from India.
+- [US CPA fees in INR](https://www.simplycpa.in/us-cpa-fees-in-inr): Canonical India exam-cost hub, with every fee in dollars and rupees.
+- [US CPA eligibility for Indian graduates](https://www.simplycpa.in/us-cpa-eligibility-for-indian-students): B.Com, M.Com, MBA and other degrees, plus 120-hour and 150-hour rules.
+- [CPA score release dates](https://www.simplycpa.in/cpa-score-release-dates): AICPA target dates and a date finder through mid-2028.
+- [CPA licensure pathways](https://www.simplycpa.in/cpa-licensure-pathways): 120-hour vs 150-hour license routes by state.
+- [CPA exam centers in India](https://www.simplycpa.in/cpa-exam-centres-india): Prometric cities and booking notes.
+- [State boards](https://www.simplycpa.in/state-boards): Sitting, credit-window, SSN and residency rules by jurisdiction.
+
+## Interactive tools
+
+- [All tools](https://www.simplycpa.in/tools): Eligibility, planning, tracking and accounting calculators.
+- [Free CPA simulators](https://www.simplycpa.in/free-cpa-simulators): Task-based simulations for every section.
+- [FAR practice](https://www.simplycpa.in/cpa/far): Financial Accounting and Reporting notes and questions.
+- [AUD practice](https://www.simplycpa.in/cpa/aud): Auditing and Attestation notes and questions.
+- [REG practice](https://www.simplycpa.in/cpa/reg): Taxation and Regulation notes and questions.
+- [Fee calculator](https://www.simplycpa.in/fees): Interactive estimator for your own mix of attempts.
+- [Eligibility navigator](https://www.simplycpa.in/tools/cpa-eligibility-navigator): Rough 120/150-hour check before a credential evaluation.
+
+## 2027 guides for Indian candidates
+
+- [How to do US CPA in 2027](https://www.simplycpa.in/blog/how-to-do-us-cpa-in-2027-indian-candidates): 2027 roadmap for Indian candidates.
+- [US CPA exam changes in 2027](https://www.simplycpa.in/blog/us-cpa-exam-changes-2027-whats-new): What is new and how to prepare.
+- [US CPA exam dates and score release 2027](https://www.simplycpa.in/blog/us-cpa-exam-dates-score-release-2027): 2027 testing windows and score-release planning.
+- [2027 study plan for working professionals in India](https://www.simplycpa.in/blog/us-cpa-2027-study-plan-working-professionals-india): Week-by-week plan around a job.
+- [US CPA eligibility and licensure pathways in 2027](https://www.simplycpa.in/blog/us-cpa-eligibility-licensure-pathways-2027): 2027 eligibility and license routes.
+- [US CPA career scope and salary in India in 2027](https://www.simplycpa.in/blog/us-cpa-career-scope-salary-india-2027): Roles and pay after the exam.
+
+## Also useful
+
+- [Eligibility for Indian CAs and ICAI students](https://www.simplycpa.in/blog/us-cpa-eligibility-for-indian-ca-students): CA/ICAI coursework is professional training and does not count as US CPA education credits on most NASBA board pages.
+- [About](https://www.simplycpa.in/about)
+- [Editorial standards](https://www.simplycpa.in/editorial-standards)
+- [Privacy](https://www.simplycpa.in/privacy)
+- [Contact](https://www.simplycpa.in/contact)

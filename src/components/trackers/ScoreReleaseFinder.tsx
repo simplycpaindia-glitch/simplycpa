@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { estimateRelease } from "@/lib/trackers/score-release";
 import { formatIsoDate } from "@/lib/utils";
+import { trackEvent } from "@/lib/analytics/track";
 
 const SECTIONS = [
   { id: "AUD", kind: "core" },
@@ -46,7 +47,10 @@ export function ScoreReleaseFinder() {
             value={date}
             min="2026-07-01"
             max="2028-06-30"
-            onChange={(e) => setDate(e.target.value)}
+            onChange={(e) => {
+              setDate(e.target.value);
+              if (e.target.value) trackEvent("tool_interaction", { tool_name: "score-release-finder", action: "lookup" });
+            }}
             className="rounded-md border border-ink-950/15 bg-paper-50 px-3 py-2 text-ink-950"
           />
         </label>

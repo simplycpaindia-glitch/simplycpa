@@ -25,19 +25,19 @@ export const GUIDES: Guide[] = [
   {
     slug: "us-cpa-eligibility-for-indian-students",
     short: "CPA eligibility for Indian students",
-    title: "US CPA Eligibility for Indian Students (2026): B.Com, M.Com, CA",
+    title: "US CPA Eligibility After B.Com, M.Com or MBA",
     description:
-      "Can you sit the US CPA Exam after B.Com, M.Com or CA? How 120 and 150 credit hours work, how Indian degrees are evaluated, and the new 120-hour license route.",
+      "US CPA eligibility for Indian B.Com, M.Com, MBA and other graduates: 120 hours to sit, 150-hour and 120-hour license routes, and how degrees are evaluated.",
     eyebrow: "Eligibility",
-    h1: "US CPA eligibility for Indian students",
+    h1: "US CPA eligibility for Indian graduates",
     intro:
-      "Eligibility comes down to one number: how many US semester credit hours your Indian education is worth once it has been evaluated. Here is how that works for B.Com, M.Com and CA candidates, and how the new licensure pathway changes things.",
+      "Eligibility comes down to one number: how many US semester credit hours your Indian university education is worth once it has been evaluated. Here is how that works for B.Com, M.Com, MBA and other graduates, and how the 120-hour and 150-hour rules apply.",
     checked: CHECKED,
     keyPoints: [
       "To sit the exam: most state boards want about 120 evaluated US semester hours, usually with set amounts of accounting and business credit.",
       "For the license: the traditional route is 150 hours plus one year of experience. A growing number of states also accept 120 hours plus two years — see the [state-by-state tracker](/cpa-licensure-pathways).",
-      "B.Com: a three-year B.Com is often evaluated below 120 hours on its own. An M.Com, CA or CMA coursework, or extra credits usually close the gap.",
-      "CA: Indian CA candidates often reach the hours they need when CA study is evaluated alongside the degree, but evaluation rules differ by agency and board.",
+      "B.Com: a three-year B.Com is often evaluated below 120 hours on its own. An M.Com, MBA or extra university credits usually close the gap.",
+      "CA/ICAI: most NASBA board pages treat Chartered Accountant coursework as professional training that does not count toward US CPA education credits. See the [CA eligibility guide](/blog/us-cpa-eligibility-for-indian-ca-students).",
       "Nothing is final until an approved agency evaluates your documents. Try our [eligibility navigator](/tools/cpa-eligibility-navigator) first.",
     ],
     body: [
@@ -66,7 +66,7 @@ export const GUIDES: Guide[] = [
         items: [
           "B.Com (three years): often evaluated below 120 hours by itself, so many graduates add an M.Com or additional credits.",
           "B.Com + M.Com: commonly enough to sit, and sometimes enough for 150 hours, depending on the agency and courses.",
-          "CA (Inter or Final) with a degree: CA coursework may add credit, but treatment differs between agencies and boards.",
+          "CA (Inter or Final) with a degree: most boards' NASBA pages say CA/ICAI coursework is professional training and does not count toward the hours. Your university degree is what is evaluated. See [eligibility for Indian CAs](/blog/us-cpa-eligibility-for-indian-ca-students).",
           "Distance or online degrees: generally acceptable if the university is recognized, but check with the agency first.",
         ],
       },
@@ -87,14 +87,15 @@ export const GUIDES: Guide[] = [
       },
     ],
     faqs: [
-      { q: "Can I do US CPA after B.Com in India?", a: "Yes, but a three-year B.Com is often evaluated below the 120 hours most boards require to sit. Many candidates add an M.Com, CA coursework or extra credits. An evaluation confirms your position." },
+      { q: "Can I do US CPA after B.Com in India?", a: "Yes, but a three-year B.Com is often evaluated below the 120 hours most boards require to sit. Many candidates add an M.Com, MBA or extra university credits. An evaluation confirms your position." },
       { q: "Is M.Com enough for US CPA eligibility?", a: "B.Com plus M.Com commonly meets the 120-hour requirement to sit the exam, and in some evaluations reaches 150 hours for the license. It depends on the courses and the agency." },
-      { q: "Can a CA student take the US CPA Exam?", a: "Often yes, once CA coursework and the degree are evaluated together. See [US CPA eligibility for CA students](/blog/us-cpa-eligibility-for-indian-ca-students) for the details." },
+      { q: "Can a CA student take the US CPA Exam?", a: "Often yes, if the university degree meets the board's hours. Most NASBA board pages do not count CA/ICAI coursework toward those credits. See [US CPA eligibility for Indian CAs](/blog/us-cpa-eligibility-for-indian-ca-students)." },
       { q: "Do I need 150 credits for the CPA?", a: "Not always. Most boards let you sit with about 120, and many states now offer a license route with 120 hours plus two years of experience. Check the [licensure pathways tracker](/cpa-licensure-pathways)." },
       { q: "Do I have to live in the US state I apply to?", a: "No. Residency is generally not required to apply through a board, which is why Indian candidates choose the board whose rules suit them." },
     ],
     sources: [NASBA_LICENCE, NASBA_PATHWAYS, NIES, NASBA_INDIA],
     related: [
+      { label: "Eligibility for Indian CAs and ICAI students", href: "/blog/us-cpa-eligibility-for-indian-ca-students" },
       { label: "Eligibility navigator", href: "/tools/cpa-eligibility-navigator" },
       { label: "CPA licensure pathways by state", href: "/cpa-licensure-pathways" },
       { label: "State boards compared", href: "/state-boards" },
@@ -222,14 +223,14 @@ export const GUIDES: Guide[] = [
       },
       {
         type: "p",
-        text: "If you are a CA candidate, check how your CA study counts towards CPA eligibility in our [eligibility guide](/us-cpa-eligibility-for-indian-students).",
+        text: "If you are a CA candidate, read [US CPA eligibility for Indian CAs](/blog/us-cpa-eligibility-for-indian-ca-students). Most NASBA board pages treat CA/ICAI coursework as professional training that does not count toward US CPA education credits.",
       },
     ],
     faqs: [
       { q: "Is CPA better than CA?", a: "Neither is better in general. CA is the credential for Indian audit and tax; CPA is the credential for US-facing work. Choose based on the work you want to do." },
       { q: "Can a CA become a US CPA?", a: "Yes. Many CAs qualify to sit the CPA Exam once their education is evaluated. See [can an Indian CA become a US CPA](/blog/can-indian-chartered-accountant-become-us-cpa)." },
       { q: "Is the CPA Exam harder than CA?", a: "They test different things. The CPA has fewer exams but covers unfamiliar US law and tax for Indian candidates. Pass rates per section are published by the AICPA; see our [pass rate tracker](/cpa-exam-pass-rates)." },
-      { q: "Can I do CA and CPA together?", a: "Some candidates do, but the workload is heavy. Many finish CA first and then use it towards CPA eligibility." },
+      { q: "Can I do CA and CPA together?", a: "Some candidates do, but the workload is heavy. Many finish CA first. Eligibility still depends on the university degree: most NASBA board pages do not count CA coursework as US CPA education credit." },
     ],
     sources: [AICPA_PASS, AICPA_BLUEPRINTS, NASBA_LICENCE, { label: "ICAI — The Institute of Chartered Accountants of India", url: "https://www.icai.org/" }],
     related: [

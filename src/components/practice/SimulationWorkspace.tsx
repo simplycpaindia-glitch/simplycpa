@@ -8,6 +8,7 @@ import { SimulationPlayer } from "@/components/practice/SimulationPlayer";
 import { SimCalculator } from "@/components/practice/SimCalculator";
 import { SimSpreadsheet } from "@/components/practice/SimSpreadsheet";
 import type { PublicSimulation } from "@/lib/tbs/types";
+import { trackEvent } from "@/lib/analytics/track";
 
 /**
  * An exam-like screen for one simulation: the scenario and each exhibit on tabs at the left,
@@ -22,6 +23,10 @@ export function SimulationWorkspace({ sim }: { sim: PublicSimulation }) {
   const [doc, setDoc] = useState(docs[0].id);
   const [pane, setPane] = useState<"docs" | "answer">("docs");
   const [tool, setTool] = useState<"calc" | "sheet" | null>(null);
+
+  useEffect(() => {
+    trackEvent("tool_interaction", { tool_name: "simulator", action: "start" });
+  }, []);
 
   const exhibitIndex = doc.startsWith("ex-") ? Number(doc.slice(3)) : -1;
   const exhibit = exhibitIndex >= 0 ? sim.exhibits?.[exhibitIndex] : undefined;
