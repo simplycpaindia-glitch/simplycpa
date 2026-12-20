@@ -116,6 +116,10 @@ export default async function IndianCandidatesPage() {
             <Link href="/blog/us-cpa-in-india-complete-guide-for-beginners" className="text-gold-700 underline underline-offset-2">
               beginner roadmap
             </Link>
+            . Starting in 2027? Use the{" "}
+            <Link href="/blog/how-to-do-us-cpa-in-2027-indian-candidates" className="text-gold-700 underline underline-offset-2">
+              2027 roadmap for Indian candidates
+            </Link>
             . This page is the longer guide.
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">

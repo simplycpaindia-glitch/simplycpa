@@ -23,6 +23,7 @@ import { taxSeasonPosts } from "./blog-tax-season";
 import { standardsPostsDec } from "./blog-standards-dec";
 import { gapPostsDec } from "./blog-gaps-dec";
 import { notesPostsDec } from "./blog-notes-dec";
+import { indiaPosts2027 } from "./blog-2027-india";
 import { SEO_PAGES } from "@/lib/seo-package/content";
 
 export type BlogSeed = {
@@ -147,6 +148,7 @@ const allPosts: BlogSeed[] = [
   ...standardsPostsDec,
   ...gapPostsDec,
   ...notesPostsDec,
+  ...indiaPosts2027,
 ];
 
 const duplicate = allPosts.find((post, i) => allPosts.findIndex((p) => p.slug === post.slug) !== i);
