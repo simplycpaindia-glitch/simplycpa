@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Container, SectionHeading } from "@/components/ui/Container";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { RelatedTrackers, SourceNote } from "@/components/trackers/TrackerParts";
@@ -145,6 +146,17 @@ export default function ScoreReleasePage() {
       <section className="mt-12 max-w-3xl">
         <h2 className="font-display text-2xl font-medium text-ink-950">Discipline sections (BAR, ISC, TCP)</h2>
         <WindowTable caption="Discipline section testing windows and score release dates" rows={DISCIPLINE_WINDOWS} />
+        <p className="mt-4 text-sm text-ink-800">
+          Planning sittings from India in 2027? See{" "}
+          <Link href="/blog/us-cpa-exam-dates-score-release-2027" className="text-gold-700 underline underline-offset-2">
+            US CPA exam dates and score release 2027
+          </Link>{" "}
+          and the{" "}
+          <Link href="/blog/how-to-do-us-cpa-in-2027-indian-candidates" className="text-gold-700 underline underline-offset-2">
+            2027 roadmap for Indian candidates
+          </Link>
+          .
+        </p>
       </section>
 
       <RelatedTrackers current={PATH} />

@@ -33,6 +33,19 @@ const RELATED: Record<string, { href: string; label: string }[]> = {
   "/blog/c-corporation-taxation-taxable-income-distributions": [
     { href: "/blog/choosing-an-entity-c-corp-s-corp-partnership-llc", label: "Choosing an entity" },
   ],
+  "/roadmap": [{ href: "/blog/how-to-do-us-cpa-in-2027-indian-candidates", label: "2027 roadmap for Indian candidates" }],
+  "/indian-candidates": [{ href: "/blog/how-to-do-us-cpa-in-2027-indian-candidates", label: "2027 roadmap for Indian candidates" }],
+  "/start-here": [{ href: "/blog/how-to-do-us-cpa-in-2027-indian-candidates", label: "2027 roadmap for Indian candidates" }],
+  "/cpa-score-release-dates": [{ href: "/blog/us-cpa-exam-dates-score-release-2027", label: "US CPA exam dates and score release 2027" }],
+  "/cpa-licensure-pathways": [{ href: "/blog/us-cpa-eligibility-licensure-pathways-2027", label: "US CPA eligibility and licensure pathways in 2027" }],
+  "/blog/cpa-exam-changes-2027": [
+    { href: "/blog/us-cpa-exam-changes-2027-whats-new", label: "US CPA exam changes in 2027: what's new and how to prepare" },
+    { href: "/blog/how-to-do-us-cpa-in-2027-indian-candidates", label: "2027 roadmap for Indian candidates" },
+  ],
+  "/blog/how-to-become-us-cpa-from-india-step-by-step": [
+    { href: "/blog/how-to-do-us-cpa-in-2027-indian-candidates", label: "2027 roadmap for Indian candidates" },
+  ],
+  "/us-cpa-salary-in-india": [{ href: "/blog/us-cpa-career-scope-salary-india-2027", label: "US CPA career scope and salary in India in 2027" }],
   "/blog/tax-planning-partnerships-distributions-basis": [
     { href: "/blog/partnership-taxation-basis-contributions-distributions", label: "Partnership basis, contributions and distributions" },
   ],

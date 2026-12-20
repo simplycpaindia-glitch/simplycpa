@@ -188,6 +188,10 @@ export default function PathwaysPage() {
         <p className="mt-4">
           More on choosing a state, evaluation and costs: <Link href="/indian-candidates" className="underline">CPA for Indian candidates</Link> and{" "}
           <Link href="/free-cpa-resources#eligibility" className="underline">free official resources</Link>.
+          For the 2027 picture, see{" "}
+          <Link href="/blog/us-cpa-eligibility-licensure-pathways-2027" className="underline">eligibility and licensure pathways in 2027</Link>
+          {" "}and the{" "}
+          <Link href="/blog/how-to-do-us-cpa-in-2027-indian-candidates" className="underline">2027 roadmap for Indian candidates</Link>.
         </p>
       </section>
 

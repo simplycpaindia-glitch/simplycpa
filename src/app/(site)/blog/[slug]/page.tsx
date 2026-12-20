@@ -53,8 +53,16 @@ export async function generateMetadata({
   if (!post) return {};
   const path = `/blog/${post.slug}`;
   const packaged = seoPage(`/blog/${post.slug}`);
+  const ABSOLUTE_2027_TITLES = new Set([
+    "how-to-do-us-cpa-in-2027-indian-candidates",
+    "us-cpa-exam-changes-2027-whats-new",
+    "us-cpa-exam-dates-score-release-2027",
+    "us-cpa-2027-study-plan-working-professionals-india",
+    "us-cpa-eligibility-licensure-pathways-2027",
+    "us-cpa-career-scope-salary-india-2027",
+  ]);
   return {
-    title: packaged ? absoluteTitle(post.title) : post.title,
+    title: packaged || ABSOLUTE_2027_TITLES.has(post.slug) ? absoluteTitle(post.title) : post.title,
     description: post.excerpt,
     alternates: { canonical: path },
     openGraph: {

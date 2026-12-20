@@ -100,6 +100,8 @@ export const GUIDES: Guide[] = [
       { label: "State boards compared", href: "/state-boards" },
       { label: "US CPA fees in rupees", href: "/us-cpa-fees-in-inr" },
       { label: "CPA for Indian students", href: "/indian-candidates" },
+      { label: "Eligibility and licensure pathways in 2027", href: "/blog/us-cpa-eligibility-licensure-pathways-2027" },
+      { label: "2027 roadmap for Indian candidates", href: "/blog/how-to-do-us-cpa-in-2027-indian-candidates" },
     ],
   },
   {
@@ -169,6 +171,8 @@ export const GUIDES: Guide[] = [
       { label: "US CPA jobs in India", href: "/blog/us-cpa-jobs-in-india-roles" },
       { label: "CA vs CPA", href: "/ca-vs-cpa" },
       { label: "Is US CPA worth it in India?", href: "/blog/is-us-cpa-worth-it-for-an-indian-ca" },
+      { label: "US CPA career scope and salary in India in 2027", href: "/blog/us-cpa-career-scope-salary-india-2027" },
+      { label: "2027 roadmap for Indian candidates", href: "/blog/how-to-do-us-cpa-in-2027-indian-candidates" },
     ],
   },
   {

@@ -83,6 +83,11 @@ export default function RoadmapPage() {
           state board and change over time — see the{" "}
           <Link href="/indian-candidates" className="underline">CPA for Indian Students</Link> guide
           for more detail, and always confirm current specifics with your state board before acting.
+          Starting in 2027? Read the{" "}
+          <Link href="/blog/how-to-do-us-cpa-in-2027-indian-candidates" className="underline">
+            2027 roadmap for Indian candidates
+          </Link>
+          .
         </p>
       </Container>
     </>

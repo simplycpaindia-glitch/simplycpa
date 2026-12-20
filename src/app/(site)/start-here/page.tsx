@@ -51,10 +51,11 @@ const steps: { title: string; body: string; links: StepLink[] }[] = [
   },
   {
     title: "Schedule your exam",
-    body: `Once approved, you'll receive a Notice to Schedule (NTS), which lets you book a Prometric appointment — including in India, at centers in ${indiaTestCitiesText()}. Core sections can be taken year-round; Discipline sections only in the first month of each quarter (January, April, July and October).`,
+    body: `Once approved, you'll receive a Notice to Schedule (NTS), which lets you book a Prometric appointment — including in India, at centers in ${indiaTestCitiesText()}. Through June 2027, Core sections can be taken throughout the year and Discipline sections in January and April. There is no testing from 1 to 11 July 2027; after that the AICPA publishes testing windows. See the 2027 dates before you book.`,
     links: [
       { href: "/blog/how-to-schedule-us-cpa-exam-prometric", label: "How to book with Prometric" },
       { href: "/cpa-score-release-dates", label: "When you'll get your score" },
+      { href: "/blog/how-to-do-us-cpa-in-2027-indian-candidates", label: "2027 roadmap for Indian candidates" },
     ],
   },
   {
