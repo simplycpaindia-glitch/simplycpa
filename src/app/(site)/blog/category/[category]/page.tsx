@@ -3,9 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { Container } from "@/components/ui/Container";
-import { Card } from "@/components/ui/Card";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { blogCategoryBlurb, blogCategorySlug } from "@/lib/blog";
+import { blogCategoryBlurb, blogCategorySlug, clipExcerpt } from "@/lib/blog";
 import { SITE_URL } from "@/lib/site";
 import { formatDate } from "@/lib/utils";
 
@@ -97,12 +96,10 @@ export default async function BlogCategoryPage({ params }: { params: Promise<{ c
 
       <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {posts.map((post) => (
-          <Link key={post.slug} href={`/blog/${post.slug}`} prefetch={false}>
-            <Card className="h-full p-6 transition-shadow hover:shadow-md">
-              <h2 className="font-display text-xl font-semibold leading-snug text-ink-950">{post.title}</h2>
-              <p className="mt-2 line-clamp-3 text-sm text-ink-400">{post.excerpt}</p>
-              {post.publishedAt && <p className="mt-4 text-xs text-ink-400">{formatDate(post.publishedAt)}</p>}
-            </Card>
+          <Link key={post.slug} href={`/blog/${post.slug}`} prefetch={false} className="flex h-full flex-col rounded-xl border border-ink-950/10 bg-paper-50 p-5 hover:shadow-md">
+            <h2 className="font-display text-lg font-semibold leading-snug text-ink-950">{post.title}</h2>
+            <p className="mt-2 line-clamp-2 text-sm text-ink-400">{clipExcerpt(post.excerpt)}</p>
+            {post.publishedAt && <p className="mt-3 text-xs text-ink-400">{formatDate(post.publishedAt)}</p>}
           </Link>
         ))}
       </div>

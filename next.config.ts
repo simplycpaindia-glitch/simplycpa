@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { withSentryConfig } from "@sentry/nextjs/config";
 
 const nextConfig: NextConfig = {
   env: {
@@ -28,4 +29,22 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+const sentryAuthToken = process.env.SENTRY_AUTH_TOKEN;
+
+export default withSentryConfig(nextConfig, {
+  org: process.env.SENTRY_ORG,
+  project: process.env.SENTRY_PROJECT,
+  authToken: sentryAuthToken,
+  silent: true,
+  telemetry: false,
+  widenClientFileUpload: false,
+  // Source maps upload only when a token is present, so local and Netlify builds
+  // stay quiet when Sentry is not configured.
+  sourcemaps: {
+    disable: !sentryAuthToken,
+  },
+  errorHandler: (error) => {
+    console.warn("Sentry build warning:", error);
+  },
+});
+

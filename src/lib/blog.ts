@@ -21,6 +21,12 @@ const BLURBS: Record<string, string> = {
 
 export const blogCategoryBlurb = (name: string) => BLURBS[name] ?? "";
 
+/** Short card copy for index pages. Full excerpts stay on the article itself. */
+export function clipExcerpt(text: string, max = 110) {
+  if (text.length <= max) return text;
+  return `${text.slice(0, max).replace(/\s+\S*$/, "")}…`;
+}
+
 type NextLink = { label: string; href: string };
 
 const STUDY_LOOP: NextLink[] = [
