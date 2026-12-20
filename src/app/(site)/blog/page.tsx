@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import { prisma } from "@/lib/prisma";
 import { Container, SectionHeading } from "@/components/ui/Container";
 import { BlogBrowser } from "@/components/blog/BlogBrowser";
+import { JsonLd } from "@/components/seo/JsonLd";
 import Link from "next/link";
 import { formatDate } from "@/lib/utils";
-import { blogCategorySlug } from "@/lib/blog";
+import { blogCategorySlug, clipExcerpt } from "@/lib/blog";
+import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "US CPA Knowledge Center: Auditing, FAR Concepts, Exam Guides and Careers",
@@ -20,8 +22,16 @@ export default async function BlogIndexPage() {
     select: { slug: true, title: true, excerpt: true, category: true, publishedAt: true },
   });
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    name: "SimplyCPA Knowledge Center",
+    url: `${SITE_URL}/blog`,
+  };
+
   return (
     <Container className="py-16">
+      <JsonLd data={jsonLd} />
       <SectionHeading
         as="h1"
         eyebrow="Knowledge Center"
@@ -46,7 +56,7 @@ export default async function BlogIndexPage() {
             posts={posts.map((p) => ({
               slug: p.slug,
               title: p.title,
-              excerpt: p.excerpt,
+              excerpt: clipExcerpt(p.excerpt),
               category: p.category,
               date: p.publishedAt ? formatDate(p.publishedAt) : null,
             }))}

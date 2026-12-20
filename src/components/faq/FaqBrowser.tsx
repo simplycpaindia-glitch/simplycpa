@@ -3,15 +3,14 @@
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Search } from "lucide-react";
-import { Accordion } from "@/components/ui/Accordion";
-import { LinkedText } from "@/components/content/LinkedText";
+import { faqCategorySlug } from "@/lib/faq";
 
-type Faq = { id: string; category: string; question: string; answer: string };
+type Faq = { id: string; category: string; question: string };
 export type FaqCategoryCard = { name: string; slug: string; blurb: string; count: number; sample: string[] };
 
 /**
- * FAQ hub: search across every question, or browse by category. With no search text the
- * category cards are shown; each links to its own page, where the answers live.
+ * FAQ hub: search questions, or browse by category. Full answers stay on the category pages
+ * so this index does not ship every answer body in the client payload.
  */
 export function FaqBrowser({ faqs, categories }: { faqs: Faq[]; categories: FaqCategoryCard[] }) {
   const [query, setQuery] = useState("");
@@ -22,8 +21,8 @@ export function FaqBrowser({ faqs, categories }: { faqs: Faq[]; categories: FaqC
     const words = q.split(/\s+/);
     const score = (f: Faq) => {
       const question = f.question.toLowerCase();
-      const answer = f.answer.toLowerCase();
-      if (!words.every((w) => question.includes(w) || answer.includes(w))) return 0;
+      const category = f.category.toLowerCase();
+      if (!words.every((w) => question.includes(w) || category.includes(w))) return 0;
       return words.reduce((s, w) => s + (question.includes(w) ? 3 : 1), 0);
     };
     return faqs
@@ -54,27 +53,23 @@ export function FaqBrowser({ faqs, categories }: { faqs: Faq[]; categories: FaqC
             {results.length === 0 ? "No questions match. Try fewer or different words." : `${results.length}${results.length === 40 ? "+" : ""} matching ${results.length === 1 ? "question" : "questions"}`}
           </p>
           {results.length > 0 && (
-            <Accordion
-              key={q}
-              className="mt-2"
-              items={results.map((f) => ({
-                id: f.id,
-                question: f.question,
-                answer: (
-                  <>
-                    <LinkedText text={f.answer} />
-                    <span className="mt-2 block text-xs text-ink-400">In: {f.category}</span>
-                  </>
-                ),
-              }))}
-            />
+            <ul className="mt-2 divide-y divide-ink-950/10">
+              {results.map((f) => (
+                <li key={f.id}>
+                  <Link href={`/faq/${faqCategorySlug(f.category)}`} prefetch={false} className="block py-3 hover:bg-ink-950/[0.02]">
+                    <span className="font-medium text-ink-950">{f.question}</span>
+                    <span className="mt-1 block text-xs text-ink-400">In: {f.category}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           )}
         </div>
       ) : (
         <ul className="mt-8 grid gap-px overflow-hidden rounded-lg border border-ink-950/10 bg-ink-950/10 sm:grid-cols-2 lg:grid-cols-3">
           {categories.map((c) => (
             <li key={c.slug} className="bg-paper-50">
-              <Link href={`/faq/${c.slug}`} className="group flex h-full flex-col p-5 hover:bg-paper-100">
+              <Link href={`/faq/${c.slug}`} prefetch={false} className="group flex h-full flex-col p-5 hover:bg-paper-100">
                 <span className="flex items-baseline justify-between gap-3">
                   <span className="font-semibold text-ink-950 group-hover:underline">{c.name}</span>
                   <span className="shrink-0 text-xs tabular-nums text-ink-400">

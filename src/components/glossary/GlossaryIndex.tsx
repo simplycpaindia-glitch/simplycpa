@@ -4,17 +4,18 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 
-type Entry = { slug: string; term: string; section: string; letter: string; summary: string };
+type Entry = { slug: string; term: string; section: string; letter: string };
 
 const SECTIONS = ["far", "aud", "reg", "bar", "isc", "tcp"] as const;
 
+/** Compact glossary index: terms and links only. Full definitions live on each term page. */
 export function GlossaryIndex({ entries }: { entries: Entry[] }) {
   const [query, setQuery] = useState("");
   const [section, setSection] = useState<string | null>(null);
 
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return entries.filter((e) => (!section || e.section === section) && (!q || e.term.toLowerCase().includes(q) || e.summary.toLowerCase().includes(q)));
+    return entries.filter((e) => (!section || e.section === section) && (!q || e.term.toLowerCase().includes(q)));
   }, [entries, query, section]);
 
   const letters = [...new Set(visible.map((e) => e.letter))];
@@ -69,7 +70,7 @@ export function GlossaryIndex({ entries }: { entries: Entry[] }) {
       {letters.map((l) => (
         <section key={l} id={`letter-${l}`} className="mt-8 scroll-mt-24">
           <h2 className="border-b border-ink-950/10 pb-1 font-display text-2xl font-medium text-ink-950">{l}</h2>
-          <ul className="mt-3 grid gap-x-8 gap-y-4 sm:grid-cols-2">
+          <ul className="mt-3 grid gap-x-8 gap-y-3 sm:grid-cols-2">
             {visible
               .filter((e) => e.letter === l)
               .map((e) => (
@@ -78,12 +79,12 @@ export function GlossaryIndex({ entries }: { entries: Entry[] }) {
                     {e.term}
                   </Link>
                   <span className="ml-2 text-xs font-medium uppercase text-ink-400">{e.section}</span>
-                  <p className="mt-0.5 line-clamp-2 text-sm text-ink-400">{e.summary}</p>
                 </li>
               ))}
           </ul>
         </section>
       ))}
+      {visible.length === 0 && <p className="mt-6 text-sm text-ink-400">No terms match. Try a different word or section.</p>}
     </div>
   );
 }

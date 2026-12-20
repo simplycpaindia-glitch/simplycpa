@@ -17,7 +17,7 @@ export default async function FaqPage() {
   const faqs = await prisma.fAQ.findMany({
     where: { status: "PUBLISHED" },
     orderBy: [{ category: "asc" }, { order: "asc" }],
-    select: { id: true, category: true, question: true, answer: true },
+    select: { id: true, category: true, question: true },
   });
 
   const names = sortFaqCategories([...new Set(faqs.map((f) => f.category))]);

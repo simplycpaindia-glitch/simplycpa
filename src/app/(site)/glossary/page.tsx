@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 export default function GlossaryPage() {
-  const entries = glossary.map((t) => ({ slug: t.slug, term: t.term, section: t.section, letter: initial(t), summary: t.definition }));
+  const entries = glossary.map((t) => ({ slug: t.slug, term: t.term, section: t.section, letter: initial(t) }));
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "DefinedTermSet",

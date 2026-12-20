@@ -4,8 +4,6 @@ import { useMemo, useState } from "react";
 import Link from "next/link";
 import { Search } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { Card } from "@/components/ui/Card";
-import { Badge } from "@/components/ui/Badge";
 
 export type BlogCard = { slug: string; title: string; excerpt: string; category: string; date: string | null };
 
@@ -22,7 +20,7 @@ export function BlogBrowser({ posts }: { posts: BlogCard[] }) {
 
   const q = query.trim().toLowerCase();
   const matches = (p: BlogCard) =>
-    (category === "All" || p.category === category) && (!q || p.title.toLowerCase().includes(q) || p.excerpt.toLowerCase().includes(q));
+    (category === "All" || p.category === category) && (!q || p.title.toLowerCase().includes(q) || p.excerpt.toLowerCase().includes(q) || p.category.toLowerCase().includes(q));
   const shown = posts.filter(matches).length;
 
   const chip = (active: boolean) =>
@@ -57,18 +55,18 @@ export function BlogBrowser({ posts }: { posts: BlogCard[] }) {
         </p>
       </div>
 
-      <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {posts.map((post) => (
-          <Link key={post.slug} href={`/blog/${post.slug}`} prefetch={false} hidden={!matches(post)}>
-            <Card className="h-full p-6 transition-shadow hover:shadow-md">
-              <Badge tone="gold">{post.category}</Badge>
-              <h2 className="mt-3 font-display text-xl font-semibold leading-snug text-ink-950">{post.title}</h2>
-              <p className="mt-2 line-clamp-3 text-sm text-ink-400">{post.excerpt}</p>
-              {post.date && <p className="mt-4 text-xs text-ink-400">{post.date}</p>}
-            </Card>
-          </Link>
+          <li key={post.slug} hidden={!matches(post)}>
+            <Link href={`/blog/${post.slug}`} prefetch={false} className="flex h-full flex-col rounded-xl border border-ink-950/10 bg-paper-50 p-5 hover:shadow-md">
+              <span className="text-xs font-medium text-gold-700">{post.category}</span>
+              <h2 className="mt-2 font-display text-lg font-semibold leading-snug text-ink-950">{post.title}</h2>
+              <p className="mt-2 line-clamp-2 text-sm text-ink-400">{post.excerpt}</p>
+              {post.date && <p className="mt-3 text-xs text-ink-400">{post.date}</p>}
+            </Link>
+          </li>
         ))}
-      </div>
+      </ul>
       {shown === 0 && <p className="py-8 text-ink-400">No articles match. Try a different word or category.</p>}
     </div>
   );

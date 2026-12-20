@@ -4,6 +4,7 @@ import "./globals.css";
 import { themeInitScript } from "@/lib/theme";
 import { SITE_URL } from "@/lib/site";
 import { ServiceWorkerRegister } from "@/components/site/ServiceWorkerRegister";
+import { PostHogProvider } from "@/components/analytics/PostHogProvider";
 
 // Cloudflare Web Analytics (free, cookie-free). Loads only when the token is set in the build environment.
 const CF_BEACON_TOKEN = process.env.NEXT_PUBLIC_CF_BEACON_TOKEN;
@@ -67,8 +68,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         />
       </head>
       <body className="min-h-full flex flex-col bg-paper-50 text-ink-950">
-        {children}
-        <ServiceWorkerRegister />
+        <PostHogProvider>
+          {children}
+          <ServiceWorkerRegister />
+        </PostHogProvider>
         {CF_BEACON_TOKEN && (
           <script
             defer
