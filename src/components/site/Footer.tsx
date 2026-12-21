@@ -21,6 +21,7 @@ const columns: { title: string; links: { label: string; href: string }[] }[] = [
       { label: "Free Simulators", href: "/free-cpa-simulators" },
       { label: "Practice Questions", href: "/cpa-practice-questions" },
       { label: "Question of the Day", href: "/question-of-the-day" },
+      { label: "Exam Simulators", href: "/exam-simulator" },
       { label: "Full Mock Exams", href: "/mock-exam" },
       { label: "Weekly Mini-Mocks", href: "/mini-mock" },
       { label: "Readiness Check", href: "/tools/cpa-readiness-check" },

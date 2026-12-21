@@ -530,4 +530,6 @@ const regSimulations1: Simulation[] = [
   },
 ];
 
-export const regSimulations: Simulation[] = [...regSimulations1, ...regSimulations2];
+import { regExhibitSimulations } from "./reg-exhibits";
+
+export const regSimulations: Simulation[] = [...regSimulations1, ...regSimulations2, ...regExhibitSimulations];

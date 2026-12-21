@@ -60,7 +60,10 @@ export async function Hero() {
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <Button href="/cpa" size="lg" variant="primary">
+            <Button href="/exam-simulator" size="lg" variant="primary">
+              Launch CPA Exam Simulators
+            </Button>
+            <Button href="/cpa" size="lg" variant="outline">
               Start Studying Free
             </Button>
             <Button href="/indian-candidates" size="lg" variant="outline">
@@ -73,8 +76,8 @@ export async function Hero() {
               Start here
             </Link>
             {" · "}
-            <Link href="#free-simulators" className="font-medium text-ink-800 underline underline-offset-2 hover:text-ink-950">
-              Try a free simulator
+            <Link href="/exam-simulator" className="font-medium text-ink-800 underline underline-offset-2 hover:text-ink-950">
+              Try a full exam simulator
             </Link>
           </p>
 

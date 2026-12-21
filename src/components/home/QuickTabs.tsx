@@ -7,7 +7,7 @@ import { BookOpen, CalendarCheck, ClipboardList, FileText, Gauge, Newspaper, Pen
  */
 const tabs = [
   { icon: BookOpen, label: "Study by section", href: "/cpa" },
-  { icon: Gauge, label: "Free simulators", href: "#free-simulators", tag: "Free" },
+  { icon: Gauge, label: "Exam simulators", href: "/exam-simulator", tag: "New" },
   { icon: PenSquare, label: "Practice questions", href: "/cpa-practice-questions" },
   { icon: ClipboardList, label: "Mock exams", href: "/mock-exam" },
   { icon: FileText, label: "Quick Sheets", href: "/quick-sheets" },

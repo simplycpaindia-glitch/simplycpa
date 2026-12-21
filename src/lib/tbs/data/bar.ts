@@ -365,4 +365,6 @@ const barSimulations1: Simulation[] = [
   },
 ];
 
-export const barSimulations: Simulation[] = [...barSimulations1, ...barSimulations2, ...barSimulations3];
+import { barExhibitSimulations } from "./bar-exhibits";
+
+export const barSimulations: Simulation[] = [...barSimulations1, ...barSimulations2, ...barSimulations3, ...barExhibitSimulations];

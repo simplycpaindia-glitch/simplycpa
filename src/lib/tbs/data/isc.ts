@@ -290,4 +290,6 @@ const iscSimulations1: Simulation[] = [
   },
 ];
 
-export const iscSimulations: Simulation[] = [...iscSimulations1, ...iscSimulations2];
+import { iscExhibitSimulations } from "./isc-exhibits";
+
+export const iscSimulations: Simulation[] = [...iscSimulations1, ...iscSimulations2, ...iscExhibitSimulations];

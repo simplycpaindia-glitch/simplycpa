@@ -88,6 +88,13 @@ const CORE_TOOLS: Tool[] = [
     stage: "Study",
   },
   {
+    href: "/exam-simulator",
+    name: "Exam Simulators",
+    blurb: "Prometric-style full exams, 60-minute mini-sims and tutor review for all six CPA sections.",
+    stage: "Study",
+    isNew: true,
+  },
+  {
     href: "/mock-exam",
     name: "Full Mock Exams",
     blurb: "A four-hour exam in the real five-testlet structure for each section, with a weighted score and every explanation.",

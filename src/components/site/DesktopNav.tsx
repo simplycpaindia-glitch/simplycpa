@@ -11,6 +11,7 @@ export function DesktopNav({ core, discipline }: { core: NavSubject[]; disciplin
   return (
     <nav aria-label="Primary" className="hidden items-center gap-0.5 lg:flex">
       <NavLink href="/start-here">Start Here</NavLink>
+      <NavLink href="/exam-simulator">Exam Simulators</NavLink>
 
       <NavGroup label="Study">
         <NavSection title="Core sections">
@@ -29,6 +30,13 @@ export function DesktopNav({ core, discipline }: { core: NavSubject[]; disciplin
       </NavGroup>
 
       <NavGroup label="Practice" wide={false}>
+        <DropdownLink href="/exam-simulator" label="Exam Simulators" sub="Full 4-hour sittings for all six sections" />
+        <DropdownLink href="/exam-simulator/far" label="FAR simulator" sub="50 MCQs, 7 TBS, 4 hours" />
+        <DropdownLink href="/exam-simulator/aud" label="AUD simulator" sub="78 MCQs, 7 TBS, 4 hours" />
+        <DropdownLink href="/exam-simulator/reg" label="REG simulator" sub="72 MCQs, 8 TBS, 4 hours" />
+        <DropdownLink href="/exam-simulator/bar" label="BAR simulator" sub="50 MCQs, 7 TBS, 4 hours" />
+        <DropdownLink href="/exam-simulator/isc" label="ISC simulator" sub="82 MCQs, 6 TBS, 4 hours" />
+        <DropdownLink href="/exam-simulator/tcp" label="TCP simulator" sub="68 MCQs, 7 TBS, 4 hours" />
         <DropdownLink href="/free-cpa-simulators" label="Free Simulators" sub="Exam-style task-based simulations" />
         <DropdownLink href="/cpa-practice-questions" label="Practice Questions" sub="A free set for every section" />
         <DropdownLink href="/question-of-the-day" label="Question of the Day" sub="One question, every day" />
