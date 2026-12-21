@@ -209,7 +209,7 @@ export function MockRunner({
 
         <section aria-labelledby="by-topic" className="mt-8">
           <h2 id="by-topic" className="font-display text-xl font-medium text-ink-950">By topic, weakest first</h2>
-          <div className="mt-3 overflow-x-auto rounded-lg border border-ink-950/10">
+          <div tabIndex={0} role="region" aria-label="Mock exam results by topic" className="relative mt-3 overflow-x-auto rounded-lg border border-ink-950/10">
             <table className="w-full min-w-[30rem] text-sm">
               <thead className="bg-paper-100 text-left text-xs uppercase tracking-wide text-ink-400">
                 <tr>

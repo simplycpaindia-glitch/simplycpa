@@ -78,17 +78,17 @@ export default async function BlogCategoryPage({ params }: { params: Promise<{ c
       </p>
 
       <nav aria-label="Categories" className="mt-6 flex flex-wrap gap-2">
-        <Link href="/blog" className="rounded-full bg-paper-100 px-3 py-1.5 text-sm font-medium text-ink-800 hover:bg-paper-200">
+        <Link href="/blog" prefetch={false} className="inline-flex min-h-11 items-center rounded-full bg-paper-100 px-3 py-2 text-sm font-medium text-ink-800 hover:bg-paper-200">
           All articles
         </Link>
         {categories.map((c) =>
           c.name === name ? (
-            <span key={c.name} aria-current="page" className="rounded-full bg-ink-950 px-3 py-1.5 text-sm font-medium text-paper-50">
-              {c.name} <span className="opacity-60">{c.count}</span>
+            <span key={c.name} aria-current="page" className="inline-flex min-h-11 items-center rounded-full bg-ink-950 px-3 py-2 text-sm font-medium text-paper-50">
+              {c.name} <span className="ml-1 opacity-80">{c.count}</span>
             </span>
           ) : (
-            <Link key={c.name} href={`/blog/category/${blogCategorySlug(c.name)}`} className="rounded-full bg-paper-100 px-3 py-1.5 text-sm font-medium text-ink-800 hover:bg-paper-200">
-              {c.name} <span className="opacity-60">{c.count}</span>
+            <Link key={c.name} href={`/blog/category/${blogCategorySlug(c.name)}`} prefetch={false} className="inline-flex min-h-11 items-center rounded-full bg-paper-100 px-3 py-2 text-sm font-medium text-ink-800 hover:bg-paper-200">
+              {c.name} <span className="ml-1 opacity-80">{c.count}</span>
             </Link>
           ),
         )}

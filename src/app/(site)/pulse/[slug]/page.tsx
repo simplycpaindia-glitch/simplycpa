@@ -199,7 +199,7 @@ function Block({ block }: { block: PulseBlock }) {
       );
     case "table":
       return (
-        <div className="overflow-x-auto">
+        <div tabIndex={0} role="region" aria-label="Scrollable table" className="relative overflow-x-auto">
           <table>
             <thead>
               <tr>

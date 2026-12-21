@@ -84,7 +84,7 @@ export function Stats({ children }: { children: React.ReactNode }) {
 
 export function ScheduleTable({ head, rows, foot }: { head: string[]; rows: (string | number)[][]; foot?: (string | number)[] }) {
   return (
-    <div className="mt-6 overflow-x-auto rounded-xl border border-ink-950/10">
+    <div tabIndex={0} role="region" aria-label="Calculation schedule" className="relative mt-6 overflow-x-auto rounded-xl border border-ink-950/10">
       <table className="w-full min-w-[32rem] text-sm tabular-nums">
         <thead className="bg-paper-100 text-left text-xs uppercase tracking-wider text-ink-400">
           <tr>

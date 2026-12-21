@@ -3,6 +3,8 @@ import Link from "next/link";
 import { Container, SectionHeading } from "@/components/ui/Container";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { RelatedTrackers, SourceNote } from "@/components/trackers/TrackerParts";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
+import { TableScroll } from "@/components/ui/TableScroll";
 import { ScoreReleaseFinder } from "@/components/trackers/ScoreReleaseFinder";
 import { SITE_URL } from "@/lib/site";
 import { formatIsoDate } from "@/lib/utils";
@@ -28,7 +30,7 @@ export const metadata: Metadata = {
 
 function WindowTable({ caption, rows }: { caption: string; rows: Window[] }) {
   return (
-    <div className="mt-4 overflow-x-auto">
+    <TableScroll label={caption} className="mt-4">
       <table className="w-full text-left text-sm">
         <caption className="sr-only">{caption}</caption>
         <thead className="border-b border-ink-950/15 text-xs uppercase tracking-wide text-ink-400">
@@ -48,7 +50,7 @@ function WindowTable({ caption, rows }: { caption: string; rows: Window[] }) {
           ))}
         </tbody>
       </table>
-    </div>
+    </TableScroll>
   );
 }
 
@@ -77,6 +79,7 @@ export default function ScoreReleasePage() {
   return (
     <Container className="py-16">
       <JsonLd data={jsonLd} />
+      <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "CPA score release dates" }]} />
       <SectionHeading
         as="h1"
         eyebrow="CPA tracker"
@@ -147,7 +150,7 @@ export default function ScoreReleasePage() {
 
       <section className="mt-12 max-w-3xl">
         <h2 className="font-display text-2xl font-medium text-ink-950">Core sections (AUD, FAR, REG) to June 2027</h2>
-        <div className="mt-4 overflow-x-auto">
+        <TableScroll label="Core section rolling score release schedule" className="mt-4">
           <table className="w-full text-left text-sm">
             <caption className="sr-only">Core section rolling score release schedule</caption>
             <thead className="border-b border-ink-950/15 text-xs uppercase tracking-wide text-ink-400">
@@ -165,7 +168,7 @@ export default function ScoreReleasePage() {
               ))}
             </tbody>
           </table>
-        </div>
+        </TableScroll>
       </section>
 
       <section className="mt-12 max-w-3xl">

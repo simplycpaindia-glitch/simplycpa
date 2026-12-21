@@ -130,7 +130,7 @@ export function SimulationPlayer({ sim }: { sim: PublicSimulation }) {
           ))}
         </ol>
       ) : (
-        <div className="overflow-x-auto rounded-lg border border-ink-950/10">
+        <div tabIndex={0} role="region" aria-label="Simulation answer table" className="relative overflow-x-auto rounded-lg border border-ink-950/10">
           <table className={cn("w-full text-sm", narrow ? "sm:min-w-[34rem]" : "min-w-[34rem]")}>
             <thead className="bg-paper-100 text-left text-xs uppercase tracking-wide text-ink-400">
               <tr>

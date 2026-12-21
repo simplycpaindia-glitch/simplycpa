@@ -36,7 +36,7 @@ export function ReadingControls() {
   }
 
   const btn =
-    "flex h-8 min-w-8 items-center justify-center rounded-md border border-ink-950/15 px-2 text-sm font-medium text-ink-800 hover:border-ink-950/40 disabled:opacity-40";
+    "flex h-11 min-w-11 items-center justify-center rounded-md border border-ink-950/15 px-2 text-sm font-medium text-ink-800 hover:border-ink-950/40 disabled:opacity-40";
   return (
     <div className="flex items-center gap-1.5" role="group" aria-label="Text size">
       <span className="mr-1 text-xs text-ink-400">Text size</span>

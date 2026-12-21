@@ -4,6 +4,8 @@ import { Container, SectionHeading } from "@/components/ui/Container";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { RelatedTrackers, SourceNote } from "@/components/trackers/TrackerParts";
 import { SITE_URL } from "@/lib/site";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
+import { TableScroll } from "@/components/ui/TableScroll";
 import { PASS_RATES, PASS_RATES_CHECKED, PASS_RATES_SOURCE, SECTION_INFO, SECTIONS, type ExamSection } from "@/lib/trackers/pass-rates";
 import { RichContent } from "@/components/content/RichContent";
 import { absoluteTitle, faqJsonLd, omitSection, seoPage } from "@/lib/seo-package";
@@ -61,6 +63,7 @@ export default function PassRatesPage() {
   return (
     <Container className="py-16">
       <JsonLd data={jsonLd} />
+      <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "CPA Exam pass rates" }]} />
       <SectionHeading
         as="h1"
         eyebrow="CPA tracker"
@@ -156,7 +159,7 @@ export default function PassRatesPage() {
           <h2 className="font-display text-2xl font-medium text-ink-950">
             {y.year} pass rates{y.quarters.length < 4 ? ` (${y.quarters.join(", ")} published so far)` : ""}
           </h2>
-          <div className="mt-4 overflow-x-auto">
+          <TableScroll label={`CPA Exam pass rates by section and quarter, ${y.year}`} className="mt-4">
             <table className="w-full min-w-[480px] text-left text-sm">
               <caption className="sr-only">CPA Exam pass rates by section and quarter, {y.year}</caption>
               <thead className="border-b border-ink-950/15 text-xs uppercase tracking-wide text-ink-400">
@@ -183,7 +186,7 @@ export default function PassRatesPage() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </TableScroll>
         </section>
       ))}
 

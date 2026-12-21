@@ -19,6 +19,8 @@ import { RelatedReading } from "@/components/content/RelatedReading";
 import { BlogToolCta } from "@/components/blog/BlogToolCta";
 import { blogToolCta } from "@/lib/blog-tool-cta";
 import { absoluteTitle, faqsInHtml, faqJsonLd, seoPage } from "@/lib/seo-package";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
+import { formatReadingTime, readingMinutesFromHtml } from "@/lib/reading";
 
 async function getPost(slug: string) {
   return prisma.blogPost.findUnique({
@@ -99,8 +101,7 @@ export default async function BlogPostPage({
   // Glossary links first, so heading ids are added to the final HTML.
   const body = withHeadingIds(linkGlossaryTerms(post.content));
   const url = `${SITE_URL}/blog/${post.slug}`;
-  const wasUpdated =
-    post.publishedAt && post.updatedAt.getTime() - post.publishedAt.getTime() > 24 * 60 * 60 * 1000;
+  const readingMinutes = readingMinutesFromHtml(post.content);
 
   const faqs = faqsInHtml(post.content);
   const faqLd = faqJsonLd(faqs);
@@ -134,59 +135,70 @@ export default async function BlogPostPage({
   ];
 
   return (
-    <Container className="max-w-3xl py-16">
+    <Container className="py-12 sm:py-16">
       <JsonLd data={jsonLd} />
-      <nav aria-label="Breadcrumb" className="mb-4 flex items-center gap-2 text-xs text-ink-400">
-        <Link href="/blog" className="hover:text-ink-950">Articles</Link>
-        <span>/</span>
-        <Link href={`/blog/category/${blogCategorySlug(post.category)}`} className="hover:text-ink-950">{post.category}</Link>
-      </nav>
-      <Badge tone="gold">{post.category}</Badge>
-      <h1 className="mt-3 font-display text-4xl font-medium text-balance">{post.title}</h1>
-      <div className="mt-3">
-        <Byline
-          published={post.publishedAt ? formatDate(post.publishedAt) : undefined}
-          updated={wasUpdated ? formatDate(post.updatedAt) : undefined}
-        />
-      </div>
-      <div className="mt-6 flex justify-end">
-        <ReadingControls />
-      </div>
-      <div className="mt-4">
-        <OnThisPage headings={body.headings} variant="inline" alwaysInline />
-        <RichContent html={body.html} />
-        <BlogToolCta slug={post.slug} cta={blogToolCta(post)} />
-        <RelatedReading path={`/blog/${post.slug}`} />
-      </div>
-      <nav aria-label="Use this next" className="mt-12 rounded-xl border border-ink-950/10 p-5">
-        <p className="text-sm font-semibold text-ink-950">Use this next</p>
-        <ul className="mt-3 flex flex-wrap gap-2">
-          {blogNextLinks(post.category).map((l) => (
-            <li key={l.href}>
-              <Link href={l.href} className="inline-flex rounded-full border border-ink-950/15 px-3 py-1.5 text-sm font-medium text-ink-800 hover:border-ink-950/40 hover:text-ink-950">
-                {l.label}
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </nav>
-      <AboutSimplyCPA />
-
-      {related.length > 0 && (
-        <section className="mt-16 border-t border-ink-950/10 pt-10">
-          <h2 className="font-display text-2xl font-medium">Keep reading</h2>
-          <div className="mt-6 grid gap-4 sm:grid-cols-3">
-            {related.map((p) => (
-              <Link key={p.id} href={`/blog/${p.slug}`}>
-                <Card className="h-full p-5 hover:shadow-md transition-shadow">
-                  <p className="text-xs text-gold-700">{p.category}</p>
-                  <h3 className="mt-2 font-display text-base font-semibold leading-snug text-ink-950">{p.title}</h3>
-                </Card>
-              </Link>
-            ))}
+      <Breadcrumbs
+        items={[
+          { name: "Home", href: "/" },
+          { name: "Articles", href: "/blog" },
+          { name: post.category, href: `/blog/category/${blogCategorySlug(post.category)}` },
+          { name: post.title },
+        ]}
+      />
+      <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_16rem] lg:gap-12">
+        <article className="min-w-0 max-w-3xl">
+          <Badge tone="gold">{post.category}</Badge>
+          <h1 className="mt-3 font-display text-3xl font-medium text-balance sm:text-4xl">{post.title}</h1>
+          <div className="mt-3 text-sm text-ink-400">
+            <Byline
+              published={post.publishedAt ? formatDate(post.publishedAt) : undefined}
+              updated={formatDate(post.updatedAt)}
+            />
+            <p>{formatReadingTime(readingMinutes)}</p>
           </div>
-        </section>
-      )}
+          <div className="mt-6 flex justify-end">
+            <ReadingControls />
+          </div>
+          <div className="mt-4">
+            <OnThisPage headings={body.headings} variant="inline" />
+            <RichContent html={body.html} />
+            <BlogToolCta slug={post.slug} cta={blogToolCta(post)} />
+            <RelatedReading path={`/blog/${post.slug}`} />
+          </div>
+          <nav aria-label="Related guides and next steps" className="mt-12 rounded-xl border border-ink-950/10 p-5">
+            <p className="text-sm font-semibold text-ink-950">Related Guides & Next Steps</p>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {blogNextLinks(post.category).map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} prefetch={false} className="inline-flex min-h-11 items-center rounded-full border border-ink-950/15 px-3 py-2 text-sm font-medium text-ink-800 hover:border-ink-950/40 hover:text-ink-950">
+                    {l.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+          <AboutSimplyCPA />
+
+          {related.length > 0 && (
+            <section className="mt-16 border-t border-ink-950/10 pt-10">
+              <h2 className="font-display text-2xl font-medium">Keep reading</h2>
+              <div className="mt-6 grid gap-4 sm:grid-cols-3">
+                {related.map((p) => (
+                  <Link key={p.id} href={`/blog/${p.slug}`} prefetch={false}>
+                    <Card className="h-full p-5 transition-shadow hover:shadow-md">
+                      <p className="text-xs text-gold-700">{p.category}</p>
+                      <h3 className="mt-2 font-display text-base font-semibold leading-snug text-ink-950">{p.title}</h3>
+                    </Card>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
+        </article>
+        <aside className="hidden lg:block">
+          <OnThisPage headings={body.headings} variant="sidebar" />
+        </aside>
+      </div>
     </Container>
   );
 }

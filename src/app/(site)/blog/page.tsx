@@ -7,6 +7,7 @@ import Link from "next/link";
 import { formatDate } from "@/lib/utils";
 import { blogCategorySlug, clipExcerpt } from "@/lib/blog";
 import { SITE_URL } from "@/lib/site";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 
 export const metadata: Metadata = {
   title: "US CPA Knowledge Center: Auditing, FAR Concepts, Exam Guides and Careers",
@@ -32,6 +33,7 @@ export default async function BlogIndexPage() {
   return (
     <Container className="py-16">
       <JsonLd data={jsonLd} />
+      <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Articles" }]} />
       <SectionHeading
         as="h1"
         eyebrow="Knowledge Center"
@@ -42,7 +44,7 @@ export default async function BlogIndexPage() {
         <p className="mt-4 flex flex-wrap gap-x-4 gap-y-1 text-sm text-ink-400">
           <span>Category pages:</span>
           {[...new Set(posts.map((p) => p.category))].sort().map((c) => (
-            <Link key={c} href={`/blog/category/${blogCategorySlug(c)}`} className="text-gold-700 underline underline-offset-2">
+            <Link key={c} href={`/blog/category/${blogCategorySlug(c)}`} prefetch={false} className="inline-flex min-h-11 items-center text-gold-700 underline underline-offset-2">
               {c}
             </Link>
           ))}

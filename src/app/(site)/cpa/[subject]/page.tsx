@@ -11,6 +11,8 @@ import { getSimulations } from "@/lib/tbs";
 import { SectionProgress, TopicScore, TopicStateBadge } from "@/components/my-study/TopicActions";
 import { RichContent } from "@/components/content/RichContent";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { Breadcrumbs, breadcrumbJsonLd } from "@/components/seo/Breadcrumbs";
+import { TableScroll } from "@/components/ui/TableScroll";
 import { absoluteTitle, faqJsonLd, seoPage, splitPlacement, withLiveCounts } from "@/lib/seo-package";
 
 async function getSubject(slug: string) {
@@ -70,13 +72,22 @@ export default async function SubjectPage({
   return (
     <>
       {faqLd && <JsonLd data={faqLd} />}
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", href: "/" },
+          { name: "CPA", href: "/cpa" },
+          { name: subject.shortName, href: `/cpa/${subject.slug}` },
+        ])}
+      />
       <div className="border-b border-ink-950/10 bg-paper-100 py-12">
         <Container>
-          <div className="flex flex-wrap items-center gap-2 text-xs text-ink-400 mb-4">
-            <Link href="/cpa" className="hover:text-ink-950">CPA Exam</Link>
-            <span>/</span>
-            <span>{subject.shortName}</span>
-          </div>
+          <Breadcrumbs
+            items={[
+              { name: "Home", href: "/" },
+              { name: "CPA", href: "/cpa" },
+              { name: subject.shortName },
+            ]}
+          />
 
           <div className="flex items-baseline gap-3 flex-wrap">
             <h1 className="font-display text-4xl font-medium text-ink-950">{subject.shortName}</h1>
@@ -110,7 +121,7 @@ export default async function SubjectPage({
                 rel="noopener noreferrer"
                 className="flex items-center gap-1 hover:text-ink-950"
               >
-                <ExternalLink className="size-3.5" /> Official Blueprint
+                <ExternalLink className="size-3.5" aria-hidden="true" /> Official Blueprint
               </a>
             )}
           </div>
@@ -124,7 +135,7 @@ export default async function SubjectPage({
         </div>
         <SectionProgress topics={subject.topics.filter((t) => !t.isComingSoon).map((t) => ({ id: t.id, mcqCount: t.mcqs.length }))} />
 
-        <div className="overflow-x-auto rounded-lg border border-ink-950/10">
+        <TableScroll label={`${subject.shortName} topics`} className="rounded-lg border border-ink-950/10">
           <table className="w-full text-sm">
             <thead className="bg-paper-100 text-left text-xs uppercase tracking-wide text-ink-400">
               <tr>
@@ -201,7 +212,7 @@ export default async function SubjectPage({
             </tbody>
             ))}
           </table>
-        </div>
+        </TableScroll>
         {placed?.after && (
           <div className="mt-12 max-w-3xl">
             <RichContent html={placed.after} />
