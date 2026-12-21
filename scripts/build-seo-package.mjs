@@ -5,6 +5,7 @@ import { join } from "node:path";
 
 const DRAFTS = "/tmp/seo-pkg/drafts";
 const HIGH_CTR = "drafts/high-ctr";
+const MEGA_PACK = "drafts/mega-pack";
 const OUT = "src/lib/seo-package/content.ts";
 
 const ISE_STEMS = `organ recogn derecogn real capital amort categor summar util minim maxim priorit standard special final
@@ -461,6 +462,46 @@ const NEW_CATEGORY = {
   "cpa-exam-book-at-least-five-days-ahead": "CPA Basics",
   "student-id-not-accepted-cpa-exam": "CPA Basics",
   "cpa-exam-new-platform-sample-test-2027": "Exam Updates",
+  "asc-842-finance-vs-operating-lease-journal-entries": "Concepts Explained",
+  "diluted-eps-treasury-stock-if-converted-method": "Concepts Explained",
+  "asc-606-principal-vs-agent-variable-consideration": "Concepts Explained",
+  "equity-method-accounting-asc-323-cpa-far": "Concepts Explained",
+  "debt-equity-investments-asc-320-321-cpa-far": "Concepts Explained",
+  "treasury-stock-cost-vs-par-value-method": "Concepts Explained",
+  "long-lived-asset-impairment-asc-360-us-gaap": "Concepts Explained",
+  "discontinued-operations-held-for-sale-asc-205-20": "Concepts Explained",
+  "troubled-debt-restructuring-extinguishment-asc-470": "Concepts Explained",
+  "nonmonetary-exchanges-commercial-substance-asc-845": "Concepts Explained",
+  "audit-documentation-workpapers-45-day-60-day-rule": "Auditing",
+  "significant-deficiency-vs-material-weakness-audit": "Auditing",
+  "pcaob-vs-aicpa-auditing-standards-differences": "Auditing",
+  "revenue-inventory-cycle-audit-procedures": "Auditing",
+  "audit-risk-assessment-sas-145-au-c-315": "Auditing",
+  "group-audits-component-auditors-au-c-600": "Auditing",
+  "using-specialists-internal-auditors-au-c-610-620": "Auditing",
+  "related-party-transactions-illegal-acts-auditing": "Auditing",
+  "macrs-section-179-bonus-depreciation-cpa-reg": "Tax",
+  "section-1231-1245-1250-recapture-rules-cpa": "Tax",
+  "qbi-deduction-section-199a-cpa-reg-tcp": "Tax",
+  "contract-law-common-law-vs-ucc-article-2-cpa-reg": "Tax",
+  "agency-law-actual-apparent-authority-cpa-reg": "Tax",
+  "irs-penalties-statute-of-limitations-cpa-reg": "Tax",
+  "wash-sales-related-party-losses-section-267-reg": "Tax",
+  "wacc-capm-cost-of-capital-cpa-bar": "Concepts Explained",
+  "operating-vs-financial-leverage-break-even-bar": "Concepts Explained",
+  "sql-database-normalization-1nf-2nf-3nf-cpa-isc": "Information Systems",
+  "nist-csf-cobit-iso-27001-frameworks-cpa-isc": "Information Systems",
+  "encryption-pki-access-controls-rbac-mfa-cpa-isc": "Information Systems",
+  "section-351-transfers-corporate-reorganizations-tcp": "Tax",
+  "form-1041-simple-vs-complex-trusts-dni-cpa-tcp": "Tax",
+  "us-cpa-interview-questions-big-4-india": "Career",
+  "us-audit-vs-us-tax-career-path-india": "Career",
+  "top-gccs-hiring-us-cpas-in-india": "Career",
+  "us-cpa-after-mba-finance-india-eligibility": "Indian Students",
+  "us-cpa-after-ca-intermediate-ipcc-india": "Indian Students",
+  "prometric-india-cpa-test-centres-practical-guide": "Indian Students",
+  "cpa-study-plan-big-4-busy-season-india": "Study Strategy",
+  "how-to-use-aicpa-cpa-exam-sample-test": "Study Strategy",
 };
 
 function convertDraft(file, raw, misses) {
@@ -575,6 +616,20 @@ const seen = new Set(pages.map((p) => p.slug));
 if (existsSync(HIGH_CTR)) {
   for (const file of readdirSync(HIGH_CTR).filter((f) => /^\d{2}-/.test(f) && f.endsWith(".md")).sort()) {
     const page = convertDraft(file, readFileSync(join(HIGH_CTR, file), "utf8"), misses);
+    if (!page.category) misses.push(`${file}: new blog post has no category`);
+    if (seen.has(page.slug)) {
+      const i = pages.findIndex((p) => p.slug === page.slug);
+      pages[i] = page;
+    } else {
+      pages.push(page);
+      seen.add(page.slug);
+    }
+  }
+}
+
+if (existsSync(MEGA_PACK)) {
+  for (const file of readdirSync(MEGA_PACK).filter((f) => /^\d{2}-/.test(f) && f.endsWith(".md")).sort()) {
+    const page = convertDraft(file, readFileSync(join(MEGA_PACK, file), "utf8"), misses);
     if (!page.category) misses.push(`${file}: new blog post has no category`);
     if (seen.has(page.slug)) {
       const i = pages.findIndex((p) => p.slug === page.slug);
