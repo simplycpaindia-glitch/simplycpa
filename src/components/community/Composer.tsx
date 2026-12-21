@@ -95,7 +95,7 @@ export function Composer({ username, postsLeft, onPosted }: { username: string; 
                 onClick={() => setTag(t)}
                 className={cn(
                   "rounded-full px-2.5 py-1 text-xs font-medium transition-colors",
-                  tag === t ? "bg-ink-950 text-paper-50" : "bg-paper-200 text-ink-800 hover:bg-paper-300",
+                  tag === t ? "bg-brand text-on-brand" : "bg-paper-200 text-ink-800 hover:bg-paper-300",
                 )}
               >
                 {TAG_LABEL[t]}

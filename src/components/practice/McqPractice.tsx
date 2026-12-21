@@ -356,7 +356,7 @@ function ModeToggle({ mode, onChange, locked }: { mode: PracticeMode; onChange: 
             onClick={() => onChange(c.value)}
             className={cn(
               "min-h-11 rounded-md px-4 text-sm font-medium transition-colors sm:min-h-9 disabled:opacity-40",
-              mode === c.value ? "bg-ink-950 text-paper-50" : "text-ink-800 hover:bg-ink-950/5"
+              mode === c.value ? "bg-brand text-on-brand" : "text-ink-800 hover:bg-ink-950/5"
             )}
           >
             {c.label}

@@ -44,7 +44,7 @@ export function StudyPathSelector({ sections }: { sections: StudyPathSection[] }
               className={cn(
                 "inline-flex min-h-11 items-center justify-center rounded-xl border px-2 text-sm font-semibold tabular-nums",
                 selected
-                  ? "border-ink-950 bg-ink-950 text-paper-50"
+                  ? "border-brand bg-brand text-on-brand"
                   : "border-ink-950/10 bg-paper-100 text-ink-800 hover:border-ink-950/30 hover:text-ink-950",
               )}
             >
@@ -75,7 +75,7 @@ export function StudyPathSelector({ sections }: { sections: StudyPathSection[] }
         <div className="mt-4 flex flex-col gap-2 sm:flex-row">
           <Link
             href={`/cpa/${current.slug}`}
-            className="inline-flex min-h-11 flex-1 items-center justify-center gap-1.5 rounded-xl bg-ink-950 px-4 text-sm font-medium text-paper-50 hover:bg-ink-800"
+            className="inline-flex min-h-11 flex-1 items-center justify-center gap-1.5 rounded-xl bg-brand px-4 text-sm font-medium text-on-brand hover:bg-brand-hover"
           >
             Study {current.code}
             <ArrowRight className="size-4" aria-hidden="true" />

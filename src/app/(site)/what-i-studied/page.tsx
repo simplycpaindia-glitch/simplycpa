@@ -129,7 +129,7 @@ function FilterChip({ href, active, label }: { href: string; active: boolean; la
       aria-current={active ? "page" : undefined}
       className={cn(
         "rounded-full px-3 py-1 text-xs font-medium transition-colors",
-        active ? "bg-ink-950 text-paper-50" : "bg-paper-50 text-ink-800 ring-1 ring-ink-950/10 hover:bg-paper-200",
+        active ? "bg-brand text-on-brand" : "bg-paper-50 text-ink-800 ring-1 ring-ink-950/10 hover:bg-paper-200",
       )}
     >
       {label}

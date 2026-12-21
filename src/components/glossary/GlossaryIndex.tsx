@@ -37,7 +37,7 @@ export function GlossaryIndex({ entries }: { entries: Entry[] }) {
             type="button"
             onClick={() => setSection(null)}
             aria-pressed={section === null}
-            className={cn("inline-flex min-h-11 items-center rounded-full border px-3 py-2 text-xs font-medium", section === null ? "border-ink-950 bg-ink-950 text-paper-50" : "border-ink-950/20 text-ink-800")}
+            className={cn("inline-flex min-h-11 items-center rounded-full border px-3 py-2 text-xs font-medium", section === null ? "border-brand bg-brand text-on-brand" : "border-ink-950/20 text-ink-800")}
           >
             All
           </button>
@@ -47,7 +47,7 @@ export function GlossaryIndex({ entries }: { entries: Entry[] }) {
               type="button"
               onClick={() => setSection(section === s ? null : s)}
               aria-pressed={section === s}
-              className={cn("inline-flex min-h-11 items-center rounded-full border px-3 py-2 text-xs font-medium uppercase", section === s ? "border-ink-950 bg-ink-950 text-paper-50" : "border-ink-950/20 text-ink-800")}
+              className={cn("inline-flex min-h-11 items-center rounded-full border px-3 py-2 text-xs font-medium uppercase", section === s ? "border-brand bg-brand text-on-brand" : "border-ink-950/20 text-ink-800")}
             >
               {s}
             </button>

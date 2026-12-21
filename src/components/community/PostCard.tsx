@@ -185,7 +185,7 @@ export function PostCard({ post, viewer, onDeleted }: { post: FeedPost; viewer: 
               type="button"
               onClick={onReport}
               disabled={!reason || pending}
-              className="rounded-md bg-ink-950 px-3 py-1.5 text-sm font-medium text-paper-50 disabled:opacity-50"
+              className="rounded-md bg-brand px-3 py-1.5 text-sm font-medium text-on-brand disabled:opacity-50"
             >
               Send report
             </button>

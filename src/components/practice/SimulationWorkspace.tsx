@@ -50,7 +50,7 @@ export function SimulationWorkspace({ sim }: { sim: PublicSimulation }) {
               onClick={() => setPane(id)}
               className={cn(
                 "min-h-11 rounded-md px-3 text-sm font-medium",
-                pane === id ? "bg-ink-950 text-paper-50" : "text-ink-800 hover:bg-ink-950/5"
+                pane === id ? "bg-brand text-on-brand" : "text-ink-800 hover:bg-ink-950/5"
               )}
             >
               {label}
@@ -134,7 +134,7 @@ function ToolButton({ icon: Icon, label, open, onClick }: { icon: typeof Calcula
       onClick={onClick}
       className={cn(
         "inline-flex min-h-11 items-center gap-1.5 rounded-md border px-3 text-sm font-medium lg:min-h-9",
-        open ? "border-ink-950 bg-ink-950 text-paper-50" : "border-ink-950/20 text-ink-950 hover:bg-ink-950/5"
+        open ? "border-brand bg-brand text-on-brand" : "border-ink-950/20 text-ink-950 hover:bg-ink-950/5"
       )}
     >
       <Icon className="size-4" aria-hidden /> {label}

@@ -82,7 +82,7 @@ export function FeeEstimator({ fees }: { fees: EstimatorFees }) {
                 onClick={() => setInIndia(opt.value)}
                 className={cn(
                   "rounded-md px-3 py-1.5 text-sm font-medium",
-                  inIndia === opt.value ? "bg-ink-950 text-paper-50" : "text-ink-400 hover:text-ink-950"
+                  inIndia === opt.value ? "bg-brand text-on-brand" : "text-ink-400 hover:text-ink-950"
                 )}
               >
                 {opt.label}

@@ -29,7 +29,7 @@ export function PracticeSetTabs({ sections }: { sections: Section[] }) {
             onClick={() => setActive(s.slug)}
             className={cn(
               "rounded-full border px-4 py-1.5 text-sm font-semibold",
-              s.slug === current.slug ? "border-ink-950 bg-ink-950 text-paper-50" : "border-ink-950/15 text-ink-800 hover:border-ink-950/40",
+              s.slug === current.slug ? "border-brand bg-brand text-on-brand" : "border-ink-950/15 text-ink-800 hover:border-ink-950/40",
             )}
           >
             {s.shortName} <span className="font-normal opacity-70">({s.questions.length})</span>

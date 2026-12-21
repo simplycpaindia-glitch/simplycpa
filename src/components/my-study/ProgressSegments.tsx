@@ -12,7 +12,7 @@ export function countProgress(progress: Iterable<TopicProgress>, total: number):
   };
 }
 
-/** Thin stacked bar: mastered (green), revised (gold), studied (light gold). */
+/** Thin stacked bar: mastered (green), revised (blue), studied (light blue). */
 export function ProgressSegments({ counts, className }: { counts: ProgressCounts; className?: string }) {
   const pct = (n: number) => (counts.total ? (n / counts.total) * 100 : 0);
   return (

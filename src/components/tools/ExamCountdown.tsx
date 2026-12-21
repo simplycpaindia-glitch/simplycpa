@@ -82,7 +82,7 @@ export function ExamCountdown() {
           Exam date
           <input type="date" required className={input} value={date} min="2026-07-01" max="2028-06-30" onChange={(e) => setDate(e.target.value)} />
         </label>
-        <button type="submit" className="rounded-md bg-ink-950 px-4 py-2.5 text-sm font-medium text-paper-50 hover:bg-ink-800">
+        <button type="submit" className="min-h-11 rounded-md bg-brand px-4 py-2.5 text-sm font-medium text-on-brand hover:bg-brand-hover">
           Add exam
         </button>
         <p className="basis-full text-xs text-ink-400">Saved in this browser only. No account needed.</p>

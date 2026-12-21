@@ -53,7 +53,7 @@ export function OnThisPage({
               aria-current={current ? "location" : undefined}
               className={cn(
                 "block min-h-11 py-2 hover:text-ink-950 hover:underline lg:min-h-0 lg:py-0.5",
-                current ? "font-medium text-ink-950" : "text-ink-400",
+                current ? "font-medium text-brand-soft-text" : "text-ink-400",
               )}
             >
               {h.text}

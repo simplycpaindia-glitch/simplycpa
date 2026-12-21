@@ -122,7 +122,7 @@ export function Flashcards({ section, cards }: { section: string; cards: Card[] 
               <button type="button" onClick={() => mark(false)} className={btn}>
                 <X className="size-4" aria-hidden /> Still learning
               </button>
-              <button type="button" onClick={() => mark(true)} className={cn(btn, "bg-ink-950 text-paper-50 hover:bg-ink-800")}>
+              <button type="button" onClick={() => mark(true)} className={cn(btn, "bg-brand text-on-brand hover:bg-brand-hover")}>
                 <Check className="size-4" aria-hidden /> Got it
               </button>
             </span>
