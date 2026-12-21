@@ -185,7 +185,7 @@ export function EligibilityNavigator({ boardsChecked }: { boardsChecked: string 
                 Summarized from each board&apos;s page on nasba.org, checked {formatIsoDate(`${boardsChecked}-01`).replace(/^1 /, "")}. Read the board&apos;s own page before you
                 apply; rules change.
               </p>
-              <div className="overflow-x-auto">
+              <div tabIndex={0} role="region" aria-label="Board comparison" className="relative overflow-x-auto">
                 <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
                   <thead>
                     <tr className="border-b border-ink-950/15 text-xs uppercase tracking-wider text-ink-400">

@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/Badge";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { SITE_URL } from "@/lib/site";
 import { TOOLS, TOOL_STAGES } from "@/lib/tools";
+import { Breadcrumbs, breadcrumbJsonLd } from "@/components/seo/Breadcrumbs";
 
 export const metadata: Metadata = {
   title: "Free CPA Tools and Accounting Calculators",
@@ -24,8 +25,10 @@ export default function ToolsPage() {
   return (
     <>
       <JsonLd data={jsonLd} />
+      <JsonLd data={breadcrumbJsonLd([{ name: "Home", href: "/" }, { name: "Tools", href: "/tools" }])} />
       <div className="border-b border-ink-950/10 bg-paper-100 py-12">
         <Container>
+          <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Tools" }]} />
           <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-gold-700">Student tools</p>
           <h1 className="font-display text-4xl font-medium text-ink-950 text-balance">Free tools for every stage of the CPA</h1>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-400">

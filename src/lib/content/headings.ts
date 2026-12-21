@@ -16,7 +16,7 @@ const decode = (s: string) =>
     .replace(/&#39;|&apos;/g, "'")
     .trim();
 
-const slugify = (s: string) =>
+export const slugifyHeading = (s: string) =>
   s
     .toLowerCase()
     .normalize("NFKD")
@@ -32,8 +32,8 @@ export function withHeadingIds(html: string): { html: string; headings: Heading[
     if (attrs && /\sid=/i.test(attrs)) return whole; // already has an id
     const text = decode(inner);
     if (!text) return whole;
-    let id = slugify(text);
-    for (let n = 2; used.has(id); n++) id = `${slugify(text)}-${n}`;
+    let id = slugifyHeading(text);
+    for (let n = 2; used.has(id); n++) id = `${slugifyHeading(text)}-${n}`;
     used.add(id);
     headings.push({ id, text });
     return `<h2${attrs ?? ""} id="${id}">${inner}</h2>`;

@@ -67,7 +67,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           crossOrigin="anonymous"
         />
       </head>
-      <body className="min-h-full flex flex-col bg-paper-50 text-ink-950">
+      <body className="flex min-h-full flex-col overflow-x-clip bg-paper-50 text-ink-950">
+        {/* First focusable element: lets keyboard and screen-reader users jump past the navigation. */}
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:inline-flex focus:min-h-11 focus:items-center focus:rounded-md focus:bg-ink-950 focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-paper-50"
+        >
+          Skip to main content
+        </a>
         <PostHogProvider>
           {children}
           <ServiceWorkerRegister />

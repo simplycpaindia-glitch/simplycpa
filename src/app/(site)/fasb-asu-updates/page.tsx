@@ -143,7 +143,7 @@ function CalendarView() {
       {calendar.map((y) => (
         <section key={y.year} className="mt-8">
           <h3 className="font-display text-xl font-medium text-ink-950">{y.year}</h3>
-          <div className="mt-2 overflow-x-auto">
+          <div tabIndex={0} role="region" aria-label={`FASB ASU updates first effective in ${y.year}`} className="mt-2 relative overflow-x-auto">
             <table className="w-full text-left text-sm">
               <caption className="sr-only">Updates first effective in {y.year}</caption>
               <thead className="border-b border-ink-950/15 text-xs uppercase tracking-wide text-ink-400">
@@ -213,7 +213,7 @@ function ProposalsView() {
         Exposure drafts FASB published in 2026. A proposal is not GAAP and is not tested; it shows where the rules are heading. Comment
         dates are shown where FASB&apos;s release gives them.
       </p>
-      <div className="mt-4 overflow-x-auto">
+      <div tabIndex={0} role="region" aria-label="FASB proposals published in 2026" className="mt-4 relative overflow-x-auto">
         <table className="w-full text-left text-sm">
           <caption className="sr-only">FASB proposals published in 2026</caption>
           <thead className="border-b border-ink-950/15 text-xs uppercase tracking-wide text-ink-400">

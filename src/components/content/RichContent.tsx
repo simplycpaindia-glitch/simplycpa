@@ -1,3 +1,4 @@
+import { wrapScrollableTables } from "@/lib/content/tables";
 import { cn } from "@/lib/utils";
 
 /**
@@ -15,7 +16,7 @@ export function RichContent({
   return (
     <div
       className={cn("prose-cpa", className)}
-      dangerouslySetInnerHTML={{ __html: html }}
+      dangerouslySetInnerHTML={{ __html: wrapScrollableTables(html) }}
     />
   );
 }

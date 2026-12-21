@@ -8,6 +8,8 @@ import { formatDate, formatIsoDate } from "@/lib/utils";
 import { USD_INR, formatInr, formatUsd, toInr } from "@/lib/india";
 import { RichContent } from "@/components/content/RichContent";
 import { absoluteTitle, faqJsonLd, omitSection, seoPage } from "@/lib/seo-package";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
+import { TableScroll } from "@/components/ui/TableScroll";
 
 const PATH = "/us-cpa-fees-in-inr";
 const seo = seoPage(PATH)!;
@@ -62,11 +64,13 @@ export default async function FeesInInrPage() {
       <JsonLd data={jsonLd} />
       <div className="border-b border-ink-950/10 bg-paper-100 py-12">
         <Container className="max-w-4xl">
-          <div className="mb-4 flex flex-wrap items-center gap-2 text-xs text-ink-400">
-            <Link href="/indian-candidates" className="hover:text-ink-950">CPA for Indians</Link>
-            <span>/</span>
-            <span className="text-ink-950">Fees in INR</span>
-          </div>
+          <Breadcrumbs
+            items={[
+              { name: "Home", href: "/" },
+              { name: "CPA for Indians", href: "/indian-candidates" },
+              { name: "Fees in INR" },
+            ]}
+          />
           <h1 className="font-display text-4xl font-medium text-balance text-ink-950">{seo.h1}</h1>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-400">
             Every fee an Indian candidate pays to sit the US CPA Exam, in dollars and rupees, with the source and the date we last
@@ -90,7 +94,7 @@ export default async function FeesInInrPage() {
 
         <section aria-labelledby="fees" className="mt-10">
           <h2 id="fees" className="font-display text-2xl font-medium text-ink-950">Every fee, in dollars and rupees</h2>
-          <div className="mt-4 overflow-x-auto rounded-lg border border-ink-950/10">
+          <TableScroll label="Every CPA fee in dollars and rupees" className="mt-4 rounded-lg border border-ink-950/10">
             <table className="w-full min-w-[36rem] text-sm">
               <thead className="bg-paper-100 text-left text-xs uppercase tracking-wide text-ink-400">
                 <tr>
@@ -122,7 +126,7 @@ export default async function FeesInInrPage() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </TableScroll>
         </section>
 
         <section aria-labelledby="totals" className="mt-10">
@@ -131,7 +135,7 @@ export default async function FeesInInrPage() {
             One-time costs (evaluation and application) plus, for every section attempt, the registration, exam and India testing
             fees: {formatUsd(perAttempt)} ({formatInr(toInr(perAttempt))}) per attempt.
           </p>
-          <div className="mt-4 overflow-x-auto rounded-lg border border-ink-950/10">
+          <TableScroll label="Total CPA exam cost scenarios" className="mt-4 rounded-lg border border-ink-950/10">
             <table className="w-full min-w-[28rem] text-sm">
               <thead className="bg-paper-100 text-left text-xs uppercase tracking-wide text-ink-400">
                 <tr>
@@ -152,7 +156,7 @@ export default async function FeesInInrPage() {
                 ))}
               </tbody>
             </table>
-          </div>
+          </TableScroll>
           <p className="mt-3 text-sm text-ink-400">
             Plan your own mix of attempts with the <Link href="/fees" className="underline underline-offset-2">interactive fee calculator</Link>.
             Per-section retake, NTS and score-review fees are listed in{" "}

@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { GlossaryIndex } from "@/components/glossary/GlossaryIndex";
 import { glossary, initial } from "@/lib/glossary";
 import { SITE_URL } from "@/lib/site";
+import { Breadcrumbs, breadcrumbJsonLd } from "@/components/seo/Breadcrumbs";
 
 export const metadata: Metadata = {
   title: "CPA Exam Glossary — Key Terms Explained Simply",
@@ -26,8 +27,10 @@ export default function GlossaryPage() {
   return (
     <>
       <JsonLd data={jsonLd} />
+      <JsonLd data={breadcrumbJsonLd([{ name: "Home", href: "/" }, { name: "Glossary", href: "/glossary" }])} />
       <div className="border-b border-ink-950/10 bg-paper-100 py-12">
         <Container>
+          <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Glossary" }]} />
           <h1 className="font-display text-4xl font-medium text-ink-950">CPA Exam glossary</h1>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-400">
             Plain-English definitions of the terms the US CPA Exam tests. Each page gives the definition first, then the key

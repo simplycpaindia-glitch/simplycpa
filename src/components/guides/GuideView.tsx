@@ -5,6 +5,11 @@ import { SITE_URL } from "@/lib/site";
 import { formatIsoDate } from "@/lib/utils";
 import type { Guide, GuideBlock } from "@/lib/guides/types";
 import { RichContent } from "@/components/content/RichContent";
+import { OnThisPage } from "@/components/content/OnThisPage";
+import { TableScroll } from "@/components/ui/TableScroll";
+import { withHeadingIds, slugifyHeading, type Heading } from "@/lib/content/headings";
+import { formatReadingTime, readingMinutesFromHtml } from "@/lib/reading";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 
 /** Renders inline [label](/href) links in guide text, so data files can link to our pages. */
 function Rich({ text }: { text: string }) {
@@ -34,7 +39,11 @@ const plain = (text: string) => text.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
 function Block({ block }: { block: GuideBlock }) {
   switch (block.type) {
     case "h2":
-      return <h2 className="mt-12 font-display text-2xl font-medium text-ink-950">{block.text}</h2>;
+      return (
+        <h2 id={slugifyHeading(block.text)} className="mt-12 scroll-mt-24 font-display text-2xl font-medium text-ink-950">
+          {block.text}
+        </h2>
+      );
     case "p":
       return (
         <p className="mt-4 leading-relaxed text-ink-800">
@@ -69,7 +78,7 @@ function Block({ block }: { block: GuideBlock }) {
       );
     case "table":
       return (
-        <div className="mt-5 overflow-x-auto rounded-xl border border-ink-950/10">
+        <TableScroll label={block.caption ?? "Comparison table"} className="mt-5 rounded-xl border border-ink-950/10">
           <table className="w-full text-left text-sm">
             {block.caption && <caption className="px-4 pt-3 text-left text-xs text-ink-400">{block.caption}</caption>}
             <thead className="bg-paper-100 text-ink-950">
@@ -93,7 +102,7 @@ function Block({ block }: { block: GuideBlock }) {
               ))}
             </tbody>
           </table>
-        </div>
+        </TableScroll>
       );
     case "callout":
       return (
@@ -139,30 +148,28 @@ export function GuideView({ guide, path, crumbs }: { guide: Guide; path: string;
     },
   ];
 
+  const article = guide.articleHtml ? withHeadingIds(guide.articleHtml) : null;
+  const headings: Heading[] = article
+    ? article.headings
+    : guide.body.filter((b): b is Extract<GuideBlock, { type: "h2" }> => b.type === "h2").map((b) => ({ id: slugifyHeading(b.text), text: b.text }));
+  const readingMinutes = readingMinutesFromHtml(
+    article?.html ?? [guide.intro, ...guide.body.map((b) => ("text" in b ? b.text : ""),)].join(" "),
+  );
+
   return (
     <Container className="py-16">
       <JsonLd data={jsonLd} />
-      <nav aria-label="Breadcrumb" className="mb-6 text-sm text-ink-400">
-        {trail.map((c, i) => (
-          <span key={c.href}>
-            {i > 0 && <span className="mx-2">/</span>}
-            {i < trail.length - 1 ? (
-              <Link href={c.href} className="hover:text-ink-800">
-                {c.name}
-              </Link>
-            ) : (
-              <span className="text-ink-800">{c.name}</span>
-            )}
-          </span>
-        ))}
-      </nav>
+      <Breadcrumbs className="mb-6 text-sm text-ink-400" items={trail.map((c, i) => (i < trail.length - 1 ? c : { name: c.name }))} />
 
       <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_18rem]">
         <article className="min-w-0 max-w-3xl">
           <SectionHeading as="h1" eyebrow={guide.eyebrow} title={guide.h1} description={guide.intro} />
           <p className="mt-4 text-sm text-ink-400">
-            Facts checked {formatIsoDate(guide.checked)} against the sources listed below · Free to read, no sign-up or phone number needed
+            Last reviewed {formatIsoDate(guide.checked)} · {formatReadingTime(readingMinutes)} · Facts checked against the sources listed below · Free to read, no sign-up or phone number needed
           </p>
+          <div className="mt-6">
+            <OnThisPage headings={headings} variant="inline" />
+          </div>
 
           {guide.keyPoints.length > 0 && (
             <div className="mt-8 rounded-xl border border-ink-950/10 bg-paper-100 p-5">
@@ -177,9 +184,9 @@ export function GuideView({ guide, path, crumbs }: { guide: Guide; path: string;
             </div>
           )}
 
-          {guide.articleHtml ? (
+          {article ? (
             <div className="mt-8">
-              <RichContent html={guide.articleHtml} />
+              <RichContent html={article.html} />
             </div>
           ) : (
             guide.body.map((block, i) => <Block key={i} block={block} />)
@@ -214,6 +221,9 @@ export function GuideView({ guide, path, crumbs }: { guide: Guide; path: string;
         </article>
 
         <aside className="lg:sticky lg:top-24 lg:self-start">
+          <div className="mb-4 hidden lg:block">
+            <OnThisPage headings={headings} variant="sidebar" />
+          </div>
           <div className="rounded-xl border border-gold-400/60 bg-gold-500/5 p-5">
             <p className="text-xs font-semibold uppercase tracking-wider text-gold-700">Free, with no sales calls</p>
             <p className="mt-2 text-sm leading-relaxed text-ink-800">
@@ -221,7 +231,7 @@ export function GuideView({ guide, path, crumbs }: { guide: Guide; path: string;
             </p>
           </div>
           <div className="mt-4 rounded-xl border border-ink-950/10 p-5">
-            <p className="font-semibold text-ink-950">Related</p>
+            <p className="font-semibold text-ink-950">Related Guides & Next Steps</p>
             <ul className="mt-3 flex flex-col gap-2 text-sm">
               {guide.related.map((r) => (
                 <li key={r.href}>

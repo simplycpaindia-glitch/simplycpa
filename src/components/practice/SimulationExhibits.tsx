@@ -21,7 +21,7 @@ export function SimulationExhibits({ exhibits }: { exhibits: Exhibit[] }) {
                 </p>
               ))}
               {ex.table && (
-                <div className={cn("overflow-x-auto", ex.text && "mt-3")}>
+                <div tabIndex={0} role="region" aria-label="Exhibit table" className={cn("relative overflow-x-auto", ex.text && "mt-3")}>
                   <table className="w-full text-sm">
                     <thead>
                       <tr className="border-b border-ink-950/15 text-left text-xs text-ink-400">

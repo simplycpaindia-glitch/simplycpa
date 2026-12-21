@@ -34,7 +34,25 @@ export function Tabs({
 
   return (
     <div>
-      <div role="tablist" className="flex gap-1 overflow-x-auto border-b border-ink-950/10">
+      <div
+        role="tablist"
+        className="flex gap-1 overflow-x-auto border-b border-ink-950/10"
+        onKeyDown={(e) => {
+          const ids = tabs.map((t) => t.id);
+          const i = ids.indexOf(active ?? ids[0]);
+          let next = i;
+          if (e.key === "ArrowRight") next = (i + 1) % ids.length;
+          else if (e.key === "ArrowLeft") next = (i - 1 + ids.length) % ids.length;
+          else if (e.key === "Home") next = 0;
+          else if (e.key === "End") next = ids.length - 1;
+          else return;
+          e.preventDefault();
+          const id = ids[next];
+          setActive(id);
+          window.history.replaceState(null, "", `#${id}`);
+          document.getElementById(id)?.focus();
+        }}
+      >
         {tabs.map((tab) => (
           <button
             key={tab.id}
@@ -43,13 +61,14 @@ export function Tabs({
             role="tab"
             aria-selected={active === tab.id}
             aria-controls={`${tab.id}-panel`}
+            tabIndex={active === tab.id ? 0 : -1}
             onClick={() => {
               setActive(tab.id);
               // Keep the URL in sync so a specific tab (e.g. #mcqs) can be shared or bookmarked.
               window.history.replaceState(null, "", `#${tab.id}`);
             }}
             className={cn(
-              "whitespace-nowrap border-b-2 px-4 py-3 text-sm font-medium transition-colors",
+              "min-h-11 whitespace-nowrap border-b-2 px-4 py-3 text-sm font-medium transition-colors",
               active === tab.id
                 ? "border-gold-500 text-ink-950"
                 : "border-transparent text-ink-400 hover:text-ink-800"

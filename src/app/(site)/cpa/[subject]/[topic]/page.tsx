@@ -26,6 +26,7 @@ import { termsForTopic } from "@/lib/glossary";
 import { topicExtras } from "@/lib/content/topic-extras";
 import { TopicBlocks } from "@/components/content/TopicBlocks";
 import { ListenButton } from "@/components/content/ListenButton";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 
 export async function generateStaticParams() {
   const topics = await prisma.topic.findMany({ select: { slug: true, subject: { select: { slug: true } } } });
@@ -286,13 +287,14 @@ export default async function TopicPage({
       <JsonLd data={jsonLd} />
       <div className="border-b border-ink-950/10 bg-paper-100 py-8">
         <Container>
-          <div className="flex flex-wrap items-center gap-2 text-xs text-ink-400 mb-4">
-            <Link href="/cpa" className="hover:text-ink-950">CPA</Link>
-            <span>/</span>
-            <Link href={`/cpa/${subject.slug}`} className="hover:text-ink-950">{subject.shortName}</Link>
-            <span>/</span>
-            <span className="text-ink-950">{topic.title}</span>
-          </div>
+          <Breadcrumbs
+            items={[
+              { name: "Home", href: "/" },
+              { name: "CPA", href: "/cpa" },
+              { name: subject.shortName, href: `/cpa/${subject.slug}` },
+              { name: topic.title },
+            ]}
+          />
           <h1 className="font-display text-3xl sm:text-4xl font-medium text-balance">{topic.title}</h1>
           <p className="mt-2 max-w-2xl text-ink-400">{topic.shortDescription}</p>
           <div className="mt-2">
@@ -302,7 +304,7 @@ export default async function TopicPage({
             <DifficultyBadge difficulty={topic.difficulty} />
             {topic.estimatedMinutes && (
               <span className="flex items-center gap-1 text-xs text-ink-400">
-                <Clock className="size-3.5" /> {formatMinutes(topic.estimatedMinutes)}
+                <Clock className="size-3.5" aria-hidden="true" /> {formatMinutes(topic.estimatedMinutes)}
               </span>
             )}
             {topic.blueprintArea && <Badge tone="neutral">{topic.blueprintArea}</Badge>}

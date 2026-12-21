@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { McqPractice } from "@/components/practice/McqPractice";
 import { getTerm, glossary, pickQuestions } from "@/lib/glossary";
 import { SITE_URL } from "@/lib/site";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 
 export function generateStaticParams() {
   return glossary.map((t) => ({ slug: t.slug }));
@@ -81,11 +82,13 @@ export default async function GlossaryTermPage({ params }: PageProps<"/glossary/
       <JsonLd data={jsonLd} />
       <div className="border-b border-ink-950/10 bg-paper-100 py-8">
         <Container className="max-w-3xl">
-          <div className="mb-4 flex flex-wrap items-center gap-2 text-xs text-ink-400">
-            <Link href="/glossary" className="hover:text-ink-950">Glossary</Link>
-            <span>/</span>
-            <span className="text-ink-950">{term.term}</span>
-          </div>
+          <Breadcrumbs
+            items={[
+              { name: "Home", href: "/" },
+              { name: "Glossary", href: "/glossary" },
+              { name: term.term },
+            ]}
+          />
           <h1 className="font-display text-3xl font-medium text-balance text-ink-950">What is {term.term}?</h1>
           <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-ink-400">
             <Badge tone="neutral">{sectionName}</Badge>

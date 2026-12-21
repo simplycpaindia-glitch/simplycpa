@@ -28,6 +28,7 @@ export function Accordion({
             >
               <span className="font-medium text-ink-950">{item.question}</span>
               <ChevronDown
+                aria-hidden="true"
                 className={cn(
                   "size-4 shrink-0 text-ink-400 transition-transform",
                   isOpen && "rotate-180"

@@ -26,9 +26,9 @@ export function QuickTabs() {
               href={t.href}
               className="flex h-full items-center gap-2 rounded-lg border border-ink-950/10 bg-paper-50 px-3 py-2.5 text-left text-sm font-medium text-ink-800 transition-colors hover:border-ink-950/30 hover:text-ink-950"
             >
-              <t.icon className="size-4 shrink-0 text-gold-700" aria-hidden />
+              <t.icon className="size-4 shrink-0 text-gold-700" aria-hidden="true" />
               <span className="flex-1">{t.label}</span>
-              {t.tag && <span className="rounded-full bg-gold-500/15 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-gold-700">{t.tag}</span>}
+              {t.tag && <span className="rounded-full bg-gold-500/15 px-1.5 py-0.5 text-xs font-semibold uppercase tracking-wide text-gold-700">{t.tag}</span>}
             </Link>
           </li>
         ))}

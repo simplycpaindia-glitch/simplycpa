@@ -135,7 +135,7 @@ export default async function StateBoardPage({ params }: { params: Promise<{ sta
           </Section>
 
           <Section title="Fees">
-            <div className="overflow-x-auto">
+            <div tabIndex={0} role="region" aria-label="Board fees" className="relative overflow-x-auto">
               <table className="w-full border-collapse text-left text-sm">
                 <tbody className="divide-y divide-ink-950/10">
                   <Row label="Education evaluation application fee" value={fee(b.fees.evaluationApplication, b.sourceName ? "Not stated" : "Paid to the board; not on NASBA's page")} />

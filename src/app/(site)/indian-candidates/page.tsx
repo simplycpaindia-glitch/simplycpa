@@ -192,7 +192,7 @@ export default async function IndianCandidatesPage() {
             </Link>
             .
           </p>
-          <div className="mt-4 overflow-x-auto rounded-lg border border-ink-950/10">
+          <div tabIndex={0} role="region" aria-label="Boards to look at first by candidate profile" className="mt-4 relative overflow-x-auto rounded-lg border border-ink-950/10">
             <table className="w-full min-w-[36rem] text-sm">
               <thead className="bg-paper-100 text-left text-xs uppercase tracking-wide text-ink-400">
                 <tr>
@@ -214,7 +214,7 @@ export default async function IndianCandidatesPage() {
           </div>
 
           <h3 className="mt-8 font-semibold text-ink-950">The boards side by side</h3>
-          <div className="mt-3 overflow-x-auto rounded-lg border border-ink-950/10">
+          <div tabIndex={0} role="region" aria-label="India-focused state boards compared" className="mt-3 relative overflow-x-auto rounded-lg border border-ink-950/10">
             <table className="w-full min-w-[60rem] text-sm">
               <thead className="bg-paper-100 text-left text-xs uppercase tracking-wide text-ink-400">
                 <tr>
@@ -260,7 +260,7 @@ export default async function IndianCandidatesPage() {
             The figures below are <strong>made up for illustration</strong>. Real results depend on your university, your papers and the
             evaluator. The point is the method: total hours, then the accounting and business mix, then any specific course a board wants.
           </p>
-          <div className="mt-4 overflow-x-auto rounded-lg border border-ink-950/10">
+          <div tabIndex={0} role="region" aria-label="Illustrative evaluated credit hours" className="mt-4 relative overflow-x-auto rounded-lg border border-ink-950/10">
             <table className="w-full min-w-[32rem] text-sm">
               <thead className="bg-paper-100 text-left text-xs uppercase tracking-wide text-ink-400">
                 <tr>

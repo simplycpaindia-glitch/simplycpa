@@ -100,9 +100,15 @@ body {
 
 /* Visible keyboard focus everywhere (mouse clicks don't show it). */
 :focus-visible {
-  outline: 2px solid var(--color-ink-950);
+  outline: 3px solid var(--color-ink-950);
   outline-offset: 2px;
   border-radius: 2px;
+}
+
+a[href="#main-content"]:focus,
+a[href="#main-content"]:focus-visible {
+  outline: 3px solid var(--color-gold-500);
+  outline-offset: 2px;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -160,12 +166,23 @@ body {
 .prose-cpa ol {
   list-style: decimal;
 }
+.prose-cpa .table-scroll {
+  position: relative;
+  margin-bottom: 1.5rem;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
 .prose-cpa table {
   width: 100%;
   border-collapse: collapse;
   margin-bottom: 1.5rem;
   font-size: 0.85em; /* ≈ 15px */
   font-variant-numeric: tabular-nums; /* figures line up in columns */
+}
+.prose-cpa .table-scroll table {
+  margin-bottom: 0;
 }
 .prose-cpa th,
 .prose-cpa td {
@@ -254,11 +271,6 @@ body {
 /* Wide tables (journal entries, comparisons) scroll sideways on phones instead of
    pushing the whole page wider than the screen. */
 @media (max-width: 640px) {
-  .prose-cpa table {
-    display: block;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-  }
   .prose-cpa th,
   .prose-cpa td {
     min-width: 7rem;
@@ -304,6 +316,7 @@ body {
   .break-inside-avoid,
   figure,
   .prose-cpa table,
+  .prose-cpa .table-scroll,
   .prose-cpa li {
     break-inside: avoid;
   }

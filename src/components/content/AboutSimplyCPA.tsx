@@ -9,7 +9,7 @@ export function Byline({ updated, published }: { updated?: string; published?: s
         SimplyCPA
       </Link>
       {published && <> · {published}</>}
-      {updated && <> · Updated {updated}</>}
+      {updated && <> · Last reviewed {updated}</>}
     </p>
   );
 }

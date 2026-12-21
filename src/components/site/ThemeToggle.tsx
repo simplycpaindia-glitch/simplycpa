@@ -48,11 +48,11 @@ export function ThemeToggle({ className, withLabel = false }: { className?: stri
       title={LABEL[choice]}
       className={cn(
         "flex items-center justify-center gap-2 rounded-md text-ink-800 hover:bg-ink-950/5 hover:text-ink-950",
-        withLabel ? "h-10 px-3 text-sm" : "size-10",
+        withLabel ? "h-11 px-3 text-sm" : "size-11",
         className,
       )}
     >
-      <Icon className="size-[18px]" aria-hidden />
+      <Icon className="size-[18px]" aria-hidden="true" />
       {withLabel && <span>{LABEL[choice]}</span>}
     </button>
   );

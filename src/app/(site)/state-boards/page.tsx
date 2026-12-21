@@ -8,6 +8,8 @@ import { SITE_URL } from "@/lib/site";
 import { formatIsoDate, todayIst } from "@/lib/utils";
 import { RichContent } from "@/components/content/RichContent";
 import { absoluteTitle, faqJsonLd, seoPage } from "@/lib/seo-package";
+import { TableScroll } from "@/components/ui/TableScroll";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 
 const seo = seoPage("/state-boards")!;
 
@@ -38,6 +40,7 @@ export default function StateBoardsPage() {
       <JsonLd data={jsonLd} />
       <div className="border-b border-ink-950/10 bg-paper-100 py-12">
         <Container>
+          <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "CPA requirements by state" }]} />
           <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-gold-700">State boards</p>
           <h1 className="font-display text-4xl font-medium text-ink-950 text-balance">{seo.h1}</h1>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-400">
@@ -64,7 +67,7 @@ export default function StateBoardsPage() {
           &quot;Set by the board&quot; marks boards whose requirements we haven&apos;t been able to read yet; open the row for the official links.
           Open a jurisdiction for its education rules, fees and evaluators.
         </p>
-        <div className="mt-5 overflow-x-auto rounded-lg border border-ink-950/10">
+        <TableScroll label="CPA requirements by jurisdiction" className="mt-5 rounded-lg border border-ink-950/10">
           <table className="w-full min-w-[52rem] border-collapse text-left text-sm">
             <thead>
               <tr className="border-b border-ink-950/15 bg-paper-100 text-xs uppercase tracking-wider text-ink-400">
@@ -104,7 +107,7 @@ export default function StateBoardsPage() {
               })}
             </tbody>
           </table>
-        </div>
+        </TableScroll>
         <p className="mt-2 text-xs text-ink-400">
           &quot;SSN to apply&quot; and &quot;Residency&quot; are for the exam application; license rules can differ. Scroll sideways on a phone to
           see every column.

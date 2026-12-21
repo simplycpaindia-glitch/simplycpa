@@ -59,6 +59,10 @@
   "hash": "5df32701c5107761",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:agency-law-actual-apparent-authority-cpa-reg": {
+  "hash": "23583281488b46fc",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:agi-taxable-income-tax-liability-explained": {
   "hash": "3bf0000f40a94bc3",
   "date": "2026-12-09T05:38:36.908Z"
@@ -74,6 +78,14 @@
  "blog:application-controls-vs-it-general-controls": {
   "hash": "61d768713216ce4a",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:asc-606-principal-vs-agent-variable-consideration": {
+  "hash": "9bb604ae951479fa",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
+ "blog:asc-842-finance-vs-operating-lease-journal-entries": {
+  "hash": "2691af675ca21bcc",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:asc-842-leases-explained": {
   "hash": "26bc9ca678a98278",
@@ -91,9 +103,17 @@
   "hash": "b8858640319e5c7e",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:audit-documentation-workpapers-45-day-60-day-rule": {
+  "hash": "f52fdde5b65b02ac",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:audit-evidence-sufficiency-appropriateness-reliability": {
   "hash": "2c4c2f06c90bc044",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:audit-risk-assessment-sas-145-au-c-315": {
+  "hash": "7002e1cca308061e",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:audit-risk-model-explained": {
   "hash": "34a38174c72be6bd",
@@ -239,6 +259,10 @@
   "hash": "0ad01327c34afa9d",
   "date": "2026-12-08T05:34:07.739Z"
  },
+ "blog:contract-law-common-law-vs-ucc-article-2-cpa-reg": {
+  "hash": "6567b48abef48696",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:contribution-margin-explained": {
   "hash": "d87bde15204d3841",
   "date": "2026-10-11T15:46:29.000Z"
@@ -343,6 +367,10 @@
   "hash": "65731a16d4e0f5a4",
   "date": "2026-12-21T10:55:40.155Z"
  },
+ "blog:cpa-study-plan-big-4-busy-season-india": {
+  "hash": "5cf5011e694b5046",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:cpa-three-licensure-pathways-explained": {
   "hash": "b87520a3191c4124",
   "date": "2026-12-04T14:11:01.449Z"
@@ -379,6 +407,10 @@
   "hash": "f4c6d8dde11a42da",
   "date": "2026-12-04T14:11:01.449Z"
  },
+ "blog:debt-equity-investments-asc-320-321-cpa-far": {
+  "hash": "a7028ff7bb7bd9e5",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:deferred-tax-assets-explained": {
   "hash": "4a49675c02805cb6",
   "date": "2026-12-09T05:38:36.908Z"
@@ -390,6 +422,14 @@
  "blog:derivatives-hedge-accounting-us-gaap": {
   "hash": "59f4518b716b49ab",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:diluted-eps-treasury-stock-if-converted-method": {
+  "hash": "37c636623370011f",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
+ "blog:discontinued-operations-held-for-sale-asc-205-20": {
+  "hash": "3613e78f11ae0ddc",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:do-you-need-a-cpa-to-be-an-accountant": {
   "hash": "eef35f2b918f8923",
@@ -407,6 +447,10 @@
   "hash": "dab26c3f899a58ba",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:encryption-pki-access-controls-rbac-mfa-cpa-isc": {
+  "hash": "7749aeda5439a318",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:enrolled-agent-exam-guide": {
   "hash": "946e70444d307d3b",
   "date": "2026-12-04T14:11:01.449Z"
@@ -418,6 +462,10 @@
  "blog:environmental-credits-asu-2026-02": {
   "hash": "a3299cd24802fc78",
   "date": "2026-12-08T05:34:07.739Z"
+ },
+ "blog:equity-method-accounting-asc-323-cpa-far": {
+  "hash": "e31ffcbd440a2a97",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:estate-and-gift-tax-2026-2027": {
   "hash": "537190e99b1dafcf",
@@ -475,6 +523,10 @@
   "hash": "a455464bc5ce7f43",
   "date": "2026-12-21T10:55:40.155Z"
  },
+ "blog:form-1041-simple-vs-complex-trusts-dni-cpa-tcp": {
+  "hash": "d1a9367b22a00367",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:form-1099-vs-w-2": {
   "hash": "f174f2db4514a68b",
   "date": "2026-12-04T14:11:01.449Z"
@@ -518,6 +570,10 @@
  "blog:governmental-fund-accounting-gasb-core-concepts": {
   "hash": "843d985aaa6f9268",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:group-audits-component-auditors-au-c-600": {
+  "hash": "c45d46091d98ded9",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:how-financial-statements-connect": {
   "hash": "bcc8e64340b57eb9",
@@ -587,6 +643,10 @@
   "hash": "1aeaeb015061ee91",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:how-to-use-aicpa-cpa-exam-sample-test": {
+  "hash": "6c4d7d1464fab940",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:incident-response-phases-cpa-isc": {
   "hash": "0dae7dc6b79ff23a",
   "date": "2026-12-09T05:38:36.908Z"
@@ -606,6 +666,10 @@
  "blog:inventory-journal-entries-perpetual-periodic": {
   "hash": "020c7bbea371c88e",
   "date": "2026-12-04T14:11:01.449Z"
+ },
+ "blog:irs-penalties-statute-of-limitations-cpa-reg": {
+  "hash": "8f009c70b26a77be",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:is-accounting-a-good-career-ai": {
   "hash": "af2f23cf26da167e",
@@ -655,6 +719,10 @@
   "hash": "332722c63dda4c80",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:long-lived-asset-impairment-asc-360-us-gaap": {
+  "hash": "e612d756ed629a22",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:loss-contingencies-probable-reasonably-possible-remote": {
   "hash": "f9724749fe5d168f",
   "date": "2026-12-09T05:38:36.908Z"
@@ -662,6 +730,10 @@
  "blog:lower-of-cost-and-net-realizable-value": {
   "hash": "c1e83baac1d30cca",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:macrs-section-179-bonus-depreciation-cpa-reg": {
+  "hash": "24adfb15cfefaea0",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:manage-exam-anxiety-time-pressure-cpa": {
   "hash": "2d129c17a1657334",
@@ -707,9 +779,17 @@
   "hash": "b79834472b950f8b",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:nist-csf-cobit-iso-27001-frameworks-cpa-isc": {
+  "hash": "8ce666dfb9216f9b",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:non-refundable-cpa-exam-fees-list": {
   "hash": "850548aaadd99073",
   "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:nonmonetary-exchanges-commercial-substance-asc-845": {
+  "hash": "8fa770fa446bd622",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:not-for-profit-accounting-basics": {
   "hash": "dbf8ec0db66a10a5",
@@ -726,6 +806,10 @@
  "blog:one-big-beautiful-bill-tax-changes-explained": {
   "hash": "9fdfb76d48cae61d",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:operating-vs-financial-leverage-break-even-bar": {
+  "hash": "8fc0f8760a1e3e3a",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:parol-evidence-rule": {
   "hash": "4fb6562acb3de267",
@@ -755,6 +839,10 @@
   "hash": "90c31b16c07e48f4",
   "date": "2026-11-29T11:28:59.966Z"
  },
+ "blog:pcaob-vs-aicpa-auditing-standards-differences": {
+  "hash": "10dcb54874e305eb",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:pension-accounting-us-gaap-defined-benefit": {
   "hash": "5e9097b4611aca78",
   "date": "2026-12-09T05:38:36.908Z"
@@ -771,17 +859,33 @@
   "hash": "5030f12eade1e3b7",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:prometric-india-cpa-test-centres-practical-guide": {
+  "hash": "293c064cf491ec73",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:public-vs-private-accounting": {
   "hash": "4d328fc93c1a8a29",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:qbi-deduction-section-199a-cpa-reg-tcp": {
+  "hash": "abc8f54ff724fbaf",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:reg-exam-complete-guide": {
   "hash": "37b1186e7d513fd1",
   "date": "2026-11-17T04:14:13.000Z"
  },
+ "blog:related-party-transactions-illegal-acts-auditing": {
+  "hash": "47fd00ef94a7ea37",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:retirement-accounts-tax-planning-cpa-tcp": {
   "hash": "5ceee09a3ab916eb",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:revenue-inventory-cycle-audit-procedures": {
+  "hash": "14e4297944a3d88f",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:revenue-recognition-five-step-model": {
   "hash": "8107ebc8e5626035",
@@ -790,6 +894,14 @@
  "blog:s-corporation-taxation-shareholder-basis-loss-limits": {
   "hash": "3ec08bb57d601b33",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:section-1231-1245-1250-recapture-rules-cpa": {
+  "hash": "1b19c02c8fb958d1",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
+ "blog:section-351-transfers-corporate-reorganizations-tcp": {
+  "hash": "87dc9d97d4ebf408",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:secured-transactions-ucc-article-9": {
   "hash": "9ec4d14b32b99a0a",
@@ -802,6 +914,10 @@
  "blog:segregation-of-duties-explained": {
   "hash": "6d6825e03f55dd01",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:significant-deficiency-vs-material-weakness-audit": {
+  "hash": "6666c983e0dbec26",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:single-audit-yellow-book-explained": {
   "hash": "5120af9e95a49b9d",
@@ -822,6 +938,10 @@
  "blog:special-purpose-frameworks-cash-tax-basis": {
   "hash": "2c0a7a1ba21e63ea",
   "date": "2026-12-08T05:34:07.739Z"
+ },
+ "blog:sql-database-normalization-1nf-2nf-3nf-cpa-isc": {
+  "hash": "ce85c21abe587d7c",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:ssn-requirement-cpa-indian-candidates": {
   "hash": "9f9b6183cfe9958c",
@@ -911,13 +1031,25 @@
   "hash": "737a437b394c5761",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:top-gccs-hiring-us-cpas-in-india": {
+  "hash": "6b99e94585e8169d",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:track-cpa-exam-progress-study-dashboard": {
   "hash": "782948c3eed7422f",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:treasury-stock-cost-vs-par-value-method": {
+  "hash": "6aab94593f04d25d",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:trial-balance-explained": {
   "hash": "298dd26884ca7ed9",
   "date": "2026-12-04T14:11:01.449Z"
+ },
+ "blog:troubled-debt-restructuring-extinguishment-asc-470": {
+  "hash": "5e738e31c442f369",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:types-of-audit-opinions": {
   "hash": "c9945a09afe4bf83",
@@ -927,6 +1059,10 @@
   "hash": "0aadfa0d4b8f47a4",
   "date": "2026-12-21T10:55:40.155Z"
  },
+ "blog:us-audit-vs-us-tax-career-path-india": {
+  "hash": "49ce8d2eb7efdc29",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:us-cpa-120-credits-vs-150-credits": {
   "hash": "a8db59a0d86fe809",
   "date": "2026-12-09T05:38:36.908Z"
@@ -934,6 +1070,14 @@
  "blog:us-cpa-2027-study-plan-working-professionals-india": {
   "hash": "85b7fc21c39f0077",
   "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:us-cpa-after-ca-intermediate-ipcc-india": {
+  "hash": "09abb1c6e41bfa1e",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
+ "blog:us-cpa-after-mba-finance-india-eligibility": {
+  "hash": "509729f1ba622c19",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:us-cpa-career-opportunities-big-four-india": {
   "hash": "3f5c93a4e7abc0ee",
@@ -1003,6 +1147,10 @@
   "hash": "5a2a7baa57f61324",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:us-cpa-interview-questions-big-4-india": {
+  "hash": "16d10022ae1ce7a3",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:us-cpa-jobs-in-india-roles": {
   "hash": "2bb14902376b3eda",
   "date": "2026-12-09T05:38:36.908Z"
@@ -1039,6 +1187,10 @@
   "hash": "aed06e587c491676",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:using-specialists-internal-auditors-au-c-610-620": {
+  "hash": "5dc3e2da597db693",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
  "blog:variable-interest-entities-vie-explained": {
   "hash": "ffd7d2a7808f5fe8",
   "date": "2026-12-08T05:34:07.739Z"
@@ -1046,6 +1198,14 @@
  "blog:vouching-vs-tracing": {
   "hash": "3790137380f1b687",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:wacc-capm-cost-of-capital-cpa-bar": {
+  "hash": "89ac55450a8ac001",
+  "date": "2026-12-21T11:48:39.832Z"
+ },
+ "blog:wash-sales-related-party-losses-section-267-reg": {
+  "hash": "ea8de23805c51bc2",
+  "date": "2026-12-21T11:48:39.832Z"
  },
  "blog:watches-banned-cpa-exam-room": {
   "hash": "3b9ca41a8f3249ef",

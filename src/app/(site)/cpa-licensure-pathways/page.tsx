@@ -134,7 +134,7 @@ export default function PathwaysPage() {
 
       <section className="mt-10 max-w-3xl">
         <h2 className="font-display text-2xl font-medium text-ink-950">Every jurisdiction</h2>
-        <div className="mt-4 overflow-x-auto">
+        <div tabIndex={0} role="region" aria-label="Licensure pathway status by jurisdiction" className="relative mt-4 overflow-x-auto">
           <table className="w-full text-left text-sm">
             <caption className="sr-only">New CPA licensure pathway status and international testing, by jurisdiction</caption>
             <thead className="border-b border-ink-950/15 text-xs uppercase tracking-wide text-ink-400">

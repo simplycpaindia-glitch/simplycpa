@@ -30,14 +30,14 @@ export function GlossaryIndex({ entries }: { entries: Entry[] }) {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Search terms, e.g. goodwill or CECL"
-          className="w-full rounded-md border border-ink-950/20 bg-paper-50 px-3 py-2 text-sm sm:max-w-xs"
+          className="min-h-11 w-full rounded-md border border-ink-950/20 bg-paper-50 px-3 py-2 text-sm sm:max-w-xs"
         />
         <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter by exam section">
           <button
             type="button"
             onClick={() => setSection(null)}
             aria-pressed={section === null}
-            className={cn("rounded-full border px-3 py-1 text-xs font-medium", section === null ? "border-ink-950 bg-ink-950 text-paper-50" : "border-ink-950/20 text-ink-800")}
+            className={cn("inline-flex min-h-11 items-center rounded-full border px-3 py-2 text-xs font-medium", section === null ? "border-ink-950 bg-ink-950 text-paper-50" : "border-ink-950/20 text-ink-800")}
           >
             All
           </button>
@@ -47,7 +47,7 @@ export function GlossaryIndex({ entries }: { entries: Entry[] }) {
               type="button"
               onClick={() => setSection(section === s ? null : s)}
               aria-pressed={section === s}
-              className={cn("rounded-full border px-3 py-1 text-xs font-medium uppercase", section === s ? "border-ink-950 bg-ink-950 text-paper-50" : "border-ink-950/20 text-ink-800")}
+              className={cn("inline-flex min-h-11 items-center rounded-full border px-3 py-2 text-xs font-medium uppercase", section === s ? "border-ink-950 bg-ink-950 text-paper-50" : "border-ink-950/20 text-ink-800")}
             >
               {s}
             </button>
@@ -57,7 +57,7 @@ export function GlossaryIndex({ entries }: { entries: Entry[] }) {
 
       <nav aria-label="Jump to letter" className="mt-5 flex flex-wrap gap-1 text-sm">
         {letters.map((l) => (
-          <a key={l} href={`#letter-${l}`} className="rounded px-2 py-1 font-medium text-ink-800 hover:bg-ink-950/5">
+          <a key={l} href={`#letter-${l}`} className="inline-flex min-h-11 min-w-11 items-center justify-center rounded px-2 py-1 font-medium text-ink-800 hover:bg-ink-950/5">
             {l}
           </a>
         ))}
