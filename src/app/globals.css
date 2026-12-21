@@ -36,7 +36,7 @@
   --footer-bg: #0a1220;
   --footer-fg: #f6f3ec;
   --footer-muted: #d5d0c4;
-  --header-bg: color-mix(in srgb, var(--color-paper-50) 78%, transparent);
+  --header-bg: color-mix(in srgb, var(--color-paper-50) 96%, transparent);
   --hairline: color-mix(in srgb, var(--color-ink-950) 10%, transparent);
   --shadow-card: 0 1px 1px rgba(10, 18, 32, 0.04), 0 8px 24px rgba(10, 18, 32, 0.04);
   --shadow-lift: 0 10px 30px rgba(10, 18, 32, 0.08);
@@ -78,7 +78,7 @@
   --footer-bg: #0b0e16;
   --footer-fg: #ece8de;
   --footer-muted: #c5c0b4;
-  --header-bg: color-mix(in srgb, var(--color-paper-50) 82%, transparent);
+  --header-bg: color-mix(in srgb, var(--color-paper-50) 96%, transparent);
   --hairline: color-mix(in srgb, var(--color-ink-950) 12%, transparent);
   --shadow-card: 0 1px 1px rgba(0, 0, 0, 0.24), 0 10px 28px rgba(0, 0, 0, 0.22);
   --shadow-lift: 0 14px 36px rgba(0, 0, 0, 0.32);
@@ -159,6 +159,7 @@ body {
 }
 
 .site-header {
+  background-color: var(--color-paper-50);
   background: var(--header-bg);
   border-bottom: 1px solid var(--hairline);
   backdrop-filter: blur(18px) saturate(1.2);

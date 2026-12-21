@@ -82,7 +82,7 @@ export async function Hero() {
             {proof.map((p) => (
               <div key={p.label} className="rounded-xl border border-ink-950/10 bg-paper-50/80 px-3 py-3">
                 <dt className="text-xs text-ink-400">{p.label}</dt>
-                <dd className="mt-1 font-display text-lg font-medium tabular-nums text-ink-950">{p.value}</dd>
+                <dd className="mt-1 font-display text-base font-medium tabular-nums text-ink-950 sm:text-lg">{p.value}</dd>
               </div>
             ))}
           </dl>

@@ -112,7 +112,11 @@ function NavGroup({
   const rootRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const groupActive =
-    (label === "Study" && (pathname.startsWith("/cpa") || pathname.startsWith("/quick-sheets") || pathname.startsWith("/glossary"))) ||
+    (label === "Study" &&
+      (pathname === "/cpa" ||
+        pathname.startsWith("/cpa/") ||
+        pathname.startsWith("/quick-sheets") ||
+        (pathname.startsWith("/glossary") && !pathname.startsWith("/glossary/flashcards")))) ||
     (label === "Practice" &&
       ["/free-cpa-simulators", "/cpa-practice-questions", "/question-of-the-day", "/mock-exam", "/mini-mock", "/glossary/flashcards"].some(
         (p) => pathname === p || pathname.startsWith(`${p}/`),
