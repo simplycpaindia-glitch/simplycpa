@@ -6,6 +6,7 @@ import { join } from "node:path";
 const DRAFTS = "/tmp/seo-pkg/drafts";
 const HIGH_CTR = "drafts/high-ctr";
 const MEGA_PACK = "drafts/mega-pack";
+const TRENDING_2027 = "drafts/trending-2027";
 const OUT = "src/lib/seo-package/content.ts";
 
 const ISE_STEMS = `organ recogn derecogn real capital amort categor summar util minim maxim priorit standard special final
@@ -502,6 +503,46 @@ const NEW_CATEGORY = {
   "prometric-india-cpa-test-centres-practical-guide": "Indian Students",
   "cpa-study-plan-big-4-busy-season-india": "Study Strategy",
   "how-to-use-aicpa-cpa-exam-sample-test": "Study Strategy",
+  "cpa-exam-july-2027-blackout-new-platform": "Exam Updates",
+  "cpa-exam-losing-continuous-score-releases-2027": "Exam Updates",
+  "2027-cpa-exam-blueprint-changes-every-section": "Exam Updates",
+  "h1-vs-h2-2027-cpa-exam-booking-trap": "Exam Updates",
+  "cpa-discipline-windows-2027-miss-one-wait-months": "Exam Updates",
+  "aud-2027-blueprint-data-reliability-sampling-traps": "Auditing",
+  "bar-2027-blueprint-gasb-opeb-trust-vs-non-trust": "Concepts Explained",
+  "cpa-exam-blackout-dates-2027-2028-calendar": "Exam Updates",
+  "obbba-tax-changes-cpa-reg-tcp-2027-guide": "Tax",
+  "salt-cap-40000-trap-cpa-reg-2027": "Tax",
+  "100-percent-bonus-depreciation-section-179-obbba-2027": "Tax",
+  "tips-overtime-car-loan-senior-deductions-cpa-reg-2027": "Tax",
+  "reg-2027-digital-assets-crypto-gross-income-rules": "Tax",
+  "estate-gift-tax-15-million-exclusion-cpa-tcp-2027": "Tax",
+  "permanent-qbi-section-199a-400-minimum-cpa-2027": "Tax",
+  "agi-vs-taxable-income-above-below-line-cpa-reg-2027": "Tax",
+  "120-credit-cpa-pathway-2027-states-list-india": "Indian Students",
+  "indian-3-year-bcom-120-credit-cpa-pathway-myth": "Indian Students",
+  "120-hour-cpa-mobility-trap-what-states-dont-tell-you": "Indian Students",
+  "passed-all-4-cpa-exams-still-not-a-cpa-india": "Indian Students",
+  "cpa-experience-verification-from-india-no-us-cpa-boss": "Indian Students",
+  "30-month-vs-36-month-cpa-credit-window-2027-traps": "Indian Students",
+  "california-colorado-120-credit-cpa-january-2027": "Indian Students",
+  "cpa-license-renewal-cpe-costs-india-2027": "Indian Students",
+  "why-56-percent-fail-cpa-bar-while-80-percent-pass-tcp": "Exam Updates",
+  "cpa-isc-70-percent-pass-rate-secret-2027": "Exam Updates",
+  "why-cpa-far-stays-under-45-percent-2027": "Exam Updates",
+  "cpa-aud-broke-50-percent-2026-how-to-pass-2027": "Exam Updates",
+  "cpa-pass-percentage-in-india-myth-vs-official-data": "Exam Updates",
+  "can-you-switch-cpa-discipline-after-failing-bar": "Study Strategy",
+  "cpa-score-75-is-not-75-percent-scaled-scoring-explained": "CPA Basics",
+  "using-old-cpa-books-2027-costly-mistake": "Study Strategy",
+  "true-cost-us-cpa-india-2027-hidden-fees-retakes": "Indian Students",
+  "will-ai-replace-us-cpas-in-india-gccs-2027": "Career",
+  "us-cpa-vs-acca-vs-us-cma-india-2027-comparison": "CPA vs Other Qualifications",
+  "prometric-india-2027-booking-trap-bengaluru-mumbai-delhi": "Indian Students",
+  "why-indian-cas-still-fail-cpa-far-and-aud": "Study Strategy",
+  "free-vs-paid-cpa-review-courses-india-2027": "Study Strategy",
+  "realistic-us-cpa-timeline-working-professionals-india-2027": "Study Strategy",
+  "us-cpa-audit-vs-tax-vs-advisory-india-gcc-2027": "Career",
 };
 
 function convertDraft(file, raw, misses) {
@@ -630,6 +671,20 @@ if (existsSync(HIGH_CTR)) {
 if (existsSync(MEGA_PACK)) {
   for (const file of readdirSync(MEGA_PACK).filter((f) => /^\d{2}-/.test(f) && f.endsWith(".md")).sort()) {
     const page = convertDraft(file, readFileSync(join(MEGA_PACK, file), "utf8"), misses);
+    if (!page.category) misses.push(`${file}: new blog post has no category`);
+    if (seen.has(page.slug)) {
+      const i = pages.findIndex((p) => p.slug === page.slug);
+      pages[i] = page;
+    } else {
+      pages.push(page);
+      seen.add(page.slug);
+    }
+  }
+}
+
+if (existsSync(TRENDING_2027)) {
+  for (const file of readdirSync(TRENDING_2027).filter((f) => /^\d{2}-/.test(f) && f.endsWith(".md")).sort()) {
+    const page = convertDraft(file, readFileSync(join(TRENDING_2027, file), "utf8"), misses);
     if (!page.category) misses.push(`${file}: new blog post has no category`);
     if (seen.has(page.slug)) {
       const i = pages.findIndex((p) => p.slug === page.slug);

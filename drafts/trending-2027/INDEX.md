@@ -1,0 +1,50 @@
+# Trending 2027 High-CTR Pack — 40 Publish-Ready Drafts
+
+- **Created:** 2026-12-21
+- **Target site:** https://www.simplycpa.in
+- **Canonical USD/INR rate used:** ₹92.5699/USD (FBIL reference rate as of 30 Nov 2026)
+- **Editorial standard:** High-CTR curiosity/trap/comparison hooks, 100% factually verified against primary AICPA, NASBA, Prometric, IRS/OBBBA, and state board sources. Zero `[VERIFY]` flags, zero duplicate slugs.
+- **Status:** Drafts only (not deployed; ready to bundle into a single deploy when authorized).
+
+| # | Category | Title | Slug | Primary Keyword |
+|---|---|---|---|---|
+| 01 | 2027 Exam Changes | [July 2027 CPA Exam Blackout: What Stops on July 1](./01-cpa-exam-july-2027-blackout-new-platform.md) | /blog/cpa-exam-july-2027-blackout-new-platform | cpa exam july 2027 blackout |
+| 02 | 2027 Exam Changes | [Why CPA Core Score Releases Slow Down in July 2027](./02-cpa-exam-losing-continuous-score-releases-2027.md) | /blog/cpa-exam-losing-continuous-score-releases-2027 | cpa score release dates 2027 |
+| 03 | 2027 Exam Changes | [2027 CPA Blueprint Changes: What Changed (and Didn't)](./03-2027-cpa-exam-blueprint-changes-every-section.md) | /blog/2027-cpa-exam-blueprint-changes-every-section | 2027 cpa exam blueprint changes |
+| 04 | 2027 Exam Changes | [Sit Before June 30, 2027? The H1 vs H2 Booking Trap](./04-h1-vs-h2-2027-cpa-exam-booking-trap.md) | /blog/h1-vs-h2-2027-cpa-exam-booking-trap | best time to take cpa exam 2027 |
+| 05 | 2027 Exam Changes | [Miss One 2027 CPA Discipline Window, Lose 3 Months](./05-cpa-discipline-windows-2027-miss-one-wait-months.md) | /blog/cpa-discipline-windows-2027-miss-one-wait-months | cpa discipline testing windows 2027 |
+| 06 | 2027 Exam Changes | [AUD 2027 Blueprint: 4 Area III Evidence Traps to Fix](./06-aud-2027-blueprint-data-reliability-sampling-traps.md) | /blog/aud-2027-blueprint-data-reliability-sampling-traps | cpa aud blueprint changes 2027 |
+| 07 | 2027 Exam Changes | [BAR 2027 Update: GASB OPEB Trust vs Non-Trust Trap](./07-bar-2027-blueprint-gasb-opeb-trust-vs-non-trust.md) | /blog/bar-2027-blueprint-gasb-opeb-trust-vs-non-trust | cpa bar 2027 blueprint gasb opeb |
+| 08 | 2027 Exam Changes | [Every CPA Exam Blackout Window in 2027 and 2028](./08-cpa-exam-blackout-dates-2027-2028-calendar.md) | /blog/cpa-exam-blackout-dates-2027-2028-calendar | cpa exam blackout dates 2027 |
+| 09 | 2027 REG & TCP Tax | [OBBBA Changed CPA REG & TCP: 11 Rules Old Notes Miss](./09-obbba-tax-changes-cpa-reg-tcp-2027-guide.md) | /blog/obbba-tax-changes-cpa-reg-tcp-2027-guide | obbba cpa exam reg tcp 2027 |
+| 10 | 2027 REG & TCP Tax | [The $10,000 SALT Cap Is Wrong on 2027 CPA REG Exams](./10-salt-cap-40000-trap-cpa-reg-2027.md) | /blog/salt-cap-40000-trap-cpa-reg-2027 | salt cap 40000 cpa reg 2027 |
+| 11 | 2027 REG & TCP Tax | [100% Bonus Depreciation & $2.5M Sec 179 on 2027 REG](./11-100-percent-bonus-depreciation-section-179-obbba-2027.md) | /blog/100-percent-bonus-depreciation-section-179-obbba-2027 | 100 bonus depreciation cpa reg 2027 |
+| 12 | 2027 REG & TCP Tax | [Tips, Overtime & Car Loan Deductions on 2027 CPA REG](./12-tips-overtime-car-loan-senior-deductions-cpa-reg-2027.md) | /blog/tips-overtime-car-loan-senior-deductions-cpa-reg-2027 | obbba tips overtime deduction cpa reg |
+| 13 | 2027 REG & TCP Tax | [Crypto on 2027 CPA REG: New Blueprint Gross Income Rules](./13-reg-2027-digital-assets-crypto-gross-income-rules.md) | /blog/reg-2027-digital-assets-crypto-gross-income-rules | digital assets crypto cpa reg 2027 |
+| 14 | 2027 REG & TCP Tax | [No TCJA Sunset: The $15M Estate & Gift Rule on 2027 TCP](./14-estate-gift-tax-15-million-exclusion-cpa-tcp-2027.md) | /blog/estate-gift-tax-15-million-exclusion-cpa-tcp-2027 | 15 million estate tax exclusion cpa tcp 2027 |
+| 15 | 2027 REG & TCP Tax | [QBI Section 199A Is Permanent: The New $400 Minimum Rule](./15-permanent-qbi-section-199a-400-minimum-cpa-2027.md) | /blog/permanent-qbi-section-199a-400-minimum-cpa-2027 | qbi deduction permanent obbba cpa 2027 |
+| 16 | 2027 REG & TCP Tax | [AGI vs Taxable Income: 7 Above-the-Line Traps on 2027 REG](./16-agi-vs-taxable-income-above-below-line-cpa-reg-2027.md) | /blog/agi-vs-taxable-income-above-below-line-cpa-reg-2027 | agi vs taxable income cpa reg |
+| 17 | Licensure & Pathways | [120-Credit CPA Pathway in 2027: States Live Now (India Guide)](./17-120-credit-cpa-pathway-2027-states-list-india.md) | /blog/120-credit-cpa-pathway-2027-states-list-india | 120 credit cpa pathway states 2027 |
+| 18 | Licensure & Pathways | [Does an Indian 3-Year B.Com Qualify for the 120-Credit CPA?](./18-indian-3-year-bcom-120-credit-cpa-pathway-myth.md) | /blog/indian-3-year-bcom-120-credit-cpa-pathway-myth | indian bcom 120 credit cpa pathway |
+| 19 | Licensure & Pathways | [The 120-Hour CPA Mobility Trap Nobody Warns You About](./19-120-hour-cpa-mobility-trap-what-states-dont-tell-you.md) | /blog/120-hour-cpa-mobility-trap-what-states-dont-tell-you | 120 hour cpa mobility trap |
+| 20 | Licensure & Pathways | [Passed All 4 CPA Exams? Why You Still Can't Call Yourself CPA](./20-passed-all-4-cpa-exams-still-not-a-cpa-india.md) | /blog/passed-all-4-cpa-exams-still-not-a-cpa-india | passed cpa exam not licensed india |
+| 21 | Licensure & Pathways | [No US CPA Boss in India? How to Verify CPA Experience](./21-cpa-experience-verification-from-india-no-us-cpa-boss.md) | /blog/cpa-experience-verification-from-india-no-us-cpa-boss | cpa experience verification from india |
+| 22 | Licensure & Pathways | [30-Month vs 36-Month CPA Credit Window: 5 Expiry Traps](./22-30-month-vs-36-month-cpa-credit-window-2027-traps.md) | /blog/30-month-vs-36-month-cpa-credit-window-2027-traps | cpa 30 month credit window 2027 |
+| 23 | Licensure & Pathways | [California & Colorado 120-Credit CPA Rules: Jan 2027 Guide](./23-california-colorado-120-credit-cpa-january-2027.md) | /blog/california-colorado-120-credit-cpa-january-2027 | california 120 credit cpa 2027 |
+| 24 | Licensure & Pathways | [Hidden Cost After Passing: US CPA License Renewal & CPE](./24-cpa-license-renewal-cpe-costs-india-2027.md) | /blog/cpa-license-renewal-cpe-costs-india-2027 | us cpa license renewal cpe india |
+| 25 | Pass Rates & Strategy | [Why 56% Fail CPA BAR While 80% Pass TCP (2026-27 Data)](./25-why-56-percent-fail-cpa-bar-while-80-percent-pass-tcp.md) | /blog/why-56-percent-fail-cpa-bar-while-80-percent-pass-tcp | why is cpa bar pass rate so low |
+| 26 | Pass Rates & Strategy | [ISC Hit 70.22% Pass Rate: Is It the Smartest 2027 Pick?](./26-cpa-isc-70-percent-pass-rate-secret-2027.md) | /blog/cpa-isc-70-percent-pass-rate-secret-2027 | cpa isc pass rate 2026 2027 |
+| 27 | Pass Rates & Strategy | [Why CPA FAR Stays Under 45% (and How Indian CAs Beat It)](./27-why-cpa-far-stays-under-45-percent-2027.md) | /blog/why-cpa-far-stays-under-45-percent-2027 | why is cpa far pass rate so low |
+| 28 | Pass Rates & Strategy | [AUD Finally Broke 50%: 5 Wording Traps Still Failing People](./28-cpa-aud-broke-50-percent-2026-how-to-pass-2027.md) | /blog/cpa-aud-broke-50-percent-2026-how-to-pass-2027 | cpa aud pass rate 2026 2027 |
+| 29 | Pass Rates & Strategy | [CPA Pass Percentage in India: The Stat Nobody Can Prove](./29-cpa-pass-percentage-in-india-myth-vs-official-data.md) | /blog/cpa-pass-percentage-in-india-myth-vs-official-data | cpa pass percentage in india |
+| 30 | Pass Rates & Strategy | [Failed BAR? Yes, You Can Switch to ISC or TCP in 2027](./30-can-you-switch-cpa-discipline-after-failing-bar.md) | /blog/can-you-switch-cpa-discipline-after-failing-bar | can you switch cpa discipline after failing |
+| 31 | Pass Rates & Strategy | [A 75 on the CPA Exam Is NOT 75%: How Scoring Really Works](./31-cpa-score-75-is-not-75-percent-scaled-scoring-explained.md) | /blog/cpa-score-75-is-not-75-percent-scaled-scoring-explained | cpa exam 75 is not 75 percent |
+| 32 | Pass Rates & Strategy | [Using 2025 CPA Books in 2027? The ₹76,332 Mistake](./32-using-old-cpa-books-2027-costly-mistake.md) | /blog/using-old-cpa-books-2027-costly-mistake | can i use old cpa study material 2027 |
+| 33 | India Fees & Careers | [True Cost of US CPA in India (2027): ₹3.37L to ₹4.90L+](./33-true-cost-us-cpa-india-2027-hidden-fees-retakes.md) | /blog/true-cost-us-cpa-india-2027-hidden-fees-retakes | us cpa total cost in india 2027 |
+| 34 | India Fees & Careers | [Will AI Replace US CPAs in India GCCs in 2027? Honest View](./34-will-ai-replace-us-cpas-in-india-gccs-2027.md) | /blog/will-ai-replace-us-cpas-in-india-gccs-2027 | will ai replace cpa in 2027 |
+| 35 | India Fees & Careers | [US CPA vs ACCA vs US CMA in 2027: Which Pays Off in India?](./35-us-cpa-vs-acca-vs-us-cma-india-2027-comparison.md) | /blog/us-cpa-vs-acca-vs-us-cma-india-2027-comparison | us cpa vs acca vs cma india 2027 |
+| 36 | India Fees & Careers | [Prometric India 2027 Seat Trap: Why Late Bookers Lose ₹76K](./36-prometric-india-2027-booking-trap-bengaluru-mumbai-delhi.md) | /blog/prometric-india-2027-booking-trap-bengaluru-mumbai-delhi | us cpa exam centres in india 2027 |
+| 37 | India Fees & Careers | [Why Qualified Indian CAs Still Fail CPA FAR and AUD](./37-why-indian-cas-still-fail-cpa-far-and-aud.md) | /blog/why-indian-cas-still-fail-cpa-far-and-aud | indian ca failing us cpa far aud |
+| 38 | India Fees & Careers | [Do You Really Need a ₹1.5 Lakh CPA Coaching Course in 2027?](./38-free-vs-paid-cpa-review-courses-india-2027.md) | /blog/free-vs-paid-cpa-review-courses-india-2027 | free vs paid cpa review course india 2027 |
+| 39 | India Fees & Careers | [6 vs 12 vs 18 Months: Real US CPA Timelines for Working Indians](./39-realistic-us-cpa-timeline-working-professionals-india-2027.md) | /blog/realistic-us-cpa-timeline-working-professionals-india-2027 | us cpa duration for working professionals india 2027 |
+| 40 | India Fees & Careers | [US Audit vs US Tax vs Advisory in India GCCs: 2027 Reality](./40-us-cpa-audit-vs-tax-vs-advisory-india-gcc-2027.md) | /blog/us-cpa-audit-vs-tax-vs-advisory-india-gcc-2027 | us cpa jobs in india gcc 2027 |

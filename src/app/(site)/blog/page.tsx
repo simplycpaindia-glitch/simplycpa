@@ -18,10 +18,9 @@ export const metadata: Metadata = {
 };
 
 const FEATURED_2027 = [
-  "how-to-do-us-cpa-in-2027-indian-candidates",
-  "us-cpa-exam-dates-score-release-2027",
-  "us-cpa-2027-study-plan-working-professionals-india",
-  "cpa-exam-changes-2027",
+  "cpa-exam-july-2027-blackout-new-platform",
+  "obbba-tax-changes-cpa-reg-tcp-2027-guide",
+  "why-56-percent-fail-cpa-bar-while-80-percent-pass-tcp",
 ];
 
 export default async function BlogIndexPage() {
@@ -64,8 +63,8 @@ export default async function BlogIndexPage() {
                   Planning the exam in 2027
                 </h2>
               </div>
-              <Link href="/blog/how-to-do-us-cpa-in-2027-indian-candidates" className="inline-flex min-h-11 items-center text-sm font-medium text-gold-700 underline underline-offset-2">
-                Open the 2027 roadmap
+              <Link href="/blog/cpa-exam-july-2027-blackout-new-platform" className="inline-flex min-h-11 items-center text-sm font-medium text-gold-700 underline underline-offset-2">
+                Open the July 2027 blackout guide
               </Link>
             </div>
             <ul className="mt-5 grid gap-3 sm:grid-cols-2">
