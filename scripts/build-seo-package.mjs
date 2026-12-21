@@ -1,9 +1,10 @@
 // Converts drafts/ markdown into src/lib/seo-package/content.ts.
 // Run: node scripts/build-seo-package.mjs
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const DRAFTS = "/tmp/seo-pkg/drafts";
+const HIGH_CTR = "drafts/high-ctr";
 const OUT = "src/lib/seo-package/content.ts";
 
 const ISE_STEMS = `organ recogn derecogn real capital amort categor summar util minim maxim priorit standard special final
@@ -344,6 +345,7 @@ const LINK_REWRITES = [
   ["/blog/us-cpa-exam-centres-in-india-booking", "/cpa-exam-centres-india"],
   ["/blog/how-much-does-us-cpa-cost-for-indian-student", "/us-cpa-fees-in-inr"],
   ["/blog/cpa-vs-ca-what-actually-matters", "/ca-vs-cpa"],
+  ["/blog/us-cpa-exam-changes-2027-whats-new", "/blog/cpa-exam-changes-2027"],
 ];
 
 const EXTRAS = {
@@ -419,12 +421,49 @@ const NEW_CATEGORY = {
   "cpa-experience-verification-india": "Indian Students",
   "cpa-exam-formula-sheet": "Study Strategy",
   "choosing-an-entity-c-corp-s-corp-partnership-llc": "Tax",
+  "cpa-exam-no-show-wrong-nts-or-id": "CPA Basics",
+  "cpa-exam-introductory-screens-5-minute-limit": "CPA Basics",
+  "does-indian-ca-count-for-cpa-credits": "Indian Students",
+  "cpa-exam-pretest-questions-not-scored": "CPA Basics",
+  "bar-vs-tcp-pass-rate-gap-explained": "Exam Updates",
+  "nts-name-mismatch-passport-cpa-exam": "CPA Basics",
+  "switching-cpa-state-boards-mid-exam": "Indian Students",
+  "nies-additional-education-evaluation-discontinued": "Indian Students",
+  "is-there-an-easiest-state-for-cpa-exam": "Indian Students",
+  "cancelled-cpa-exam-appointment-no-refund": "CPA Basics",
+  "cpa-score-review-rarely-changes-score": "Exam Updates",
+  "late-arrival-cpa-exam-prometric": "CPA Basics",
+  "2027-cpa-score-release-retake-timing": "Exam Updates",
+  "more-cpa-candidates-2026-exam-not-easier": "Exam Updates",
+  "cpa-exam-break-rules-prohibited-items": "CPA Basics",
+  "can-you-write-cpa-on-cv-before-licence": "Career",
+  "us-cpa-salary-claims-india-vs-official-data": "Career",
+  "failed-far-cpa-exam-what-next": "Exam Updates",
+  "passport-without-surname-cpa-application": "Indian Students",
+  "isc-simulation-weighting-60-40": "Information Systems",
+  "cpa-exam-calculator-rules": "CPA Basics",
+  "non-refundable-cpa-exam-fees-list": "CPA Basics",
+  "nies-evaluation-report-one-year-validity": "Indian Students",
+  "can-you-finish-us-cpa-in-6-months": "Study Strategy",
+  "forgot-nts-cpa-exam-not-admitted": "CPA Basics",
+  "nies-90-day-document-deadline": "Indian Students",
+  "leaving-cpa-exam-room-without-break-option": "CPA Basics",
+  "cancelling-cpa-appointment-does-not-extend-nts": "CPA Basics",
+  "nies-forged-documents-consequences": "Indian Students",
+  "moving-cpa-exam-india-to-us-international-fee": "Indian Students",
+  "cpa-section-id-one-testing-event": "CPA Basics",
+  "isc-blockchain-2027-blueprint-change": "Information Systems",
+  "cpa-exam-confidentiality-agreement-declined": "CPA Basics",
+  "cpa-nts-validity-by-state-6-9-12-months": "Exam Updates",
+  "watches-banned-cpa-exam-room": "CPA Basics",
+  "unsigned-passport-cpa-exam-india": "Indian Students",
+  "cpa-exam-spreadsheet-status-bar-warning": "CPA Basics",
+  "cpa-exam-book-at-least-five-days-ahead": "CPA Basics",
+  "student-id-not-accepted-cpa-exam": "CPA Basics",
+  "cpa-exam-new-platform-sample-test-2027": "Exam Updates",
 };
 
-const pages = [];
-const misses = [];
-for (const file of readdirSync(DRAFTS).filter((f) => /^\d-/.test(f) && f.endsWith(".md")).sort()) {
-  const raw = readFileSync(join(DRAFTS, file), "utf8");
+function convertDraft(file, raw, misses) {
   const { fm, body: originalBody } = parseFrontMatter(raw);
   let body = originalBody;
   body = body.replace(/\n## FAQPage JSON-LD[\s\S]*$/i, "\n");
@@ -458,7 +497,7 @@ for (const file of readdirSync(DRAFTS).filter((f) => /^\d-/.test(f) && f.endsWit
   const description = americanize(fm.meta_description);
   if (title.length > 60) misses.push(`${file}: title grew to ${title.length}: ${title}`);
   if (description.length > 160) misses.push(`${file}: meta grew to ${description.length}: ${description}`);
-  pages.push({
+  return {
     file,
     url: fm.url,
     slug: fm.slug,
@@ -470,8 +509,84 @@ for (const file of readdirSync(DRAFTS).filter((f) => /^\d-/.test(f) && f.endsWit
     html,
     faqs,
     sources: extractSources(html),
-  });
+  };
 }
+
+function loadExistingPages() {
+  if (!existsSync(OUT)) return [];
+  const raw = readFileSync(OUT, "utf8");
+  const marker = "export const SEO_PAGES: SeoPage[] = ";
+  const start = raw.indexOf(marker);
+  if (start < 0) throw new Error("Could not read existing SEO_PAGES");
+  const jsonStart = start + marker.length;
+  const jsonEnd = raw.indexOf(";\n\nexport const SEO_BY_URL", jsonStart);
+  if (jsonEnd < 0) throw new Error("Could not find the end of SEO_PAGES");
+  return JSON.parse(raw.slice(jsonStart, jsonEnd));
+}
+
+const pages = [];
+const misses = [];
+if (existsSync(DRAFTS)) {
+  for (const file of readdirSync(DRAFTS).filter((f) => /^\d-/.test(f) && f.endsWith(".md")).sort()) {
+    pages.push(convertDraft(file, readFileSync(join(DRAFTS, file), "utf8"), misses));
+  }
+} else {
+  pages.push(...loadExistingPages());
+}
+
+const INDIA_2027_PREP = `<h2>How Indian candidates should prepare</h2>
+<ol>
+<li><strong>Sitting from January 2027:</strong> switch to 2027 Blueprints. For AUD, practice evidence questions where the schedule or analysis was generated by software or an AI tool. The test is still relevance and reliability.</li>
+<li><strong>REG:</strong> the revised capital-gain task now names investments such as stocks, bonds and digital assets. Practice classifying those gains as long-term or short-term.</li>
+<li><strong>ISC:</strong> spend less time on blockchain control design. Know what a blockchain is and how it connects to accounting systems. See <a href="/blog/isc-blockchain-2027-blueprint-change">ISC blockchain in 2027</a>.</li>
+<li><strong>BAR:</strong> know the difference between an OPEB liability for a plan with a trust and a plan without one.</li>
+<li><strong>FAR and TCP:</strong> FAR's change is a governmental reference; TCP has no Blueprint revision. Keep studying the existing task list.</li>
+<li><strong>Calendar:</strong> if you can be ready, a Core sitting by late June 2027 stays on the faster score schedule. Do not book 1–11 July. After 12 July, expect one score per window. See <a href="/blog/2027-cpa-score-release-retake-timing">2027 score waits and retakes</a>.</li>
+<li><strong>India logistics:</strong> NTS, $460 India fee, 24-hour wait, then Prometric. Passport required. See <a href="/cpa-exam-centres-india">centers in India</a>.</li>
+<li><strong>Education:</strong> do not count CA/ICAI coursework toward US CPA credits. NASBA's New York page states that CA coursework is professional training and is not accepted. See <a href="/blog/does-indian-ca-count-for-cpa-credits">whether your CA counts for CPA credits</a>.</li>
+</ol>
+<p>New accounting, auditing and tax rules can also become testable under the AICPA's pronouncement policy, even when a Blueprint task list looks unchanged. Build the year around work peaks with <a href="/blog/us-cpa-2027-study-plan-working-professionals-india">the 2027 study plan</a>, and start from <a href="/blog/how-to-do-us-cpa-in-2027-indian-candidates">the 2027 roadmap</a> if you have not yet applied. Dates: <a href="/blog/us-cpa-exam-dates-score-release-2027">2027 exam dates and score releases</a>.</p>`;
+
+function mergeIndia2027Prep(pages) {
+  const page = pages.find((p) => p.slug === "cpa-exam-changes-2027");
+  if (!page || page.html.includes("How Indian candidates should prepare")) return;
+  if (page.html.includes("<h2>Frequently asked questions</h2>")) {
+    page.html = page.html.replace("<h2>Frequently asked questions</h2>", `${INDIA_2027_PREP}\n<h2>Frequently asked questions</h2>`);
+  } else {
+    page.html += `\n${INDIA_2027_PREP}`;
+  }
+  page.faqs = extractFaqs(page.html);
+  if (!page.sources.some((s) => s.url.includes("nasba.org/exams/cpaexam/new-york"))) {
+    page.sources.push({ url: "https://nasba.org/exams/cpaexam/new-york/", label: "NASBA — New York CPA Exam requirements" });
+    const marker = "<h2>Sources</h2>";
+    const i = page.html.indexOf(marker);
+    if (i >= 0) {
+      const before = page.html.slice(0, i);
+      const after = page.html.slice(i).replace(
+        "</ul>",
+        `<li><a href="https://nasba.org/exams/cpaexam/new-york/" target="_blank" rel="noopener noreferrer">NASBA — New York CPA Exam requirements</a></li>\n</ul>`,
+      );
+      page.html = before + after;
+    }
+  }
+}
+
+const seen = new Set(pages.map((p) => p.slug));
+if (existsSync(HIGH_CTR)) {
+  for (const file of readdirSync(HIGH_CTR).filter((f) => /^\d{2}-/.test(f) && f.endsWith(".md")).sort()) {
+    const page = convertDraft(file, readFileSync(join(HIGH_CTR, file), "utf8"), misses);
+    if (!page.category) misses.push(`${file}: new blog post has no category`);
+    if (seen.has(page.slug)) {
+      const i = pages.findIndex((p) => p.slug === page.slug);
+      pages[i] = page;
+    } else {
+      pages.push(page);
+      seen.add(page.slug);
+    }
+  }
+}
+
+mergeIndia2027Prep(pages);
 
 if (misses.length) {
   console.error("Unresolved VERIFY markers:\n" + misses.join("\n"));

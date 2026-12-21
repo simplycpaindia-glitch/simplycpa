@@ -8,7 +8,7 @@
  * testing windows with one release date per window.
  */
 export const SCORE_RELEASE_SOURCE = "https://www.aicpa-cima.com/resources/article/find-out-when-youll-get-your-cpa-exam-score";
-export const SCORE_RELEASE_CHECKED = "2026-10-17";
+export const SCORE_RELEASE_CHECKED = "2026-12-21";
 
 /** Core sections, rolling: if the AICPA receives your file by `receivedBy`, target release is `release`. */
 export const CORE_ROLLING: { receivedBy: string; release: string }[] = [

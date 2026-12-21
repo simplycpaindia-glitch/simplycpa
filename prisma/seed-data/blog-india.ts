@@ -309,7 +309,7 @@ ${sources([NIES_REQ, NIES_FAQ, STATE("Colorado", "colorado"), STATE("Guam", "gua
       "No master's requirement: Boards require semester hours and specific accounting and business credits — a master's is just one way to earn them.",
       "When a bachelor's works: If your evaluation shows a US-equivalent bachelor's or 120 hours with the required credit mix, you can sit in boards that accept that.",
       "When it doesn't: A three-year degree that evaluates below 120 hours, or lacks accounting or business credits, needs topping up.",
-      "Alternatives: Extra courses from a recognized Indian institution or an accredited US school, added to your NIES report for $135.",
+      "Alternatives: Extra courses from a recognized Indian institution or an accredited US school. NIES no longer offers an additional-education evaluation; updating a report means a new $250 evaluation.",
       "Licensure: The new pathway — bachelor's in accounting plus two years' experience — removes the 150-hour requirement in states that have adopted it.",
     ],
     content: `
@@ -330,7 +330,7 @@ ${STATE_TABLE}
 <h2>Alternatives to a full master's</h2>
 <ul>
 <li><strong>Targeted courses</strong> — NIES says deficient education can be made up at a recognized institution in your home country or an accredited US school. Choose accounting or business courses that fill the exact gap in your evaluation.</li>
-<li><strong>Add them to your report</strong> — NIES's additional education evaluation costs $135 for candidates with a report less than five years old.</li>
+<li><strong>Add them to your report</strong> — NIES no longer offers an additional-education evaluation. To update a report you apply for a new International Credential Evaluation ($250).</li>
 <li><strong>Professional qualifications</strong> — generally not counted (CA coursework is rejected by several boards), with Montana a possible exception.</li>
 </ul>
 
