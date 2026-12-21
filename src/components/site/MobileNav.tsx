@@ -78,6 +78,7 @@ export function MobileNav({
           <ThemeToggle withLabel className="-ml-3 mb-4" />
           <MobileSection title="Start">
             <MobileLink href="/start-here" onClick={close}>Start Here</MobileLink>
+            <MobileLink href="/exam-simulator" onClick={close}>Exam Simulators</MobileLink>
             <MobileLink href="/roadmap" onClick={close}>Roadmap</MobileLink>
           </MobileSection>
           <MobileSection title="Study notes and sections">
@@ -96,6 +97,13 @@ export function MobileNav({
             <MobileLink href="/glossary" onClick={close}>CPA Glossary</MobileLink>
           </MobileSection>
           <MobileSection title="Practice and mocks">
+            <MobileLink href="/exam-simulator" onClick={close}>Exam Simulators</MobileLink>
+            <MobileLink href="/exam-simulator/far" onClick={close}>FAR simulator</MobileLink>
+            <MobileLink href="/exam-simulator/aud" onClick={close}>AUD simulator</MobileLink>
+            <MobileLink href="/exam-simulator/reg" onClick={close}>REG simulator</MobileLink>
+            <MobileLink href="/exam-simulator/bar" onClick={close}>BAR simulator</MobileLink>
+            <MobileLink href="/exam-simulator/isc" onClick={close}>ISC simulator</MobileLink>
+            <MobileLink href="/exam-simulator/tcp" onClick={close}>TCP simulator</MobileLink>
             <MobileLink href="/free-cpa-simulators" onClick={close}>Free Simulators</MobileLink>
             <MobileLink href="/cpa-practice-questions" onClick={close}>Practice Questions</MobileLink>
             <MobileLink href="/question-of-the-day" onClick={close}>Question of the Day</MobileLink>

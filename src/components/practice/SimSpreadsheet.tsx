@@ -8,12 +8,25 @@ import { SHEET_COLS, SHEET_ROWS, displayValue, evaluateSheet, type Raw } from "@
  * A scratch spreadsheet. A cell shows its formula while you edit it and its value otherwise.
  * Enter moves down, Tab moves right, as in Excel.
  */
-export function SimSpreadsheet() {
-  const [raw, setRaw] = useState<Raw>({});
+export function SimSpreadsheet({
+  initialRaw,
+  onRawChange,
+}: {
+  initialRaw?: Raw;
+  onRawChange?: (raw: Raw) => void;
+} = {}) {
+  const [raw, setRaw] = useState<Raw>(initialRaw ?? {});
   const [active, setActive] = useState("A1");
   const [editing, setEditing] = useState<string | null>(null);
   const values = useMemo(() => evaluateSheet(raw), [raw]);
   const refs = useRef<Record<string, HTMLInputElement | null>>({});
+  const updateRaw = (next: Raw | ((prev: Raw) => Raw)) => {
+    setRaw((prev) => {
+      const value = typeof next === "function" ? next(prev) : next;
+      onRawChange?.(value);
+      return value;
+    });
+  };
 
   const move = (ref: string, dc: number, dr: number) => {
     const c = SHEET_COLS.indexOf(ref[0] as (typeof SHEET_COLS)[number]);
@@ -35,7 +48,7 @@ export function SimSpreadsheet() {
         <input
           aria-label={`Contents of cell ${active}`}
           value={raw[active] ?? ""}
-          onChange={(e) => setRaw((prev) => ({ ...prev, [active]: e.target.value }))}
+          onChange={(e) => updateRaw((prev) => ({ ...prev, [active]: e.target.value }))}
           onKeyDown={(e) => {
             if (e.key === "Enter") {
               e.preventDefault();
@@ -81,7 +94,7 @@ export function SimSpreadsheet() {
                           setEditing(ref);
                         }}
                         onBlur={() => setEditing((e) => (e === ref ? null : e))}
-                        onChange={(e) => setRaw((prev) => ({ ...prev, [ref]: e.target.value }))}
+                        onChange={(e) => updateRaw((prev) => ({ ...prev, [ref]: e.target.value }))}
                         onKeyDown={(e) => {
                           if (e.key === "Enter") {
                             e.preventDefault();
@@ -111,7 +124,7 @@ export function SimSpreadsheet() {
             : "Functions: SUM, AVERAGE, MIN, MAX, ROUND, ABS, POWER. Operators: + − * / ^ %."}
         </span>
         {hasAny && (
-          <button type="button" onClick={() => setRaw({})} className="min-h-11 shrink-0 underline underline-offset-2 hover:text-ink-950 sm:min-h-0">
+          <button type="button" onClick={() => updateRaw({})} className="min-h-11 shrink-0 underline underline-offset-2 hover:text-ink-950 sm:min-h-0">
             Clear sheet
           </button>
         )}

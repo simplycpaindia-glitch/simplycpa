@@ -16,6 +16,7 @@ type Entry = { date: string; kind: "Feature" | "Content" | "Correction"; text: R
 
 /** Newest first. Add a "Correction" entry whenever a reported error is fixed. */
 const ENTRIES: Entry[] = [
+  { date: "2026-12-21", kind: "Feature", text: <>Full <Link href="/exam-simulator">CPA Exam simulators</Link> for all six sections, with a 2027 study planner that flags the July 1–11 testing blackout.</> },
   { date: "2026-12-06", kind: "Content", text: <>Every topic page now ends with common exam traps, related topics and where the rules live, many with worked journal entries. Every simulation shows a step-by-step approach after you check your answers.</> },
   { date: "2026-12-06", kind: "Feature", text: <>Readiness estimate on <Link href="/dashboard">Your progress</Link>, weighted by the exam blueprint, and a 20-question &ldquo;practice my weak areas&rdquo; set for each section.</> },
   { date: "2026-12-06", kind: "Feature", text: <>Topic pages can now read the notes aloud with your browser&apos;s own voice.</> },

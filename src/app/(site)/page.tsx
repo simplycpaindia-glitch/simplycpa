@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/home/Hero";
+import { ExamSimulatorShowcase } from "@/components/home/ExamSimulatorShowcase";
 import { SubjectGrid } from "@/components/home/SubjectGrid";
 import { FreeSimulators } from "@/components/home/FreeSimulators";
 import { RadarPreview } from "@/components/home/RadarPreview";
@@ -63,6 +64,7 @@ export default function HomePage() {
       {/* Kept short on purpose: the hero's tabs reach everything else (Question of the Day,
           mock exams, start-here guide) in one click. */}
       <Hero />
+      <ExamSimulatorShowcase />
       <SubjectGrid />
       <FreeSimulators />
       <ToolsBand />

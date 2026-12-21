@@ -14,6 +14,7 @@
     "test:trackers": "tsx prisma/test-trackers.ts",
     "test:learning": "tsx prisma/test-learning.ts",
     "test:tbs": "tsx prisma/test-tbs.ts && tsx prisma/test-sim-tools.ts",
+    "test:exam-simulator": "tsx prisma/test-exam-simulator.ts",
     "test:glossary": "tsx prisma/test-glossary.ts",
     "test:extras": "tsx prisma/test-topic-extras.ts",
     "test:my-study": "tsx prisma/test-my-study.ts",

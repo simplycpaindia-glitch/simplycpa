@@ -297,4 +297,6 @@ const tcpSimulations1: Simulation[] = [
   },
 ];
 
-export const tcpSimulations: Simulation[] = [...tcpSimulations1, ...tcpSimulations2];
+import { tcpExhibitSimulations } from "./tcp-exhibits";
+
+export const tcpSimulations: Simulation[] = [...tcpSimulations1, ...tcpSimulations2, ...tcpExhibitSimulations];

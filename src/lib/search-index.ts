@@ -13,6 +13,13 @@ const HUBS: SearchHit[] = [
   { href: "/cpa", title: "Study notes by section", group: "Hubs", keywords: "far aud reg bar isc tcp notes" },
   { href: "/quick-sheets", title: "Quick Sheets", group: "Hubs", keywords: "revision formulas" },
   { href: "/cpa-practice-questions", title: "Practice questions", group: "Hubs", keywords: "mcq questions" },
+  { href: "/exam-simulator", title: "Exam simulators", group: "Hubs", keywords: "prometric full exam far aud reg bar isc tcp" },
+  { href: "/exam-simulator/far", title: "FAR exam simulator", group: "Hubs", keywords: "far full sim mini" },
+  { href: "/exam-simulator/aud", title: "AUD exam simulator", group: "Hubs", keywords: "aud full sim mini" },
+  { href: "/exam-simulator/reg", title: "REG exam simulator", group: "Hubs", keywords: "reg full sim mini" },
+  { href: "/exam-simulator/bar", title: "BAR exam simulator", group: "Hubs", keywords: "bar full sim mini" },
+  { href: "/exam-simulator/isc", title: "ISC exam simulator", group: "Hubs", keywords: "isc full sim mini" },
+  { href: "/exam-simulator/tcp", title: "TCP exam simulator", group: "Hubs", keywords: "tcp full sim mini" },
   { href: "/free-cpa-simulators", title: "Free simulators", group: "Hubs", keywords: "tbs simulations" },
   { href: "/mock-exam", title: "Full mock exams", group: "Hubs", keywords: "practice test" },
   { href: "/mini-mock", title: "Weekly mini-mocks", group: "Hubs", keywords: "practice test" },
@@ -27,7 +34,7 @@ const HUBS: SearchHit[] = [
   { href: "/pulse", title: "The CPA Pulse", group: "Hubs", keywords: "news updates" },
   { href: "/roadmap", title: "CPA roadmap", group: "Hubs", keywords: "eligibility license" },
   { href: "/cpa-score-release-dates", title: "Score release dates", group: "Hubs", keywords: "aicpa scores" },
-  { href: "/study-planner", title: "Study planner", group: "Hubs", keywords: "schedule plan" },
+  { href: "/study-planner", title: "Study planner", group: "Hubs", keywords: "schedule plan 2027 blackout" },
   { href: "/dashboard", title: "My Progress", group: "Hubs", keywords: "dashboard bookmarks" },
 ];
 
