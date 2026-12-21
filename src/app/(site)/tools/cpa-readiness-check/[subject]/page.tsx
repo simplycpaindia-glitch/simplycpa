@@ -34,7 +34,7 @@ export default async function ReadinessCheckPage({ params }: { params: Promise<{
 
   return (
     <>
-      <div className="border-b border-ink-950/10 bg-paper-100 py-8">
+      <div className="page-masthead py-8">
         <Container className="max-w-3xl">
           <div className="mb-4 flex flex-wrap items-center gap-2 text-xs text-ink-400">
             <Link href="/tools" className="hover:text-ink-950">Tools</Link>

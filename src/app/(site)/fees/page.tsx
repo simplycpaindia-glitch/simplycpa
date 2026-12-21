@@ -54,7 +54,7 @@ export default async function FeesPage() {
   return (
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", href: "/" }, { name: "Fee calculator", href: "/fees" }])} />
-      <div className="border-b border-ink-950/10 bg-paper-100 py-14">
+      <div className="page-masthead py-14">
         <Container>
           <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Tools", href: "/tools" }, { name: "Fee calculator" }]} />
           <SectionHeading as="h1"

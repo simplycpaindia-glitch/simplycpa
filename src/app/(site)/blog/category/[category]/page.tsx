@@ -62,33 +62,37 @@ export default async function BlogCategoryPage({ params }: { params: Promise<{ c
   ];
 
   return (
-    <Container className="py-12 sm:py-16">
-      <JsonLd data={jsonLd} />
-      <nav aria-label="Breadcrumb" className="mb-4 flex flex-wrap items-center gap-2 text-xs text-ink-400">
-        <Link href="/" className="hover:text-ink-950">Home</Link>
-        <span aria-hidden>/</span>
-        <Link href="/blog" className="hover:text-ink-950">Articles</Link>
-        <span aria-hidden>/</span>
-        <span>{name}</span>
-      </nav>
-      <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-gold-700">Knowledge Center</p>
-      <h1 className="font-display text-4xl font-medium text-ink-950 text-balance">{name}</h1>
-      <p className="mt-3 max-w-2xl leading-relaxed text-ink-400">
-        {blogCategoryBlurb(name)} {posts.length} {posts.length === 1 ? "article" : "articles"}.
-      </p>
-
-      <nav aria-label="Categories" className="mt-6 flex flex-wrap gap-2">
-        <Link href="/blog" prefetch={false} className="inline-flex min-h-11 items-center rounded-full bg-paper-100 px-3 py-2 text-sm font-medium text-ink-800 hover:bg-paper-200">
+    <>
+      <div className="page-masthead py-12 sm:py-14">
+        <Container>
+          <JsonLd data={jsonLd} />
+          <nav aria-label="Breadcrumb" className="mb-4 flex flex-wrap items-center gap-2 text-xs text-ink-400">
+            <Link href="/" className="inline-flex min-h-11 items-center hover:text-ink-950 sm:min-h-0">Home</Link>
+            <span aria-hidden>/</span>
+            <Link href="/blog" className="inline-flex min-h-11 items-center hover:text-ink-950 sm:min-h-0">Articles</Link>
+            <span aria-hidden>/</span>
+            <span>{name}</span>
+          </nav>
+          <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-gold-700">Knowledge Center</p>
+          <h1 className="font-display text-4xl font-medium tracking-tight text-ink-950 text-balance">{name}</h1>
+          <p className="mt-3 max-w-2xl leading-relaxed text-ink-400">
+            {blogCategoryBlurb(name)} {posts.length} {posts.length === 1 ? "article" : "articles"}.
+          </p>
+        </Container>
+      </div>
+      <Container className="py-12">
+      <nav aria-label="Categories" className="flex flex-wrap gap-2">
+        <Link href="/blog" prefetch={false} className="inline-flex min-h-11 items-center rounded-full border border-ink-950/10 bg-paper-100 px-3 py-2 text-sm font-medium text-ink-800 hover:bg-paper-200">
           All articles
         </Link>
         {categories.map((c) =>
           c.name === name ? (
             <span key={c.name} aria-current="page" className="inline-flex min-h-11 items-center rounded-full bg-ink-950 px-3 py-2 text-sm font-medium text-paper-50">
-              {c.name} <span className="ml-1 opacity-80">{c.count}</span>
+              {c.name} <span className="ml-1 tabular-nums opacity-80">{c.count}</span>
             </span>
           ) : (
-            <Link key={c.name} href={`/blog/category/${blogCategorySlug(c.name)}`} prefetch={false} className="inline-flex min-h-11 items-center rounded-full bg-paper-100 px-3 py-2 text-sm font-medium text-ink-800 hover:bg-paper-200">
-              {c.name} <span className="ml-1 opacity-80">{c.count}</span>
+            <Link key={c.name} href={`/blog/category/${blogCategorySlug(c.name)}`} prefetch={false} className="inline-flex min-h-11 items-center rounded-full border border-ink-950/10 bg-paper-100 px-3 py-2 text-sm font-medium text-ink-800 hover:bg-paper-200">
+              {c.name} <span className="ml-1 tabular-nums opacity-80">{c.count}</span>
             </Link>
           ),
         )}
@@ -96,13 +100,14 @@ export default async function BlogCategoryPage({ params }: { params: Promise<{ c
 
       <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {posts.map((post) => (
-          <Link key={post.slug} href={`/blog/${post.slug}`} prefetch={false} className="flex h-full flex-col rounded-xl border border-ink-950/10 bg-paper-50 p-5 hover:shadow-md">
+          <Link key={post.slug} href={`/blog/${post.slug}`} prefetch={false} className="lift-hover flex h-full min-h-11 flex-col rounded-2xl border border-ink-950/10 bg-paper-50 p-5 shadow-[var(--shadow-card)] hover:border-ink-950/25">
             <h2 className="font-display text-lg font-semibold leading-snug text-ink-950">{post.title}</h2>
             <p className="mt-2 line-clamp-2 text-sm text-ink-400">{clipExcerpt(post.excerpt)}</p>
-            {post.publishedAt && <p className="mt-3 text-xs text-ink-400">{formatDate(post.publishedAt)}</p>}
+            {post.publishedAt && <p className="mt-3 text-xs tabular-nums text-ink-400">{formatDate(post.publishedAt)}</p>}
           </Link>
         ))}
       </div>
     </Container>
+    </>
   );
 }

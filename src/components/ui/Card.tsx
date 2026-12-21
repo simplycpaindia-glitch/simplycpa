@@ -10,7 +10,7 @@ export function Card({
   return (
     <div
       className={cn(
-        "rounded-xl border border-ink-950/10 bg-paper-50 shadow-[0_1px_2px_rgba(11,16,28,0.04)]",
+        "surface-card rounded-2xl",
         className
       )}
     >

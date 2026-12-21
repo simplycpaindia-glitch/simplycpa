@@ -62,7 +62,7 @@ export default async function FeesInInrPage() {
   return (
     <>
       <JsonLd data={jsonLd} />
-      <div className="border-b border-ink-950/10 bg-paper-100 py-12">
+      <div className="page-masthead py-12">
         <Container className="max-w-4xl">
           <Breadcrumbs
             items={[
@@ -71,7 +71,7 @@ export default async function FeesInInrPage() {
               { name: "Fees in INR" },
             ]}
           />
-          <h1 className="font-display text-4xl font-medium text-balance text-ink-950">{seo.h1}</h1>
+          <h1 className="font-display text-4xl font-medium tracking-tight text-balance text-ink-950">{seo.h1}</h1>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-400">
             Every fee an Indian candidate pays to sit the US CPA Exam, in dollars and rupees, with the source and the date we last
             checked it.
@@ -80,7 +80,7 @@ export default async function FeesInInrPage() {
       </div>
 
       <Container className="max-w-4xl py-10">
-        <div className="rounded-lg border-l-4 border-gold-500 bg-paper-100 p-5">
+        <div className="surface-card rounded-2xl border-l-4 border-gold-500 bg-paper-100 p-5">
           <p className="text-xs font-semibold uppercase tracking-wide text-gold-700">In short</p>
           <p className="mt-2 leading-relaxed text-ink-950">
             Passing all four sections at the first attempt while testing in India costs about{" "}
@@ -94,7 +94,27 @@ export default async function FeesInInrPage() {
 
         <section aria-labelledby="fees" className="mt-10">
           <h2 id="fees" className="font-display text-2xl font-medium text-ink-950">Every fee, in dollars and rupees</h2>
-          <TableScroll label="Every CPA fee in dollars and rupees" className="mt-4 rounded-lg border border-ink-950/10">
+          <ul className="mt-4 flex flex-col gap-3 sm:hidden">
+            {rows.map((r) => (
+              <li key={r.label} className="surface-card rounded-2xl p-4">
+                <p className="font-medium text-ink-950">{r.label}</p>
+                <p className="mt-1 text-xs text-ink-400">
+                  {r.note}
+                  {r.source && (
+                    <>
+                      {" "}
+                      <a href={r.source} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">Source</a>
+                    </>
+                  )}
+                </p>
+                <p className="mt-2 text-sm text-ink-800">{r.when}</p>
+                <p className="mt-2 font-medium tabular-nums text-ink-950">
+                  {formatUsd(r.usd)} · {formatInr(toInr(r.usd))}
+                </p>
+              </li>
+            ))}
+          </ul>
+          <TableScroll label="Every CPA fee in dollars and rupees" className="mt-4 hidden rounded-2xl border border-ink-950/10 bg-paper-50 sm:block">
             <table className="w-full min-w-[36rem] text-sm">
               <thead className="bg-paper-100 text-left text-xs uppercase tracking-wide text-ink-400">
                 <tr>
@@ -135,7 +155,19 @@ export default async function FeesInInrPage() {
             One-time costs (evaluation and application) plus, for every section attempt, the registration, exam and India testing
             fees: {formatUsd(perAttempt)} ({formatInr(toInr(perAttempt))}) per attempt.
           </p>
-          <TableScroll label="Total CPA exam cost scenarios" className="mt-4 rounded-lg border border-ink-950/10">
+          <ul className="mt-4 flex flex-col gap-3 sm:hidden">
+            {scenarios.map((s) => (
+              <li key={s.retakes} className="surface-card rounded-2xl p-4">
+                <p className="font-medium text-ink-950">
+                  All four sections, {s.retakes === 0 ? "each passed first time" : `with ${s.retakes} retake${s.retakes === 1 ? "" : "s"}`}
+                </p>
+                <p className="mt-2 font-medium tabular-nums text-ink-950">
+                  {formatUsd(s.usd)} · {formatInr(toInr(s.usd))}
+                </p>
+              </li>
+            ))}
+          </ul>
+          <TableScroll label="Total CPA exam cost scenarios" className="mt-4 hidden rounded-2xl border border-ink-950/10 bg-paper-50 sm:block">
             <table className="w-full min-w-[28rem] text-sm">
               <thead className="bg-paper-100 text-left text-xs uppercase tracking-wide text-ink-400">
                 <tr>
@@ -175,7 +207,7 @@ export default async function FeesInInrPage() {
           </ul>
         </section>
 
-        <section aria-labelledby="dates" className="mt-10 rounded-lg border border-ink-950/10 bg-paper-100/60 p-5 text-sm leading-relaxed text-ink-800">
+        <section aria-labelledby="dates" className="mt-10 rounded-2xl border border-ink-950/10 bg-paper-100/60 p-5 text-sm leading-relaxed text-ink-800">
           <h2 id="dates" className="font-semibold text-ink-950">Exchange rate and dates</h2>
           <p className="mt-2">
             Rupee figures use the {rateLine} (

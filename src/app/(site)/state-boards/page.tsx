@@ -38,7 +38,7 @@ export default function StateBoardsPage() {
   return (
     <>
       <JsonLd data={jsonLd} />
-      <div className="border-b border-ink-950/10 bg-paper-100 py-12">
+      <div className="page-masthead py-12">
         <Container>
           <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "CPA requirements by state" }]} />
           <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-gold-700">State boards</p>

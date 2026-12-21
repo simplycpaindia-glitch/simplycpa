@@ -2,6 +2,8 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { cn } from "@/lib/utils";
 
 export type NavSubject = { slug: string; shortName: string; name: string };
 
@@ -76,11 +78,17 @@ export function DesktopNav({ core, discipline }: { core: NavSubject[]; disciplin
 }
 
 function NavLink({ href, children }: { href: string; children: React.ReactNode }) {
+  const pathname = usePathname();
+  const active = pathname === href || pathname.startsWith(`${href}/`);
   return (
     <Link
       href={href}
       prefetch={false}
-      className="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 text-sm font-medium text-ink-800 hover:text-ink-950 xl:px-3"
+      aria-current={active ? "page" : undefined}
+      className={cn(
+        "inline-flex min-h-11 items-center whitespace-nowrap rounded-lg px-2.5 text-sm font-medium xl:px-3",
+        active ? "bg-ink-950/5 text-ink-950" : "text-ink-800 hover:bg-ink-950/5 hover:text-ink-950",
+      )}
     >
       {children}
     </Link>
@@ -99,9 +107,26 @@ function NavGroup({
   align?: "left" | "right";
 }) {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
   const id = useId();
   const rootRef = useRef<HTMLDivElement>(null);
   const buttonRef = useRef<HTMLButtonElement>(null);
+  const groupActive =
+    (label === "Study" &&
+      (pathname === "/cpa" ||
+        pathname.startsWith("/cpa/") ||
+        pathname.startsWith("/quick-sheets") ||
+        (pathname.startsWith("/glossary") && !pathname.startsWith("/glossary/flashcards")))) ||
+    (label === "Practice" &&
+      ["/free-cpa-simulators", "/cpa-practice-questions", "/question-of-the-day", "/mock-exam", "/mini-mock", "/glossary/flashcards"].some(
+        (p) => pathname === p || pathname.startsWith(`${p}/`),
+      )) ||
+    (label === "Tools" && (pathname.startsWith("/tools") || pathname === "/fees" || pathname === "/study-planner" || pathname.startsWith("/cpa-score-release-dates") || pathname.startsWith("/cpa-licensure-pathways") || pathname.startsWith("/fasb-asu-updates"))) ||
+    (label === "India" &&
+      ["/indian-candidates", "/us-cpa-eligibility-for-indian-students", "/state-boards", "/us-cpa-fees-in-inr", "/cpa-exam-centres-india", "/ca-vs-cpa", "/us-cpa-jobs-in-usa-for-indians"].some(
+        (p) => pathname === p || pathname.startsWith(`${p}/`),
+      )) ||
+    (label === "Blog" && (pathname.startsWith("/blog") || pathname.startsWith("/faq") || pathname.startsWith("/pulse") || pathname.startsWith("/cpa-exam-pass-rates") || pathname.startsWith("/free-cpa-resources")));
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
@@ -129,7 +154,10 @@ function NavGroup({
         aria-expanded={open}
         aria-controls={id}
         aria-haspopup="true"
-        className="inline-flex min-h-11 items-center whitespace-nowrap px-2.5 text-sm font-medium text-ink-800 hover:text-ink-950 xl:px-3"
+        className={cn(
+          "inline-flex min-h-11 items-center whitespace-nowrap rounded-lg px-2.5 text-sm font-medium xl:px-3",
+          open || groupActive ? "bg-ink-950/5 text-ink-950" : "text-ink-800 hover:bg-ink-950/5 hover:text-ink-950",
+        )}
         onClick={() => setOpen((v) => !v)}
         onKeyDown={(e) => {
           if (e.key === "ArrowDown") {
@@ -143,7 +171,7 @@ function NavGroup({
       <div
         id={id}
         hidden={!open}
-        className={`absolute ${align === "right" ? "right-0" : "left-0"} top-full z-50 flex gap-6 rounded-xl border border-ink-950/10 bg-paper-50 p-5 shadow-lg ${wide ? "w-[560px]" : "w-72 flex-col"}`}
+        className={`absolute ${align === "right" ? "right-0" : "left-0"} top-[calc(100%+0.4rem)] z-50 flex gap-6 rounded-2xl border border-ink-950/10 bg-paper-50/95 p-5 shadow-[var(--shadow-menu)] backdrop-blur-xl ${wide ? "w-[560px]" : "w-72 flex-col"}`}
         onClick={() => setOpen(false)}
       >
         {children}
@@ -163,7 +191,7 @@ function NavSection({ title, children }: { title: string; children: React.ReactN
 
 function DropdownLink({ href, label, sub }: { href: string; label: string; sub?: string }) {
   return (
-    <Link href={href} prefetch={false} className="rounded-md px-2 py-2 hover:bg-ink-950/5">
+    <Link href={href} prefetch={false} className="rounded-lg px-2 py-2 hover:bg-ink-950/5">
       <span className="block text-sm font-medium text-ink-950">{label}</span>
       {sub && <span className="block text-xs text-ink-400">{sub}</span>}
     </Link>

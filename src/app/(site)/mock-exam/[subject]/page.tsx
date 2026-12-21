@@ -35,7 +35,7 @@ export default async function FullMockPage({ params }: { params: Promise<{ subje
 
   return (
     <>
-      <div className="border-b border-ink-950/10 bg-paper-100 py-8">
+      <div className="page-masthead py-8">
         <Container className="max-w-4xl">
           <div className="mb-4 flex flex-wrap items-center gap-2 text-xs text-ink-400">
             <Link href="/mock-exam" className="hover:text-ink-950">Mock exams</Link>

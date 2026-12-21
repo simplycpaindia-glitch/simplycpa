@@ -1,32 +1,46 @@
 @import "tailwindcss";
 
 :root {
-  /* Core palette — near-black navy, warm off-white, restrained gold accent.
-     No coaching-site red/green/yellow; status colors are used sparingly and
-     only where they carry real meaning (correct/incorrect, needs review). */
-  --color-ink-950: #05070d;
-  --color-ink-900: #0b101c;
-  --color-ink-800: #131a2b;
-  --color-ink-700: #1c2540;
-  --color-ink-600: #2a3358;
-  /* Muted text. #545c7c passes WCAG AA on every paper tone (6.29:1 on paper-50, 5.28:1 on paper-200). */
-  --color-ink-400: #545c7c;
-  --color-ink-200: #c7cbdb;
+  /* Elevated editorial / fintech-study palette.
+     Warm ivory canvas, deep ink navy type, restrained gold / emerald / indigo.
+     Body text is >= 7:1 on every paper tone. Muted copy is also >= 7:1. */
+  --color-ink-950: #0a1220;
+  --color-ink-900: #121a2b;
+  --color-ink-800: #1c2740;
+  --color-ink-700: #2a3654;
+  --color-ink-600: #3d4a6b;
+  /* Muted text. #343c50 is 9.93:1 on paper-50 and 8.07:1 on paper-200. */
+  --color-ink-400: #343c50;
+  --color-ink-200: #c5cad8;
 
-  --color-paper-50: #fbfaf7;
-  --color-paper-100: #f5f2ea;
-  --color-paper-200: #ece6d8;
-  --color-paper-300: #ded5bf;
+  --color-paper-50: #f6f3ec;
+  --color-paper-100: #efeae0;
+  --color-paper-200: #e4dccb;
+  --color-paper-300: #d4cbb6;
 
-  --color-gold-400: #d8b262;
-  --color-gold-500: #c19a44;
-  --color-gold-600: #a17f35; /* decorative: borders, rules, icons, chart bars — not for text */
-  /* Gold TEXT (eyebrow labels, links, accents). 5.48:1 on paper-50; #a17f35 was 3.59:1. */
-  --color-gold-700: #7f6223;
+  --color-gold-400: #d4b56a;
+  --color-gold-500: #c4a04a;
+  --color-gold-600: #8f722c; /* decorative: borders, rules, icons — not for text */
+  /* Gold TEXT. #5a4814 is 7.48:1 on paper-50 and 7.39:1 on paper-100. */
+  --color-gold-700: #5a4814;
 
-  --color-signal-green: #2f6d4f;
-  --color-signal-red: #a33f3f;
-  --color-signal-amber: #7f6223;
+  --color-emerald-500: #1f6b4a;
+  --color-emerald-700: #18553a;
+  --color-indigo-500: #3d4f9f;
+  --color-indigo-700: #2c3a78;
+
+  --color-signal-green: #18553a;
+  --color-signal-red: #7e2a2a;
+  --color-signal-amber: #5a4814;
+
+  --footer-bg: #0a1220;
+  --footer-fg: #f6f3ec;
+  --footer-muted: #d5d0c4;
+  --header-bg: color-mix(in srgb, var(--color-paper-50) 96%, transparent);
+  --hairline: color-mix(in srgb, var(--color-ink-950) 10%, transparent);
+  --shadow-card: 0 1px 1px rgba(10, 18, 32, 0.04), 0 8px 24px rgba(10, 18, 32, 0.04);
+  --shadow-lift: 0 10px 30px rgba(10, 18, 32, 0.08);
+  --shadow-menu: 0 18px 50px rgba(10, 18, 32, 0.12);
 
   --background: var(--color-paper-50);
   --foreground: var(--color-ink-950);
@@ -34,29 +48,41 @@
 
 /* Dark mode for night study. Same names, dark values: paper becomes the dark surface and
    ink the light text, so every component follows without per-component dark styles.
-   Contrast (on #11151f): text 14.4:1, muted 7.1:1, gold 9.1:1, green 8.9:1, red 7.6:1.
+   Contrast (on #10141d): text 15.1:1, muted 10.0:1, gold 10.7:1, green 10.7:1, red 9.5:1.
    data-theme is set before first paint by the script in app/layout.tsx: the reader's
    choice if they made one, otherwise the device setting. */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --color-ink-950: #e8e4da;
-  --color-ink-900: #dcd8cd;
-  --color-ink-800: #cfcabe;
-  --color-ink-700: #bab5aa;
-  --color-ink-600: #a6a196;
-  --color-ink-400: #9aa1b8;
+  --color-ink-950: #ece8de;
+  --color-ink-900: #e0dcd2;
+  --color-ink-800: #d2cdc2;
+  --color-ink-700: #c0bbb0;
+  --color-ink-600: #aea99e;
+  --color-ink-400: #b7bfd0;
   --color-ink-200: #3a4152;
-  --color-paper-50: #11151f;
+  --color-paper-50: #10141d;
   --color-paper-100: #171c28;
   --color-paper-200: #1e2432;
   --color-paper-300: #2c3344;
-  --color-gold-400: #b8954a;
-  --color-gold-500: #c9a457;
-  --color-gold-600: #c19a44;
-  --color-gold-700: #d8b262;
-  --color-signal-green: #7cc49e;
-  --color-signal-red: #e8908a;
-  --color-signal-amber: #d8b262;
+  --color-gold-400: #c4a04a;
+  --color-gold-500: #d4b56a;
+  --color-gold-600: #d4b56a;
+  --color-gold-700: #e0c27a;
+  --color-emerald-500: #8fd4b0;
+  --color-emerald-700: #8fd4b0;
+  --color-indigo-500: #a8b4ee;
+  --color-indigo-700: #c3cbf4;
+  --color-signal-green: #8fd4b0;
+  --color-signal-red: #f0a8a3;
+  --color-signal-amber: #e0c27a;
+  --footer-bg: #0b0e16;
+  --footer-fg: #ece8de;
+  --footer-muted: #c5c0b4;
+  --header-bg: color-mix(in srgb, var(--color-paper-50) 96%, transparent);
+  --hairline: color-mix(in srgb, var(--color-ink-950) 12%, transparent);
+  --shadow-card: 0 1px 1px rgba(0, 0, 0, 0.24), 0 10px 28px rgba(0, 0, 0, 0.22);
+  --shadow-lift: 0 14px 36px rgba(0, 0, 0, 0.32);
+  --shadow-menu: 0 20px 50px rgba(0, 0, 0, 0.4);
 }
 @theme inline {
   --color-background: var(--background);
@@ -80,6 +106,11 @@
   --color-gold-600: var(--color-gold-600);
   --color-gold-700: var(--color-gold-700);
 
+  --color-emerald-500: var(--color-emerald-500);
+  --color-emerald-700: var(--color-emerald-700);
+  --color-indigo-500: var(--color-indigo-500);
+  --color-indigo-700: var(--color-indigo-700);
+
   --color-signal-green: var(--color-signal-green);
   --color-signal-red: var(--color-signal-red);
   --color-signal-amber: var(--color-signal-amber);
@@ -89,13 +120,62 @@
   --text-xs--line-height: 1.15rem;
 
   --font-sans: var(--font-inter);
-  --font-display: var(--font-fraunces);
+  --font-display: var(--font-newsreader);
+}
+
+html {
+  background: var(--background);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  font-feature-settings: "ss01" on, "cv11" on;
+}
+
+.font-display {
+  font-optical-sizing: auto;
+  letter-spacing: -0.02em;
+}
+
+.tabular-nums,
+.font-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.surface-card {
+  border: 1px solid var(--hairline);
+  background: var(--color-paper-50);
+  box-shadow: var(--shadow-card);
+}
+
+.page-masthead {
+  border-bottom: 1px solid var(--hairline);
+  background:
+    radial-gradient(1200px 280px at 10% -40%, color-mix(in srgb, var(--color-gold-400) 16%, transparent), transparent 60%),
+    radial-gradient(900px 240px at 90% -30%, color-mix(in srgb, var(--color-indigo-500) 10%, transparent), transparent 55%),
+    var(--color-paper-100);
+}
+
+.site-header {
+  background: var(--color-paper-50);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.site-footer {
+  background: var(--footer-bg);
+  color: var(--footer-fg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lift-hover {
+    transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+  }
+  .lift-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lift);
+  }
 }
 
 /* Visible keyboard focus everywhere (mouse clicks don't show it). */
@@ -129,14 +209,16 @@ a[href="#main-content"]:focus-visible {
    --reading-scale is set by the A−/A+ control (ReadingControls). */
 .prose-cpa {
   font-size: calc(1.125rem * var(--reading-scale, 1));
-  line-height: 1.65;
+  line-height: 1.7;
   max-width: 33em; /* ≈ 65–70 characters of Inter at any text size (measured) */
+  color: var(--color-ink-800);
 }
 .prose-cpa h2 {
   font-family: var(--font-display), serif;
-  font-size: 1.6em;
+  font-size: 1.65em;
   font-weight: 600;
-  line-height: 1.25;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
   margin-top: 2.75em;
   margin-bottom: 0.6em;
   color: var(--color-ink-950);
@@ -151,8 +233,10 @@ a[href="#main-content"]:focus-visible {
   line-height: 1.35;
   margin-top: 1.75em;
   margin-bottom: 0.5em;
+  color: var(--color-ink-950);
   scroll-margin-top: 6rem;
-}.prose-cpa p {
+}
+.prose-cpa p {
   margin-bottom: 1rem;
 }
 .prose-cpa ul,
@@ -173,6 +257,9 @@ a[href="#main-content"]:focus-visible {
   min-width: 0;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--hairline);
+  border-radius: 0.75rem;
+  background: var(--color-paper-50);
 }
 .prose-cpa table {
   width: 100%;
@@ -186,16 +273,20 @@ a[href="#main-content"]:focus-visible {
 }
 .prose-cpa th,
 .prose-cpa td {
-  border: 1px solid var(--color-paper-300);
-  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--color-paper-300);
+  padding: 0.65rem 0.85rem;
   text-align: left;
 }
 .prose-cpa th {
+  position: sticky;
+  top: 0;
   background: var(--color-paper-100);
   font-weight: 600;
+  color: var(--color-ink-950);
 }
 .prose-cpa strong {
   font-weight: 600;
+  color: var(--color-ink-950);
 }
 .prose-cpa a {
   color: var(--color-gold-700);
@@ -212,7 +303,7 @@ a[href="#main-content"]:focus-visible {
 /* Callout boxes authored via the Tiptap callout node. Brand colours only, and each
    colour has one meaning: gold = example, red = exam trap, green = rule or tip. */
 .callout {
-  border-radius: 0.5rem;
+  border-radius: 0.75rem;
   padding: 1rem 1.25rem;
   margin: 1.25rem 0;
   border: 1px solid;
@@ -237,7 +328,8 @@ a[href="#main-content"]:focus-visible {
 .callout-important {
   background: color-mix(in srgb, var(--color-gold-400) 14%, var(--color-paper-50));
   border-color: var(--color-gold-500);
-}/* "The Crux": the numbered summary box at the top of each blog post */
+}
+/* "The Crux": the numbered summary box at the top of each blog post */
 .callout-crux {
   background: var(--color-paper-100);
   border-color: var(--color-gold-400);
@@ -266,6 +358,23 @@ a[href="#main-content"]:focus-visible {
 .callout table {
   background: var(--color-paper-50);
   margin-top: 0.75rem;
+}
+
+.faq-card,
+.prose-cpa details {
+  border: 1px solid var(--hairline);
+  border-radius: 0.75rem;
+  background: var(--color-paper-50);
+  padding: 0.85rem 1rem;
+  margin: 0.75rem 0;
+}
+.prose-cpa details summary {
+  cursor: pointer;
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  color: var(--color-ink-950);
 }
 
 /* Wide tables (journal entries, comparisons) scroll sideways on phones instead of

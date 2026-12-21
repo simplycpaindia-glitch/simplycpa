@@ -28,7 +28,7 @@ export default async function PracticeQuestionsPage() {
           description: metadata.description,
         }}
       />
-      <div className="border-b border-ink-950/10 bg-paper-100 py-10">
+      <div className="page-masthead py-10">
         <Container className="max-w-3xl">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold-700">Free · No sign-up</p>
           <h1 className="mt-2 font-display text-3xl font-medium text-ink-950 sm:text-4xl">Free CPA practice questions</h1>

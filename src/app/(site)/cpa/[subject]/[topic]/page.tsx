@@ -285,7 +285,7 @@ export default async function TopicPage({
   return (
     <>
       <JsonLd data={jsonLd} />
-      <div className="border-b border-ink-950/10 bg-paper-100 py-8">
+      <div className="page-masthead py-8">
         <Container>
           <Breadcrumbs
             items={[

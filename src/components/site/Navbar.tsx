@@ -14,7 +14,7 @@ export async function Navbar() {
   const discipline = subjects.filter((s) => s.type === "DISCIPLINE");
 
   return (
-    <header className="sticky top-0 z-40 border-b border-ink-950/10 bg-paper-50/90 backdrop-blur">
+    <header className="site-header sticky top-0 z-40">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
         <Link href="/" prefetch={false} className="inline-flex min-h-11 shrink-0 items-center font-display text-xl font-semibold tracking-tight">
           Simply<span className="text-gold-700">CPA</span>

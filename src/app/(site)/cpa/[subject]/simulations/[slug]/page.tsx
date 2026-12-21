@@ -52,7 +52,7 @@ export default async function SimulationPage({ params }: PageProps<"/cpa/[subjec
 
   return (
     <>
-      <div className="border-b border-ink-950/10 bg-paper-100 py-8">
+      <div className="page-masthead py-8">
         <Container className="max-w-6xl">
           <div className="mb-4 flex flex-wrap items-center gap-2 text-xs text-ink-400">
             <Link href={`/cpa/${subject.slug}`} className="hover:text-ink-950">{subject.shortName}</Link>

@@ -23,15 +23,15 @@ export function RadarPreview() {
             All stories
           </Button>
         </div>
-        <div className="mt-8 grid gap-px overflow-hidden rounded-lg border border-ink-950/10 bg-ink-950/10 lg:grid-cols-[1.2fr_1fr]">
-          <Link href={`/pulse/${lead.slug}`} className="group flex flex-col bg-paper-50 p-6 hover:bg-paper-100 sm:p-8">
+        <div className="mt-8 grid gap-3 lg:grid-cols-[1.2fr_1fr]">
+          <Link href={`/pulse/${lead.slug}`} className="lift-hover group flex flex-col rounded-2xl border border-ink-950/10 bg-paper-50 p-6 hover:border-ink-950/25 sm:p-8">
             <Meta category={pulseCategory(lead.category).name} status={PULSE_STATUS_LABEL[lead.status].label} date={lead.published} />
             <h3 className="mt-3 font-display text-2xl font-medium leading-snug text-ink-950 text-balance group-hover:underline">{lead.title}</h3>
             <p className="mt-3 text-sm leading-relaxed text-ink-400">{lead.summary}</p>
           </Link>
-          <div className="flex flex-col gap-px">
+          <div className="flex flex-col gap-3">
             {rest.map((a) => (
-              <Link key={a.slug} href={`/pulse/${a.slug}`} className="group flex-1 bg-paper-50 p-5 hover:bg-paper-100">
+              <Link key={a.slug} href={`/pulse/${a.slug}`} className="lift-hover group flex-1 rounded-2xl border border-ink-950/10 bg-paper-50 p-5 hover:border-ink-950/25">
                 <Meta category={pulseCategory(a.category).name} date={a.published} />
                 <p className="mt-2 text-sm font-medium leading-snug text-ink-950 group-hover:underline">{a.title}</p>
               </Link>

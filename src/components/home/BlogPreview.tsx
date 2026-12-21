@@ -25,7 +25,7 @@ export async function BlogPreview() {
         <div className="mt-8 grid gap-4 sm:grid-cols-3">
           {posts.map((post) => (
             <Link key={post.id} href={`/blog/${post.slug}`}>
-              <Card className="h-full p-5 hover:border-ink-950/25 transition-colors">
+              <Card className="lift-hover h-full p-5 hover:border-ink-950/25">
                 <Badge tone="neutral">{post.category}</Badge>
                 <h3 className="mt-3 font-semibold text-ink-950 leading-snug">{post.title}</h3>
                 <p className="mt-2 text-xs text-ink-400 line-clamp-3">{post.excerpt}</p>

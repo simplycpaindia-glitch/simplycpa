@@ -135,7 +135,7 @@ export function SearchLauncher({
         aria-haspopup="dialog"
         aria-expanded={open}
         className={cn(
-          "flex min-h-11 items-center gap-2 rounded-md border border-ink-950/15 bg-paper-50 text-sm text-ink-700 hover:border-ink-950/30 hover:text-ink-950",
+          "flex min-h-11 items-center gap-2 rounded-xl border border-ink-950/12 bg-paper-50/80 text-sm text-ink-700 hover:border-ink-950/30 hover:text-ink-950",
           compact ? "size-11 justify-center" : "h-11 whitespace-nowrap px-3",
           className,
         )}
@@ -153,13 +153,13 @@ export function SearchLauncher({
 
       {open &&
         createPortal(
-          <div className="fixed inset-0 z-50 bg-ink-950/40 p-4 pt-[10vh]" onClick={close}>
+          <div className="fixed inset-0 z-50 bg-ink-950/45 p-4 pt-[10vh] backdrop-blur-sm" onClick={close}>
             <div
               ref={dialogRef}
               role="dialog"
               aria-modal="true"
               aria-label="Search SimplyCPA"
-              className="mx-auto flex max-w-2xl flex-col overflow-hidden rounded-xl border border-ink-950/10 bg-paper-50 shadow-2xl"
+              className="mx-auto flex max-w-2xl flex-col overflow-hidden rounded-2xl border border-ink-950/10 bg-paper-50 shadow-[var(--shadow-menu)]"
               onClick={(e) => e.stopPropagation()}
             >
               <form

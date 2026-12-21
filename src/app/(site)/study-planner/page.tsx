@@ -53,7 +53,7 @@ export default async function StudyPlannerPage() {
 
   return (
     <>
-      <div className="border-b border-ink-950/10 bg-paper-100 py-12 print:hidden">
+      <div className="page-masthead py-12 print:hidden">
         <Container>
           <h1 className="font-display text-4xl font-medium text-ink-950">Study planner</h1>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-400">

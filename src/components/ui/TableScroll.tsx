@@ -11,8 +11,11 @@ export function TableScroll({
   className?: string;
 }) {
   return (
-    <div tabIndex={0} role="region" aria-label={label} className={cn("relative max-w-full min-w-0 overflow-x-auto", className)}>
-      {children}
+    <div className={cn("min-w-0", className)}>
+      <p className="mb-2 text-xs text-ink-400 sm:hidden">Swipe sideways to see every column.</p>
+      <div tabIndex={0} role="region" aria-label={label} className="relative max-w-full min-w-0 overflow-x-auto">
+        {children}
+      </div>
     </div>
   );
 }

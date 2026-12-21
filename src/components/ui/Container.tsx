@@ -35,15 +35,15 @@ export function SectionHeading({
   return (
     <div className={cn(align === "center" && "text-center", className)}>
       {eyebrow && (
-        <p className="text-xs font-semibold uppercase tracking-widest text-gold-700 mb-2">
+        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-gold-700">
           {eyebrow}
         </p>
       )}
-      <Heading className="font-display text-3xl sm:text-4xl font-medium text-ink-950 text-balance">
+      <Heading className="font-display text-3xl font-medium tracking-tight text-ink-950 text-balance sm:text-4xl">
         {title}
       </Heading>
       {description && (
-        <p className="mt-3 text-ink-400 max-w-2xl text-balance leading-relaxed">
+        <p className="mt-3 max-w-2xl text-base leading-relaxed text-ink-400 text-balance">
           {description}
         </p>
       )}
