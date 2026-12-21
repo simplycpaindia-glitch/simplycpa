@@ -87,7 +87,7 @@ export default async function BlogCategoryPage({ params }: { params: Promise<{ c
         </Link>
         {categories.map((c) =>
           c.name === name ? (
-            <span key={c.name} aria-current="page" className="inline-flex min-h-11 items-center rounded-full bg-ink-950 px-3 py-2 text-sm font-medium text-paper-50">
+            <span key={c.name} aria-current="page" className="inline-flex min-h-11 items-center rounded-full bg-brand px-3 py-2 text-sm font-medium text-on-brand">
               {c.name} <span className="ml-1 tabular-nums opacity-80">{c.count}</span>
             </span>
           ) : (

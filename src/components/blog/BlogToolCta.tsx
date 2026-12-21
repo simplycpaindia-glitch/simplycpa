@@ -13,7 +13,7 @@ export function BlogToolCta({ slug, cta }: { slug: string; cta: Cta }) {
       <Link
         href={cta.href}
         onClick={() => trackEvent("blog_tool_cta_click", { source_slug: slug, target_tool: cta.tool })}
-        className="mt-4 inline-flex rounded-md bg-ink-950 px-4 py-2.5 text-sm font-medium text-paper-50 hover:bg-ink-800"
+        className="mt-4 inline-flex min-h-11 items-center rounded-md bg-brand px-4 py-2.5 text-sm font-medium text-on-brand hover:bg-brand-hover"
       >
         {cta.label}
       </Link>

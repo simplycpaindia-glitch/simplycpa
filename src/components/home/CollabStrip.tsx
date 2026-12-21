@@ -16,7 +16,7 @@ export function CollabStrip() {
           </div>
           <a
             href={`mailto:${CONTACT_EMAIL}?subject=Collaboration%20with%20SimplyCPA`}
-            className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-ink-950 px-4 py-2.5 text-sm font-medium text-paper-50 hover:bg-ink-800"
+            className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-brand px-4 py-2.5 text-sm font-medium text-on-brand hover:bg-brand-hover"
           >
             <Mail className="size-4" aria-hidden />
             {CONTACT_EMAIL}
