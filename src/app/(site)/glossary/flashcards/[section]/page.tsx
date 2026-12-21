@@ -46,7 +46,7 @@ export default async function DeckPage({ params }: { params: Promise<{ section: 
   return (
     <>
       <JsonLd data={jsonLd} />
-      <div className="border-b border-ink-950/10 bg-paper-100 py-10">
+      <div className="page-masthead py-10">
         <Container>
           <nav aria-label="Breadcrumb" className="mb-3 flex items-center gap-2 text-xs text-ink-400">
             <Link href="/glossary" className="hover:text-ink-950">

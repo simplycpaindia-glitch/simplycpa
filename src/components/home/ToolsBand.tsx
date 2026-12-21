@@ -22,10 +22,10 @@ export function ToolsBand() {
             All tools
           </Button>
         </div>
-        <ul className="mt-8 grid gap-px overflow-hidden rounded-lg border border-ink-950/10 bg-ink-950/10 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {tools.map((t) => (
-            <li key={t.href} className="bg-paper-50">
-              <Link href={t.href} className="group flex h-full items-start gap-4 p-5 hover:bg-paper-100">
+            <li key={t.href}>
+              <Link href={t.href} className="lift-hover group flex h-full min-h-11 items-start gap-4 rounded-2xl border border-ink-950/10 bg-paper-50 p-5 hover:border-ink-950/25">
                 <t.icon className="mt-0.5 size-5 shrink-0 text-gold-700" aria-hidden />
                 <span className="flex-1">
                   <span className="flex items-center gap-1 font-semibold text-ink-950 group-hover:underline">

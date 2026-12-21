@@ -66,14 +66,14 @@ export function OnThisPage({
 
   if (variant === "sidebar") {
     return (
-      <nav aria-label="On this page" className="sticky top-24 hidden max-h-[calc(100vh-8rem)] overflow-y-auto lg:block">
+      <nav aria-label="On this page" className="sticky top-24 hidden max-h-[calc(100vh-8rem)] overflow-y-auto rounded-2xl border border-ink-950/10 bg-paper-50/80 p-4 lg:block">
         <p className="text-xs font-semibold uppercase tracking-widest text-gold-700">On this page</p>
         {list}
       </nav>
     );
   }
   return (
-    <details className={`mb-8 rounded-lg border border-ink-950/10 bg-paper-100/60 p-4 ${alwaysInline ? "" : "lg:hidden"}`}>
+    <details className={`mb-8 rounded-2xl border border-ink-950/10 bg-paper-100/60 p-4 ${alwaysInline ? "" : "lg:hidden"}`}>
       <summary className="flex min-h-11 cursor-pointer items-center text-sm font-semibold text-ink-950">
         On this page ({headings.length})
       </summary>

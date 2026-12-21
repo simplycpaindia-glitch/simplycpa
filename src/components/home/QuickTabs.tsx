@@ -18,13 +18,13 @@ const tabs = [
 
 export function QuickTabs() {
   return (
-    <nav aria-label="Jump to" className="mx-auto mt-8 max-w-4xl">
+    <nav aria-label="Jump to">
       <ul className="grid grid-cols-2 gap-2 sm:grid-cols-4">
         {tabs.map((t) => (
           <li key={t.href}>
             <Link
               href={t.href}
-              className="flex h-full items-center gap-2 rounded-lg border border-ink-950/10 bg-paper-50 px-3 py-2.5 text-left text-sm font-medium text-ink-800 transition-colors hover:border-ink-950/30 hover:text-ink-950"
+              className="lift-hover flex h-full min-h-11 items-center gap-2 rounded-xl border border-ink-950/10 bg-paper-50 px-3 py-2.5 text-left text-sm font-medium text-ink-800 hover:border-ink-950/25 hover:text-ink-950"
             >
               <t.icon className="size-4 shrink-0 text-gold-700" aria-hidden="true" />
               <span className="flex-1">{t.label}</span>

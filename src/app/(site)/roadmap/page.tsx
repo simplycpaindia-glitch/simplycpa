@@ -55,7 +55,7 @@ const steps = [
 export default function RoadmapPage() {
   return (
     <>
-      <div className="border-b border-ink-950/10 bg-paper-100 py-14">
+      <div className="page-masthead py-14">
         <Container>
           <SectionHeading as="h1"
             eyebrow="Roadmap"

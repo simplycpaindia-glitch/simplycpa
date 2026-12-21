@@ -39,7 +39,7 @@ export default async function ExamCentresIndiaPage() {
   return (
     <>
       <JsonLd data={jsonLd} />
-      <div className="border-b border-ink-950/10 bg-paper-100 py-12">
+      <div className="page-masthead py-12">
         <Container className="max-w-4xl">
           <div className="mb-4 flex flex-wrap items-center gap-2 text-xs text-ink-400">
             <Link href="/indian-candidates" className="hover:text-ink-950">CPA for Indians</Link>

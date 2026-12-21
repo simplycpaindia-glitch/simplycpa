@@ -77,7 +77,9 @@ export default function ScoreReleasePage() {
   ];
 
   return (
-    <Container className="py-16">
+    <>
+    <div className="page-masthead py-12">
+      <Container>
       <JsonLd data={jsonLd} />
       <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "CPA score release dates" }]} />
       <SectionHeading
@@ -86,6 +88,9 @@ export default function ScoreReleasePage() {
         title="CPA Exam score release dates"
         description="When you'll get your score for each section, using the AICPA's published target dates."
       />
+      </Container>
+    </div>
+    <Container className="py-12">
       <SourceNote sources={[{ label: "AICPA — Find out when you'll get your CPA Exam score", url: SCORE_RELEASE_SOURCE }]} checked={SCORE_RELEASE_CHECKED}>
         All dates are the AICPA&apos;s targets and can change, and some state boards take a day or more longer to post
         scores.
@@ -196,5 +201,6 @@ export default function ScoreReleasePage() {
 
       <RelatedTrackers current={PATH} />
     </Container>
+    </>
   );
 }

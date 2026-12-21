@@ -195,10 +195,10 @@ export function GuideView({ guide, path, crumbs }: { guide: Guide; path: string;
           {!guide.articleHtml && (
             <>
               <h2 className="mt-14 font-display text-2xl font-medium text-ink-950">Frequently asked questions</h2>
-              <div className="mt-4 flex flex-col divide-y divide-ink-950/10 rounded-xl border border-ink-950/10">
+              <div className="mt-4 flex flex-col gap-2">
                 {guide.faqs.map((f) => (
-                  <details key={f.q} className="group px-5 py-4">
-                    <summary className="cursor-pointer font-medium text-ink-950">{f.q}</summary>
+                  <details key={f.q} className="group rounded-2xl border border-ink-950/10 bg-paper-50 px-5 py-3">
+                    <summary className="flex min-h-11 cursor-pointer items-center font-medium text-ink-950">{f.q}</summary>
                     <p className="mt-2 leading-relaxed text-ink-800">
                       <Rich text={f.a} />
                     </p>

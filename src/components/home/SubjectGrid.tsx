@@ -25,12 +25,13 @@ export async function SubjectGrid() {
     <section className="py-16 sm:py-20">
       <Container>
         <SectionHeading
+          eyebrow="Exam sections"
           title="What do you want to study?"
           description="Every candidate takes the three Core sections. Then you choose one Discipline."
         />
 
         <div className="mt-10">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-ink-400">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-ink-400">
             Core sections
           </p>
           <div className="grid gap-4 sm:grid-cols-3">
@@ -41,7 +42,7 @@ export async function SubjectGrid() {
         </div>
 
         <div className="mt-8">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-ink-400">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.16em] text-ink-400">
             Discipline — choose one
           </p>
           <div className="grid gap-4 sm:grid-cols-3">
@@ -75,21 +76,23 @@ function SubjectCard({
   return (
     <Link
       href={`/cpa/${subject.slug}`}
-      className="group flex flex-col justify-between rounded-lg border border-ink-950/10 bg-paper-50 p-5 transition-colors hover:border-ink-950/25"
+      className="lift-hover group flex min-h-11 flex-col justify-between rounded-2xl border border-ink-950/10 bg-paper-50 p-5 shadow-[var(--shadow-card)] hover:border-ink-950/25"
     >
       <div>
         <div className="flex items-start justify-between gap-2">
-          <span className="font-display text-2xl font-semibold text-ink-950">
+          <span className="font-display text-3xl font-semibold tracking-tight text-ink-950">
             {subject.shortName}
           </span>
-          {subject.type === "DISCIPLINE" && <Badge tone="neutral">Discipline</Badge>}
+          <Badge tone={subject.type === "DISCIPLINE" ? "gold" : "neutral"}>
+            {subject.type === "DISCIPLINE" ? "Discipline" : "Core"}
+          </Badge>
         </div>
         <p className="mt-1 text-sm text-ink-400">{subject.name}</p>
-        <p className="mt-3 text-sm text-ink-800">
+        <p className="mt-3 text-sm tabular-nums text-ink-800">
           {subject._count.topics} topics
           {subject.estimatedHours ? ` · ~${subject.estimatedHours} hrs` : ""} · Difficulty: {DIFFICULTY[subject.difficulty]}
         </p>
-        <p className="mt-1 text-xs text-ink-400">
+        <p className="mt-1 text-xs tabular-nums text-ink-400">
           Study material · Revision · {mcqCount > 0 ? `${mcqCount} MCQs` : "MCQs"}
           {mcqCount > 0 && mcqCount < GROWING_BELOW && " (bank still growing)"}
         </p>

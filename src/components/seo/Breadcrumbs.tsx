@@ -19,7 +19,7 @@ export function breadcrumbJsonLd(items: { name: string; href: string }[]) {
 /** Visible trail. Pair with BreadcrumbList JSON-LD on the same page. */
 export function Breadcrumbs({ items, className }: { items: Crumb[]; className?: string }) {
   return (
-    <nav aria-label="Breadcrumb" className={className ?? "mb-4 text-xs text-ink-400"}>
+    <nav aria-label="Breadcrumb" className={className ?? "mb-5 text-xs text-ink-400"}>
       <ol className="flex flex-wrap items-center gap-2">
         {items.map((item, i) => {
           const last = i === items.length - 1;

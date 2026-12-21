@@ -28,7 +28,7 @@ export default function GlossaryPage() {
     <>
       <JsonLd data={jsonLd} />
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", href: "/" }, { name: "Glossary", href: "/glossary" }])} />
-      <div className="border-b border-ink-950/10 bg-paper-100 py-12">
+      <div className="page-masthead py-12">
         <Container>
           <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Glossary" }]} />
           <h1 className="font-display text-4xl font-medium text-ink-950">CPA Exam glossary</h1>

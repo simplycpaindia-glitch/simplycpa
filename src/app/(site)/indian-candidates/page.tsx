@@ -89,7 +89,7 @@ export default async function IndianCandidatesPage() {
           mainEntity: sections.map((s) => ({ "@type": "Question", name: s.title, acceptedAnswer: { "@type": "Answer", text: s.body } })),
         }}
       />
-      <div className="border-b border-ink-950/10 bg-paper-100 py-14">
+      <div className="page-masthead py-14">
         <Container>
           <SectionHeading as="h1"
             eyebrow="CPA for Indian Students"
@@ -147,7 +147,7 @@ export default async function IndianCandidatesPage() {
           </p>
         </section>
 
-        <section aria-labelledby="cost-inr" className="mt-12 rounded-lg border border-ink-950/10 bg-paper-100/60 p-6">
+        <section aria-labelledby="cost-inr" className="mt-12 rounded-2xl border border-ink-950/10 bg-paper-100/60 p-6">
           <h2 id="cost-inr" className="font-display text-2xl font-medium text-ink-950">What it costs in rupees</h2>
           <p className="mt-2 leading-relaxed text-ink-800">
             Passing all four sections first time while testing in India costs about{" "}

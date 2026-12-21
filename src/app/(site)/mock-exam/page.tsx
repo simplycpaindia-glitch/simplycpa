@@ -19,7 +19,7 @@ export default async function MockExamHub() {
 
   return (
     <>
-      <div className="border-b border-ink-950/10 bg-paper-100 py-12">
+      <div className="page-masthead py-12">
         <Container>
           <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-gold-700">Practice</p>
           <h1 className="font-display text-4xl font-medium text-ink-950 text-balance">Full-length mock exams</h1>

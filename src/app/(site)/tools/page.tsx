@@ -26,7 +26,7 @@ export default function ToolsPage() {
     <>
       <JsonLd data={jsonLd} />
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", href: "/" }, { name: "Tools", href: "/tools" }])} />
-      <div className="border-b border-ink-950/10 bg-paper-100 py-12">
+      <div className="page-masthead py-12">
         <Container>
           <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Tools" }]} />
           <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-gold-700">Student tools</p>
@@ -42,10 +42,10 @@ export default function ToolsPage() {
           {TOOL_STAGES.map(({ stage, title }) => (
             <section key={stage} id={stage.toLowerCase()} className="scroll-mt-24">
               <h2 className="font-display text-2xl font-medium text-ink-950">{title}</h2>
-              <ul className="mt-5 grid gap-px overflow-hidden rounded-lg border border-ink-950/10 bg-ink-950/10 sm:grid-cols-2 lg:grid-cols-3">
+              <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {TOOLS.filter((t) => t.stage === stage).map((t) => (
-                  <li key={t.href} className="bg-paper-50">
-                    <Link href={t.href} prefetch={false} className="group flex h-full flex-col p-5 hover:bg-paper-100">
+                  <li key={t.href}>
+                    <Link href={t.href} prefetch={false} className="lift-hover group flex h-full min-h-11 flex-col rounded-2xl border border-ink-950/10 bg-paper-50 p-5 hover:border-ink-950/25">
                       <span className="flex items-center gap-2 font-semibold text-ink-950">
                         {t.name}
                         {t.isNew && <Badge tone="gold">New</Badge>}

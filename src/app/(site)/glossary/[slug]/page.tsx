@@ -80,7 +80,7 @@ export default async function GlossaryTermPage({ params }: PageProps<"/glossary/
   return (
     <>
       <JsonLd data={jsonLd} />
-      <div className="border-b border-ink-950/10 bg-paper-100 py-8">
+      <div className="page-masthead py-8">
         <Container className="max-w-3xl">
           <Breadcrumbs
             items={[

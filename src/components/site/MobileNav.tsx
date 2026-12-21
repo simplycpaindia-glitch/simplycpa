@@ -73,7 +73,7 @@ export function MobileNav({
           role="dialog"
           aria-modal="true"
           aria-label="Site menu"
-          className="fixed inset-x-0 top-16 bottom-0 z-50 overflow-y-auto bg-paper-50 px-4 py-6"
+          className="fixed inset-x-0 top-16 bottom-0 z-50 overflow-y-auto border-t border-ink-950/10 bg-paper-50/95 px-4 py-6 backdrop-blur-xl"
         >
           <ThemeToggle withLabel className="-ml-3 mb-4" />
           <MobileSection title="Start">
@@ -148,8 +148,8 @@ export function MobileNav({
 function MobileSection({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div className="mb-6">
-      <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-ink-400">{title}</p>
-      <div className="flex flex-col divide-y divide-ink-950/5">{children}</div>
+      <p className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-ink-400">{title}</p>
+      <div className="flex flex-col divide-y divide-ink-950/5 rounded-2xl border border-ink-950/10 bg-paper-100/60 px-3">{children}</div>
     </div>
   );
 }

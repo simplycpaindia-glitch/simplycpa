@@ -39,7 +39,7 @@ export default async function SubjectQuickSheetsPage({
 
   return (
     <>
-      <div className="border-b border-ink-950/10 bg-paper-100 py-14">
+      <div className="page-masthead py-14">
         <Container>
           <div className="mb-4 flex items-center gap-2 text-xs text-ink-400">
             <Link href="/quick-sheets" className="hover:text-ink-950">Quick Sheets</Link>

@@ -36,7 +36,7 @@ export default async function PulsePage() {
   return (
     <>
       <JsonLd data={jsonLd} />
-      <div className="border-b border-ink-950/10 bg-paper-100 py-12">
+      <div className="page-masthead py-12">
         <Container>
           <p className="mb-2 text-xs font-semibold uppercase tracking-widest text-gold-700">The CPA Pulse</p>
           <h1 className="font-display text-4xl font-medium text-ink-950 text-balance sm:text-5xl">Everything happening in the CPA world</h1>

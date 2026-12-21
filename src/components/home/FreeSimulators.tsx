@@ -23,7 +23,7 @@ export function FreeSimulators() {
   const sections = SECTIONS.map((s) => ({ ...s, count: getSimulations(s.slug).length })).filter((s) => s.count > 0);
 
   return (
-    <section id="free-simulators" className="scroll-mt-20 bg-paper-100 py-14 sm:py-16">
+    <section id="free-simulators" className="scroll-mt-20 border-y border-ink-950/10 bg-paper-100 py-14 sm:py-16">
       <Container>
         <SectionHeading
           eyebrow="Free simulators"
@@ -35,7 +35,7 @@ export function FreeSimulators() {
             <li key={s.slug}>
               <Link
                 href={`/cpa/${s.slug}/simulations`}
-                className="group flex h-full flex-col rounded-lg border border-ink-950/10 bg-paper-50 p-4 hover:border-ink-950/30"
+                className="lift-hover group flex h-full min-h-11 flex-col rounded-2xl border border-ink-950/10 bg-paper-50 p-4 hover:border-ink-950/30"
               >
                 <span className="font-display text-xl font-semibold text-ink-950">{s.code}</span>
                 <span className="mt-1 text-sm text-ink-400">{s.count} free simulations</span>
@@ -49,7 +49,7 @@ export function FreeSimulators() {
         <ul className="mt-3 grid gap-3 sm:grid-cols-3">
           {MOCKS.map((m) => (
             <li key={m.href}>
-              <Link href={m.href} className="group block h-full rounded-lg border border-ink-950/10 bg-paper-50 p-4 hover:border-ink-950/30">
+              <Link href={m.href} className="lift-hover group block h-full min-h-11 rounded-2xl border border-ink-950/10 bg-paper-50 p-4 hover:border-ink-950/30">
                 <span className="font-semibold text-ink-950 group-hover:underline">{m.name}</span>
                 <span className="mt-1 block text-sm text-ink-400">{m.body}</span>
               </Link>

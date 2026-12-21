@@ -30,7 +30,7 @@ export function ToolPageShell({
   return (
     <>
       <JsonLd data={jsonLd} />
-      <div className="border-b border-ink-950/10 bg-paper-100 py-12">
+      <div className="page-masthead py-12">
         <Container>
           <Breadcrumbs
             className="mb-3 text-xs text-ink-400"
@@ -40,7 +40,7 @@ export function ToolPageShell({
               { name: crumb },
             ]}
           />
-          <h1 className="font-display text-4xl font-medium text-ink-950 text-balance">{title}</h1>
+          <h1 className="font-display text-4xl font-medium tracking-tight text-ink-950 text-balance">{title}</h1>
           <p className="mt-4 max-w-2xl leading-relaxed text-ink-400">{intro}</p>
         </Container>
       </div>

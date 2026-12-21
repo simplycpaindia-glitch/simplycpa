@@ -14,11 +14,11 @@ export function Accordion({
   const [openId, setOpenId] = useState<string | null>(items[0]?.id ?? null);
 
   return (
-    <div className={cn("divide-y divide-ink-950/10", className)}>
+    <div className={cn("flex flex-col gap-2", className)}>
       {items.map((item) => {
         const isOpen = openId === item.id;
         return (
-          <div key={item.id} className="py-2.5">
+          <div key={item.id} className="rounded-2xl border border-ink-950/10 bg-paper-50 px-4 py-2">
             <button
               type="button"
               className="flex min-h-11 w-full items-center justify-between gap-4 text-left"

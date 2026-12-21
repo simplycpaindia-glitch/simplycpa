@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 export default function FlashcardsHub() {
   return (
     <>
-      <div className="border-b border-ink-950/10 bg-paper-100 py-12">
+      <div className="page-masthead py-12">
         <Container>
           <nav aria-label="Breadcrumb" className="mb-3 flex items-center gap-2 text-xs text-ink-400">
             <Link href="/glossary" className="hover:text-ink-950">

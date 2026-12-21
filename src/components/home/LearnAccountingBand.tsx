@@ -38,10 +38,10 @@ export function LearnAccountingBand() {
           </div>
           <div>
             <SectionHeading eyebrow="Calculators" title="Free accounting calculators" description="Each one shows the formula, a worked example and the full schedule." />
-            <ul className="mt-6 grid gap-px overflow-hidden rounded-lg border border-ink-950/10 bg-ink-950/10 sm:grid-cols-2">
+            <ul className="mt-6 grid gap-2 sm:grid-cols-2">
               {calcs.map((c) => (
-                <li key={c.href} className="bg-paper-50">
-                  <Link href={c.href} className="block h-full p-4 text-sm font-medium text-ink-950 hover:bg-paper-100 hover:underline">
+                <li key={c.href}>
+                  <Link href={c.href} className="lift-hover flex min-h-11 items-center rounded-xl border border-ink-950/10 bg-paper-50 px-4 py-3 text-sm font-medium text-ink-950 hover:border-ink-950/25">
                     {c.name}
                   </Link>
                 </li>

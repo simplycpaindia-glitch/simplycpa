@@ -135,28 +135,33 @@ export default async function BlogPostPage({
   ];
 
   return (
-    <Container className="py-12 sm:py-16">
-      <JsonLd data={jsonLd} />
-      <Breadcrumbs
-        items={[
-          { name: "Home", href: "/" },
-          { name: "Articles", href: "/blog" },
-          { name: post.category, href: `/blog/category/${blogCategorySlug(post.category)}` },
-          { name: post.title },
-        ]}
-      />
-      <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_16rem] lg:gap-12">
-        <article className="min-w-0 max-w-3xl">
+    <>
+      <div className="page-masthead py-10 sm:py-12">
+        <Container>
+          <JsonLd data={jsonLd} />
+          <Breadcrumbs
+            items={[
+              { name: "Home", href: "/" },
+              { name: "Articles", href: "/blog" },
+              { name: post.category, href: `/blog/category/${blogCategorySlug(post.category)}` },
+              { name: post.title },
+            ]}
+          />
           <Badge tone="gold">{post.category}</Badge>
-          <h1 className="mt-3 font-display text-3xl font-medium text-balance sm:text-4xl">{post.title}</h1>
+          <h1 className="mt-3 max-w-3xl font-display text-3xl font-medium tracking-tight text-balance sm:text-4xl">{post.title}</h1>
           <div className="mt-3 text-sm text-ink-400">
             <Byline
               published={post.publishedAt ? formatDate(post.publishedAt) : undefined}
               updated={formatDate(post.updatedAt)}
             />
-            <p>{formatReadingTime(readingMinutes)}</p>
+            <p className="tabular-nums">{formatReadingTime(readingMinutes)}</p>
           </div>
-          <div className="mt-6 flex justify-end">
+        </Container>
+      </div>
+      <Container className="py-10 sm:py-12">
+      <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_16rem] lg:gap-12">
+        <article className="min-w-0 max-w-3xl">
+          <div className="flex justify-end">
             <ReadingControls />
           </div>
           <div className="mt-4">
@@ -165,12 +170,12 @@ export default async function BlogPostPage({
             <BlogToolCta slug={post.slug} cta={blogToolCta(post)} />
             <RelatedReading path={`/blog/${post.slug}`} />
           </div>
-          <nav aria-label="Related guides and next steps" className="mt-12 rounded-xl border border-ink-950/10 p-5">
+          <nav aria-label="Related guides and next steps" className="mt-12 rounded-2xl border border-ink-950/10 bg-paper-100/70 p-5">
             <p className="text-sm font-semibold text-ink-950">Related Guides & Next Steps</p>
             <ul className="mt-3 flex flex-wrap gap-2">
               {blogNextLinks(post.category).map((l) => (
                 <li key={l.href}>
-                  <Link href={l.href} prefetch={false} className="inline-flex min-h-11 items-center rounded-full border border-ink-950/15 px-3 py-2 text-sm font-medium text-ink-800 hover:border-ink-950/40 hover:text-ink-950">
+                  <Link href={l.href} prefetch={false} className="inline-flex min-h-11 items-center rounded-full border border-ink-950/15 bg-paper-50 px-3 py-2 text-sm font-medium text-ink-800 hover:border-ink-950/40 hover:text-ink-950">
                     {l.label}
                   </Link>
                 </li>
@@ -181,11 +186,11 @@ export default async function BlogPostPage({
 
           {related.length > 0 && (
             <section className="mt-16 border-t border-ink-950/10 pt-10">
-              <h2 className="font-display text-2xl font-medium">Keep reading</h2>
+              <h2 className="font-display text-2xl font-medium tracking-tight">Keep reading</h2>
               <div className="mt-6 grid gap-4 sm:grid-cols-3">
                 {related.map((p) => (
                   <Link key={p.id} href={`/blog/${p.slug}`} prefetch={false}>
-                    <Card className="h-full p-5 transition-shadow hover:shadow-md">
+                    <Card className="lift-hover h-full p-5">
                       <p className="text-xs text-gold-700">{p.category}</p>
                       <h3 className="mt-2 font-display text-base font-semibold leading-snug text-ink-950">{p.title}</h3>
                     </Card>
@@ -200,5 +205,6 @@ export default async function BlogPostPage({
         </aside>
       </div>
     </Container>
+    </>
   );
 }
