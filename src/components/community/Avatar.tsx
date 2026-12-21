@@ -1,13 +1,13 @@
 import { cn } from "@/lib/utils";
 
-// Muted tones that sit with the site's ink/paper/gold palette.
+// Muted tones that sit with the site's charcoal slate / royal blue palette.
 const TONES = [
-  "bg-[#e8dcc0] text-[#5c4a1f]",
-  "bg-[#d9e4dc] text-[#2f5a43]",
-  "bg-[#dde0f0] text-[#2a3358]",
-  "bg-[#f0dcd6] text-[#7a3a2a]",
-  "bg-[#e3dcef] text-[#4b3670]",
-  "bg-[#d6e6ec] text-[#244c5a]",
+  "bg-[#dbeafe] text-[#1e40af]",
+  "bg-[#d1fae5] text-[#065f46]",
+  "bg-[#e0e7ff] text-[#3730a3]",
+  "bg-[#fee2e2] text-[#991b1b]",
+  "bg-[#e0f2fe] text-[#075985]",
+  "bg-[#f1f5f9] text-[#334155]",
 ];
 
 function toneFor(name: string) {

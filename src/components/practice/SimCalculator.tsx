@@ -84,7 +84,7 @@ export function SimCalculator() {
             className={cn(
               "h-11 rounded-md text-base font-medium transition-colors sm:h-10",
               key.tone === "eq"
-                ? "bg-ink-950 text-paper-50 hover:bg-ink-800"
+                ? "bg-brand text-on-brand hover:bg-brand-hover"
                 : key.tone === "op"
                   ? "bg-gold-500/20 text-ink-950 hover:bg-gold-500/30"
                   : key.tone === "fn"

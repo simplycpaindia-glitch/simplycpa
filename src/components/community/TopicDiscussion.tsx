@@ -115,7 +115,7 @@ function CommentForm({ topicId, onPosted }: { topicId: string; onPosted: () => v
             role="radio"
             aria-checked={kind === k}
             onClick={() => setKind(k)}
-            className={cn("rounded-full px-3 py-1 text-xs font-medium", kind === k ? "bg-ink-950 text-paper-50" : "bg-paper-100 text-ink-400")}
+            className={cn("rounded-full px-3 py-1 text-xs font-medium", kind === k ? "bg-brand text-on-brand" : "bg-paper-100 text-ink-400")}
           >
             {COMMENT_KIND_LABEL[k]}
           </button>

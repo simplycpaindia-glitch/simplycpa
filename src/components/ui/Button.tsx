@@ -6,12 +6,12 @@ type Size = "sm" | "md" | "lg";
 
 const variantClasses: Record<Variant, string> = {
   primary:
-    "bg-ink-950 text-paper-50 hover:bg-ink-800 focus-visible:outline-ink-950",
+    "bg-brand text-on-brand hover:bg-brand-hover focus-visible:outline-brand",
   accent:
-    "bg-gold-400 text-ink-950 hover:bg-gold-500 focus-visible:outline-gold-600",
+    "bg-brand text-on-brand hover:bg-brand-hover focus-visible:outline-brand",
   outline:
-    "border border-ink-950/15 bg-paper-50 text-ink-950 hover:border-ink-950/35 hover:bg-paper-100 focus-visible:outline-ink-950",
-  ghost: "text-ink-950 hover:bg-ink-950/5 focus-visible:outline-ink-950",
+    "border border-ink-950/15 bg-paper-50 text-ink-950 hover:border-ink-950/35 hover:bg-paper-100 focus-visible:outline-brand",
+  ghost: "text-ink-950 hover:bg-ink-950/5 focus-visible:outline-brand",
   "outline-light":
     "border border-paper-50/30 text-paper-50 hover:bg-paper-50/10 focus-visible:outline-paper-50",
 };

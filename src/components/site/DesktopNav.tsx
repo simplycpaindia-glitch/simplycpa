@@ -87,7 +87,7 @@ function NavLink({ href, children }: { href: string; children: React.ReactNode }
       aria-current={active ? "page" : undefined}
       className={cn(
         "inline-flex min-h-11 items-center whitespace-nowrap rounded-lg px-2.5 text-sm font-medium xl:px-3",
-        active ? "bg-ink-950/5 text-ink-950" : "text-ink-800 hover:bg-ink-950/5 hover:text-ink-950",
+        active ? "bg-brand-soft text-brand-soft-text" : "text-ink-800 hover:bg-ink-950/5 hover:text-ink-950",
       )}
     >
       {children}
@@ -156,7 +156,7 @@ function NavGroup({
         aria-haspopup="true"
         className={cn(
           "inline-flex min-h-11 items-center whitespace-nowrap rounded-lg px-2.5 text-sm font-medium xl:px-3",
-          open || groupActive ? "bg-ink-950/5 text-ink-950" : "text-ink-800 hover:bg-ink-950/5 hover:text-ink-950",
+          open || groupActive ? "bg-brand-soft text-brand-soft-text" : "text-ink-800 hover:bg-ink-950/5 hover:text-ink-950",
         )}
         onClick={() => setOpen((v) => !v)}
         onKeyDown={(e) => {

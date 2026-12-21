@@ -225,13 +225,13 @@ export function SearchLauncher({
                           aria-selected={i === active}
                           className={cn(
                             "flex min-h-11 w-full flex-col items-start rounded-md px-3 py-2 text-left",
-                            i === active ? "bg-ink-950 text-paper-50" : "hover:bg-ink-950/5",
+                            i === active ? "bg-brand text-on-brand" : "hover:bg-ink-950/5",
                           )}
                           onMouseEnter={() => setActive(i)}
                           onClick={() => go(hit.href)}
                         >
                           <span className="text-sm font-medium">{hit.title}</span>
-                          <span className={cn("text-xs", i === active ? "text-paper-50/80" : "text-ink-400")}>{hit.group}</span>
+                          <span className={cn("text-xs", i === active ? "text-on-brand/80" : "text-ink-400")}>{hit.group}</span>
                         </button>
                       </li>
                     ))}

@@ -45,7 +45,7 @@ export function BlogBrowser({ posts }: { posts: BlogCard[] }) {
   const chip = (active: boolean) =>
     cn(
       "inline-flex min-h-11 items-center rounded-full border px-3 py-2 text-sm font-medium",
-      active ? "border-ink-950 bg-ink-950 text-paper-50" : "border-ink-950/10 bg-paper-100 text-ink-800 hover:border-ink-950/30 hover:bg-paper-200",
+      active ? "border-brand bg-brand text-on-brand" : "border-ink-950/10 bg-paper-100 text-ink-800 hover:border-ink-950/30 hover:bg-paper-200",
     );
 
   function chooseCategory(next: string) {
@@ -125,7 +125,7 @@ export function BlogBrowser({ posts }: { posts: BlogCard[] }) {
               aria-label={`Page ${n}`}
               className={cn(
                 "inline-flex min-h-11 min-w-11 items-center justify-center rounded-xl px-3 text-sm font-medium tabular-nums",
-                n === current ? "bg-ink-950 text-paper-50" : "border border-ink-950/15 hover:bg-paper-100",
+                n === current ? "bg-brand text-on-brand" : "border border-ink-950/15 hover:bg-paper-100",
               )}
               onClick={() => {
                 setPage(n);
