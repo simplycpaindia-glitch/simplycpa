@@ -159,11 +159,8 @@ body {
 }
 
 .site-header {
-  background-color: var(--color-paper-50);
-  background: var(--header-bg);
+  background: var(--color-paper-50);
   border-bottom: 1px solid var(--hairline);
-  backdrop-filter: blur(18px) saturate(1.2);
-  -webkit-backdrop-filter: blur(18px) saturate(1.2);
 }
 
 .site-footer {
