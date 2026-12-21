@@ -322,7 +322,7 @@ ${sources([NIES_REQ, NIES, NIES_POLICIES, STATE("New York", "new-york"), STATE("
 <thead><tr><th>Service</th><th>Fee</th></tr></thead>
 <tbody>
 <tr><td>International credential evaluation</td><td>$250</td></tr>
-<tr><td>Additional education evaluation (adding new study to a report under 5 years old)</td><td>$135</td></tr>
+<tr><td>Additional education or change of jurisdiction</td><td>No longer offered; a new $250 evaluation is required to update a report</td></tr>
 <tr><td>Duplicate report (report over 1 year old)</td><td>$25</td></tr>
 <tr><td>Education verification (if your university can't send official documents)</td><td>Additional fee; no standard turnaround</td></tr>
 <tr><td>Translation</td><td>Charged per page</td></tr>
@@ -402,7 +402,7 @@ ${sources([NIES, NIES_REQ, NIES_FAQ, NIES_POLICIES, NIES_FEES, ["NASBA — Addit
 <tr><td>Fee</td><td>$250</td><td>Set by each agency — compare course-by-course report prices</td></tr>
 <tr><td>Turnaround</td><td>About six weeks after documents are complete</td><td>Varies; some offer rush service</td></tr>
 <tr><td>Board acceptance</td><td>Over 50 jurisdictions</td><td>Only boards that list the agency</td></tr>
-<tr><td>Extras</td><td>Undecided evaluation (up to three jurisdictions); additional education evaluation ($135)</td><td>Varies</td></tr>
+<tr><td>Extras</td><td>NIES no longer offers Undecided, Additional Education or Change of Jurisdiction evaluations</td><td>Varies</td></tr>
 </tbody>
 </table>
 
@@ -464,7 +464,7 @@ ${sources([NIES, NIES_FAQ, ["NASBA — NIES services and fees", "https://nasba.o
 
 <h2>If your B.Com falls short</h2>
 <ul>
-<li>Add an M.Com, MBA or targeted recognized coursework, then add it to your NIES report ($135 within five years).</li>
+<li>Add an M.Com, MBA or targeted recognized coursework, then apply for a new NIES International Credential Evaluation ($250). NIES no longer offers an additional-education add-on.</li>
 <li>For licensure, plan for 150 hours or a state with the 120-hours-plus-two-years pathway.</li>
 </ul>
 

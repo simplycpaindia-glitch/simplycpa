@@ -16,7 +16,7 @@ import {
 } from "@/lib/trackers/score-release";
 
 const PATH = "/cpa-score-release-dates";
-const TITLE = "CPA Exam Score Release Dates 2026–2027 (with Date Finder)";
+const TITLE = "CPA Exam Score Release Dates 2026–2027 (AICPA)";
 const DESCRIPTION =
   "Official AICPA target score release dates for every CPA Exam section through June 2028, a finder that works out your date, and the July 2027 change to a new testing platform.";
 

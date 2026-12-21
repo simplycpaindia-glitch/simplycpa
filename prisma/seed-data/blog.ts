@@ -161,6 +161,7 @@ const REDIRECTED_SLUGS = new Set([
   "cpa-vs-ca-what-actually-matters",
   "cpa-exam-score-release-dates-2026-2027",
   "cpa-exam-cost-2026",
+  "us-cpa-exam-changes-2027-whats-new",
 ]);
 
 const seoBlog = new Map(SEO_PAGES.filter((p) => p.url.startsWith("/blog/")).map((p) => [p.slug, p]));

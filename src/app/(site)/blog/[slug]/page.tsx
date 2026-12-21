@@ -57,7 +57,6 @@ export async function generateMetadata({
   const packaged = seoPage(`/blog/${post.slug}`);
   const ABSOLUTE_2027_TITLES = new Set([
     "how-to-do-us-cpa-in-2027-indian-candidates",
-    "us-cpa-exam-changes-2027-whats-new",
     "us-cpa-exam-dates-score-release-2027",
     "us-cpa-2027-study-plan-working-professionals-india",
     "us-cpa-eligibility-licensure-pathways-2027",

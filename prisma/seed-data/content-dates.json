@@ -1,4 +1,8 @@
 {
+ "blog:2027-cpa-score-release-retake-timing": {
+  "hash": "91a948bf78f3558e",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
  "blog:acca-vs-cma": {
   "hash": "be16f9e945851295",
   "date": "2026-12-09T05:38:36.908Z"
@@ -123,6 +127,10 @@
   "hash": "6d93916922d967a6",
   "date": "2026-12-04T14:11:01.449Z"
  },
+ "blog:bar-vs-tcp-pass-rate-gap-explained": {
+  "hash": "e1ed237f802e3193",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
  "blog:basic-vs-diluted-eps": {
   "hash": "9ae8e2ac5aec5c37",
   "date": "2026-12-09T05:38:36.908Z"
@@ -162,6 +170,22 @@
  "blog:can-you-become-a-cpa-without-an-accounting-degree": {
   "hash": "dd421a4bf0646bd7",
   "date": "2026-11-29T11:28:59.966Z"
+ },
+ "blog:can-you-finish-us-cpa-in-6-months": {
+  "hash": "ff665dfd500a9d55",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:can-you-write-cpa-on-cv-before-licence": {
+  "hash": "a48511ecf3a7f90a",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:cancelled-cpa-exam-appointment-no-refund": {
+  "hash": "f790a03660fc548c",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:cancelling-cpa-appointment-does-not-extend-nts": {
+  "hash": "4f2c93391a04a6cf",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:capital-gains-and-losses-us-federal-tax": {
   "hash": "8c08aad8a0d24682",
@@ -243,9 +267,25 @@
   "hash": "dc141e1e21a57db5",
   "date": "2026-12-20T10:57:22.956Z"
  },
+ "blog:cpa-exam-book-at-least-five-days-ahead": {
+  "hash": "818ed3b39e6eceed",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:cpa-exam-break-rules-prohibited-items": {
+  "hash": "080b5d73b2d3c7b5",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:cpa-exam-calculator-rules": {
+  "hash": "04108905624ab206",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
  "blog:cpa-exam-changes-2027": {
-  "hash": "cbab2972d3ff5c3a",
-  "date": "2026-12-20T10:57:22.956Z"
+  "hash": "cd3901b260c8bd6d",
+  "date": "2026-12-21T10:57:27.817Z"
+ },
+ "blog:cpa-exam-confidentiality-agreement-declined": {
+  "hash": "d185f844d1328295",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:cpa-exam-eligibility-requirements": {
   "hash": "a41b55d388642ce2",
@@ -255,9 +295,29 @@
   "hash": "00b91dd7a68a8617",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:cpa-exam-introductory-screens-5-minute-limit": {
+  "hash": "4a873bf8eb642278",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:cpa-exam-new-platform-sample-test-2027": {
+  "hash": "e5581ab3317dba1a",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:cpa-exam-no-show-wrong-nts-or-id": {
+  "hash": "214bd555cfbf06e8",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:cpa-exam-pretest-questions-not-scored": {
+  "hash": "d52051529310436e",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
  "blog:cpa-exam-retake-strategy-failed-attempt": {
   "hash": "e4819995cdb3d7a1",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:cpa-exam-spreadsheet-status-bar-warning": {
+  "hash": "f86db7b53ce26bd2",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:cpa-experience-verification-india": {
   "hash": "7f9e32adc326b4de",
@@ -270,6 +330,18 @@
  "blog:cpa-notice-to-schedule-nts-explained": {
   "hash": "527003288d84adf6",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:cpa-nts-validity-by-state-6-9-12-months": {
+  "hash": "a23f79310ba6cf91",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:cpa-score-review-rarely-changes-score": {
+  "hash": "b52db37a89032ce8",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:cpa-section-id-one-testing-event": {
+  "hash": "65731a16d4e0f5a4",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:cpa-three-licensure-pathways-explained": {
   "hash": "b87520a3191c4124",
@@ -327,6 +399,10 @@
   "hash": "998e174281f6a923",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:does-indian-ca-count-for-cpa-credits": {
+  "hash": "1fec8bef481e4497",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
  "blog:emphasis-of-matter-vs-other-matter-paragraph": {
   "hash": "dab26c3f899a58ba",
   "date": "2026-12-09T05:38:36.908Z"
@@ -354,6 +430,10 @@
  "blog:expense-disaggregation-asu-2024-03": {
   "hash": "b31d6276591069d1",
   "date": "2026-12-08T05:34:07.739Z"
+ },
+ "blog:failed-far-cpa-exam-what-next": {
+  "hash": "61700ba267246782",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:fair-value-hierarchy-level-1-2-3": {
   "hash": "3dac4a9798b986ea",
@@ -390,6 +470,10 @@
  "blog:foreign-currency-translation-vs-remeasurement": {
   "hash": "aa8783687e795113",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:forgot-nts-cpa-exam-not-admitted": {
+  "hash": "a455464bc5ce7f43",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:form-1099-vs-w-2": {
   "hash": "f174f2db4514a68b",
@@ -476,8 +560,8 @@
   "date": "2026-12-09T05:38:36.908Z"
  },
  "blog:how-to-do-us-cpa-in-2027-indian-candidates": {
-  "hash": "ef3339eebb9c79c7",
-  "date": "2026-12-20T10:27:21.157Z"
+  "hash": "310076b4a0f1d213",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:how-to-prepare-for-cpa-exam-while-working-full-time": {
   "hash": "0a9274e8645b0002",
@@ -531,13 +615,25 @@
   "hash": "49a928106e6615b1",
   "date": "2026-12-04T14:11:01.449Z"
  },
+ "blog:is-there-an-easiest-state-for-cpa-exam": {
+  "hash": "a8e56620b81c9f69",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
  "blog:is-us-cpa-worth-it-for-an-indian-ca": {
   "hash": "94c411e2170282be",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:isc-blockchain-2027-blueprint-change": {
+  "hash": "1e1d22ffe5b10ca0",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
  "blog:isc-exam-complete-guide": {
   "hash": "f70178aa44098a3b",
   "date": "2026-12-08T05:34:07.739Z"
+ },
+ "blog:isc-simulation-weighting-60-40": {
+  "hash": "3de24acb35815410",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:it-general-controls-itgcs": {
   "hash": "5bb3deb41ae251c4",
@@ -546,6 +642,14 @@
  "blog:journal-entries-examples": {
   "hash": "12bdb3e7557746a7",
   "date": "2026-12-04T14:11:01.449Z"
+ },
+ "blog:late-arrival-cpa-exam-prometric": {
+  "hash": "194827e51449a452",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:leaving-cpa-exam-room-without-break-option": {
+  "hash": "3db6c95fb1a016d8",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:like-kind-exchanges-property-transactions-cpa-reg": {
   "hash": "332722c63dda4c80",
@@ -571,13 +675,41 @@
   "hash": "1f84f34f3d0116db",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:more-cpa-candidates-2026-exam-not-easier": {
+  "hash": "e0791f49c9414317",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:moving-cpa-exam-india-to-us-international-fee": {
+  "hash": "501fa8fea0327f5b",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
  "blog:net-operating-losses-tax-attribute-carryforwards": {
   "hash": "d9eb1d8e795ab244",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:nies-90-day-document-deadline": {
+  "hash": "119e474a176e487c",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:nies-additional-education-evaluation-discontinued": {
+  "hash": "bb24bda88b85a98f",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:nies-evaluation-report-one-year-validity": {
+  "hash": "3d827e301f8e3f27",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:nies-forged-documents-consequences": {
+  "hash": "3bf274cdf7fa6559",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
  "blog:nies-vs-other-credential-evaluation-agencies-cpa": {
   "hash": "b79834472b950f8b",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:non-refundable-cpa-exam-fees-list": {
+  "hash": "850548aaadd99073",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:not-for-profit-accounting-basics": {
   "hash": "dbf8ec0db66a10a5",
@@ -586,6 +718,10 @@
  "blog:npv-vs-irr-vs-payback": {
   "hash": "effb4d73b1d409c1",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:nts-name-mismatch-passport-cpa-exam": {
+  "hash": "b0fc262c8122d698",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:one-big-beautiful-bill-tax-changes-explained": {
   "hash": "9fdfb76d48cae61d",
@@ -606,6 +742,10 @@
  "blog:passive-activity-loss-at-risk-rules": {
   "hash": "c2e53382daf900b9",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:passport-without-surname-cpa-application": {
+  "hash": "7128260cfa10b84f",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:payroll-journal-entries": {
   "hash": "f5366959fc617b7e",
@@ -699,6 +839,10 @@
   "hash": "3e61f6600492897c",
   "date": "2026-12-08T05:34:07.739Z"
  },
+ "blog:student-id-not-accepted-cpa-exam": {
+  "hash": "81adf884d9ebc220",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
  "blog:subsequent-events-type-1-vs-type-2": {
   "hash": "2ce94b42c6496c25",
   "date": "2026-12-09T05:38:36.908Z"
@@ -706,6 +850,10 @@
  "blog:supply-demand-elasticity-business-cycle-cpa-bar": {
   "hash": "19377103fd5c1b4a",
   "date": "2026-12-08T05:34:07.739Z"
+ },
+ "blog:switching-cpa-state-boards-mid-exam": {
+  "hash": "3a359d391094774d",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:t-accounts-explained": {
   "hash": "88e59af27f8eca68",
@@ -775,13 +923,17 @@
   "hash": "c9945a09afe4bf83",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:unsigned-passport-cpa-exam-india": {
+  "hash": "0aadfa0d4b8f47a4",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
  "blog:us-cpa-120-credits-vs-150-credits": {
   "hash": "a8db59a0d86fe809",
   "date": "2026-12-09T05:38:36.908Z"
  },
  "blog:us-cpa-2027-study-plan-working-professionals-india": {
-  "hash": "2d6d0b3b5cf341ec",
-  "date": "2026-12-20T10:27:21.157Z"
+  "hash": "85b7fc21c39f0077",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:us-cpa-career-opportunities-big-four-india": {
   "hash": "3f5c93a4e7abc0ee",
@@ -817,10 +969,6 @@
  },
  "blog:us-cpa-exam-application-to-result-timeline": {
   "hash": "f0eb27499742c67e",
-  "date": "2026-12-20T10:57:22.956Z"
- },
- "blog:us-cpa-exam-changes-2027-whats-new": {
-  "hash": "b8cef18f436f4553",
   "date": "2026-12-20T10:57:22.956Z"
  },
  "blog:us-cpa-exam-dates-score-release-2027": {
@@ -859,6 +1007,10 @@
   "hash": "2bb14902376b3eda",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:us-cpa-salary-claims-india-vs-official-data": {
+  "hash": "924d3d483ca7f7dc",
+  "date": "2026-12-21T10:55:40.155Z"
+ },
  "blog:us-cpa-salary-in-india-roles-experience": {
   "hash": "5eabc6118e455350",
   "date": "2026-12-09T05:38:36.908Z"
@@ -894,6 +1046,10 @@
  "blog:vouching-vs-tracing": {
   "hash": "3790137380f1b687",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:watches-banned-cpa-exam-room": {
+  "hash": "3b9ca41a8f3249ef",
+  "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:what-does-a-staff-accountant-do": {
   "hash": "910ad1892cb641c8",

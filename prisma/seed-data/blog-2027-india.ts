@@ -100,7 +100,7 @@ ${REVIEWED}
 <h2>Step 6: Pass four sections on the 2027 calendar</h2>
 <p>Through June 2027, Core sections can be scheduled throughout the year, and Discipline sections are tested in January and April. There is no testing from 1 to 11 July 2027. Testing resumes on 12 July 2027 on a new delivery platform. After that, Core and Discipline sittings follow the AICPA’s published windows, with one score release per window. Full dates are in <a href="/blog/us-cpa-exam-dates-score-release-2027">US CPA exam dates and score release 2027</a>.</p>
 <p>Most boards give a rolling 30-month window to pass the remaining sections, often measured from the score release of the first passed section. Washington’s NASBA page lists 36 months. Read your board’s credit-window rule, especially if a sitting falls after July 2027 when scores take longer. See <a href="/blog/cpa-exam-30-month-rule-explained">the 30-month rule</a>.</p>
-<p>Study from material aligned with the 2027 Blueprints if you sit from January. The AICPA says the revisions are not meant to change the nature or scope of any section significantly. Details: <a href="/blog/us-cpa-exam-changes-2027-whats-new">US CPA exam changes in 2027</a>.</p>
+<p>Study from material aligned with the 2027 Blueprints if you sit from January. The AICPA says the revisions are not meant to change the nature or scope of any section significantly. Details: <a href="/blog/cpa-exam-changes-2027">CPA exam changes in 2027</a>.</p>
 
 <h2>Step 7: Ethics, experience and the license</h2>
 <p>Many boards require an ethics exam, often the AICPA Professional Ethics exam, before they issue a license. See <a href="/blog/cpa-ethics-exam-for-licensure">the ethics exam for licensure</a>.</p>
@@ -355,7 +355,7 @@ ${REVIEWED}
 <li>No testing 1–11 July 2027. After 12 July, scores come once per window, so a failed section cannot be retaken in the same window.</li>
 <li>Most boards use a 30-month credit window from the first passing score release. Do not start the clock until you can keep sitting.</li>
 </ul>
-<p>Dates: <a href="/blog/us-cpa-exam-dates-score-release-2027">2027 exam dates and score releases</a>. Changes: <a href="/blog/us-cpa-exam-changes-2027-whats-new">what’s new in 2027</a>.</p>
+<p>Dates: <a href="/blog/us-cpa-exam-dates-score-release-2027">2027 exam dates and score releases</a>. Changes: <a href="/blog/cpa-exam-changes-2027">CPA exam changes in 2027</a>.</p>
 
 <h2>Weekly hour budgets that survive a full-time job</h2>
 <p>Choose one budget and keep it. These are planning ranges, not official requirements.</p>

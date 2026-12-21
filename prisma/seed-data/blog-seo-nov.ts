@@ -245,52 +245,85 @@ ${sources([
     title: "CPA Exam Changes in 2027: Blueprints, New Platform, Score Releases and Pathways",
     category: "Exam Updates",
     excerpt:
-      "Everything changing for CPA candidates in 2027 in one place: revised Blueprints from 1 January, a new exam platform and testing blackout in July, slower score releases, and more 120-hour pathway states.",
+      "Everything changing for CPA candidates in 2027: revised Blueprints from 1 January, a July platform blackout, slower score releases, pathway dates, and prep notes for Indian candidates.",
     crux: [
       "1 January 2027: Revised Blueprints for AUD, FAR, REG, BAR and ISC. TCP is unchanged. The AICPA says scope does not change significantly.",
       "1–11 July 2027: No testing while the exam moves to a new delivery platform; testing resumes 12 July.",
       "Score releases: For 12 months after the launch, scores come out once per testing window instead of about twice a month.",
       "Licensure: More boards' 120-hour pathways take effect, including New York, California, Illinois, Colorado, Indiana and Arizona around the turn of the year.",
-      "What to do: Study from 2027-aligned material if you test from January, and avoid planning a sitting for early July 2027.",
+      "India prep: Study to the 2027 Blueprints from January, keep the $460 India fee and passport rules in view, and do not count CA/ICAI coursework as US CPA credits.",
     ],
     content: `
-<p>2027 brings several changes for CPA candidates, none of them as large as the 2024 CPA Evolution redesign, but some of them affect your timeline. Here they are in date order.</p>
+<p>2027 does not replace the CPA Evolution exam. It does change what you study from January, when you can sit in July, and how long you wait for a score after that. This page is the standing 2027 overview, including the prep adjustments that matter for Indian candidates. Dates and Blueprint notes were re-read against AICPA and NASBA pages on 21 December 2026.</p>
 
 <h2>1. Revised Blueprints from 1 January 2027</h2>
-<p>The AICPA's Board of Examiners approved revisions to the CPA Exam Blueprints on 16 September 2026, effective for exams from 1 January 2027. The changes touch AUD, FAR, REG, BAR and ISC. TCP is unchanged. For every changed section, the AICPA says the revision is not meant to change the nature or scope of the content significantly, and it lists no changes to the area weightings.</p>
-<p>The most visible theme is technology in AUD: the Blueprint now mentions information generated using technology, including artificial intelligence, as a source of audit evidence, and adds authenticity and susceptibility to management bias to the reliability considerations. Our <a href="/pulse/2027-cpa-exam-blueprints-published">2027 Blueprint changes</a> story lists each change by section, and our guide to <a href="/blog/how-to-use-aicpa-cpa-exam-blueprints">using the Blueprints</a> explains how to read them.</p>
+<p>The AICPA's Board of Examiners approved revisions to the CPA Exam Blueprints on 16 September 2026, effective for exams from 1 January 2027. The AICPA's Blueprint page offers the 2027 Blueprints and a Summary of Changes. The changes touch AUD, FAR, REG, BAR and ISC. TCP is unchanged. For every changed section, the AICPA says the revision is not meant to change the nature or scope of the content significantly, and it lists no changes to the area weightings.</p>
+<table>
+<thead><tr><th>Section</th><th>What the AICPA summary records</th></tr></thead>
+<tbody>
+<tr><td>AUD</td><td>Area III tasks on reliability of data, sources of evidence, sampling, and investments in securities are clarified. Reliability now includes authenticity and susceptibility to management bias. Examples include validating search or query criteria, and information generated using technology, including artificial intelligence.</td></tr>
+<tr><td>FAR</td><td>The section introduction adds a reference to National Council on Governmental Accounting (NCGA) Statements and Interpretations, to align with BAR. No task changes.</td></tr>
+<tr><td>REG</td><td>The individual capital-gain task now gives examples of investments (stocks, bonds, digital assets) and clarifies how digital assets fall within the task.</td></tr>
+<tr><td>BAR</td><td>The government other post-employment benefit (OPEB) task now covers plans administered through a trust and plans that are not.</td></tr>
+<tr><td>ISC</td><td>Blockchain is narrowed. The task on using the COSO framework to evaluate blockchain risks is removed. Blockchain remains as an example of a system that ERP and accounting information systems interact with.</td></tr>
+<tr><td>TCP</td><td>No revisions.</td></tr>
+</tbody>
+</table>
+<p>The Blueprint that applies is the one in force on your exam date. If you sit on or after 1 January 2027, use 2027-aligned material. Our <a href="/pulse/2027-cpa-exam-blueprints-published">2027 Blueprint changes</a> story lists each change by section, and our guide to <a href="/blog/how-to-use-aicpa-cpa-exam-blueprints">using the Blueprints</a> explains how to read them. ISC's narrower blockchain scope is covered in <a href="/blog/isc-blockchain-2027-blueprint-change">ISC blockchain in 2027</a>.</p>
 
-<h2>2. A new exam platform and an 11-day blackout in July 2027</h2>
+<h2>2. New pronouncements already on the 2027 clock</h2>
+<p>Blueprint revisions are not the only content rule. The AICPA's policy on new pronouncements says changes in accounting and auditing standards become eligible in the later of the first calendar quarter after the earliest mandatory effective date, or the first calendar quarter beginning six months after issuance. Federal tax law changes become eligible in the calendar quarter beginning six months after the later of the effective date or the enactment date.</p>
+<p>New auditing and quality control standards take effect in late 2026, including the PCAOB's QC 1000. If you sit AUD or REG in 2027, check the AICPA notes and your review material rather than assuming 2026 wording still matches. See <a href="/blog/pcaob-qc-1000-quality-control-explained">QC 1000 explained</a>.</p>
+
+<h2>3. A new exam platform and an 11-day blackout in July 2027</h2>
 <ul>
 <li><strong>1–11 July 2027:</strong> no testing appointments.</li>
 <li><strong>12 July 2027:</strong> testing resumes on the new platform, with changes to the user interface.</li>
 <li><strong>13 July 2027:</strong> the last score release on the old schedule, for Core exam files received by 30 June 2027.</li>
 </ul>
-<p>The AICPA gives better accessibility, a faster processing cycle and a more modern experience as the reasons. Once the new interface is published, practice with the AICPA's sample tests so the screens are familiar.</p>
+<p>Until June 2027, the AICPA still describes Core sections as available throughout the year, with rolling score releases. Discipline sections are administered in the first month of each quarter. From 12 July 2027 the AICPA publishes fixed testing windows. Dates: <a href="/blog/us-cpa-exam-dates-score-release-2027">2027 exam dates and score releases</a> and <a href="/cpa-score-release-dates">the score-release finder</a>.</p>
+<p>The AICPA says the platform change will not affect Blueprint content. A sample test for the updated interface is planned for spring 2027; access details were not published as of 21 December 2026. See <a href="/blog/cpa-exam-new-platform-sample-test-2027">the new platform sample test</a>.</p>
 
-<h2>3. Slower score releases for a year</h2>
-<p>Because a new interface can change how questions perform, the AICPA needs to recalibrate questions using responses from the new platform. For 12 months after launch, Core sections get one score release per testing window. For example, Core exams taken between 12 July and 30 September 2027 have a target release of 19 October 2027. See <a href="/pulse/cpa-exam-july-2027-new-platform-blackout">the full schedule</a>.</p>
-<p>This matters for your 30-month credit window: a later score release means a later start to the clock, but also a longer wait before you know whether to plan a retake.</p>
+<h2>4. Slower score releases for a year</h2>
+<p>Because a new interface can change how questions perform, the AICPA needs to recalibrate questions using responses from the new platform. For 12 months after launch, Core sections get one score release per testing window. For example, Core exams taken between 12 July and 30 September 2027 have a target release of 19 October 2027. A Core candidate who sits in late June can still be on the 13 July 2027 release if the AICPA receives the file by 30 June. The same section sat on 12 July waits until about 19 October. See <a href="/blog/2027-cpa-score-release-retake-timing">2027 score waits and retakes</a>.</p>
+<p>This matters for your 30-month credit window: a later score release means a later start to the clock in some boards, but also a longer wait before you know whether to plan a retake. Check how your board measures the window before you split sections across June and July.</p>
 
-<h2>4. More 120-hour licensure pathways</h2>
+<h2>5. More 120-hour licensure pathways</h2>
 <p>Most jurisdictions have passed laws allowing licensure with a bachelor's degree (usually 120 semester hours) plus two years of experience, as an alternative to 150 hours plus one year. According to NASBA's list, New York's pathway took effect on 21 November 2026, Arizona's on 31 December 2026, and California, Colorado, Illinois and Indiana's on 1 January 2027. Track every state on our <a href="/cpa-licensure-pathways">120 vs 150 by state</a> page.</p>
-<p>The exam itself is the same whichever pathway you use, and the pathway concerns the license, not exam eligibility.</p>
+<p>The exam itself is the same whichever pathway you use, and the pathway concerns the license, not exam eligibility. A 120-hour license pathway does not, by itself, make a three-year B.Com enough to sit.</p>
 
-<h2>5. Auditing standards becoming testable</h2>
-<p>New auditing and quality control standards take effect in late 2026, including the PCAOB's QC 1000. New standards generally become eligible for testing in the exam some months after their effective date, under the AICPA's policy on new pronouncements. See <a href="/blog/pcaob-qc-1000-quality-control-explained">QC 1000 explained</a>.</p>
-
-<h2>What should you do?</h2>
+<h2>How Indian candidates should prepare</h2>
 <ol>
-<li><strong>Testing before 31 December 2026?</strong> The 2026 Blueprints apply.</li>
-<li><strong>Testing from January 2027?</strong> Check your material is aligned with the 2027 Blueprints, especially for AUD.</li>
-<li><strong>Avoid early July 2027</strong> for any sitting, and plan for slower results in the second half of 2027.</li>
-<li><strong>Follow updates</strong> in <a href="/pulse">CPA News</a>, where every story links to its official source.</li>
+<li><strong>Sitting from January 2027:</strong> switch to 2027 Blueprints. For AUD, practice evidence questions where the schedule or analysis was generated by software or an AI tool. The test is still relevance and reliability.</li>
+<li><strong>REG:</strong> the revised capital-gain task now names investments such as stocks, bonds and digital assets. Practice classifying those gains as long-term or short-term.</li>
+<li><strong>ISC:</strong> spend less time on blockchain control design. Know what a blockchain is and how it connects to accounting systems.</li>
+<li><strong>BAR:</strong> know the difference between an OPEB liability for a plan with a trust and a plan without one.</li>
+<li><strong>FAR and TCP:</strong> FAR's change is a governmental reference; TCP has no Blueprint revision. Keep studying the existing task list.</li>
+<li><strong>Calendar:</strong> if you can be ready, a Core sitting by late June 2027 stays on the faster score schedule. Do not book 1–11 July. After 12 July, expect one score per window.</li>
+<li><strong>India logistics:</strong> NTS, $460 India fee, 24-hour wait, then Prometric. Passport required. See <a href="/cpa-exam-centres-india">centers in India</a>.</li>
+<li><strong>Education:</strong> do not count CA/ICAI coursework toward US CPA credits. NASBA's New York page states that CA coursework is professional training and is not accepted. See <a href="/blog/does-indian-ca-count-for-cpa-credits">whether your CA counts for CPA credits</a>.</li>
 </ol>
+<p>Build the year around work peaks with <a href="/blog/us-cpa-2027-study-plan-working-professionals-india">the 2027 study plan</a>, and start from <a href="/blog/how-to-do-us-cpa-in-2027-indian-candidates">the 2027 roadmap</a> if you have not yet applied.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Do the 2027 Blueprints change the exam format?</h3>
+<p>The AICPA summary of revisions does not change the Core-plus-Discipline structure, section length, or the mix of multiple-choice questions and task-based simulations. It revises selected tasks and references. Confirm item counts on the current Blueprint for your section.</p>
+<h3>Is TCP changing in 2027?</h3>
+<p>The AICPA summary says there are no revisions to the TCP section in the Blueprints effective 1 January 2027. Tax law can still become testable under the AICPA's pronouncement policy, so check current REG and TCP material.</p>
+<h3>Will the July 2027 platform change the syllabus?</h3>
+<p>The AICPA describes a new delivery platform and user interface, a testing blackout, and a slower score schedule. It does not announce a syllabus rewrite. Practice the official sample tests, including the spring 2027 sample once it is published.</p>
+<h3>Can I still take FAR, AUD or REG in any month in 2027?</h3>
+<p>Through June 2027, the AICPA still describes Core testing as continuous, with rolling scores. From 12 July 2027 the AICPA publishes Core testing windows. There is no testing from 1 to 11 July 2027. Always confirm on the AICPA score-release page before you book.</p>
+<h3>Do 120-hour license laws change exam eligibility?</h3>
+<p>No. Pathway laws concern licensure. Each board still sets the education needed to sit. Get an evaluation before you assume a new license route lets you skip credits.</p>
 
 ${sources([
   ["AICPA & CIMA: What is tested on the CPA Exam (Blueprints)", AICPA_BLUEPRINTS],
+  ["AICPA: Summary of revisions to the CPA Exam Blueprints, effective 1 January 2027", "https://assets.ctfassets.net/rb9cdnjh59cm/5CsrSRU2mFGsmWEo9FqwLy/83e5ec97beab5daff376dba518589e75/Summary_of_Changes_to_the_Exam_Blueprints_effective_01012027.pdf"],
   ["AICPA & CIMA: CPA Exam user interface changes coming in 2027", "https://www.aicpa-cima.com/professional-insights/article/cpa-exam-user-interface-changes-coming-in-2027"],
+  ["AICPA & CIMA: Find out when you'll get your CPA Exam score", "https://www.aicpa-cima.com/resources/article/find-out-when-youll-get-your-cpa-exam-score"],
   ["NASBA: CPA licensure pathways", NASBA_PATHWAYS],
+  ["NASBA: New York CPA Exam requirements", "https://nasba.org/exams/cpaexam/new-york/"],
 ])}
 `,
   },
