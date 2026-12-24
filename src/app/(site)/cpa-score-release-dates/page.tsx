@@ -18,9 +18,9 @@ import {
 } from "@/lib/trackers/score-release";
 
 const PATH = "/cpa-score-release-dates";
-const TITLE = "CPA Exam Score Release Dates 2026–2027 (AICPA)";
+const TITLE = "CPA Score Release Dates 2026–2027 + Finder";
 const DESCRIPTION =
-  "Official AICPA target score release dates for every CPA Exam section through June 2028, a finder that works out your date, and the July 2027 change to a new testing platform.";
+  "Look up your AICPA CPA Exam score release date by section and test window. Official targets through mid-2028, plus the July 2027 platform change.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -106,6 +106,11 @@ export default function ScoreReleasePage() {
           US CPA exam dates and score release 2027
         </Link>{" "}
         guide for the 2027 testing windows, then come back here for the date finder that covers 2026 through mid-2028.
+        Before your next sitting, try a{" "}
+        <Link href="/exam-simulator" className="text-gold-700 underline underline-offset-2">
+          full CPA exam simulator
+        </Link>{" "}
+        (FAR, AUD, REG, BAR, ISC or TCP) under timed conditions.
       </p>
 
       <section className="mt-12 max-w-3xl text-ink-800">

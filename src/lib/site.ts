@@ -14,9 +14,9 @@ export const CONTACT_EMAIL = "simplycpa.india@gmail.com";
 
 /** Brand colors (mirrors globals.css) for places CSS variables can't reach, like generated images. */
 export const BRAND = {
-  ink: "#0F172A",
-  paper: "#F8FAFC",
-  gold: "#2563EB",
-  goldDark: "#1D4ED8",
-  muted: "#475569",
+  ink: "#05070d",
+  paper: "#fbfaf7",
+  gold: "#c19a44",
+  goldDark: "#7f6223",
+  muted: "#545c7c",
 } as const;

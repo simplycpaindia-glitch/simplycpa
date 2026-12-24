@@ -33,6 +33,8 @@ export default function FreeSimulatorsPage() {
           <p className="mt-4 text-sm text-ink-400">
             Also practice with the AICPA&apos;s official sample tests so the real exam&apos;s screen is familiar; they are listed in our{" "}
             <Link href="/free-cpa-resources" className="underline underline-offset-2">free CPA resources</Link>.
+            For a full timed sitting (MCQ + TBS testlets), use the{" "}
+            <Link href="/exam-simulator" className="underline underline-offset-2">CPA exam simulators</Link>.
           </p>
         </Container>
       </div>

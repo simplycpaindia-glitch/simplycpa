@@ -376,7 +376,7 @@ export function ExamSimulatorRunner({ form }: { form: ExamForm }) {
           );
         })}
       </nav>
-      <p className="mb-4 text-xs text-ink-400">Answered items are green. Flagged items have a blue ring. Use the navigator or Previous / Next.</p>
+      <p className="mb-4 text-xs text-ink-400">Answered items are green. Flagged items have a gold ring. Use the navigator or Previous / Next.</p>
 
       {testlet.kind === "mcq" ? (
         <McqPane

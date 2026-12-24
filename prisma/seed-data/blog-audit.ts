@@ -175,10 +175,10 @@ ${sources([
   },
   {
     slug: "management-assertions-in-auditing",
-    title: "Audit Assertions Explained With Practical Examples",
+    title: "Management Assertions in Auditing (With Examples)",
     category: "Auditing",
     excerpt:
-      "Existence, completeness, rights and obligations, accuracy and valuation, cutoff, classification and presentation — what each assertion means and which procedure tests it.",
+      "Existence, completeness, rights, valuation, cutoff and more — what each management assertion means and which audit procedures test it.",
     crux: [
       "Meaning: Assertions are the claims management implicitly makes in the financial statements — that a balance exists, is complete, is correctly valued and so on.",
       "Transactions: Occurrence, completeness, accuracy, cutoff, classification and presentation.",
@@ -775,10 +775,10 @@ ${sources([
   },
   {
     slug: "emphasis-of-matter-vs-other-matter-paragraph",
-    title: "Emphasis-of-Matter vs Other-Matter Paragraphs in the Audit Report",
+    title: "Emphasis-of-Matter vs Other-Matter Paragraphs",
     category: "Auditing",
     excerpt:
-      "Both add information without changing the opinion. One points to something in the financial statements; the other to something that isn't. Here's how to tell them apart.",
+      "Both add report language without changing the opinion. One points inside the financial statements; the other outside. How to tell them apart on AUD.",
     crux: [
       "Emphasis-of-matter: Draws attention to something already properly presented or disclosed in the financial statements that is fundamental to users' understanding.",
       "Other-matter: Covers something not presented or disclosed in the financial statements but relevant to users' understanding of the audit, the auditor's responsibilities or the report.",

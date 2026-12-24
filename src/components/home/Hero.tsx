@@ -52,11 +52,10 @@ export async function Hero() {
             Free · No sign-up · No phone number · No sales calls
           </p>
           <h1 className="font-display text-4xl font-medium leading-[1.12] tracking-tight text-ink-950 text-balance sm:text-5xl lg:text-[3.35rem]">
-            Free US CPA exam prep for Indian candidates.
+            Free US CPA exam prep: notes, practice questions and simulators.
           </h1>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-ink-400">
-            Notes, practice questions, task-based simulators and India-specific fee and eligibility tools for FAR, AUD, REG, BAR, ISC and TCP.
-            Simulations, mock exams, flashcards and progress tracking that other prep sites charge for are free here, with no sign-up.
+            Simulations, mock exams, flashcards and progress tracking that other prep sites charge for are free here for FAR, AUD, REG, BAR, ISC and TCP, with no sign-up, and written with candidates in India in mind.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
