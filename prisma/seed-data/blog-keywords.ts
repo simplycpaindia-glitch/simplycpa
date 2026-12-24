@@ -752,10 +752,10 @@ ${sources([
   },
   {
     slug: "what-is-materiality-in-auditing",
-    title: "Materiality in Auditing: Overall Materiality vs Performance Materiality",
+    title: "What Is Materiality in Auditing? Definition & Levels",
     category: "Concepts Explained",
     excerpt:
-      "Materiality decides what an auditor cares about. Here's the current AICPA definition, how planning and performance materiality are set, and how AUD tests it.",
+      "AICPA materiality explained: overall vs performance materiality, typical benchmarks, qualitative factors, and how AUD tests it — with a clear example.",
     crux: [
       "Meaning: Misstatements, including omissions, are material if there is a substantial likelihood that, individually or together with other misstatements, they would influence the judgment of a reasonable user of the financial statements.",
       "Determination: Before detailed testing, the auditor sets materiality using an appropriate benchmark (such as profit, revenue or total assets), a suitable percentage and professional judgment, considering both the size and the nature of potential misstatements.",
@@ -816,7 +816,7 @@ ${sources([
 <li>Calculating and comparing overall and performance materiality.</li>
 <li>Evaluating whether accumulated misstatements require a modified opinion.</li>
 </ul>
-<p>For a full walkthrough, see <a href="/cpa/aud/audit-planning-and-materiality">audit planning and materiality</a> and <a href="/cpa/aud/assessing-risk-of-material-misstatement">assessing the risk of material misstatement</a>.</p>
+<p>For a full walkthrough, see <a href="/cpa/aud/audit-planning-and-materiality">audit planning and materiality</a> and <a href="/cpa/aud/assessing-risk-of-material-misstatement">assessing the risk of material misstatement</a>. When you are ready for a timed sit, open the <a href="/exam-simulator/aud">AUD exam simulator</a>.</p>
 
 ${sources([
   ["AICPA & CIMA — SAS No. 138, Amendments to the Description of the Concept of Materiality", "https://www.aicpa-cima.com/resources/download/aicpa-statement-on-auditing-standards-no-138"],

@@ -8,10 +8,10 @@ const variantClasses: Record<Variant, string> = {
   primary:
     "bg-brand text-on-brand hover:bg-brand-hover focus-visible:outline-brand",
   accent:
-    "bg-brand text-on-brand hover:bg-brand-hover focus-visible:outline-brand",
+    "bg-gold-400 text-ink-950 hover:bg-gold-500 focus-visible:outline-gold-600",
   outline:
-    "border border-ink-950/15 bg-paper-50 text-ink-950 hover:border-ink-950/35 hover:bg-paper-100 focus-visible:outline-brand",
-  ghost: "text-ink-950 hover:bg-ink-950/5 focus-visible:outline-brand",
+    "border border-ink-950/15 bg-paper-50 text-ink-950 hover:border-ink-950/35 hover:bg-paper-100 focus-visible:outline-ink-950",
+  ghost: "text-ink-950 hover:bg-ink-950/5 focus-visible:outline-ink-950",
   "outline-light":
     "border border-paper-50/30 text-paper-50 hover:bg-paper-50/10 focus-visible:outline-paper-50",
 };

@@ -457,10 +457,10 @@ ${sources([AICPA_BLUEPRINTS])}
   },
   {
     slug: "professional-skepticism-in-auditing",
-    title: "Professional Skepticism in Auditing: What It Means and How It's Tested",
+    title: "Professional Skepticism in Auditing Explained",
     category: "Auditing",
     excerpt:
-      "Professional skepticism explained simply — the questioning mind auditors must keep, how it differs from professional judgment, where it matters most, and the exam traps.",
+      "What professional skepticism means on the AUD exam: a questioning mind vs judgment, where it matters most, red flags, and the common traps.",
     crux: [
       "Meaning: An attitude that includes a questioning mind and a critical assessment of audit evidence.",
       "Neutral starting point: Auditors don't assume management is dishonest — or unquestionably honest.",
@@ -508,7 +508,7 @@ ${sources([AICPA_BLUEPRINTS])}
 <strong>Answer: C.</strong> Conditions suggesting a document may not be authentic call for further investigation.</p>
 </div>
 
-<p>Related: our <a href="/blog/fraud-triangle-auditor-responsibility">fraud triangle</a> explainer and the <a href="/cpa/aud/fraud-risk">AUD fraud risk</a> and <a href="/cpa/aud/evidence-types-and-procedures">audit evidence</a> notes.</p>
+<p>Related: our <a href="/blog/fraud-triangle-auditor-responsibility">fraud triangle</a> explainer and the <a href="/cpa/aud/fraud-risk">AUD fraud risk</a> and <a href="/cpa/aud/evidence-types-and-procedures">audit evidence</a> notes. Practice under exam timing with the <a href="/exam-simulator/aud">AUD exam simulator</a>.</p>
 
 ${sources([PCAOB_STANDARDS, AICPA_BLUEPRINTS])}
 `,

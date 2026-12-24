@@ -56,6 +56,13 @@ export function FreeSimulators() {
             </li>
           ))}
         </ul>
+        <p className="mt-6 max-w-3xl text-sm text-ink-400">
+          Want a full Prometric-style sitting with timed MCQ and TBS testlets? Open the{" "}
+          <Link href="/exam-simulator" className="font-medium text-ink-800 underline underline-offset-2 hover:text-ink-950">
+            CPA exam simulators
+          </Link>{" "}
+          for FAR, AUD, REG, BAR, ISC or TCP.
+        </p>
       </Container>
     </section>
   );

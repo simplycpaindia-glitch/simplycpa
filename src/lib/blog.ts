@@ -56,6 +56,7 @@ const NEXT: Record<string, NextLink[]> = {
   ],
   "Study Strategy": [
     { label: "Study planner", href: "/study-planner" },
+    { label: "Full exam simulators", href: "/exam-simulator" },
     { label: "Exam countdown", href: "/tools/cpa-exam-countdown" },
     { label: "Weekly mini-mocks", href: "/mini-mock" },
     { label: "Preparation FAQs", href: "/faq/preparation" },
@@ -76,10 +77,29 @@ const NEXT: Record<string, NextLink[]> = {
     { label: "Pass rates", href: "/cpa-exam-pass-rates" },
     { label: "2027 changes FAQs", href: "/faq/2027-changes" },
   ],
-  "Concepts Explained": [{ label: "FAR topics", href: "/cpa/far" }, { label: "FAR simulations", href: "/cpa/far/simulations" }, ...STUDY_LOOP],
-  Auditing: [{ label: "AUD topics", href: "/cpa/aud" }, { label: "AUD simulations", href: "/cpa/aud/simulations" }, ...STUDY_LOOP],
-  Tax: [{ label: "REG topics", href: "/cpa/reg" }, { label: "TCP topics", href: "/cpa/tcp" }, ...STUDY_LOOP],
-  "Information Systems": [{ label: "ISC topics", href: "/cpa/isc" }, ...STUDY_LOOP],
+  "Concepts Explained": [
+    { label: "FAR topics", href: "/cpa/far" },
+    { label: "FAR exam simulator", href: "/exam-simulator/far" },
+    { label: "FAR simulations", href: "/cpa/far/simulations" },
+    ...STUDY_LOOP,
+  ],
+  Auditing: [
+    { label: "AUD topics", href: "/cpa/aud" },
+    { label: "AUD exam simulator", href: "/exam-simulator/aud" },
+    { label: "AUD simulations", href: "/cpa/aud/simulations" },
+    ...STUDY_LOOP,
+  ],
+  Tax: [
+    { label: "REG topics", href: "/cpa/reg" },
+    { label: "REG exam simulator", href: "/exam-simulator/reg" },
+    { label: "TCP topics", href: "/cpa/tcp" },
+    ...STUDY_LOOP,
+  ],
+  "Information Systems": [
+    { label: "ISC topics", href: "/cpa/isc" },
+    { label: "ISC exam simulator", href: "/exam-simulator/isc" },
+    ...STUDY_LOOP,
+  ],
 };
 
 /** Tools and pages to offer at the end of an article in this category. */

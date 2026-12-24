@@ -112,6 +112,9 @@ export default async function SubjectPage({
                 {simulationCount} simulations
               </Link>
             )}
+            <Link href={`/exam-simulator/${subject.slug}`} className="underline underline-offset-2 hover:text-ink-950">
+              {subject.shortName} exam simulator
+            </Link>
             <DifficultyBadge difficulty={subject.difficulty} />
             {subject.estimatedHours && <span>~{subject.estimatedHours} hrs total study time</span>}
             {subject.blueprintUrl && (

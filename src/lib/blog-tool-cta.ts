@@ -48,10 +48,16 @@ const ELIGIBILITY: BlogToolCta = {
   tool: "eligibility_navigator",
 };
 const SIMS: BlogToolCta = {
-  href: "/free-cpa-simulators",
-  label: "Try free CPA simulators",
-  blurb: "Sit an exam-style task-based simulation and get it graded instantly.",
-  tool: "free_simulators",
+  href: "/exam-simulator",
+  label: "Launch a full CPA exam simulator",
+  blurb: "Timed MCQ and TBS testlets for FAR, AUD, REG, BAR, ISC or TCP — free, no sign-up.",
+  tool: "exam_simulator",
+};
+const AUD_SIM: BlogToolCta = {
+  href: "/exam-simulator/aud",
+  label: "Launch the AUD exam simulator",
+  blurb: "Sit a timed AUD session with MCQs and task-based simulations.",
+  tool: "exam_simulator_aud",
 };
 
 /** Pick the interactive tool that best matches a blog article's slug, title and category. */
@@ -63,7 +69,9 @@ export function blogToolCta(post: { slug: string; title: string; category: strin
   if (/score release|exam dates?|study plans?|study planner|countdown/.test(hay)) {
     return /study plan|planner/.test(hay) ? PLANNER : SCORES;
   }
-  if (/\b(aud|audit|auditing|assertions?|subsequent events?)\b/.test(hay) || post.category === "Auditing") return AUD;
+  if (/\b(aud|audit|auditing|assertions?|subsequent events?|materiality|skepticism)\b/.test(hay) || post.category === "Auditing") {
+    return /materiality|skepticism|assertions?/.test(hay) ? AUD_SIM : AUD;
+  }
   if (/\b(reg|tax|taxation|business law)\b/.test(hay) || post.category === "Tax") return REG;
   if (
     /\b(far|leases?|materiality|gaap|accounting)\b/.test(hay) ||
