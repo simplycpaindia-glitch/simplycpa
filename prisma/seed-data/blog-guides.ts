@@ -69,7 +69,7 @@ export const guidePosts: BlogSeed[] = [
 <li>Start with the individual return in the order of the Form 1040: income, adjustments, deductions, credits.</li>
 <li>Move to property transactions (basis, gains, like-kind exchanges) before entities, because entity questions depend on them.</li>
 <li>Learn business law in short daily sessions; it rewards memorization.</li>
-<li>Do simulations weekly — <a href="/cpa/reg/simulations">REG simulations</a> — and finish with a <a href="/mock-exam">full timed mock</a>.</li>
+<li>Do simulations weekly — <a href="/cpa/reg/simulations">REG simulations</a> — and finish with a <a href="/mock-exam">full timed mock</a> or the timed <a href="/exam-simulator/reg">REG exam simulator</a>.</li>
 <li>If you plan to take <a href="/blog/tcp-vs-reg-topics-difficulty-candidate-fit">TCP</a> as your Discipline, take it soon after REG while the rules are fresh.</li>
 </ol>
 

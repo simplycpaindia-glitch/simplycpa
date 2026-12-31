@@ -30,10 +30,10 @@ const SCORES: BlogToolCta = {
   tool: "score_release_finder",
 };
 const PLANNER: BlogToolCta = {
-  href: "/tools",
-  label: "Open the study tools",
-  blurb: "Build a study plan, countdown or section order from the tools hub.",
-  tool: "tools_hub",
+  href: "/study-planner",
+  label: "Open the 2027 study planner",
+  blurb: "Build a week-by-week plan to your exam date, then drill with timed simulators.",
+  tool: "study_planner",
 };
 const FEES: BlogToolCta = {
   href: "/us-cpa-fees-in-inr",

@@ -67,9 +67,9 @@ export const seoPostsNov: BlogSeed[] = [
 <ul>
 <li><strong>One topic at a time:</strong> read the notes, then do that topic's MCQs straight away, while it is fresh.</li>
 <li><strong>Review every wrong answer:</strong> write down why the right answer is right and why yours was wrong. This is where most of the learning happens. Our guide on <a href="/blog/how-to-review-cpa-mcqs-wrong-answers">reviewing wrong MCQ answers</a> shows a method.</li>
-<li><strong>Simulations every week,</strong> not only in the final fortnight. Try our <a href="/free-cpa-simulators">free CPA simulators</a>.</li>
+<li><strong>Simulations every week,</strong> not only in the final fortnight. Try our <a href="/free-cpa-simulators">free CPA simulators</a>, then a full timed sitting in the <a href="/exam-simulator">CPA exam simulators</a>.</li>
 <li><strong>Short daily revision</strong> of earlier topics so they don't fade. Our <a href="/quick-sheets">quick sheets</a> are built for this.</li>
-<li><strong>A timed mock before the exam,</strong> under real conditions, to practice pacing. Use the <a href="/mock-exam">free full mock exams</a>.</li>
+<li><strong>A timed mock before the exam,</strong> under real conditions, to practice pacing. Use the <a href="/mock-exam">free full mock exams</a> or the section <a href="/exam-simulator">exam simulator</a>.</li>
 </ul>
 
 <h2>Is it harder for Indian candidates?</h2>

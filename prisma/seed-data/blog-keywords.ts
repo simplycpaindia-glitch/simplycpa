@@ -427,7 +427,7 @@ ${sources([
 <h2>Strategy that works</h2>
 <ol>
 <li>Study topic by topic and do practice questions straight after each one — not all at the end.</li>
-<li>Do simulations from week one. Half your score comes from them.</li>
+<li>Do simulations from week one. Half your score comes from them — use <a href="/cpa/far/simulations">FAR simulations</a> and the timed <a href="/exam-simulator/far">FAR exam simulator</a>.</li>
 <li>Leave the last two weeks for mixed review and at least one full timed practice exam.</li>
 <li>Many candidates take FAR first because its content supports AUD and BAR — see <a href="/blog/far-vs-aud-vs-reg-which-to-start-with">which section to start with</a>.</li>
 </ol>
@@ -494,6 +494,7 @@ ${sources([
 <li>Learn the logic of the audit process — planning → risk → response → evidence → report. Most questions make sense once you know where in that flow you are.</li>
 <li>Memorize report wording and the triggers for each type of opinion; these are near-certain to appear.</li>
 <li>Read every question asking "which is <em>not</em>…" or "most likely" twice. AUD wording is deliberately precise.</li>
+<li>Before exam day, sit a timed <a href="/exam-simulator/aud">AUD exam simulator</a> so pacing and TBS exhibits feel familiar.</li>
 </ul>
 
 ${sources([

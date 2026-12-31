@@ -61,8 +61,13 @@ const steps: { title: string; body: string; links: StepLink[] }[] = [
   },
   {
     title: "Start studying",
-    body: "Pick a Core section and open its first topic. Study the material, revise it in five minutes, then practice with MCQs. Repeat until you're ready.",
-    links: [{ href: "/cpa", label: "Browse all sections" }],
+    body: "Pick a Core section and open its first topic. Study the material, revise it in five minutes, then practice with MCQs. Repeat until you're ready. When you want a week-by-week calendar, use the study planner; before exam day, sit a full timed exam simulator.",
+    links: [
+      { href: "/cpa", label: "Browse all sections" },
+      { href: "/study-planner", label: "Open the study planner" },
+      { href: "/exam-simulator", label: "Launch an exam simulator" },
+      { href: "/pulse", label: "Follow The CPA Pulse" },
+    ],
   },
 ];
 
@@ -109,8 +114,11 @@ export default function StartHerePage() {
             <Button href="/cpa/far" variant="primary">
               Start FAR
             </Button>
-            <Button href="/roadmap" variant="outline">
-              See the roadmap
+            <Button href="/study-planner" variant="outline">
+              Study planner
+            </Button>
+            <Button href="/exam-simulator" variant="outline">
+              Exam simulators
             </Button>
             <Button href="/fees" variant="outline">
               Estimate fees

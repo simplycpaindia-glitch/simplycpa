@@ -18,9 +18,10 @@ export const metadata: Metadata = {
 };
 
 const FEATURED_2027 = [
-  "cpa-exam-july-2027-blackout-new-platform",
-  "obbba-tax-changes-cpa-reg-tcp-2027-guide",
-  "why-56-percent-fail-cpa-bar-while-80-percent-pass-tcp",
+  "how-to-start-cpa-prep-january-2027",
+  "90-day-q1-2027-cpa-study-plan",
+  "h1-2027-score-release-strategy",
+  "budget-us-cpa-fees-india-2027",
 ];
 
 export default async function BlogIndexPage() {
@@ -58,13 +59,13 @@ export default async function BlogIndexPage() {
           <section aria-labelledby="featured-2027" className="mb-10 rounded-2xl border border-ink-950/10 bg-paper-100 p-5 sm:p-6">
             <div className="flex flex-wrap items-end justify-between gap-3">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold-700">2027 guides</p>
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-gold-700">New Year 2027</p>
                 <h2 id="featured-2027" className="mt-1 font-display text-2xl font-medium tracking-tight text-ink-950">
-                  Planning the exam in 2027
+                  Start the year with a dated plan
                 </h2>
               </div>
-              <Link href="/blog/cpa-exam-july-2027-blackout-new-platform" className="inline-flex min-h-11 items-center text-sm font-medium text-gold-700 underline underline-offset-2">
-                Open the July 2027 blackout guide
+              <Link href="/blog/how-to-start-cpa-prep-january-2027" className="inline-flex min-h-11 items-center text-sm font-medium text-gold-700 underline underline-offset-2">
+                Open the January 2027 start guide
               </Link>
             </div>
             <ul className="mt-5 grid gap-3 sm:grid-cols-2">
