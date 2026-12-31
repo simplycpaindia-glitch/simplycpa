@@ -79,10 +79,10 @@ export const studyPosts: BlogSeed[] = [
 </table>
 
 <h2>Schedule around the Discipline windows</h2>
-<p>Discipline sections can only be taken in January, April, July and October. Plan Core sections around your chosen Discipline window rather than the other way round, and remember there's no testing from July 1 to 11, 2027, during the platform change.</p>
+<p>Discipline sections can only be taken in January, April, July and October. Plan Core sections around your chosen Discipline window rather than the other way round, and remember there's no testing from July 1 to 11, 2027, during the platform change. Build the sequence in the <a href="/study-planner">study planner</a> and check target releases on <a href="/cpa-score-release-dates">score release dates</a>.</p>
 
 <div class="callout callout-tip">
-<p><strong>The real rule:</strong> most boards give you 30 months from your first passing score. The order matters less than finishing within it — pick a sensible start and keep momentum.</p>
+<p><strong>The real rule:</strong> most boards give you 30 months from your first passing score. The order matters less than finishing within it — pick a sensible start and keep momentum. Before you book, sit a timed <a href="/exam-simulator">CPA exam simulator</a> for your first section.</p>
 </div>
 
 ${sources([AICPA_BLUEPRINTS, AICPA_PASS, NASBA_FAQ, NASBA_STRATEGY])}
@@ -188,7 +188,7 @@ ${sources([AICPA_BLUEPRINTS, AICPA_PASS, AICPA_SCORING, NASBA_FAQ])}
 </ol>
 
 <div class="callout callout-tip">
-<p><strong>Track it:</strong> log hours by topic and your question accuracy. If a topic is below about 70% accuracy after practice, it needs more hours — regardless of the plan. See <a href="/blog/track-cpa-exam-progress-study-dashboard">tracking your progress</a>.</p>
+<p><strong>Track it:</strong> log hours by topic and your question accuracy. If a topic is below about 70% accuracy after practice, it needs more hours — regardless of the plan. See <a href="/blog/track-cpa-exam-progress-study-dashboard">tracking your progress</a>. Convert the hours into a calendar with the <a href="/study-planner">study planner</a>, and spend part of the final 20% in a timed <a href="/exam-simulator">exam simulator</a>.</p>
 </div>
 
 ${sources([AICPA_BLUEPRINTS, AICPA_PASS])}
@@ -251,7 +251,7 @@ ${sources([AICPA_BLUEPRINTS, AICPA_PASS])}
 <li>Keep simulations — they're 50% of your score in most sections.</li>
 </ol>
 
-<p>For tactics on fitting study around a job, read <a href="/blog/how-to-prepare-for-cpa-exam-while-working-full-time">how to prepare while working full-time</a>.</p>
+<p>For tactics on fitting study around a job, read <a href="/blog/how-to-prepare-for-cpa-exam-while-working-full-time">how to prepare while working full-time</a>. Turn this framework into dated weeks with the <a href="/study-planner">study planner</a>, and finish each section with a timed <a href="/exam-simulator">exam simulator</a> sitting.</p>
 
 ${sources([AICPA_BLUEPRINTS, NASBA_FAQ, AICPA_SCORING])}
 `,

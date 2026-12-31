@@ -629,13 +629,13 @@ ${sources([["NASBA — How to get licensed", "https://nasba.org/licensure/gettin
 </ul>
 
 <h2>On-screen tools</h2>
-<p>The exam software includes a calculator, a spreadsheet tool, and access to authoritative literature for research tasks. Practice with the AICPA's free sample tests so the interface doesn't cost you time on exam day. See <a href="/blog/how-to-solve-cpa-task-based-simulations">how to solve TBSs</a>.</p>
+<p>The exam software includes a calculator, a spreadsheet tool, and access to authoritative literature for research tasks. Practice with the AICPA's free sample tests so the interface doesn't cost you time on exam day. See <a href="/blog/how-to-solve-cpa-task-based-simulations">how to solve TBSs</a>, then sit a full timed session in the <a href="/exam-simulator">CPA exam simulators</a>.</p>
 
 <h2>Language and delivery</h2>
 <p>The exam is offered only in English and only on computer, at Prometric centers in the US and in 19 international locations, including India.</p>
 
 <h2>Coming in 2027</h2>
-<p>The CPA Exam moves to a new delivery platform in July 2027. NASBA says no exams will be administered from July 1 to July 11, 2027, with an adjusted schedule from July 12. The AICPA has also published 2027 blueprints — check them if you'll test next year.</p>
+<p>The CPA Exam moves to a new delivery platform in July 2027. NASBA says no exams will be administered from July 1 to July 11, 2027, with an adjusted schedule from July 12. The AICPA has also published 2027 blueprints — check them on <a href="/pulse">The CPA Pulse</a> if you'll test next year, and plan around target dates on <a href="/cpa-score-release-dates">score release dates</a>.</p>
 
 ${sources([AICPA_BLUEPRINTS, AICPA_SCORING, NASBA_FAQ, AICPA_FAQ, ["AICPA & CIMA — Practice with the CPA Exam sample tests", "https://www.aicpa-cima.com/resources/article/get-familiar-with-the-cpa-exam-by-practicing-with-our-sample-tests"]])}
 `,

@@ -120,6 +120,14 @@ export default async function IndianCandidatesPage() {
             <Link href="/blog/how-to-do-us-cpa-in-2027-indian-candidates" className="text-gold-700 underline underline-offset-2">
               2027 roadmap for Indian candidates
             </Link>
+            , build a week-by-week calendar in the{" "}
+            <Link href="/study-planner" className="text-gold-700 underline underline-offset-2">
+              study planner
+            </Link>
+            , and follow Blueprint and score-calendar updates on{" "}
+            <Link href="/pulse" className="text-gold-700 underline underline-offset-2">
+              The CPA Pulse
+            </Link>
             . This page is the longer guide.
           </p>
           <ul className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
@@ -162,6 +170,7 @@ export default async function IndianCandidatesPage() {
             <Link href="/us-cpa-fees-in-inr" className="font-medium underline underline-offset-2">Every fee in INR</Link>
             <Link href="/cpa-exam-centres-india" className="font-medium underline underline-offset-2">Exam centers in India</Link>
             <Link href="/fees" className="font-medium underline underline-offset-2">Fee estimator</Link>
+            <Link href="/exam-simulator" className="font-medium underline underline-offset-2">Free exam simulators</Link>
           </div>
         </section>
 

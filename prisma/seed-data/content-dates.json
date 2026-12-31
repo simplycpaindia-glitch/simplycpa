@@ -23,6 +23,10 @@
   "hash": "8f381e965bf7d64f",
   "date": "2026-12-21T12:35:17.085Z"
  },
+ "blog:90-day-q1-2027-cpa-study-plan": {
+  "hash": "47c5e74808608af5",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
  "blog:acca-vs-cma": {
   "hash": "be16f9e945851295",
   "date": "2026-12-09T05:38:36.908Z"
@@ -95,6 +99,10 @@
   "hash": "1524a2a0d600f8ee",
   "date": "2026-11-17T04:14:13.000Z"
  },
+ "blog:alternative-experience-pathway-cpa-2027": {
+  "hash": "5d01b32f08ccf9a3",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
  "blog:analytical-procedures-in-auditing": {
   "hash": "6dc284afd58d2753",
   "date": "2026-12-09T05:38:36.908Z"
@@ -124,8 +132,8 @@
   "date": "2026-12-21T12:35:17.085Z"
  },
  "blog:aud-exam-complete-guide": {
-  "hash": "748a6b7866db21c8",
-  "date": "2026-10-11T15:46:29.000Z"
+  "hash": "226f061e7cd7f85f",
+  "date": "2026-12-31T04:28:09.792Z"
  },
  "blog:audit-confirmations-explained": {
   "hash": "b8858640319e5c7e",
@@ -179,6 +187,10 @@
   "hash": "6d93916922d967a6",
   "date": "2026-12-04T14:11:01.449Z"
  },
+ "blog:bar-vs-isc-vs-tcp-discipline-2027": {
+  "hash": "eccbf68b7361c7c0",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
  "blog:bar-vs-tcp-pass-rate-gap-explained": {
   "hash": "e1ed237f802e3193",
   "date": "2026-12-21T10:55:40.155Z"
@@ -190,6 +202,10 @@
  "blog:bonds-payable-effective-interest-method": {
   "hash": "1f1f22f090f2ec69",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:budget-us-cpa-fees-india-2027": {
+  "hash": "f785eeaf5c0fceb9",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:budgetary-accounting-encumbrances-governmental-funds": {
   "hash": "d13ef14e1b3ab79a",
@@ -263,6 +279,10 @@
   "hash": "d66aa4e4628279c8",
   "date": "2026-12-04T14:11:01.449Z"
  },
+ "blog:choose-state-board-cpa-2027-india": {
+  "hash": "125a6e5cb0e703d9",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
  "blog:choosing-an-entity-c-corp-s-corp-partnership-llc": {
   "hash": "4dc23c0c4ebc3b34",
   "date": "2026-12-09T05:38:36.908Z"
@@ -319,6 +339,10 @@
   "hash": "53a0ab924b089ceb",
   "date": "2026-10-11T16:34:58.000Z"
  },
+ "blog:cpa-2027-study-plan-big-4-staff-india": {
+  "hash": "686a9b4373d72229",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
  "blog:cpa-after-bcom-complete-roadmap": {
   "hash": "a2785a92fcc5ac79",
   "date": "2026-12-09T05:38:36.908Z"
@@ -326,6 +350,10 @@
  "blog:cpa-aud-broke-50-percent-2026-how-to-pass-2027": {
   "hash": "57574ca015305ad0",
   "date": "2026-12-21T12:35:17.085Z"
+ },
+ "blog:cpa-credit-window-new-year-2027": {
+  "hash": "63c094963fcbe9fa",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:cpa-discipline-windows-2027-miss-one-wait-months": {
   "hash": "21d3b2893ca659a5",
@@ -336,8 +364,8 @@
   "date": "2026-12-09T05:38:36.908Z"
  },
  "blog:cpa-exam-30-month-rule-explained": {
-  "hash": "dc141e1e21a57db5",
-  "date": "2026-12-20T10:57:22.956Z"
+  "hash": "90dda13f9f01b2ac",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:cpa-exam-blackout-dates-2027-2028-calendar": {
   "hash": "f982aa51f98f51e3",
@@ -435,6 +463,14 @@
   "hash": "4d305d5e61d87a48",
   "date": "2026-12-21T12:35:17.085Z"
  },
+ "blog:cpa-pass-rates-aicpa-data-for-2027": {
+  "hash": "699da0155095a0e8",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
+ "blog:cpa-salary-india-2027-what-data-shows": {
+  "hash": "52c29e0bae01cbb2",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
  "blog:cpa-score-75-is-not-75-percent-scaled-scoring-explained": {
   "hash": "42a048e4e2fe7371",
   "date": "2026-12-21T12:35:17.085Z"
@@ -459,9 +495,25 @@
   "hash": "17659450363e9bce",
   "date": "2026-10-11T15:46:29.000Z"
  },
+ "blog:cpa-vs-acca-india-2027": {
+  "hash": "e9005b844971249a",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
+ "blog:cpa-vs-ca-india-2027": {
+  "hash": "b3706ab63224696c",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
+ "blog:cpa-vs-cma-india-2027": {
+  "hash": "9c6844d4d482c81f",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
  "blog:cpa-vs-cma-vs-acca": {
   "hash": "0325c031b0cec62c",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:credential-evaluation-indian-degrees-2027": {
+  "hash": "fb6f6d014f723378",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:critical-audit-matters-vs-key-audit-matters": {
   "hash": "98b494a1c2cfe66b",
@@ -524,8 +576,8 @@
   "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:emphasis-of-matter-vs-other-matter-paragraph": {
-  "hash": "dab26c3f899a58ba",
-  "date": "2026-12-09T05:38:36.908Z"
+  "hash": "dc32e77f66e1cc1f",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:encryption-pki-access-controls-rbac-mfa-cpa-isc": {
   "hash": "7749aeda5439a318",
@@ -576,12 +628,12 @@
   "date": "2026-12-09T05:38:36.908Z"
  },
  "blog:far-exam-complete-guide": {
-  "hash": "81b49f12e8db2afd",
-  "date": "2026-12-09T05:38:36.908Z"
+  "hash": "c1379ce08e71e447",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:far-vs-aud-vs-reg-which-to-start-with": {
-  "hash": "2f91486a913134d3",
-  "date": "2026-11-17T04:14:13.000Z"
+  "hash": "0c30ee412d378d40",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:fasb-asu-2025-2026-cpa-candidates-guide": {
   "hash": "8ed59beb0df351f4",
@@ -598,6 +650,10 @@
  "blog:financial-statement-analysis-ratios-cpa-bar": {
   "hash": "281fd152a9047964",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:first-nts-checklist-january-2027-india": {
+  "hash": "48d0cbb8bcf4b5dd",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:foreign-currency-translation-vs-remeasurement": {
   "hash": "aa8783687e795113",
@@ -628,12 +684,16 @@
   "date": "2026-10-11T16:34:58.000Z"
  },
  "blog:free-cpa-study-material": {
-  "hash": "d5ea10c3527e3973",
-  "date": "2026-12-09T05:38:36.908Z"
+  "hash": "6f6714a39315ef0b",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:free-vs-paid-cpa-review-courses-india-2027": {
   "hash": "1fde7cb77b1dfbf6",
   "date": "2026-12-21T12:35:17.085Z"
+ },
+ "blog:full-cpa-cost-budget-india-2027": {
+  "hash": "ed858d6ad5bb47de",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:gasb-statements-103-104-105-explained": {
   "hash": "1fc841b59fee94b7",
@@ -663,6 +723,10 @@
   "hash": "c45d46091d98ded9",
   "date": "2026-12-21T11:48:39.832Z"
  },
+ "blog:h1-2027-score-release-strategy": {
+  "hash": "4f11662d5e151e3f",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
  "blog:h1-vs-h2-2027-cpa-exam-booking-trap": {
   "hash": "0c369b11261a94e5",
   "date": "2026-12-21T12:35:17.085Z"
@@ -672,8 +736,8 @@
   "date": "2026-12-04T14:11:01.449Z"
  },
  "blog:how-hard-is-the-cpa-exam": {
-  "hash": "3de3db325c7c1556",
-  "date": "2026-11-29T11:28:59.966Z"
+  "hash": "038c50177c99771c",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:how-indian-ca-qualifications-are-evaluated-for-cpa": {
   "hash": "85c88ef5f7bef0bc",
@@ -688,8 +752,8 @@
   "date": "2026-12-04T14:11:01.449Z"
  },
  "blog:how-many-hours-each-cpa-section-requires": {
-  "hash": "bd726f0815dae10b",
-  "date": "2026-10-11T16:34:58.000Z"
+  "hash": "2bd078f5e94f349b",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:how-to-apply-for-us-cpa-exam-through-nasba": {
   "hash": "306407504b117e02",
@@ -704,16 +768,16 @@
   "date": "2026-10-11T16:34:58.000Z"
  },
  "blog:how-to-choose-your-cpa-discipline": {
-  "hash": "710c5def2b963249",
-  "date": "2026-12-09T05:38:36.908Z"
+  "hash": "b3dc3a356af51dde",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:how-to-do-us-cpa-in-2027-indian-candidates": {
   "hash": "310076b4a0f1d213",
   "date": "2026-12-21T10:55:40.155Z"
  },
  "blog:how-to-prepare-for-cpa-exam-while-working-full-time": {
-  "hash": "0a9274e8645b0002",
-  "date": "2026-12-09T05:38:36.908Z"
+  "hash": "5ccc4ab1e44477d4",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:how-to-reduce-cost-of-us-cpa-qualification": {
   "hash": "fea52aee74ff46e1",
@@ -731,6 +795,10 @@
   "hash": "404c28705a274025",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:how-to-start-cpa-prep-january-2027": {
+  "hash": "91e38f7b60f13cfa",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
  "blog:how-to-use-aicpa-cpa-exam-blueprints": {
   "hash": "1aeaeb015061ee91",
   "date": "2026-10-11T16:34:58.000Z"
@@ -738,6 +806,10 @@
  "blog:how-to-use-aicpa-cpa-exam-sample-test": {
   "hash": "6c4d7d1464fab940",
   "date": "2026-12-21T11:48:39.832Z"
+ },
+ "blog:ideal-cpa-section-order-2027-calendar": {
+  "hash": "2410470661d074a2",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:incident-response-phases-cpa-isc": {
   "hash": "0dae7dc6b79ff23a",
@@ -799,6 +871,10 @@
   "hash": "5bb3deb41ae251c4",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:january-2027-discipline-window-plan": {
+  "hash": "cfb2eef862d7e7d1",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
  "blog:journal-entries-examples": {
   "hash": "12bdb3e7557746a7",
   "date": "2026-12-04T14:11:01.449Z"
@@ -836,8 +912,8 @@
   "date": "2026-10-11T16:34:58.000Z"
  },
  "blog:management-assertions-in-auditing": {
-  "hash": "bb0fb394012bf7b8",
-  "date": "2026-12-09T05:38:36.908Z"
+  "hash": "053eebc49cbd69d2",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:management-representation-letter": {
   "hash": "1f84f34f3d0116db",
@@ -854,6 +930,14 @@
  "blog:net-operating-losses-tax-attribute-carryforwards": {
   "hash": "d9eb1d8e795ab244",
   "date": "2026-10-11T16:34:58.000Z"
+ },
+ "blog:new-year-mistakes-cpa-candidates-fail": {
+  "hash": "971816bea30f7cd4",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
+ "blog:new-year-resolution-pass-cpa-2027": {
+  "hash": "84166c0366f7fd2a",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:nies-90-day-document-deadline": {
   "hash": "119e474a176e487c",
@@ -924,8 +1008,8 @@
   "date": "2026-12-21T12:35:17.085Z"
  },
  "blog:passing-cpa-exam-vs-getting-cpa-licence": {
-  "hash": "1adb5085d677c1e0",
-  "date": "2026-12-09T05:38:36.908Z"
+  "hash": "7216b548b1166ea4",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:passive-activity-loss-at-risk-rules": {
   "hash": "c2e53382daf900b9",
@@ -934,6 +1018,10 @@
  "blog:passport-without-surname-cpa-application": {
   "hash": "7128260cfa10b84f",
   "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:paying-cpa-fees-india-lrs-tcs-2027": {
+  "hash": "c6d58e6a4bfd33c6",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:payroll-journal-entries": {
   "hash": "f5366959fc617b7e",
@@ -964,8 +1052,8 @@
   "date": "2026-12-08T05:34:07.739Z"
  },
  "blog:professional-skepticism-in-auditing": {
-  "hash": "5030f12eade1e3b7",
-  "date": "2026-12-09T05:38:36.908Z"
+  "hash": "b9f87df971dbe54a",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:prometric-india-2027-booking-trap-bengaluru-mumbai-delhi": {
   "hash": "a4ff71947e8d9451",
@@ -975,9 +1063,17 @@
   "hash": "293c064cf491ec73",
   "date": "2026-12-21T11:48:39.832Z"
  },
+ "blog:prometric-nasba-testing-india-2027": {
+  "hash": "f59ed545faaf512b",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
  "blog:public-vs-private-accounting": {
   "hash": "4d328fc93c1a8a29",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:q1-2027-action-plan-working-professionals": {
+  "hash": "b5b11a9752556523",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:qbi-deduction-section-199a-cpa-reg-tcp": {
   "hash": "abc8f54ff724fbaf",
@@ -992,8 +1088,8 @@
   "date": "2026-12-21T12:35:17.085Z"
  },
  "blog:reg-exam-complete-guide": {
-  "hash": "37b1186e7d513fd1",
-  "date": "2026-11-17T04:14:13.000Z"
+  "hash": "cf9f81b1864b6b94",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:related-party-transactions-illegal-acts-auditing": {
   "hash": "47fd00ef94a7ea37",
@@ -1086,6 +1182,10 @@
  "blog:student-id-not-accepted-cpa-exam": {
   "hash": "81adf884d9ebc220",
   "date": "2026-12-21T10:55:40.155Z"
+ },
+ "blog:study-cpa-while-working-full-time-2027": {
+  "hash": "755e0ecd15acf1dd",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:subsequent-events-type-1-vs-type-2": {
   "hash": "2ce94b42c6496c25",
@@ -1239,6 +1339,14 @@
   "hash": "27f9a2dddb1e319d",
   "date": "2026-12-09T05:38:36.908Z"
  },
+ "blog:us-cpa-eligibility-bcom-2027": {
+  "hash": "a61448d1a1ab98d8",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
+ "blog:us-cpa-eligibility-ca-2027": {
+  "hash": "620c2fbab13b5f69",
+  "date": "2026-12-31T04:27:01.180Z"
+ },
  "blog:us-cpa-eligibility-for-indian-ca-students": {
   "hash": "ed039e1332e90875",
   "date": "2026-12-20T10:57:22.956Z"
@@ -1246,6 +1354,10 @@
  "blog:us-cpa-eligibility-licensure-pathways-2027": {
   "hash": "8f6052bba6d48e2a",
   "date": "2026-12-20T10:57:22.956Z"
+ },
+ "blog:us-cpa-eligibility-mcom-2027": {
+  "hash": "3f2f153f7157537b",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:us-cpa-exam-application-to-result-timeline": {
   "hash": "f0eb27499742c67e",
@@ -1256,28 +1368,28 @@
   "date": "2026-12-20T10:57:22.956Z"
  },
  "blog:us-cpa-exam-explained-in-simple-english": {
-  "hash": "14deb1a00779ba88",
-  "date": "2026-10-11T16:34:58.000Z"
+  "hash": "d96b7357c7249e0f",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:us-cpa-exam-fees-by-section": {
   "hash": "9bc4efe5116f3abb",
   "date": "2026-12-20T10:57:22.956Z"
  },
  "blog:us-cpa-exam-format-explained": {
-  "hash": "7ddb6152bf31e9ae",
-  "date": "2026-10-11T16:34:58.000Z"
+  "hash": "11a905ec2dabbbb4",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:us-cpa-exam-mistakes-that-waste-study-time": {
   "hash": "78bd39440b4665eb",
   "date": "2026-10-11T16:34:58.000Z"
  },
  "blog:us-cpa-exam-passing-score-release-retake-rules": {
-  "hash": "3320eb5cac929188",
-  "date": "2026-12-20T10:57:22.956Z"
+  "hash": "91e03587a8f57389",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:us-cpa-in-india-complete-guide-for-beginners": {
-  "hash": "a47e3991c1527968",
-  "date": "2026-12-09T05:38:36.908Z"
+  "hash": "230042fac29d21bf",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:us-cpa-international-testing-fees-indian-candidates": {
   "hash": "5a2a7baa57f61324",
@@ -1286,6 +1398,10 @@
  "blog:us-cpa-interview-questions-big-4-india": {
   "hash": "16d10022ae1ce7a3",
   "date": "2026-12-21T11:48:39.832Z"
+ },
+ "blog:us-cpa-jobs-big-4-gcc-india-2027": {
+  "hash": "3367cccb00e6bfd5",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:us-cpa-jobs-in-india-roles": {
   "hash": "2bb14902376b3eda",
@@ -1300,12 +1416,12 @@
   "date": "2026-12-09T05:38:36.908Z"
  },
  "blog:us-cpa-study-plan-for-indian-ca-students": {
-  "hash": "f622cd8b3c13c7c2",
-  "date": "2026-12-09T05:38:36.908Z"
+  "hash": "d0cede8bedaec63b",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:us-cpa-study-plan-working-professionals-6-month": {
-  "hash": "0450e0d07c76bd54",
-  "date": "2026-10-11T16:34:58.000Z"
+  "hash": "47878ea7e172dbf2",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:us-cpa-vs-acca-vs-us-cma-india-2027-comparison": {
   "hash": "430cecc2f5cc6f9c",
@@ -1368,8 +1484,8 @@
   "date": "2026-12-09T05:38:36.908Z"
  },
  "blog:what-is-materiality-in-auditing": {
-  "hash": "3bd081c70979bcee",
-  "date": "2026-12-09T05:38:36.908Z"
+  "hash": "914810292f4b546d",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:what-is-nasba": {
   "hash": "3d4bbdd8702f76d6",
@@ -1378,6 +1494,10 @@
  "blog:what-nobody-tells-indian-students-about-cpa": {
   "hash": "4640bd23ab071480",
   "date": "2026-12-09T05:38:36.908Z"
+ },
+ "blog:which-cpa-section-first-2027": {
+  "hash": "2ae154abe8ebf0dc",
+  "date": "2026-12-31T04:27:01.180Z"
  },
  "blog:which-us-state-is-best-for-indian-cpa-candidates": {
   "hash": "d32fdbecae484cba",

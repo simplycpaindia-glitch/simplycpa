@@ -7,7 +7,36 @@ const DRAFTS = "/tmp/seo-pkg/drafts";
 const HIGH_CTR = "drafts/high-ctr";
 const MEGA_PACK = "drafts/mega-pack";
 const TRENDING_2027 = "drafts/trending-2027";
+const NEW_YEAR_2027 = "drafts/new-year-2027";
 const OUT = "src/lib/seo-package/content.ts";
+
+/** Live <title>/meta/H1 overrides for pages whose seed titles never reached SEO_PAGES. */
+const SNIPPET_OVERRIDES = {
+  "what-is-materiality-in-auditing": {
+    title: "What Is Materiality in Auditing? Definition & Levels",
+    description:
+      "What materiality means in auditing: overall vs performance materiality, typical benchmarks, qualitative factors, and how the AUD exam tests it.",
+    h1: "What Is Materiality in Auditing? Definition & Levels",
+  },
+  "professional-skepticism-in-auditing": {
+    title: "Professional Skepticism in Auditing Explained",
+    description:
+      "Professional skepticism in auditing explained: AU-C 200 and PCAOB meaning, questioning mind vs judgment, bias traps, and how AUD tests it.",
+    h1: "Professional Skepticism in Auditing Explained",
+  },
+  "management-assertions-in-auditing": {
+    title: "Management Assertions in Auditing (With Examples)",
+    description:
+      "Management assertions in auditing with examples: existence, completeness, rights, valuation, cutoff, and which procedures test each assertion.",
+    h1: "Management Assertions in Auditing (With Examples)",
+  },
+  "emphasis-of-matter-vs-other-matter-paragraph": {
+    title: "Emphasis-of-Matter vs Other-Matter Paragraphs",
+    description:
+      "Emphasis-of-matter vs other-matter paragraphs under AU-C 706: what each adds to the audit report, required cases, examples, and exam traps.",
+    h1: "Emphasis-of-Matter vs Other-Matter Paragraphs",
+  },
+};
 
 const ISE_STEMS = `organ recogn derecogn real capital amort categor summar util minim maxim priorit standard special final
 author apolog critic custom character memor harmon central decentral normal optim personal visual familiar item
@@ -543,6 +572,36 @@ const NEW_CATEGORY = {
   "free-vs-paid-cpa-review-courses-india-2027": "Study Strategy",
   "realistic-us-cpa-timeline-working-professionals-india-2027": "Study Strategy",
   "us-cpa-audit-vs-tax-vs-advisory-india-gcc-2027": "Career",
+  "how-to-start-cpa-prep-january-2027": "Study Strategy",
+  "new-year-resolution-pass-cpa-2027": "Study Strategy",
+  "90-day-q1-2027-cpa-study-plan": "Study Strategy",
+  "cpa-2027-study-plan-big-4-staff-india": "Study Strategy",
+  "which-cpa-section-first-2027": "Study Strategy",
+  "ideal-cpa-section-order-2027-calendar": "Study Strategy",
+  "bar-vs-isc-vs-tcp-discipline-2027": "Study Strategy",
+  "cpa-pass-rates-aicpa-data-for-2027": "Exam Updates",
+  "budget-us-cpa-fees-india-2027": "Indian Students",
+  "us-cpa-eligibility-bcom-2027": "Indian Students",
+  "us-cpa-eligibility-mcom-2027": "Indian Students",
+  "us-cpa-eligibility-ca-2027": "Indian Students",
+  "credential-evaluation-indian-degrees-2027": "Indian Students",
+  "choose-state-board-cpa-2027-india": "Indian Students",
+  "prometric-nasba-testing-india-2027": "Indian Students",
+  "cpa-salary-india-2027-what-data-shows": "Career",
+  "cpa-vs-ca-india-2027": "CPA vs Other Qualifications",
+  "cpa-vs-cma-india-2027": "CPA vs Other Qualifications",
+  "cpa-vs-acca-india-2027": "CPA vs Other Qualifications",
+  "us-cpa-jobs-big-4-gcc-india-2027": "Career",
+  "alternative-experience-pathway-cpa-2027": "Indian Students",
+  "study-cpa-while-working-full-time-2027": "Study Strategy",
+  "full-cpa-cost-budget-india-2027": "Indian Students",
+  "paying-cpa-fees-india-lrs-tcs-2027": "Indian Students",
+  "new-year-mistakes-cpa-candidates-fail": "Study Strategy",
+  "january-2027-discipline-window-plan": "Exam Updates",
+  "cpa-credit-window-new-year-2027": "Exam Updates",
+  "h1-2027-score-release-strategy": "Exam Updates",
+  "first-nts-checklist-january-2027-india": "Indian Students",
+  "q1-2027-action-plan-working-professionals": "Study Strategy",
 };
 
 function convertDraft(file, raw, misses) {
@@ -696,7 +755,63 @@ if (existsSync(TRENDING_2027)) {
   }
 }
 
+if (existsSync(NEW_YEAR_2027)) {
+  for (const file of readdirSync(NEW_YEAR_2027).filter((f) => /^\d{2}-/.test(f) && f.endsWith(".md")).sort()) {
+    const page = convertDraft(file, readFileSync(join(NEW_YEAR_2027, file), "utf8"), misses);
+    if (!page.category) misses.push(`${file}: new blog post has no category`);
+    if (seen.has(page.slug)) {
+      const i = pages.findIndex((p) => p.slug === page.slug);
+      pages[i] = page;
+    } else {
+      pages.push(page);
+      seen.add(page.slug);
+    }
+  }
+}
+
 mergeIndia2027Prep(pages);
+
+for (const page of pages) {
+  const override = SNIPPET_OVERRIDES[page.slug];
+  if (!override) continue;
+  page.title = override.title;
+  page.description = override.description;
+  page.h1 = override.h1;
+}
+
+/** Contextual internal links for established SEO pages that still under-link new tools. */
+const INDEXING_LINKS = {
+  "how-to-prepare-for-cpa-exam-while-working-full-time":
+    '<p>Build the week-by-week calendar in the <a href="/study-planner">2027 study planner</a>, then pressure-test timing with a full <a href="/exam-simulator">CPA exam simulator</a> before you book.</p>',
+  "us-cpa-study-plan-for-indian-ca-students":
+    '<p>When you are ready for a timed sitting, open a <a href="/exam-simulator">full CPA exam simulator</a>. For Blueprint and score-calendar updates, follow <a href="/pulse">The CPA Pulse</a>.</p>',
+  "how-to-choose-your-cpa-discipline":
+    '<p>After you pick BAR, ISC or TCP, sit a matching timed session in the <a href="/exam-simulator">exam simulators</a> and check the next Discipline window on <a href="/cpa-score-release-dates">score release dates</a>.</p>',
+  "us-cpa-in-india-complete-guide-for-beginners":
+    '<p>Next steps: map a week-by-week plan in the <a href="/study-planner">study planner</a>, then use the <a href="/exam-simulator">exam simulators</a> before your first Prometric sitting. Track exam news on <a href="/pulse">The CPA Pulse</a>.</p>',
+  "free-cpa-study-material":
+    '<p>Beyond topic practice, sit a full Prometric-style session with the free <a href="/exam-simulator">CPA exam simulators</a> for FAR, AUD, REG, BAR, ISC or TCP.</p>',
+  "far-exam-complete-guide":
+    '<p>When notes and MCQs are solid, launch the timed <a href="/exam-simulator/far">FAR exam simulator</a> (MCQs and TBS testlets).</p>',
+  "us-cpa-exam-passing-score-release-retake-rules":
+    '<p>For 2027 target dates — including the July platform cutover — use the live <a href="/cpa-score-release-dates">score release dates</a> tool and read updates on <a href="/pulse">The CPA Pulse</a>.</p>',
+  "cpa-exam-30-month-rule-explained":
+    '<p>Plan the credit clock against the 2027 calendar with the <a href="/study-planner">study planner</a> and the <a href="/cpa-score-release-dates">score release</a> schedule, especially before the July 2027 blackout.</p>',
+  "passing-cpa-exam-vs-getting-cpa-licence":
+    '<p>While you finish sections, keep an eye on pathway updates via <a href="/cpa-licensure-pathways">licensure pathways</a> and <a href="/pulse">The CPA Pulse</a>.</p>',
+};
+
+for (const page of pages) {
+  const inject = INDEXING_LINKS[page.slug];
+  if (!inject) continue;
+  if (page.html.includes('href="/exam-simulator') && page.html.includes('href="/pulse')) continue;
+  if (page.html.includes(inject.slice(0, 40))) continue;
+  if (page.html.includes("<h2>Frequently asked questions</h2>")) {
+    page.html = page.html.replace("<h2>Frequently asked questions</h2>", `${inject}\n<h2>Frequently asked questions</h2>`);
+  } else {
+    page.html += `\n${inject}`;
+  }
+}
 
 if (misses.length) {
   console.error("Unresolved VERIFY markers:\n" + misses.join("\n"));
